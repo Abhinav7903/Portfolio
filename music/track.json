@@ -1,16 +1,30 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-01T14:38:06.699Z",
+  "last_updated": "2026-12-01T14:41:23.334Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "Labon Ko",
-    "artist": "Pritam & KK",
-    "album": "Bhool Bhulaiyaa (Original Motion Picture Soundtrack)",
+    "title": "Tu Hi Haqeeqat (From \"Tum Mile\")",
+    "artist": "Pritam, Javed Ali, Irshan Ashraf & Shadab",
+    "album": "Pritam (All Time Hits)",
     "is_playing": true,
-    "started_at": "2026-12-01T14:35:07.353Z",
-    "duration_ms": 341027
+    "started_at": "2026-12-01T14:41:02.335Z",
+    "duration_ms": 302000
   },
   "recently_played": [
+    {
+      "title": "Tu Hi Haqeeqat (From \"Tum Mile\")",
+      "artist": "Pritam, Javed Ali, Irshan Ashraf & Shadab",
+      "album": "Pritam (All Time Hits)",
+      "provider": "apple_music",
+      "played_at": "2026-12-01T14:41:02.335Z"
+    },
+    {
+      "title": "Dil Ibaadat",
+      "artist": "Pritam & KK",
+      "album": "Musical Duo - KK and Pritam",
+      "provider": "apple_music",
+      "played_at": "2026-12-01T14:41:01.172Z"
+    },
     {
       "title": "Labon Ko",
       "artist": "Pritam & KK",
@@ -66,21 +80,6 @@
       "album": "Woh Lamhe (Original Motion Picture Soundtrack)",
       "provider": "apple_music",
       "played_at": "2026-12-01T13:59:32.102Z"
-    },
-    {
-      "title": "Jhoom",
-      "artist": "Ali Zafar",
-      "album": "Jhoom",
-      "provider": "apple_music",
-      "played_at": "2026-12-01T13:43:31.439Z"
-    },
-    {
-      "title": "Phir Se Mausam Bahaaron",
-      "artist": "Jagjit Singh",
-      "album": "Visions, Vol. 2",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/6a/e6/bf/6ae6bfcf-844b-6d6a-b42d-eaeb4b97a98f/8901854008490.jpg/1200x1200bb.jpg",
-      "provider": "apple_music",
-      "played_at": "2026-12-01T13:38:10.975Z"
     }
   ]
 }
