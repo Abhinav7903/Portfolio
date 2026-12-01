@@ -1,16 +1,30 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-01T15:09:01.628Z",
+  "last_updated": "2026-12-01T15:23:59.712Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "Woh Lamhe Woh Baatein (Lofi Flip \\ From \"Zeher\")",
-    "artist": "Atif Aslam, Mithun Sharma & VIBIE",
-    "album": "Woh Lamhe Woh Baatein (Lofi Flip \\ From \"Zeher\") - Single",
-    "is_playing": true,
-    "started_at": "2026-12-01T15:08:57.313Z",
-    "duration_ms": 217000
+    "title": "Tere Naina",
+    "artist": "Shankar Ehsaan Loy & Shafqat Amanat Ali",
+    "album": "My Name Is Khan (Original Motion Picture Soundtrack) - EP",
+    "is_playing": false,
+    "started_at": "2026-12-01T15:15:06.403Z",
+    "duration_ms": 278546
   },
   "recently_played": [
+    {
+      "title": "Tere Naina",
+      "artist": "Shankar Ehsaan Loy & Shafqat Amanat Ali",
+      "album": "My Name Is Khan (Original Motion Picture Soundtrack) - EP",
+      "provider": "apple_music",
+      "played_at": "2026-12-01T15:15:06.403Z"
+    },
+    {
+      "title": "Zara Zara",
+      "artist": "Bombay Jayashri",
+      "album": "Rehnaa Hai Terre Dil Mein (Original Motion Picture Soundtrack)",
+      "provider": "apple_music",
+      "played_at": "2026-12-01T15:10:08.642Z"
+    },
     {
       "title": "Woh Lamhe Woh Baatein (Lofi Flip \\ From \"Zeher\")",
       "artist": "Atif Aslam, Mithun Sharma & VIBIE",
@@ -66,20 +80,6 @@
       "album": "Pritam (All Time Hits)",
       "provider": "apple_music",
       "played_at": "2026-12-01T14:41:02.335Z"
-    },
-    {
-      "title": "Dil Ibaadat",
-      "artist": "Pritam & KK",
-      "album": "Musical Duo - KK and Pritam",
-      "provider": "apple_music",
-      "played_at": "2026-12-01T14:41:01.172Z"
-    },
-    {
-      "title": "Labon Ko",
-      "artist": "Pritam & KK",
-      "album": "Bhool Bhulaiyaa (Original Motion Picture Soundtrack)",
-      "provider": "apple_music",
-      "played_at": "2026-12-01T14:35:07.353Z"
     }
   ]
 }
