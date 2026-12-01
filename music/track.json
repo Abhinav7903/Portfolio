@@ -1,16 +1,23 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-01T13:49:21.930Z",
+  "last_updated": "2026-12-01T13:50:58.030Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "Jhoom",
-    "artist": "Ali Zafar",
-    "album": "Jhoom",
+    "title": "Kya Mujhe Pyaar Hai",
+    "artist": "Pritam & KK",
+    "album": "Woh Lamhe (Original Motion Picture Soundtrack)",
     "is_playing": true,
-    "started_at": "2026-12-01T13:43:31.439Z",
-    "duration_ms": 389213
+    "started_at": "2026-12-01T13:49:33.284Z",
+    "duration_ms": 266653
   },
   "recently_played": [
+    {
+      "title": "Kya Mujhe Pyaar Hai",
+      "artist": "Pritam & KK",
+      "album": "Woh Lamhe (Original Motion Picture Soundtrack)",
+      "provider": "apple_music",
+      "played_at": "2026-12-01T13:49:33.284Z"
+    },
     {
       "title": "Jhoom",
       "artist": "Ali Zafar",
