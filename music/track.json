@@ -1,16 +1,30 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-01T14:41:23.334Z",
+  "last_updated": "2026-12-01T14:53:48.288Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "Tu Hi Haqeeqat (From \"Tum Mile\")",
-    "artist": "Pritam, Javed Ali, Irshan Ashraf & Shadab",
-    "album": "Pritam (All Time Hits)",
+    "title": "Zaroori Tha",
+    "artist": "Rahat Fateh Ali Khan",
+    "album": "Back 2 Love",
     "is_playing": true,
-    "started_at": "2026-12-01T14:41:02.335Z",
-    "duration_ms": 302000
+    "started_at": "2026-12-01T14:52:23.987Z",
+    "duration_ms": 342023
   },
   "recently_played": [
+    {
+      "title": "Zaroori Tha",
+      "artist": "Rahat Fateh Ali Khan",
+      "album": "Back 2 Love",
+      "provider": "apple_music",
+      "played_at": "2026-12-01T14:52:23.987Z"
+    },
+    {
+      "title": "Tu Hi Meri Shab Hai (From \"Gangster\")",
+      "artist": "Pritam & KK",
+      "album": "Gangster (Original Motion Picture Soundtrack)",
+      "provider": "apple_music",
+      "played_at": "2026-12-01T14:46:04.324Z"
+    },
     {
       "title": "Tu Hi Haqeeqat (From \"Tum Mile\")",
       "artist": "Pritam, Javed Ali, Irshan Ashraf & Shadab",
@@ -66,20 +80,6 @@
       "album": "Jannat (Original Motion Picture Soundtrack)",
       "provider": "apple_music",
       "played_at": "2026-12-01T14:08:51.733Z"
-    },
-    {
-      "title": "Zara Sa",
-      "artist": "KK & Pritam",
-      "album": "Jannat (Original Motion Picture Soundtrack)",
-      "provider": "apple_music",
-      "played_at": "2026-12-01T14:03:53.643Z"
-    },
-    {
-      "title": "Kya Mujhe Pyaar Hai",
-      "artist": "Pritam & KK",
-      "album": "Woh Lamhe (Original Motion Picture Soundtrack)",
-      "provider": "apple_music",
-      "played_at": "2026-12-01T13:59:32.102Z"
     }
   ]
 }
