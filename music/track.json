@@ -1,16 +1,37 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-01T15:23:59.712Z",
+  "last_updated": "2026-12-01T15:39:20.040Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "Tere Naina",
-    "artist": "Shankar Ehsaan Loy & Shafqat Amanat Ali",
-    "album": "My Name Is Khan (Original Motion Picture Soundtrack) - EP",
-    "is_playing": false,
-    "started_at": "2026-12-01T15:15:06.403Z",
-    "duration_ms": 278546
+    "title": "Bol Na Halke Halke (From \"Jhoom Barabar Jhoom\")",
+    "artist": "Rahat Fateh Ali Khan & Mahalakshmi Iyer",
+    "album": "Hits Penned By Gulzar",
+    "is_playing": true,
+    "started_at": "2026-12-01T15:39:19.475Z",
+    "duration_ms": 306898
   },
   "recently_played": [
+    {
+      "title": "Bol Na Halke Halke (From \"Jhoom Barabar Jhoom\")",
+      "artist": "Rahat Fateh Ali Khan & Mahalakshmi Iyer",
+      "album": "Hits Penned By Gulzar",
+      "provider": "apple_music",
+      "played_at": "2026-12-01T15:39:19.475Z"
+    },
+    {
+      "title": "Dilko Tumse Pyar Hua",
+      "artist": "Roop Kumar Rathod",
+      "album": "Rehnaa Hai Terre Dil Mein (Original Motion Picture Soundtrack)",
+      "provider": "apple_music",
+      "played_at": "2026-12-01T15:33:49.622Z"
+    },
+    {
+      "title": "Teri Yaadon Mein",
+      "artist": "KK & Shreya Ghoshal",
+      "album": "The Killer (Original Motion Picture Soundtrack)",
+      "provider": "apple_music",
+      "played_at": "2026-12-01T15:29:12.623Z"
+    },
     {
       "title": "Tere Naina",
       "artist": "Shankar Ehsaan Loy & Shafqat Amanat Ali",
@@ -59,27 +80,6 @@
       "album": "Rustom (Original Motion Picture Soundtrack)",
       "provider": "apple_music",
       "played_at": "2026-12-01T14:58:04.588Z"
-    },
-    {
-      "title": "Zaroori Tha",
-      "artist": "Rahat Fateh Ali Khan",
-      "album": "Back 2 Love",
-      "provider": "apple_music",
-      "played_at": "2026-12-01T14:52:23.987Z"
-    },
-    {
-      "title": "Tu Hi Meri Shab Hai (From \"Gangster\")",
-      "artist": "Pritam & KK",
-      "album": "Gangster (Original Motion Picture Soundtrack)",
-      "provider": "apple_music",
-      "played_at": "2026-12-01T14:46:04.324Z"
-    },
-    {
-      "title": "Tu Hi Haqeeqat (From \"Tum Mile\")",
-      "artist": "Pritam, Javed Ali, Irshan Ashraf & Shadab",
-      "album": "Pritam (All Time Hits)",
-      "provider": "apple_music",
-      "played_at": "2026-12-01T14:41:02.335Z"
     }
   ]
 }
