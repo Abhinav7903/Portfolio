@@ -1,22 +1,24 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-01T13:35:44.234Z",
+  "last_updated": "2026-12-01T13:38:21.559Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "Jhoom",
-    "artist": "Ali Zafar",
-    "album": "Jhoom",
+    "title": "Phir Se Mausam Bahaaron",
+    "artist": "Jagjit Singh",
+    "album": "Visions, Vol. 2",
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/6a/e6/bf/6ae6bfcf-844b-6d6a-b42d-eaeb4b97a98f/8901854008490.jpg/1200x1200bb.jpg",
     "is_playing": true,
-    "started_at": "2026-12-01T13:35:34.766Z",
-    "duration_ms": 389213
+    "started_at": "2026-12-01T13:38:10.975Z",
+    "duration_ms": 326000
   },
   "recently_played": [
     {
-      "title": "Jhoom",
-      "artist": "Ali Zafar",
-      "album": "Jhoom",
+      "title": "Phir Se Mausam Bahaaron",
+      "artist": "Jagjit Singh",
+      "album": "Visions, Vol. 2",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/6a/e6/bf/6ae6bfcf-844b-6d6a-b42d-eaeb4b97a98f/8901854008490.jpg/1200x1200bb.jpg",
       "provider": "apple_music",
-      "played_at": "2026-12-01T13:35:34.766Z"
+      "played_at": "2026-12-01T13:38:10.975Z"
     },
     {
       "title": "Parvati",
@@ -24,7 +26,14 @@
       "album": "Hanuman Ansh (Original Motion Picture Soundtrack)",
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/d7/5c/d0/d75cd0e6-93c6-9219-cfcd-9436c6b85ba7/886443444584.jpg/512x512bb.jpg",
       "provider": "apple_music",
-      "played_at": "2026-12-01T13:31:02.537Z"
+      "played_at": "2026-12-01T13:38:02.332Z"
+    },
+    {
+      "title": "Jhoom",
+      "artist": "Ali Zafar",
+      "album": "Jhoom",
+      "provider": "apple_music",
+      "played_at": "2026-12-01T13:35:34.766Z"
     },
     {
       "title": "Tujhe Sochta Hoon",
