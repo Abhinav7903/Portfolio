@@ -1,17 +1,23 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-01T13:31:20.307Z",
+  "last_updated": "2026-12-01T13:35:44.234Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "Parvati",
-    "artist": "Sadhu Tiwari",
-    "album": "Hanuman Ansh (Original Motion Picture Soundtrack)",
-    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/d7/5c/d0/d75cd0e6-93c6-9219-cfcd-9436c6b85ba7/886443444584.jpg/512x512bb.jpg",
+    "title": "Jhoom",
+    "artist": "Ali Zafar",
+    "album": "Jhoom",
     "is_playing": true,
-    "started_at": "2026-12-01T13:31:02.495Z",
-    "duration_ms": 284000
+    "started_at": "2026-12-01T13:35:34.766Z",
+    "duration_ms": 389213
   },
   "recently_played": [
+    {
+      "title": "Jhoom",
+      "artist": "Ali Zafar",
+      "album": "Jhoom",
+      "provider": "apple_music",
+      "played_at": "2026-12-01T13:35:34.766Z"
+    },
     {
       "title": "Parvati",
       "artist": "Sadhu Tiwari",
