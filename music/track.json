@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-01T16:58:43.001Z",
+  "last_updated": "2026-12-01T18:28:51.087Z",
   "provider": "apple_music",
   "currently_playing": {
     "title": "Bol Na Halke Halke (From \"Jhoom Barabar Jhoom\")",
     "artist": "Rahat Fateh Ali Khan & Mahalakshmi Iyer",
     "album": "Hits Penned By Gulzar",
     "is_playing": false,
-    "started_at": "2026-12-01T16:52:48.082Z",
+    "started_at": "2026-12-01T18:26:57.699Z",
     "duration_ms": 306898
   },
   "recently_played": [
