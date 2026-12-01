@@ -1,16 +1,44 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-01T14:53:48.288Z",
+  "last_updated": "2026-12-01T15:08:55.708Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "Zaroori Tha",
-    "artist": "Rahat Fateh Ali Khan",
-    "album": "Back 2 Love",
+    "title": "Kun Faya Kun",
+    "artist": "A.R. Rahman, Javed Ali & Mohit Chauhan",
+    "album": "Rockstar (Original Motion Picture Soundtrack)",
     "is_playing": true,
-    "started_at": "2026-12-01T14:52:23.987Z",
-    "duration_ms": 342023
+    "started_at": "2026-12-01T15:08:55.344Z",
+    "duration_ms": 470499
   },
   "recently_played": [
+    {
+      "title": "Kun Faya Kun",
+      "artist": "A.R. Rahman, Javed Ali & Mohit Chauhan",
+      "album": "Rockstar (Original Motion Picture Soundtrack)",
+      "provider": "apple_music",
+      "played_at": "2026-12-01T15:08:55.344Z"
+    },
+    {
+      "title": "Tere Liye",
+      "artist": "Atif Aslam & Shreya Ghoshal",
+      "album": "Prince (Original Motion Picture Soundtrack)",
+      "provider": "apple_music",
+      "played_at": "2026-12-01T15:06:46.836Z"
+    },
+    {
+      "title": "Aadat (From \"Kalyug\")",
+      "artist": "Atif Aslam, Jal & Mithun Sharma",
+      "album": "Kalyug (Original Motion Picture Soundtrack)",
+      "provider": "apple_music",
+      "played_at": "2026-12-01T15:04:04.336Z"
+    },
+    {
+      "title": "Tere Sang Yaara",
+      "artist": "Atif Aslam",
+      "album": "Rustom (Original Motion Picture Soundtrack)",
+      "provider": "apple_music",
+      "played_at": "2026-12-01T14:58:04.588Z"
+    },
     {
       "title": "Zaroori Tha",
       "artist": "Rahat Fateh Ali Khan",
@@ -52,34 +80,6 @@
       "album": "Jannat 2 (Original Motion Picture Soundtrack)",
       "provider": "apple_music",
       "played_at": "2026-12-01T14:29:27.701Z"
-    },
-    {
-      "title": "Beete Lamhein",
-      "artist": "KK",
-      "album": "The Train (Original Motion Picture Soundtrack)",
-      "provider": "apple_music",
-      "played_at": "2026-12-01T14:24:36.151Z"
-    },
-    {
-      "title": "Such Keh Raha Hai",
-      "artist": "KK",
-      "album": "Rehnaa Hai Terre Dil Mein (Original Motion Picture Soundtrack)",
-      "provider": "apple_music",
-      "played_at": "2026-12-01T14:19:10.613Z"
-    },
-    {
-      "title": "Sajde",
-      "artist": "Pritam, KK & Sunidhi Chauhan",
-      "album": "Khatta Meetha (Original Motion Picture Soundtrack)",
-      "provider": "apple_music",
-      "played_at": "2026-12-01T14:14:12.170Z"
-    },
-    {
-      "title": "Haan Tu Hain",
-      "artist": "KK & Pritam",
-      "album": "Jannat (Original Motion Picture Soundtrack)",
-      "provider": "apple_music",
-      "played_at": "2026-12-01T14:08:51.733Z"
     }
   ]
 }
