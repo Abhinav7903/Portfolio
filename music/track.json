@@ -1,16 +1,23 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-01T15:08:55.708Z",
+  "last_updated": "2026-12-01T15:09:01.628Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "Kun Faya Kun",
-    "artist": "A.R. Rahman, Javed Ali & Mohit Chauhan",
-    "album": "Rockstar (Original Motion Picture Soundtrack)",
+    "title": "Woh Lamhe Woh Baatein (Lofi Flip \\ From \"Zeher\")",
+    "artist": "Atif Aslam, Mithun Sharma & VIBIE",
+    "album": "Woh Lamhe Woh Baatein (Lofi Flip \\ From \"Zeher\") - Single",
     "is_playing": true,
-    "started_at": "2026-12-01T15:08:55.344Z",
-    "duration_ms": 470499
+    "started_at": "2026-12-01T15:08:57.313Z",
+    "duration_ms": 217000
   },
   "recently_played": [
+    {
+      "title": "Woh Lamhe Woh Baatein (Lofi Flip \\ From \"Zeher\")",
+      "artist": "Atif Aslam, Mithun Sharma & VIBIE",
+      "album": "Woh Lamhe Woh Baatein (Lofi Flip \\ From \"Zeher\") - Single",
+      "provider": "apple_music",
+      "played_at": "2026-12-01T15:08:57.313Z"
+    },
     {
       "title": "Kun Faya Kun",
       "artist": "A.R. Rahman, Javed Ali & Mohit Chauhan",
@@ -73,13 +80,6 @@
       "album": "Bhool Bhulaiyaa (Original Motion Picture Soundtrack)",
       "provider": "apple_music",
       "played_at": "2026-12-01T14:35:07.353Z"
-    },
-    {
-      "title": "Tujhe Sochta Hoon",
-      "artist": "KK & Pritam",
-      "album": "Jannat 2 (Original Motion Picture Soundtrack)",
-      "provider": "apple_music",
-      "played_at": "2026-12-01T14:29:27.701Z"
     }
   ]
 }
