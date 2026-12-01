@@ -940,3 +940,642 @@ if (terminalText && terminalHistory && terminalBody) {
     }, 2000);
   });
 })();
+
+
+/* ═══════════════════════════════════════
+   MUSIC — track.json driven player with
+   shared-element expand/collapse transition
+   ═══════════════════════════════════════ */
+(function initMusic() {
+  const JSON_URL    = 'music/track.json';
+  // Raw equivalent of https://github.com/Abhinav7903/Portfolio/blob/main/music/track.json
+  const GIT_JSON_URL = 'https://raw.githubusercontent.com/Abhinav7903/Portfolio/main/music/track.json';
+  const ITUNES_URL  = 'https://itunes.apple.com/search';
+  const byId = (id) => document.getElementById(id);
+
+  const el = {
+    now:          byId('music-now'),
+    state:        byId('music-state'),
+    stateLabel:   byId('music-state-label'),
+    provider:     byId('music-provider'),
+    art:          byId('music-art'),
+    artFallback:  byId('music-art-fallback'),
+    title:        byId('music-title'),
+    artist:       byId('music-artist'),
+    album:        byId('music-album'),
+    progress:     byId('music-progress'),
+    progressFill: byId('music-progress-fill'),
+    times:        byId('music-times'),
+    elapsed:      byId('music-elapsed'),
+    duration:     byId('music-duration'),
+    updated:      byId('music-updated'),
+    recentList:   byId('music-recent-list'),
+    recentCount:  byId('music-recent-count'),
+    recentEmpty:  byId('music-empty'),
+
+    modal:        byId('music-modal'),
+    backdrop:     byId('music-modal-backdrop'),
+    panel:        byId('music-modal-panel'),
+    modalBg:      byId('music-modal-bg'),
+    close:        byId('music-modal-close'),
+    modalArt:     byId('music-modal-art'),
+    modalImg:     byId('music-modal-img'),
+    modalFallback:byId('music-modal-fallback'),
+    modalKicker:  byId('music-modal-kicker'),
+    modalTitle:   byId('music-modal-title'),
+    modalArtist:  byId('music-modal-artist'),
+    seek:         byId('music-seek'),
+    seekCurrent:  byId('music-seek-current'),
+    seekDuration: byId('music-seek-duration'),
+    back:         byId('music-back'),
+    toggle:       byId('music-toggle'),
+    toggleIcon:   byId('music-toggle-icon'),
+    forward:      byId('music-forward'),
+    volumeBtn:    byId('music-volume-btn'),
+    volumeIcon:   byId('music-volume-icon'),
+    volume:       byId('music-volume'),
+    sourceLink:   byId('music-source-link'),
+    notice:       byId('music-notice'),
+    audio:        byId('music-audio'),
+  };
+
+  if (!el.now || !el.recentList || !el.modal || !el.audio) return;
+
+  const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  const state = {
+    current: null,
+    active: null,
+    sourceEl: null,
+    mode: 'closed',
+    progressTimer: null,
+    panelAnim: null,
+    artAnim: null,
+    closeTimer: null,
+    previewCache: new Map(),
+    previewLoading: null,
+    lastVolume: 0.8,
+  };
+
+  /* ── helpers ── */
+  const safeUrl = (value) => {
+    if (typeof value !== 'string' || !value.trim()) return '';
+    try {
+      const url = new URL(value.trim(), window.location.href);
+      return ['http:', 'https:'].includes(url.protocol) ? url.href : '';
+    } catch (_) {
+      return '';
+    }
+  };
+
+  const asText = (value, fallback = '') => {
+    if (typeof value === 'string') return value.trim() || fallback;
+    if (typeof value === 'number') return String(value);
+    return fallback;
+  };
+
+  const normalize = (s) => asText(s).toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim();
+
+  const providerLabel = (provider) => {
+    const labels = {
+      apple_music: 'Apple Music',
+      spotify: 'Spotify',
+      youtube_music: 'YouTube Music',
+      lastfm: 'Last.fm',
+    };
+    if (labels[provider]) return labels[provider];
+    return asText(provider, 'Music')
+      .replace(/_/g, ' ')
+      .replace(/\b\w/g, (c) => c.toUpperCase());
+  };
+
+  const formatTime = (seconds) => {
+    if (!Number.isFinite(seconds) || seconds < 0) return '0:00';
+    const total = Math.floor(seconds);
+    return `${Math.floor(total / 60)}:${String(total % 60).padStart(2, '0')}`;
+  };
+
+  const relativeTime = (ts) => {
+    if (!Number.isFinite(ts)) return '';
+    const mins = Math.max(0, Math.floor((Date.now() - ts) / 60000));
+    if (mins < 1) return 'just now';
+    if (mins < 60) return `${mins}m ago`;
+    const hours = Math.floor(mins / 60);
+    if (hours < 24) return `${hours}h ago`;
+    const days = Math.floor(hours / 24);
+    return days === 1 ? 'yesterday' : `${days}d ago`;
+  };
+
+  const appleSearchUrl = (track) =>
+    `https://music.apple.com/us/search?term=${encodeURIComponent(`${track.title} ${track.artist}`)}`;
+
+  const cacheKey = (track) => `${normalize(track.title)}|${normalize(track.artist)}`;
+
+  const normalizeTrack = (raw, provider) => {
+    if (!raw || typeof raw !== 'object') return null;
+
+    let artist = raw.artist || raw.artists || raw.artistName || raw.artist_name || '';
+    if (Array.isArray(artist)) artist = artist.join(', ');
+    else if (artist && typeof artist === 'object') artist = artist.name || '';
+
+    const startedAt = Date.parse(raw.started_at || raw.timestamp || '');
+    const playedAt  = Date.parse(raw.played_at || raw.playedAt || raw.timestamp || '');
+
+    return {
+      title:      asText(raw.title || raw.name, 'Untitled track'),
+      artist:     asText(artist, 'Unknown artist'),
+      album:      asText(raw.album || raw.collectionName, ''),
+      artwork:    safeUrl(raw.artwork || raw.artworkUrl100 || raw.image || raw.cover),
+      previewUrl: safeUrl(raw.preview_url || raw.previewUrl || raw.audio_url || raw.audioUrl),
+      linkUrl:    safeUrl(raw.url || raw.trackViewUrl || raw.external_url || raw.link),
+      provider:   asText(provider, 'music'),
+      isPlaying:  Boolean(raw.is_playing),
+      startedAt:  Number.isFinite(startedAt) ? startedAt : null,
+      playedAt:   Number.isFinite(playedAt) ? playedAt : null,
+      durationMs: Number(raw.duration_ms || raw.duration || 0) || 0,
+    };
+  };
+
+  const setArt = (img, fallback, url, alt) => {
+    if (url) {
+      img.src = url;
+      img.alt = alt;
+      img.hidden = false;
+      fallback.hidden = true;
+    } else {
+      img.removeAttribute('src');
+      img.hidden = true;
+      fallback.hidden = false;
+    }
+  };
+
+  const setToggleIcon = (playing) => {
+    el.toggleIcon.className = playing ? 'fas fa-pause' : 'fas fa-play';
+    el.toggle.setAttribute('aria-label', playing ? 'Pause' : 'Play');
+  };
+
+  const setRangeFill = (input, percent) => {
+    input.style.setProperty('--fill', `${Math.max(0, Math.min(100, percent))}%`);
+  };
+
+  /* ── render the JSON data ── */
+  function renderCurrent(data) {
+    const track = normalizeTrack(data.currently_playing, data.provider);
+    if (track) state.current = track;
+    const t = state.current;
+    if (!t) return;
+
+    el.now.classList.toggle('is-paused', !t.isPlaying);
+    el.stateLabel.textContent = t.isPlaying ? 'Now Playing' : 'Last Played';
+    el.provider.textContent = providerLabel(data.provider || t.provider);
+    el.title.textContent = t.title;
+    el.artist.textContent = t.artist;
+    el.album.textContent = t.album || '—';
+    setArt(el.art, el.artFallback, t.artwork, `${t.title} by ${t.artist}`);
+
+    const total = t.durationMs / 1000;
+    const reference = t.isPlaying ? Date.now() : (Date.parse(data.last_updated || '') || Date.now());
+    const elapsed = t.startedAt
+      ? Math.min(Math.max((reference - t.startedAt) / 1000, 0), total || Infinity)
+      : 0;
+
+    if (total > 0 && t.startedAt) {
+      el.progress.hidden = false;
+      el.times.hidden = false;
+      el.progressFill.style.width = `${(elapsed / total) * 100}%`;
+      el.elapsed.textContent = formatTime(elapsed);
+      el.duration.textContent = formatTime(total);
+    } else {
+      el.progress.hidden = true;
+      el.times.hidden = true;
+    }
+
+    const updated = Date.parse(data.last_updated || '');
+    el.updated.textContent = Number.isFinite(updated)
+      ? `Synced ${relativeTime(updated)} · ${providerLabel(data.provider)}`
+      : `Synced from ${providerLabel(data.provider)}`;
+
+    clearInterval(state.progressTimer);
+    if (t.isPlaying && total > 0 && t.startedAt && elapsed < total) {
+      state.progressTimer = setInterval(() => {
+        const value = Math.min((Date.now() - t.startedAt) / 1000, total);
+        el.progressFill.style.width = `${(value / total) * 100}%`;
+        el.elapsed.textContent = formatTime(value);
+        if (value >= total) clearInterval(state.progressTimer);
+      }, 1000);
+    }
+  }
+
+  function renderRecent(data) {
+    el.recentList.querySelectorAll('.music-recent-item').forEach((node) => node.remove());
+
+    const items = Array.isArray(data.recently_played) ? data.recently_played : [];
+    el.recentCount.textContent = items.length
+      ? `${items.length} track${items.length === 1 ? '' : 's'}`
+      : '';
+    el.recentEmpty.hidden = items.length > 0;
+
+    items.slice(0, 12).forEach((raw, index) => {
+      const track = normalizeTrack(raw, data.provider);
+      if (!track) return;
+
+      const row = document.createElement('button');
+      row.type = 'button';
+      row.className = 'music-recent-item';
+      row.style.animationDelay = `${index * 45}ms`;
+      row.setAttribute('aria-label', `Open player for ${track.title} by ${track.artist}`);
+
+      let art;
+      if (track.artwork) {
+        art = document.createElement('img');
+        art.className = 'music-recent-art';
+        art.src = track.artwork;
+        art.alt = '';
+        art.loading = 'lazy';
+        art.decoding = 'async';
+      } else {
+        art = document.createElement('div');
+        art.className = 'music-recent-art music-recent-art-fallback';
+        art.innerHTML = '<i class="fas fa-music"></i>';
+      }
+
+      const meta = document.createElement('span');
+      meta.className = 'music-recent-meta';
+
+      const title = document.createElement('span');
+      title.className = 'music-recent-title';
+      title.textContent = track.title;
+
+      const artist = document.createElement('span');
+      artist.className = 'music-recent-artist';
+      artist.textContent = track.artist;
+
+      meta.append(title, artist);
+
+      const when = document.createElement('span');
+      when.className = 'music-recent-time';
+      when.textContent = relativeTime(track.playedAt || track.startedAt);
+
+      row.append(art, meta, when);
+      row.addEventListener('click', () => openPlayer(track, art));
+      el.recentList.appendChild(row);
+    });
+  }
+
+  async function loadMusic() {
+    // On the live site use the same-origin file. When opened via file://,
+    // fetch the raw GitHub version instead (local file:// fetch is blocked).
+    const sourceUrl = /^https?:$/.test(window.location.protocol)
+      ? JSON_URL
+      : GIT_JSON_URL;
+
+    try {
+      const res = await fetch(`${sourceUrl}?t=${Date.now()}`, {
+        cache: 'no-store',
+        headers: { Accept: 'application/json' },
+      });
+      if (!res.ok) throw new Error(`HTTP ${res.status}`);
+      const data = await res.json();
+      if (!data || typeof data !== 'object') throw new Error('Invalid music data');
+      renderCurrent(data);
+      renderRecent(data);
+    } catch (err) {
+      console.warn('Music data unavailable:', err);
+      el.title.textContent = 'Music unavailable';
+      el.artist.textContent = 'Could not load track.json';
+      el.album.textContent = '';
+      el.stateLabel.textContent = 'Offline';
+      el.now.classList.add('is-paused');
+      setArt(el.art, el.artFallback, '', '');
+      el.progress.hidden = true;
+      el.times.hidden = true;
+      el.updated.textContent = 'Check music/track.json';
+    }
+  }
+
+  /* ── shared-element expand / collapse ── */
+  function clipFor(rect, panel, radius) {
+    const top    = Math.max(0, rect.top - panel.top);
+    const right  = Math.max(0, panel.right - rect.right);
+    const bottom = Math.max(0, panel.bottom - rect.bottom);
+    const left   = Math.max(0, rect.left - panel.left);
+    return `inset(${top}px ${right}px ${bottom}px ${left}px round ${radius}px)`;
+  }
+
+  function animateExpand(opening) {
+    if (reduceMotion || typeof el.panel.animate !== 'function') return [];
+    const source = state.sourceEl && state.sourceEl.isConnected ? state.sourceEl : null;
+    if (!source) return [];
+
+    const srcRect = source.getBoundingClientRect();
+    const panelRect = el.panel.getBoundingClientRect();
+    if (!srcRect.width || !srcRect.height || !panelRect.width) return [];
+
+    const startClip = clipFor(srcRect, panelRect, 16);
+    const endClip = 'inset(0px 0px 0px 0px round 12px)';
+    const options = {
+      duration: opening ? 480 : 360,
+      easing: 'cubic-bezier(0.22, 1, 0.36, 1)',
+      fill: 'forwards',
+    };
+
+    try {
+      state.panelAnim = el.panel.animate(
+        [
+          { clipPath: opening ? startClip : endClip },
+          { clipPath: opening ? endClip : startClip },
+        ],
+        options
+      );
+    } catch (_) {
+      return [];
+    }
+
+    const artRect = el.modalArt.getBoundingClientRect();
+    const scale = artRect.width ? Math.max(0.1, srcRect.width / artRect.width) : 1;
+    const dx = srcRect.left - artRect.left;
+    const dy = srcRect.top - artRect.top;
+    const artStart = `translate(${dx}px, ${dy}px) scale(${scale})`;
+
+    try {
+      state.artAnim = el.modalArt.animate(
+        [
+          { transform: opening ? artStart : 'none' },
+          { transform: opening ? 'none' : artStart },
+        ],
+        options
+      );
+    } catch (_) {
+      state.artAnim = null;
+    }
+
+    return [state.panelAnim, state.artAnim].filter(Boolean);
+  }
+
+  /* ── audio helpers ── */
+  function resetAudio() {
+    el.audio.pause();
+    el.audio.removeAttribute('src');
+    el.audio.load();
+    el.seek.value = 0;
+    setRangeFill(el.seek, 0);
+    el.seekCurrent.textContent = '0:00';
+    el.seekDuration.textContent = '0:00';
+    setToggleIcon(false);
+  }
+
+  function setNotice(message, isError = false) {
+    el.notice.textContent = message || '';
+    el.notice.classList.toggle('is-error', Boolean(isError));
+  }
+
+  function bestMatch(track, results) {
+    const wantedTitle = normalize(track.title);
+    const wantedArtist = normalize(track.artist);
+
+    return results.reduce((best, item) => {
+      const title = normalize(item.trackName || item.collectionName);
+      const artist = normalize(item.artistName);
+      let score = 0;
+      if (title === wantedTitle) score += 5;
+      else if (title && wantedTitle && (title.includes(wantedTitle) || wantedTitle.includes(title))) score += 3;
+      else if (title && wantedTitle && title.split(' ').some((w) => w.length > 2 && wantedTitle.includes(w))) score += 1;
+      if (artist === wantedArtist) score += 3;
+      else if (artist && wantedArtist && (artist.includes(wantedArtist) || wantedArtist.includes(artist))) score += 2;
+      return score > best.score ? { item, score } : best;
+    }, { item: null, score: 0 }).item;
+  }
+
+  // iTunes Search supports JSONP. From file:// a normal fetch is CORS-blocked,
+  // so use a script tag there; on http(s) stick with fetch.
+  function fetchItunes(query) {
+    if (/^https?:$/.test(window.location.protocol)) {
+      return fetch(`${ITUNES_URL}?${query}`).then((res) => {
+        if (!res.ok) throw new Error(`HTTP ${res.status}`);
+        return res.json();
+      });
+    }
+
+    return new Promise((resolve, reject) => {
+      const cbName = `pfMusicCb_${Date.now()}_${Math.random().toString(36).slice(2)}`;
+      const script = document.createElement('script');
+      let settled = false;
+
+      const cleanup = () => {
+        if (settled) return;
+        settled = true;
+        script.remove();
+        delete window[cbName];
+      };
+
+      window[cbName] = (json) => {
+        cleanup();
+        resolve(json);
+      };
+      script.onerror = () => {
+        cleanup();
+        reject(new Error('iTunes JSONP failed'));
+      };
+      script.src = `${ITUNES_URL}?${query}&callback=${cbName}`;
+      document.head.appendChild(script);
+    });
+  }
+
+  async function resolvePreview(track) {
+    if (track.previewUrl) return track.previewUrl;
+
+    const key = cacheKey(track);
+    if (state.previewCache.has(key)) return state.previewCache.get(key);
+    if (state.previewLoading) return state.previewLoading;
+
+    setNotice('Finding a preview…');
+    const query = `term=${encodeURIComponent(`${track.title} ${track.artist}`)}&entity=song&limit=8&country=US`;
+
+    state.previewLoading = fetchItunes(query)
+      .then((json) => {
+        const match = bestMatch(track, Array.isArray(json.results) ? json.results : []);
+        const url = safeUrl(match && match.previewUrl);
+        state.previewCache.set(key, url);
+        setNotice(url ? '' : 'No preview found — opening Apple Music.', !url);
+        return url;
+      })
+      .catch(() => {
+        state.previewCache.set(key, '');
+        setNotice('Preview unavailable — opening Apple Music.', true);
+        return '';
+      })
+      .finally(() => {
+        state.previewLoading = null;
+      });
+
+    return state.previewLoading;
+  }
+
+  async function togglePlay() {
+    const track = state.active;
+    if (!track) return;
+
+    if (!el.audio.paused) {
+      el.audio.pause();
+      return;
+    }
+
+    try {
+      let src = el.audio.src;
+      if (!src) {
+        src = await resolvePreview(track);
+        if (!src) {
+          window.open(track.linkUrl || appleSearchUrl(track), '_blank', 'noopener,noreferrer');
+          return;
+        }
+        el.audio.src = src;
+      }
+      await el.audio.play();
+      setNotice('');
+    } catch (_) {
+      setNotice('Tap play again to start audio.', true);
+    }
+  }
+
+  function skip(seconds) {
+    if (!Number.isFinite(el.audio.duration)) return;
+    el.audio.currentTime = Math.max(0, Math.min(el.audio.duration, el.audio.currentTime + seconds));
+  }
+
+  /* ── modal lifecycle ── */
+  function openPlayer(track, sourceEl) {
+    if (!track) return;
+    state.active = track;
+    state.sourceEl = (sourceEl && !sourceEl.hidden && sourceEl.getBoundingClientRect().width)
+      ? sourceEl
+      : el.now;
+
+    setArt(el.modalImg, el.modalFallback, track.artwork, `${track.title} by ${track.artist}`);
+    el.modalBg.style.backgroundImage = track.artwork
+      ? `url("${track.artwork.replace(/"/g, '%22')}")`
+      : 'none';
+    el.modalKicker.textContent = providerLabel(track.provider);
+    el.modalTitle.textContent = track.title;
+    el.modalArtist.textContent = track.artist;
+    el.sourceLink.href = track.linkUrl || appleSearchUrl(track);
+    setNotice('');
+    resetAudio();
+
+    state.mode = 'opening';
+    el.modal.classList.add('open');
+    el.modal.setAttribute('aria-hidden', 'false');
+    document.body.style.overflow = 'hidden';
+    animateExpand(true);
+    requestAnimationFrame(() => el.close.focus({ preventScroll: true }));
+  }
+
+  function finishClose() {
+    if (state.mode !== 'closing') return;
+    clearTimeout(state.closeTimer);
+    el.modal.classList.remove('open');
+    el.modal.setAttribute('aria-hidden', 'true');
+    document.body.style.overflow = '';
+    state.mode = 'closed';
+    [state.panelAnim, state.artAnim].forEach((anim) => {
+      if (anim) {
+        try { anim.cancel(); } catch (_) {}
+      }
+    });
+    state.panelAnim = null;
+    state.artAnim = null;
+    const focusTarget = state.sourceEl && state.sourceEl.closest
+      ? (state.sourceEl.closest('button, [role="button"]') || state.sourceEl)
+      : state.sourceEl;
+    if (focusTarget && focusTarget.focus) focusTarget.focus({ preventScroll: true });
+  }
+
+  function closePlayer() {
+    if (state.mode === 'closed' || state.mode === 'closing') return;
+    state.mode = 'closing';
+    el.audio.pause();
+    clearInterval(state.progressTimer);
+
+    const anims = animateExpand(false);
+    if (anims.length) {
+      Promise.allSettled(anims.map((anim) => anim.finished)).then(finishClose);
+      state.closeTimer = setTimeout(finishClose, 600);
+    } else {
+      finishClose();
+    }
+  }
+
+  /* ── events ── */
+  el.now.addEventListener('click', () => openPlayer(state.current, el.art));
+  el.now.addEventListener('keydown', (e) => {
+    if (e.key === 'Enter' || e.key === ' ') {
+      e.preventDefault();
+      openPlayer(state.current, el.art);
+    }
+  });
+
+  el.close.addEventListener('click', closePlayer);
+  el.backdrop.addEventListener('click', closePlayer);
+  el.toggle.addEventListener('click', togglePlay);
+  el.back.addEventListener('click', () => skip(-10));
+  el.forward.addEventListener('click', () => skip(10));
+
+  el.seek.addEventListener('input', () => {
+    const ratio = Number(el.seek.value) || 0;
+    setRangeFill(el.seek, ratio * 100);
+    if (Number.isFinite(el.audio.duration)) {
+      el.audio.currentTime = ratio * el.audio.duration;
+      el.seekCurrent.textContent = formatTime(el.audio.currentTime);
+    }
+  });
+
+  el.volume.value = String(state.lastVolume);
+  el.volume.addEventListener('input', () => {
+    const value = Number(el.volume.value);
+    state.lastVolume = value || state.lastVolume;
+    el.audio.volume = value;
+    el.audio.muted = value === 0;
+    setRangeFill(el.volume, value * 100);
+    el.volumeIcon.className = value === 0 ? 'fas fa-volume-xmark' : 'fas fa-volume-high';
+    el.volumeBtn.setAttribute('aria-label', value === 0 ? 'Unmute' : 'Mute');
+  });
+  el.volumeBtn.addEventListener('click', () => {
+    el.audio.muted = !el.audio.muted;
+    el.volumeIcon.className = el.audio.muted ? 'fas fa-volume-xmark' : 'fas fa-volume-high';
+    el.volumeBtn.setAttribute('aria-label', el.audio.muted ? 'Unmute' : 'Mute');
+  });
+
+  el.audio.addEventListener('loadedmetadata', () => {
+    el.seekDuration.textContent = formatTime(el.audio.duration);
+    el.seek.disabled = false;
+  });
+  el.audio.addEventListener('timeupdate', () => {
+    const duration = el.audio.duration;
+    const ratio = Number.isFinite(duration) && duration > 0 ? el.audio.currentTime / duration : 0;
+    el.seek.value = String(ratio);
+    setRangeFill(el.seek, ratio * 100);
+    el.seekCurrent.textContent = formatTime(el.audio.currentTime);
+  });
+  el.audio.addEventListener('play', () => setToggleIcon(true));
+  el.audio.addEventListener('pause', () => setToggleIcon(false));
+  el.audio.addEventListener('ended', () => {
+    setToggleIcon(false);
+    el.seek.value = 0;
+    setRangeFill(el.seek, 0);
+  });
+  el.audio.addEventListener('error', () => {
+    setToggleIcon(false);
+    if (el.audio.src) {
+      setNotice('Audio could not be played here — use the Apple Music link.', true);
+    }
+  });
+
+  document.addEventListener('keydown', (e) => {
+    if (state.mode === 'closed' || e.key !== 'Escape') return;
+    closePlayer();
+  });
+
+  el.audio.volume = state.lastVolume;
+  setRangeFill(el.volume, state.lastVolume * 100);
+  loadMusic();
+  setInterval(loadMusic, 60000);
+})();
