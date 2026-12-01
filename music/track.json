@@ -1,16 +1,37 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-01T14:07:37.191Z",
+  "last_updated": "2026-12-01T14:23:02.802Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "Zara Sa",
-    "artist": "KK & Pritam",
-    "album": "Jannat (Original Motion Picture Soundtrack)",
+    "title": "Such Keh Raha Hai",
+    "artist": "KK",
+    "album": "Rehnaa Hai Terre Dil Mein (Original Motion Picture Soundtrack)",
     "is_playing": true,
-    "started_at": "2026-12-01T14:03:53.643Z",
-    "duration_ms": 303679
+    "started_at": "2026-12-01T14:19:10.613Z",
+    "duration_ms": 328879
   },
   "recently_played": [
+    {
+      "title": "Such Keh Raha Hai",
+      "artist": "KK",
+      "album": "Rehnaa Hai Terre Dil Mein (Original Motion Picture Soundtrack)",
+      "provider": "apple_music",
+      "played_at": "2026-12-01T14:19:10.613Z"
+    },
+    {
+      "title": "Sajde",
+      "artist": "Pritam, KK & Sunidhi Chauhan",
+      "album": "Khatta Meetha (Original Motion Picture Soundtrack)",
+      "provider": "apple_music",
+      "played_at": "2026-12-01T14:14:12.170Z"
+    },
+    {
+      "title": "Haan Tu Hain",
+      "artist": "KK & Pritam",
+      "album": "Jannat (Original Motion Picture Soundtrack)",
+      "provider": "apple_music",
+      "played_at": "2026-12-01T14:08:51.733Z"
+    },
     {
       "title": "Zara Sa",
       "artist": "KK & Pritam",
