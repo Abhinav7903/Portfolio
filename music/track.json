@@ -1,15 +1,32 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-01T13:20:49.051Z",
+  "last_updated": "2026-12-01T13:31:20.307Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "Tujhe Sochta Hoon",
-    "artist": "KK & Pritam",
-    "album": "Jannat 2 (Original Motion Picture Soundtrack)",
+    "title": "Parvati",
+    "artist": "Sadhu Tiwari",
+    "album": "Hanuman Ansh (Original Motion Picture Soundtrack)",
     "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/d7/5c/d0/d75cd0e6-93c6-9219-cfcd-9436c6b85ba7/886443444584.jpg/512x512bb.jpg",
-    "is_playing": false,
-    "started_at": "2026-12-01T13:19:42.211Z",
-    "duration_ms": 313933
+    "is_playing": true,
+    "started_at": "2026-12-01T13:31:02.495Z",
+    "duration_ms": 284000
   },
-  "recently_played": []
+  "recently_played": [
+    {
+      "title": "Parvati",
+      "artist": "Sadhu Tiwari",
+      "album": "Hanuman Ansh (Original Motion Picture Soundtrack)",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/d7/5c/d0/d75cd0e6-93c6-9219-cfcd-9436c6b85ba7/886443444584.jpg/512x512bb.jpg",
+      "provider": "apple_music",
+      "played_at": "2026-12-01T13:31:02.537Z"
+    },
+    {
+      "title": "Tujhe Sochta Hoon",
+      "artist": "KK & Pritam",
+      "album": "Jannat 2 (Original Motion Picture Soundtrack)",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/d7/5c/d0/d75cd0e6-93c6-9219-cfcd-9436c6b85ba7/886443444584.jpg/512x512bb.jpg",
+      "provider": "apple_music",
+      "played_at": "2026-12-01T13:31:02.475Z"
+    }
+  ]
 }
