@@ -1,17 +1,25 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-02T06:13:50.840Z",
+  "last_updated": "2026-12-02T06:14:11.163Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "Raga of Revenge",
-    "artist": "Anirudh Ravichander",
-    "album": "DC (Original Motion Picture Soundtrack)",
-    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/55/25/b4/5525b4ec-5854-7526-a2c9-df9d78fc89ec/885288108606.jpg/512x512bb.jpg",
+    "title": "Dheema",
+    "artist": "Anirudh Ravichander & Vignesh Shivan",
+    "album": "Love Insurance Kompany (Original Motion Picture Soundtrack) - EP",
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/9f/04/9c/9f049c35-b942-7c37-59c4-70bb2cdf6084/196874284360.jpg/512x512bb.jpg",
     "is_playing": true,
-    "started_at": "2026-12-02T06:13:39.563Z",
-    "duration_ms": 131000
+    "started_at": "2026-12-02T06:14:00.668Z",
+    "duration_ms": 235000
   },
   "recently_played": [
+    {
+      "title": "Dheema",
+      "artist": "Anirudh Ravichander & Vignesh Shivan",
+      "album": "Love Insurance Kompany (Original Motion Picture Soundtrack) - EP",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/9f/04/9c/9f049c35-b942-7c37-59c4-70bb2cdf6084/196874284360.jpg/512x512bb.jpg",
+      "provider": "apple_music",
+      "played_at": "2026-12-02T06:14:00.668Z"
+    },
     {
       "title": "Raga of Revenge",
       "artist": "Anirudh Ravichander",
@@ -80,13 +88,6 @@
       "album": "Jaane Tu... Ya Jaane Na (Original Motion Picture Soundtrack)",
       "provider": "apple_music",
       "played_at": "2026-12-02T04:03:14.224Z"
-    },
-    {
-      "title": "Sawaar Loon",
-      "artist": "Monali Thakur & Amit Trivedi",
-      "album": "Lootera (Original Motion Picture Soundtrack)",
-      "provider": "apple_music",
-      "played_at": "2026-12-02T03:59:08.745Z"
     }
   ]
 }
