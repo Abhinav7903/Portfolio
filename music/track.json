@@ -1,32 +1,24 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-02T05:56:44.598Z",
+  "last_updated": "2026-12-02T06:03:36.529Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "The Winner Takes It All",
-    "artist": "ABBA",
-    "album": "ABBA Gold: Greatest Hits",
-    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/60/f8/a6/60f8a6bc-e875-238d-f2f8-f34a6034e6d2/14UMGIM07615.rgb.jpg/512x512bb.jpg",
+    "title": "Jhoom",
+    "artist": "Ali Zafar",
+    "album": "Jhoom",
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/8e/56/4c/8e564c25-0f3e-600f-8d57-21cf5cbda747/7316470424158.jpg/512x512bb.jpg",
     "is_playing": true,
-    "started_at": "2026-12-02T05:56:25.072Z",
-    "duration_ms": 294806
+    "started_at": "2026-12-02T06:03:36.293Z",
+    "duration_ms": 389213
   },
   "recently_played": [
-    {
-      "title": "The Winner Takes It All",
-      "artist": "ABBA",
-      "album": "ABBA Gold: Greatest Hits",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/60/f8/a6/60f8a6bc-e875-238d-f2f8-f34a6034e6d2/14UMGIM07615.rgb.jpg/512x512bb.jpg",
-      "provider": "apple_music",
-      "played_at": "2026-12-02T05:56:25.072Z"
-    },
     {
       "title": "Jhoom",
       "artist": "Ali Zafar",
       "album": "Jhoom",
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/8e/56/4c/8e564c25-0f3e-600f-8d57-21cf5cbda747/7316470424158.jpg/512x512bb.jpg",
       "provider": "apple_music",
-      "played_at": "2026-12-02T05:56:24.739Z"
+      "played_at": "2026-12-02T06:03:36.293Z"
     },
     {
       "title": "Bairan",
@@ -34,7 +26,15 @@
       "album": "Bairan - Single",
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/3c/bd/01/3cbd01ad-1bbd-14b5-fb72-1d61c101d49d/821530642238.jpg/512x512bb.jpg",
       "provider": "apple_music",
-      "played_at": "2026-12-02T04:18:41.514Z"
+      "played_at": "2026-12-02T06:01:13.533Z"
+    },
+    {
+      "title": "The Winner Takes It All",
+      "artist": "ABBA",
+      "album": "ABBA Gold: Greatest Hits",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/60/f8/a6/60f8a6bc-e875-238d-f2f8-f34a6034e6d2/14UMGIM07615.rgb.jpg/512x512bb.jpg",
+      "provider": "apple_music",
+      "played_at": "2026-12-02T05:56:25.072Z"
     },
     {
       "title": "Mitwa",
