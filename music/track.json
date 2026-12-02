@@ -1,17 +1,25 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-02T06:28:38.465Z",
+  "last_updated": "2026-12-02T06:31:36.073Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "GO",
-    "artist": "Wafia",
-    "album": "GO - Single",
-    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/fa/7b/a2/fa7ba271-c3e9-1539-ad16-73e10d0d9492/810129959475.jpg/512x512bb.jpg",
+    "title": "11/10",
+    "artist": "Mackenzy Mackay",
+    "album": "11/10 - Single",
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/10/3c/12/103c128b-1b20-e101-c88b-1fe48f8d1be8/196874522721.jpg/512x512bb.jpg",
     "is_playing": true,
-    "started_at": "2026-12-02T06:28:28.130Z",
-    "duration_ms": 180505
+    "started_at": "2026-12-02T06:31:25.741Z",
+    "duration_ms": 153076
   },
   "recently_played": [
+    {
+      "title": "11/10",
+      "artist": "Mackenzy Mackay",
+      "album": "11/10 - Single",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/10/3c/12/103c128b-1b20-e101-c88b-1fe48f8d1be8/196874522721.jpg/512x512bb.jpg",
+      "provider": "apple_music",
+      "played_at": "2026-12-02T06:31:25.741Z"
+    },
     {
       "title": "GO",
       "artist": "Wafia",
@@ -83,14 +91,6 @@
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/8e/56/4c/8e564c25-0f3e-600f-8d57-21cf5cbda747/7316470424158.jpg/512x512bb.jpg",
       "provider": "apple_music",
       "played_at": "2026-12-02T06:03:36.293Z"
-    },
-    {
-      "title": "Bairan",
-      "artist": "Banjaare",
-      "album": "Bairan - Single",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/3c/bd/01/3cbd01ad-1bbd-14b5-fb72-1d61c101d49d/821530642238.jpg/512x512bb.jpg",
-      "provider": "apple_music",
-      "played_at": "2026-12-02T06:01:13.533Z"
     }
   ]
 }
