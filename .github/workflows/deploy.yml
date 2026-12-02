@@ -1,9 +1,12 @@
+
 name: Deploy Portfolio
 
 on:
   push:
     branches:
       - main
+    paths-ignore:
+      - 'music/**'
   workflow_dispatch:
 
 permissions:
@@ -17,7 +20,7 @@ concurrency:
 
 jobs:
   deploy:
-    if: github.event_name == 'workflow_dispatch' || startsWith(github.event.head_commit.message, 'update')
+    if: github.event_name == 'workflow_dispatch' || startsWith(github.event.head_commit.message, 'update portfolio')
     runs-on: ubuntu-latest
 
     environment:
@@ -39,4 +42,3 @@ jobs:
       - name: Deploy
         id: deployment
         uses: actions/deploy-pages@v4
-
