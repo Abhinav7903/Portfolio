@@ -1,7 +1,16 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-02T22:32:35.076Z",
+  "last_updated": "2026-12-02T22:32:50.619Z",
   "provider": "apple_music",
+  "currently_playing": {
+    "title": "Parvati",
+    "artist": "Sadhu Tiwari",
+    "album": "Hanuman Ansh (Original Motion Picture Soundtrack)",
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/47/20/98/472098ba-3557-4af7-42c2-55df4e874fe6/8902633457058.jpg/512x512bb.jpg",
+    "is_playing": true,
+    "started_at": "2026-12-02T22:32:35.637Z",
+    "duration_ms": 284842
+  },
   "recently_played": [
     {
       "title": "Parvati",
@@ -9,7 +18,7 @@
       "album": "Hanuman Ansh (Original Motion Picture Soundtrack)",
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/47/20/98/472098ba-3557-4af7-42c2-55df4e874fe6/8902633457058.jpg/512x512bb.jpg",
       "provider": "apple_music",
-      "played_at": "2026-12-02T18:03:47.821Z"
+      "played_at": "2026-12-02T22:32:35.637Z"
     },
     {
       "title": "Aarzu",
