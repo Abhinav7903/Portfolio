@@ -1,16 +1,23 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-02T11:08:22.813Z",
+  "last_updated": "2026-12-02T11:12:37.419Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "Zara Sa",
-    "artist": "KK & Pritam",
-    "album": "Jannat (Original Motion Picture Soundtrack)",
+    "title": "Kal Chaudhvin Ki Raat Thi",
+    "artist": "Jagjit Singh",
+    "album": "Duniya Jise Kahte Hain",
     "is_playing": true,
-    "started_at": "2026-12-02T11:08:00.295Z",
-    "duration_ms": 303679
+    "started_at": "2026-12-02T11:12:26.298Z",
+    "duration_ms": 371893
   },
   "recently_played": [
+    {
+      "title": "Kal Chaudhvin Ki Raat Thi",
+      "artist": "Jagjit Singh",
+      "album": "Duniya Jise Kahte Hain",
+      "provider": "apple_music",
+      "played_at": "2026-12-02T11:12:26.298Z"
+    },
     {
       "title": "Zara Sa",
       "artist": "KK & Pritam",
@@ -74,13 +81,6 @@
       "album": "Bhoothnath (Original Motion Picture Soundtrack) - EP",
       "provider": "apple_music",
       "played_at": "2026-12-02T10:32:21.523Z"
-    },
-    {
-      "title": "Shankar Teri Jata Me (Bhajan) [Live]",
-      "artist": "Pujya Rajan Ji Official",
-      "album": "Shankar Teri Jata Me (Bhajan) [Live] - Single",
-      "provider": "apple_music",
-      "played_at": "2026-12-02T10:27:52.126Z"
     }
   ]
 }
