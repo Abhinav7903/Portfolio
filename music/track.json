@@ -1,17 +1,25 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-02T11:46:54.153Z",
+  "last_updated": "2026-12-02T11:51:13.404Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "Kya Mujhe Pyaar Hai",
-    "artist": "Pritam & KK",
-    "album": "Woh Lamhe (Original Motion Picture Soundtrack)",
-    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/23/f2/02/23f2021c-ae86-a637-ee5a-6e9e9b1bcc26/8902894601832_cover.jpg/512x512bb.jpg",
+    "title": "The Last Letter",
+    "artist": "Maan Panu",
+    "album": "The Last Letter - Single",
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/83/c0/e6/83c0e64e-8502-cd9d-262b-a85a5ac704be/196874116234.jpg/512x512bb.jpg",
     "is_playing": true,
-    "started_at": "2026-12-02T11:46:53.730Z",
-    "duration_ms": 266653
+    "started_at": "2026-12-02T11:51:13.142Z",
+    "duration_ms": 169985
   },
   "recently_played": [
+    {
+      "title": "The Last Letter",
+      "artist": "Maan Panu",
+      "album": "The Last Letter - Single",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/83/c0/e6/83c0e64e-8502-cd9d-262b-a85a5ac704be/196874116234.jpg/512x512bb.jpg",
+      "provider": "apple_music",
+      "played_at": "2026-12-02T11:51:13.142Z"
+    },
     {
       "title": "Kya Mujhe Pyaar Hai",
       "artist": "Pritam & KK",
@@ -77,13 +85,6 @@
       "album": "Rehab Recovery - EP",
       "provider": "apple_music",
       "played_at": "2026-12-02T11:04:05.874Z"
-    },
-    {
-      "title": "Tujhe Sochta Hoon",
-      "artist": "KK & Pritam",
-      "album": "Jannat 2 (Original Motion Picture Soundtrack)",
-      "provider": "apple_music",
-      "played_at": "2026-12-02T10:59:03.985Z"
     }
   ]
 }
