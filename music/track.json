@@ -1,17 +1,25 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-02T18:00:44.716Z",
+  "last_updated": "2026-12-02T18:03:58.401Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "Aarzu",
-    "artist": "Khan, Noor & Madhurxo",
-    "album": "Aarzu - EP",
-    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f7/be/35/f7be358b-63b0-e992-d45b-4e33827fe29e/26UMGIM13781.rgb.jpg/512x512bb.jpg",
+    "title": "Parvati",
+    "artist": "Sadhu Tiwari",
+    "album": "Hanuman Ansh (Original Motion Picture Soundtrack)",
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/47/20/98/472098ba-3557-4af7-42c2-55df4e874fe6/8902633457058.jpg/512x512bb.jpg",
     "is_playing": true,
-    "started_at": "2026-12-02T18:00:34.491Z",
-    "duration_ms": 187615
+    "started_at": "2026-12-02T18:03:47.821Z",
+    "duration_ms": 284842
   },
   "recently_played": [
+    {
+      "title": "Parvati",
+      "artist": "Sadhu Tiwari",
+      "album": "Hanuman Ansh (Original Motion Picture Soundtrack)",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/47/20/98/472098ba-3557-4af7-42c2-55df4e874fe6/8902633457058.jpg/512x512bb.jpg",
+      "provider": "apple_music",
+      "played_at": "2026-12-02T18:03:47.821Z"
+    },
     {
       "title": "Aarzu",
       "artist": "Khan, Noor & Madhurxo",
@@ -83,14 +91,6 @@
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/8e/56/4c/8e564c25-0f3e-600f-8d57-21cf5cbda747/7316470424158.jpg/512x512bb.jpg",
       "provider": "apple_music",
       "played_at": "2026-12-02T13:30:58.910Z"
-    },
-    {
-      "title": "Tu Jaane Na",
-      "artist": "Atif Aslam & Pritam",
-      "album": "Ajab Prem Ki Ghazab Kahani (Original Motion Picture Soundtrack)",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/43/fb/d8/43fbd870-9a3b-ccd9-8866-2a2c6dc48287/8901854003792.jpg/512x512bb.jpg",
-      "provider": "apple_music",
-      "played_at": "2026-12-02T13:25:11.811Z"
     }
   ]
 }
