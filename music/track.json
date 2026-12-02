@@ -1,16 +1,23 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-02T09:34:26.701Z",
+  "last_updated": "2026-12-02T09:40:45.912Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "Saajna Re",
-    "artist": "Gajendra Verma",
-    "album": "Saajna Re - Single",
+    "title": "The Winner Takes It All",
+    "artist": "ABBA",
+    "album": "ABBA Gold: Greatest Hits",
     "is_playing": true,
-    "started_at": "2026-12-02T09:34:26.190Z",
-    "duration_ms": 237479
+    "started_at": "2026-12-02T09:38:18.053Z",
+    "duration_ms": 294806
   },
   "recently_played": [
+    {
+      "title": "The Winner Takes It All",
+      "artist": "ABBA",
+      "album": "ABBA Gold: Greatest Hits",
+      "provider": "apple_music",
+      "played_at": "2026-12-02T09:38:18.053Z"
+    },
     {
       "title": "Saajna Re",
       "artist": "Gajendra Verma",
@@ -78,14 +85,6 @@
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/4f/13/47/4f1347cf-9564-e8b6-523a-386202f4d265/26UMGIM54147.rgb.jpg/512x512bb.jpg",
       "provider": "apple_music",
       "played_at": "2026-12-02T06:48:50.751Z"
-    },
-    {
-      "title": "bittersweet",
-      "artist": "Madison Beer",
-      "album": "bittersweet - Single",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f2/66/29/f266291b-75c0-2521-c8f1-c81a97d4cdc7/196873663302.jpg/512x512bb.jpg",
-      "provider": "apple_music",
-      "played_at": "2026-12-02T06:45:31.164Z"
     }
   ]
 }
