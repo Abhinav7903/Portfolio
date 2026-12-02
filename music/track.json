@@ -1,17 +1,25 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-02T06:22:44.281Z",
+  "last_updated": "2026-12-02T06:25:06.985Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "Call Me?",
-    "artist": "Mary Ann Alexander",
-    "album": "Call Me? - Single",
-    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/55/92/8c/55928c12-44af-d601-3f41-22394b89880c/888193502606.png/512x512bb.jpg",
+    "title": "Running Home",
+    "artist": "Jade LeMac",
+    "album": "It's Always At Night - EP",
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f4/e8/02/f4e802b8-68e7-5e05-d566-4363b3a6c387/5021732940551.jpg/512x512bb.jpg",
     "is_playing": true,
-    "started_at": "2026-12-02T06:22:33.182Z",
-    "duration_ms": 131000
+    "started_at": "2026-12-02T06:24:45.676Z",
+    "duration_ms": 224043
   },
   "recently_played": [
+    {
+      "title": "Running Home",
+      "artist": "Jade LeMac",
+      "album": "It's Always At Night - EP",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f4/e8/02/f4e802b8-68e7-5e05-d566-4363b3a6c387/5021732940551.jpg/512x512bb.jpg",
+      "provider": "apple_music",
+      "played_at": "2026-12-02T06:24:45.676Z"
+    },
     {
       "title": "Call Me?",
       "artist": "Mary Ann Alexander",
@@ -83,13 +91,6 @@
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/60/f8/a6/60f8a6bc-e875-238d-f2f8-f34a6034e6d2/14UMGIM07615.rgb.jpg/512x512bb.jpg",
       "provider": "apple_music",
       "played_at": "2026-12-02T05:56:25.072Z"
-    },
-    {
-      "title": "Mitwa",
-      "artist": "Caralisa Monteiro, Shafqat Amanat Ali, Shankar Mahadevan & Shankar Ehsaan Loy",
-      "album": "Kabhi Alvida Naa Kehna (Original Motion Picture Soundtrack)",
-      "provider": "apple_music",
-      "played_at": "2026-12-02T04:12:05.197Z"
     }
   ]
 }
