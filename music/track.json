@@ -1,17 +1,25 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-02T06:03:36.529Z",
+  "last_updated": "2026-12-02T06:05:01.616Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "Jhoom",
-    "artist": "Ali Zafar",
-    "album": "Jhoom",
-    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/8e/56/4c/8e564c25-0f3e-600f-8d57-21cf5cbda747/7316470424158.jpg/512x512bb.jpg",
+    "title": "Good Luck Charm",
+    "artist": "Aman Hayer, K.S. Makhan & Roach Killa",
+    "album": "Good Luck Charm",
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music/be/9d/1d/mzi.verowasa.tif/512x512bb.jpg",
     "is_playing": true,
-    "started_at": "2026-12-02T06:03:36.293Z",
-    "duration_ms": 389213
+    "started_at": "2026-12-02T06:04:51.659Z",
+    "duration_ms": 269000
   },
   "recently_played": [
+    {
+      "title": "Good Luck Charm",
+      "artist": "Aman Hayer, K.S. Makhan & Roach Killa",
+      "album": "Good Luck Charm",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music/be/9d/1d/mzi.verowasa.tif/512x512bb.jpg",
+      "provider": "apple_music",
+      "played_at": "2026-12-02T06:04:51.659Z"
+    },
     {
       "title": "Jhoom",
       "artist": "Ali Zafar",
@@ -77,13 +85,6 @@
       "album": "3 Idiots (Original Motion Picture Soundtrack)",
       "provider": "apple_music",
       "played_at": "2026-12-02T03:50:10.982Z"
-    },
-    {
-      "title": "Mausam Hai Bada Qatil",
-      "artist": "Sonu Nigam",
-      "album": "Chup Chup Ke (Original Motion Picture Soundtrack)",
-      "provider": "apple_music",
-      "played_at": "2026-12-02T03:44:18.940Z"
     }
   ]
 }
