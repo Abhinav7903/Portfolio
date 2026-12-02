@@ -1,16 +1,25 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-02T09:40:45.912Z",
+  "last_updated": "2026-12-02T09:43:09.816Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "The Winner Takes It All",
-    "artist": "ABBA",
-    "album": "ABBA Gold: Greatest Hits",
+    "title": "Bhojpuri Mashup 2024",
+    "artist": "DJ Bhojpuri",
+    "album": "Bhojpuri Mashup 2024 - Single",
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/6f/4b/ce/6f4bceb7-7c0a-09ce-783b-510ddf45f24a/5063549235857_cover.jpg/512x512bb.jpg",
     "is_playing": true,
-    "started_at": "2026-12-02T09:38:18.053Z",
-    "duration_ms": 294806
+    "started_at": "2026-12-02T09:42:59.301Z",
+    "duration_ms": 308012
   },
   "recently_played": [
+    {
+      "title": "Bhojpuri Mashup 2024",
+      "artist": "DJ Bhojpuri",
+      "album": "Bhojpuri Mashup 2024 - Single",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/6f/4b/ce/6f4bceb7-7c0a-09ce-783b-510ddf45f24a/5063549235857_cover.jpg/512x512bb.jpg",
+      "provider": "apple_music",
+      "played_at": "2026-12-02T09:42:59.301Z"
+    },
     {
       "title": "The Winner Takes It All",
       "artist": "ABBA",
@@ -45,14 +54,6 @@
       "album": "Hanuman Ansh (Original Motion Picture Soundtrack)",
       "provider": "apple_music",
       "played_at": "2026-12-02T09:21:32.904Z"
-    },
-    {
-      "title": "Bhojpuri Mashup 2024",
-      "artist": "DJ Bhojpuri",
-      "album": "Bhojpuri Mashup 2024 - Single",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/6f/4b/ce/6f4bceb7-7c0a-09ce-783b-510ddf45f24a/5063549235857_cover.jpg/512x512bb.jpg",
-      "provider": "apple_music",
-      "played_at": "2026-12-02T09:16:48.295Z"
     },
     {
       "title": "52 Gaj Ka Daman",
