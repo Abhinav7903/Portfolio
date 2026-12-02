@@ -1,16 +1,25 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-02T10:32:32.198Z",
+  "last_updated": "2026-12-02T10:37:36.846Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "Chalo Jaane Do",
-    "artist": "Amitabh Bachchan, Juhi Chawla & Vishal & Shekhar",
-    "album": "Bhoothnath (Original Motion Picture Soundtrack) - EP",
+    "title": "Bhojpuri Mashup 2024",
+    "artist": "DJ Bhojpuri",
+    "album": "Bhojpuri Mashup 2024 - Single",
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/6f/4b/ce/6f4bceb7-7c0a-09ce-783b-510ddf45f24a/5063549235857_cover.jpg/512x512bb.jpg",
     "is_playing": true,
-    "started_at": "2026-12-02T10:32:21.523Z",
-    "duration_ms": 304761
+    "started_at": "2026-12-02T10:37:26.349Z",
+    "duration_ms": 308012
   },
   "recently_played": [
+    {
+      "title": "Bhojpuri Mashup 2024",
+      "artist": "DJ Bhojpuri",
+      "album": "Bhojpuri Mashup 2024 - Single",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/6f/4b/ce/6f4bceb7-7c0a-09ce-783b-510ddf45f24a/5063549235857_cover.jpg/512x512bb.jpg",
+      "provider": "apple_music",
+      "played_at": "2026-12-02T10:37:26.349Z"
+    },
     {
       "title": "Chalo Jaane Do",
       "artist": "Amitabh Bachchan, Juhi Chawla & Vishal & Shekhar",
@@ -73,13 +82,6 @@
       "album": "Mann Mera (Original Version) - Single",
       "provider": "apple_music",
       "played_at": "2026-12-02T09:52:59.974Z"
-    },
-    {
-      "title": "Kharch Karod (Slow Version)",
-      "artist": "Vikas Kumar",
-      "album": "Laal Rang (Original Motion Picture Soundtrack)",
-      "provider": "apple_music",
-      "played_at": "2026-12-02T09:50:39.992Z"
     }
   ]
 }
