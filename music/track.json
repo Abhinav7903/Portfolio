@@ -1,17 +1,25 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-02T11:38:03.198Z",
+  "last_updated": "2026-12-02T11:40:34.539Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "Bairan",
-    "artist": "Banjaare",
-    "album": "Bairan - Single",
-    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/3c/bd/01/3cbd01ad-1bbd-14b5-fb72-1d61c101d49d/821530642238.jpg/512x512bb.jpg",
+    "title": "Jhoom",
+    "artist": "Ali Zafar",
+    "album": "Jhoom",
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/8e/56/4c/8e564c25-0f3e-600f-8d57-21cf5cbda747/7316470424158.jpg/512x512bb.jpg",
     "is_playing": true,
-    "started_at": "2026-12-02T11:38:01.510Z",
-    "duration_ms": 150000
+    "started_at": "2026-12-02T11:40:34.229Z",
+    "duration_ms": 389213
   },
   "recently_played": [
+    {
+      "title": "Jhoom",
+      "artist": "Ali Zafar",
+      "album": "Jhoom",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/8e/56/4c/8e564c25-0f3e-600f-8d57-21cf5cbda747/7316470424158.jpg/512x512bb.jpg",
+      "provider": "apple_music",
+      "played_at": "2026-12-02T11:40:34.229Z"
+    },
     {
       "title": "Bairan",
       "artist": "Banjaare",
@@ -26,13 +34,6 @@
       "album": "Dil Ek Mandir (Original Motion Picture Soundtrack)",
       "provider": "apple_music",
       "played_at": "2026-12-02T11:37:51.890Z"
-    },
-    {
-      "title": "Jhoom",
-      "artist": "Ali Zafar",
-      "album": "Jhoom",
-      "provider": "apple_music",
-      "played_at": "2026-12-02T11:37:45.846Z"
     },
     {
       "title": "Labon Ko",
