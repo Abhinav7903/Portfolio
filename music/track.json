@@ -1,16 +1,23 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-02T10:02:04.529Z",
+  "last_updated": "2026-12-02T10:06:34.326Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "Shankar Teri Jata Me (Bhajan) [Live]",
-    "artist": "Pujya Rajan Ji Official",
-    "album": "Shankar Teri Jata Me (Bhajan) [Live] - Single",
+    "title": "Parvati",
+    "artist": "Sadhu Tiwari",
+    "album": "Hanuman Ansh (Original Motion Picture Soundtrack)",
     "is_playing": true,
-    "started_at": "2026-12-02T10:01:53.936Z",
-    "duration_ms": 272892
+    "started_at": "2026-12-02T10:06:23.965Z",
+    "duration_ms": 284842
   },
   "recently_played": [
+    {
+      "title": "Parvati",
+      "artist": "Sadhu Tiwari",
+      "album": "Hanuman Ansh (Original Motion Picture Soundtrack)",
+      "provider": "apple_music",
+      "played_at": "2026-12-02T10:06:23.965Z"
+    },
     {
       "title": "Shankar Teri Jata Me (Bhajan) [Live]",
       "artist": "Pujya Rajan Ji Official",
@@ -74,13 +81,6 @@
       "album": "Wavy - Single",
       "provider": "apple_music",
       "played_at": "2026-12-02T09:31:49.686Z"
-    },
-    {
-      "title": "Us Mod Se Shuroo Karen",
-      "artist": "Jagjit Singh & Chitra Singh",
-      "album": "MasterWorks - Jagjit Singh",
-      "provider": "apple_music",
-      "played_at": "2026-12-02T09:26:13.958Z"
     }
   ]
 }
