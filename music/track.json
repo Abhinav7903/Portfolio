@@ -1,16 +1,23 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-02T10:49:03.215Z",
+  "last_updated": "2026-12-02T10:52:53.148Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "Choo Lo",
-    "artist": "The Local Train",
-    "album": "Aalas Ka Pedh",
+    "title": "Kya Mujhe Pyaar Hai",
+    "artist": "Pritam & KK",
+    "album": "Woh Lamhe (Original Motion Picture Soundtrack)",
     "is_playing": true,
-    "started_at": "2026-12-02T10:48:52.937Z",
-    "duration_ms": 233630
+    "started_at": "2026-12-02T10:52:42.864Z",
+    "duration_ms": 266653
   },
   "recently_played": [
+    {
+      "title": "Kya Mujhe Pyaar Hai",
+      "artist": "Pritam & KK",
+      "album": "Woh Lamhe (Original Motion Picture Soundtrack)",
+      "provider": "apple_music",
+      "played_at": "2026-12-02T10:52:42.864Z"
+    },
     {
       "title": "Choo Lo",
       "artist": "The Local Train",
@@ -74,13 +81,6 @@
       "album": "MasterWorks - Jagjit Singh",
       "provider": "apple_music",
       "played_at": "2026-12-02T10:11:06.480Z"
-    },
-    {
-      "title": "Parvati",
-      "artist": "Sadhu Tiwari",
-      "album": "Hanuman Ansh (Original Motion Picture Soundtrack)",
-      "provider": "apple_music",
-      "played_at": "2026-12-02T10:06:23.965Z"
     }
   ]
 }
