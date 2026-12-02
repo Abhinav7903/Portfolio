@@ -1,17 +1,25 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-02T12:14:46.726Z",
+  "last_updated": "2026-12-02T12:17:56.651Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "Tujhe Sochta Hoon",
-    "artist": "KK & Pritam",
-    "album": "Jannat 2 (Original Motion Picture Soundtrack)",
-    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/d7/5c/d0/d75cd0e6-93c6-9219-cfcd-9436c6b85ba7/886443444584.jpg/512x512bb.jpg",
+    "title": "bargad",
+    "artist": "sufr, Arpit Bala & toorjo dey",
+    "album": "bargad - Single",
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/7f/82/1e/7f821e9a-695f-45cf-ce8b-49e03c0d026e/8721416038204.jpg/512x512bb.jpg",
     "is_playing": true,
-    "started_at": "2026-12-02T12:14:06.928Z",
-    "duration_ms": 313933
+    "started_at": "2026-12-02T12:17:45.684Z",
+    "duration_ms": 175384
   },
   "recently_played": [
+    {
+      "title": "bargad",
+      "artist": "sufr, Arpit Bala & toorjo dey",
+      "album": "bargad - Single",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/7f/82/1e/7f821e9a-695f-45cf-ce8b-49e03c0d026e/8721416038204.jpg/512x512bb.jpg",
+      "provider": "apple_music",
+      "played_at": "2026-12-02T12:17:45.684Z"
+    },
     {
       "title": "Tujhe Sochta Hoon",
       "artist": "KK & Pritam",
@@ -83,14 +91,6 @@
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/8e/56/4c/8e564c25-0f3e-600f-8d57-21cf5cbda747/7316470424158.jpg/512x512bb.jpg",
       "provider": "apple_music",
       "played_at": "2026-12-02T11:40:34.229Z"
-    },
-    {
-      "title": "Bairan",
-      "artist": "Banjaare",
-      "album": "Bairan - Single",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/3c/bd/01/3cbd01ad-1bbd-14b5-fb72-1d61c101d49d/821530642238.jpg/512x512bb.jpg",
-      "provider": "apple_music",
-      "played_at": "2026-12-02T11:38:01.510Z"
     }
   ]
 }
