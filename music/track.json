@@ -1,17 +1,25 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-02T06:14:11.163Z",
+  "last_updated": "2026-12-02T06:19:04.360Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "Dheema",
-    "artist": "Anirudh Ravichander & Vignesh Shivan",
-    "album": "Love Insurance Kompany (Original Motion Picture Soundtrack) - EP",
-    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/9f/04/9c/9f049c35-b942-7c37-59c4-70bb2cdf6084/196874284360.jpg/512x512bb.jpg",
+    "title": "Mudhal Nee Mudivum Nee Title Track (From \"Mudhal Nee Mudivum Nee\")",
+    "artist": "Darbuka Siva & Sid Sriram",
+    "album": "Mudhal Nee Mudivum Nee Title Track (From \"Mudhal Nee Mudivum Nee\") - Single",
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/9f/98/ef/9f98ef3d-6aaa-86ed-fedc-78944ae74466/886448734475.jpg/512x512bb.jpg",
     "is_playing": true,
-    "started_at": "2026-12-02T06:14:00.668Z",
-    "duration_ms": 235000
+    "started_at": "2026-12-02T06:17:52.530Z",
+    "duration_ms": 332746
   },
   "recently_played": [
+    {
+      "title": "Mudhal Nee Mudivum Nee Title Track (From \"Mudhal Nee Mudivum Nee\")",
+      "artist": "Darbuka Siva & Sid Sriram",
+      "album": "Mudhal Nee Mudivum Nee Title Track (From \"Mudhal Nee Mudivum Nee\") - Single",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/9f/98/ef/9f98ef3d-6aaa-86ed-fedc-78944ae74466/886448734475.jpg/512x512bb.jpg",
+      "provider": "apple_music",
+      "played_at": "2026-12-02T06:17:52.530Z"
+    },
     {
       "title": "Dheema",
       "artist": "Anirudh Ravichander & Vignesh Shivan",
@@ -81,13 +89,6 @@
       "album": "Dil Chahta Hai (Original Motion Picture Soundtrack)",
       "provider": "apple_music",
       "played_at": "2026-12-02T04:06:47.040Z"
-    },
-    {
-      "title": "Kabhi Kabhi Aditi",
-      "artist": "Rashid Ali",
-      "album": "Jaane Tu... Ya Jaane Na (Original Motion Picture Soundtrack)",
-      "provider": "apple_music",
-      "played_at": "2026-12-02T04:03:14.224Z"
     }
   ]
 }
