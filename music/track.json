@@ -1,22 +1,38 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-02T11:37:00.067Z",
+  "last_updated": "2026-12-02T11:38:03.198Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "Jhoom",
-    "artist": "Ali Zafar",
-    "album": "Jhoom",
-    "is_playing": false,
-    "started_at": "2026-12-02T11:36:49.123Z",
-    "duration_ms": 389213
+    "title": "Bairan",
+    "artist": "Banjaare",
+    "album": "Bairan - Single",
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/3c/bd/01/3cbd01ad-1bbd-14b5-fb72-1d61c101d49d/821530642238.jpg/512x512bb.jpg",
+    "is_playing": true,
+    "started_at": "2026-12-02T11:38:01.510Z",
+    "duration_ms": 150000
   },
   "recently_played": [
+    {
+      "title": "Bairan",
+      "artist": "Banjaare",
+      "album": "Bairan - Single",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/3c/bd/01/3cbd01ad-1bbd-14b5-fb72-1d61c101d49d/821530642238.jpg/512x512bb.jpg",
+      "provider": "apple_music",
+      "played_at": "2026-12-02T11:38:01.510Z"
+    },
+    {
+      "title": "Ham Tere Pyar Mein",
+      "artist": "Lata Mangeshkar",
+      "album": "Dil Ek Mandir (Original Motion Picture Soundtrack)",
+      "provider": "apple_music",
+      "played_at": "2026-12-02T11:37:51.890Z"
+    },
     {
       "title": "Jhoom",
       "artist": "Ali Zafar",
       "album": "Jhoom",
       "provider": "apple_music",
-      "played_at": "2026-12-02T11:29:30.182Z"
+      "played_at": "2026-12-02T11:37:45.846Z"
     },
     {
       "title": "Labon Ko",
@@ -66,20 +82,6 @@
       "album": "Saugaat",
       "provider": "apple_music",
       "played_at": "2026-12-02T10:57:00.537Z"
-    },
-    {
-      "title": "Kya Mujhe Pyaar Hai",
-      "artist": "Pritam & KK",
-      "album": "Woh Lamhe (Original Motion Picture Soundtrack)",
-      "provider": "apple_music",
-      "played_at": "2026-12-02T10:52:42.864Z"
-    },
-    {
-      "title": "Choo Lo",
-      "artist": "The Local Train",
-      "album": "Aalas Ka Pedh",
-      "provider": "apple_music",
-      "played_at": "2026-12-02T10:48:52.937Z"
     }
   ]
 }
