@@ -1,17 +1,25 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-02T11:59:24.676Z",
+  "last_updated": "2026-12-02T12:04:07.982Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "Rakhlo Tum Chupaake",
-    "artist": "Arpit Bala & Adil",
-    "album": "Keychain Laalu",
-    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/a8/a4/cf/a8a4cfa5-ac8b-922a-1f5e-7d10c7cedf49/8721465049237.jpg/512x512bb.jpg",
-    "is_playing": false,
-    "started_at": "2026-12-02T11:57:13.142Z",
-    "duration_ms": 205800
+    "title": "Choo Lo",
+    "artist": "The Local Train",
+    "album": "Aalas Ka Pedh",
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/b4/ab/c3/b4abc3c3-bd25-b8cb-0011-4311e3f9497e/197189936111.jpg/512x512bb.jpg",
+    "is_playing": true,
+    "started_at": "2026-12-02T12:01:37.829Z",
+    "duration_ms": 233630
   },
   "recently_played": [
+    {
+      "title": "Choo Lo",
+      "artist": "The Local Train",
+      "album": "Aalas Ka Pedh",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/b4/ab/c3/b4abc3c3-bd25-b8cb-0011-4311e3f9497e/197189936111.jpg/512x512bb.jpg",
+      "provider": "apple_music",
+      "played_at": "2026-12-02T12:01:37.829Z"
+    },
     {
       "title": "Rakhlo Tum Chupaake",
       "artist": "Arpit Bala & Adil",
@@ -80,13 +88,6 @@
       "album": "Jannat (Original Motion Picture Soundtrack)",
       "provider": "apple_music",
       "played_at": "2026-12-02T11:18:35.084Z"
-    },
-    {
-      "title": "Kal Chaudhvin Ki Raat Thi",
-      "artist": "Jagjit Singh",
-      "album": "Duniya Jise Kahte Hain",
-      "provider": "apple_music",
-      "played_at": "2026-12-02T11:12:26.298Z"
     }
   ]
 }
