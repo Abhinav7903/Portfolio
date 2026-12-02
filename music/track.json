@@ -1,16 +1,37 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-02T03:18:23.253Z",
+  "last_updated": "2026-12-02T03:37:11.209Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "Dagabaaz Re",
-    "artist": "Rahat Fateh Ali Khan & Shreya Ghoshal",
-    "album": "Dabangg 2 (Original Motion Picture Soundtrack)",
+    "title": "Khudaya Khair",
+    "artist": "Pritam, Soham, Akriti Kakkar & Monali",
+    "album": "Billu (Original Motion Picture Soundtrack)",
     "is_playing": true,
-    "started_at": "2026-12-02T03:18:22.604Z",
-    "duration_ms": 287204
+    "started_at": "2026-12-02T03:33:12.764Z",
+    "duration_ms": 280557
   },
   "recently_played": [
+    {
+      "title": "Khudaya Khair",
+      "artist": "Pritam, Soham, Akriti Kakkar & Monali",
+      "album": "Billu (Original Motion Picture Soundtrack)",
+      "provider": "apple_music",
+      "played_at": "2026-12-02T03:33:12.764Z"
+    },
+    {
+      "title": "Rishte Naate",
+      "artist": "Rahat Fateh Ali Khan & Suzanne Demello",
+      "album": "De Dana Dan (Original Motion Picture Soundtrack)",
+      "provider": "apple_music",
+      "played_at": "2026-12-02T03:28:22.503Z"
+    },
+    {
+      "title": "Tera Hone Laga Hoon",
+      "artist": "Atif Aslam, Alisha Chinai & Pritam",
+      "album": "Ajab Prem Ki Ghazab Kahani (Original Motion Picture Soundtrack)",
+      "provider": "apple_music",
+      "played_at": "2026-12-02T03:23:07.791Z"
+    },
     {
       "title": "Dagabaaz Re",
       "artist": "Rahat Fateh Ali Khan & Shreya Ghoshal",
@@ -59,27 +80,6 @@
       "album": "Woh Lamhe Woh Baatein (Lofi Flip \\ From \"Zeher\") - Single",
       "provider": "apple_music",
       "played_at": "2026-12-01T15:08:57.313Z"
-    },
-    {
-      "title": "Kun Faya Kun",
-      "artist": "A.R. Rahman, Javed Ali & Mohit Chauhan",
-      "album": "Rockstar (Original Motion Picture Soundtrack)",
-      "provider": "apple_music",
-      "played_at": "2026-12-01T15:08:55.344Z"
-    },
-    {
-      "title": "Tere Liye",
-      "artist": "Atif Aslam & Shreya Ghoshal",
-      "album": "Prince (Original Motion Picture Soundtrack)",
-      "provider": "apple_music",
-      "played_at": "2026-12-01T15:06:46.836Z"
-    },
-    {
-      "title": "Aadat (From \"Kalyug\")",
-      "artist": "Atif Aslam, Jal & Mithun Sharma",
-      "album": "Kalyug (Original Motion Picture Soundtrack)",
-      "provider": "apple_music",
-      "played_at": "2026-12-01T15:04:04.336Z"
     }
   ]
 }
