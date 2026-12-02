@@ -1,24 +1,32 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-02T06:05:01.616Z",
+  "last_updated": "2026-12-02T06:10:08.231Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "Good Luck Charm",
-    "artist": "Aman Hayer, K.S. Makhan & Roach Killa",
-    "album": "Good Luck Charm",
-    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music/be/9d/1d/mzi.verowasa.tif/512x512bb.jpg",
+    "title": "Nasha",
+    "artist": "Talwiinder & Vision",
+    "album": "Nasha - Single",
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/00/88/7d/00887d06-08cb-917c-756b-369dd48b52e8/196777644223_cover.jpg/512x512bb.jpg",
     "is_playing": true,
-    "started_at": "2026-12-02T06:04:51.659Z",
-    "duration_ms": 269000
+    "started_at": "2026-12-02T06:08:04.134Z",
+    "duration_ms": 189369
   },
   "recently_played": [
+    {
+      "title": "Nasha",
+      "artist": "Talwiinder & Vision",
+      "album": "Nasha - Single",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/00/88/7d/00887d06-08cb-917c-756b-369dd48b52e8/196777644223_cover.jpg/512x512bb.jpg",
+      "provider": "apple_music",
+      "played_at": "2026-12-02T06:08:04.134Z"
+    },
     {
       "title": "Good Luck Charm",
       "artist": "Aman Hayer, K.S. Makhan & Roach Killa",
       "album": "Good Luck Charm",
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music/be/9d/1d/mzi.verowasa.tif/512x512bb.jpg",
       "provider": "apple_music",
-      "played_at": "2026-12-02T06:04:51.659Z"
+      "played_at": "2026-12-02T06:08:03.980Z"
     },
     {
       "title": "Jhoom",
@@ -78,13 +86,6 @@
       "album": "King of Romance - Dilip Kumar",
       "provider": "apple_music",
       "played_at": "2026-12-02T03:54:14.396Z"
-    },
-    {
-      "title": "Zoobi Doobi",
-      "artist": "Sonu Nigam & Shreya Ghoshal",
-      "album": "3 Idiots (Original Motion Picture Soundtrack)",
-      "provider": "apple_music",
-      "played_at": "2026-12-02T03:50:10.982Z"
     }
   ]
 }
