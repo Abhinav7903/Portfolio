@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-02T11:30:44.163Z",
+  "last_updated": "2026-12-02T11:33:13.060Z",
   "provider": "apple_music",
   "currently_playing": {
     "title": "Jhoom",
     "artist": "Ali Zafar",
     "album": "Jhoom",
     "is_playing": false,
-    "started_at": "2026-12-02T11:29:30.182Z",
+    "started_at": "2026-12-02T11:33:00.408Z",
     "duration_ms": 389213
   },
   "recently_played": [
