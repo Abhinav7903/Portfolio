@@ -1,17 +1,25 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-02T12:29:19.148Z",
+  "last_updated": "2026-12-02T12:34:35.459Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "O Sanam",
-    "artist": "Lucky Ali",
-    "album": "Sunoh",
-    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/12/81/f2/1281f22f-db57-8519-a2b4-405df48217aa/886445838497.jpg/512x512bb.jpg",
+    "title": "Kharch Karod (Slow Version)",
+    "artist": "Vikas Kumar",
+    "album": "Laal Rang (Original Motion Picture Soundtrack)",
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music20/v4/91/c6/6c/91c66cc0-1cc6-0763-b0d4-f98c9ef6fab6/8902894357975_cover.jpg/512x512bb.jpg",
     "is_playing": true,
-    "started_at": "2026-12-02T12:29:05.838Z",
-    "duration_ms": 223091
+    "started_at": "2026-12-02T12:32:42.979Z",
+    "duration_ms": 145384
   },
   "recently_played": [
+    {
+      "title": "Kharch Karod (Slow Version)",
+      "artist": "Vikas Kumar",
+      "album": "Laal Rang (Original Motion Picture Soundtrack)",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music20/v4/91/c6/6c/91c66cc0-1cc6-0763-b0d4-f98c9ef6fab6/8902894357975_cover.jpg/512x512bb.jpg",
+      "provider": "apple_music",
+      "played_at": "2026-12-02T12:32:42.979Z"
+    },
     {
       "title": "O Sanam",
       "artist": "Lucky Ali",
@@ -83,14 +91,6 @@
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/a8/a4/cf/a8a4cfa5-ac8b-922a-1f5e-7d10c7cedf49/8721465049237.jpg/512x512bb.jpg",
       "provider": "apple_music",
       "played_at": "2026-12-02T11:57:13.142Z"
-    },
-    {
-      "title": "Mann Mera",
-      "artist": "Gajendra Verma",
-      "album": "Table No. 21 (Original Motion Picture Soundtrack) - EP",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/8b/f8/1f/8bf81ff0-3576-db66-1ad8-33e02dcd3c47/196871086196.jpg/512x512bb.jpg",
-      "provider": "apple_music",
-      "played_at": "2026-12-02T11:53:56.741Z"
     }
   ]
 }
