@@ -1,17 +1,33 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-02T06:49:01.026Z",
+  "last_updated": "2026-12-02T06:52:11.920Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "Hit the Wall",
-    "artist": "Gracie Abrams",
-    "album": "Daughter from Hell",
-    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/4f/13/47/4f1347cf-9564-e8b6-523a-386202f4d265/26UMGIM54147.rgb.jpg/512x512bb.jpg",
+    "title": "Die For You",
+    "artist": "Joji",
+    "album": "SMITHEREENS",
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/d0/2a/43/d02a433a-3ab8-9a94-b07d-1dc599b64966/93624864387.jpg/512x512bb.jpg",
     "is_playing": true,
-    "started_at": "2026-12-02T06:48:50.751Z",
-    "duration_ms": 194418
+    "started_at": "2026-12-02T06:52:06.220Z",
+    "duration_ms": 211000
   },
   "recently_played": [
+    {
+      "title": "Die For You",
+      "artist": "Joji",
+      "album": "SMITHEREENS",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/d0/2a/43/d02a433a-3ab8-9a94-b07d-1dc599b64966/93624864387.jpg/512x512bb.jpg",
+      "provider": "apple_music",
+      "played_at": "2026-12-02T06:52:06.220Z"
+    },
+    {
+      "title": "DEPENDS",
+      "artist": "XG",
+      "album": "DEPENDS - Single",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/b4/3a/c7/b43ac7b4-71f2-37ff-3587-db03d28a4541/4571694786298.jpg/512x512bb.jpg",
+      "provider": "apple_music",
+      "played_at": "2026-12-02T06:52:01.454Z"
+    },
     {
       "title": "Hit the Wall",
       "artist": "Gracie Abrams",
@@ -75,22 +91,6 @@
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/fa/7b/a2/fa7ba271-c3e9-1539-ad16-73e10d0d9492/810129959475.jpg/512x512bb.jpg",
       "provider": "apple_music",
       "played_at": "2026-12-02T06:28:28.130Z"
-    },
-    {
-      "title": "Running Home",
-      "artist": "Jade LeMac",
-      "album": "It's Always At Night - EP",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f4/e8/02/f4e802b8-68e7-5e05-d566-4363b3a6c387/5021732940551.jpg/512x512bb.jpg",
-      "provider": "apple_music",
-      "played_at": "2026-12-02T06:28:28.042Z"
-    },
-    {
-      "title": "Call Me?",
-      "artist": "Mary Ann Alexander",
-      "album": "Call Me? - Single",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/55/92/8c/55928c12-44af-d601-3f41-22394b89880c/888193502606.png/512x512bb.jpg",
-      "provider": "apple_music",
-      "played_at": "2026-12-02T06:22:33.182Z"
     }
   ]
 }
