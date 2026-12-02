@@ -1,16 +1,23 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-02T10:06:34.326Z",
+  "last_updated": "2026-12-02T10:11:17.061Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "Parvati",
-    "artist": "Sadhu Tiwari",
-    "album": "Hanuman Ansh (Original Motion Picture Soundtrack)",
+    "title": "Us Mod Se Shuroo Karen",
+    "artist": "Jagjit Singh & Chitra Singh",
+    "album": "MasterWorks - Jagjit Singh",
     "is_playing": true,
-    "started_at": "2026-12-02T10:06:23.965Z",
-    "duration_ms": 284842
+    "started_at": "2026-12-02T10:11:06.480Z",
+    "duration_ms": 339132
   },
   "recently_played": [
+    {
+      "title": "Us Mod Se Shuroo Karen",
+      "artist": "Jagjit Singh & Chitra Singh",
+      "album": "MasterWorks - Jagjit Singh",
+      "provider": "apple_music",
+      "played_at": "2026-12-02T10:11:06.480Z"
+    },
     {
       "title": "Parvati",
       "artist": "Sadhu Tiwari",
@@ -74,13 +81,6 @@
       "album": "Saajna Re - Single",
       "provider": "apple_music",
       "played_at": "2026-12-02T09:34:26.190Z"
-    },
-    {
-      "title": "Wavy",
-      "artist": "Karan Aujla & Jay Trak",
-      "album": "Wavy - Single",
-      "provider": "apple_music",
-      "played_at": "2026-12-02T09:31:49.686Z"
     }
   ]
 }
