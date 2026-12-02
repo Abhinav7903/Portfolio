@@ -1,17 +1,25 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-02T13:09:21.636Z",
+  "last_updated": "2026-12-02T13:10:54.866Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "Mrignaini (feat. Nanku)",
-    "artist": "Karun",
-    "album": "Saugaat",
-    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/5a/64/84/5a6484f6-43ec-396a-f520-379500544544/cover.jpg/512x512bb.jpg",
+    "title": "Labon Ko",
+    "artist": "Pritam & KK",
+    "album": "Bhool Bhulaiyaa (Original Motion Picture Soundtrack)",
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/eb/1b/38/eb1b3835-41fd-de2e-2550-4e9780fa6443/8902894623056_cover.jpg/512x512bb.jpg",
     "is_playing": true,
-    "started_at": "2026-12-02T13:08:40.364Z",
-    "duration_ms": 125940
+    "started_at": "2026-12-02T13:10:44.649Z",
+    "duration_ms": 341027
   },
   "recently_played": [
+    {
+      "title": "Labon Ko",
+      "artist": "Pritam & KK",
+      "album": "Bhool Bhulaiyaa (Original Motion Picture Soundtrack)",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/eb/1b/38/eb1b3835-41fd-de2e-2550-4e9780fa6443/8902894623056_cover.jpg/512x512bb.jpg",
+      "provider": "apple_music",
+      "played_at": "2026-12-02T13:10:44.649Z"
+    },
     {
       "title": "Mrignaini (feat. Nanku)",
       "artist": "Karun",
@@ -83,14 +91,6 @@
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/60/f8/a6/60f8a6bc-e875-238d-f2f8-f34a6034e6d2/14UMGIM07615.rgb.jpg/512x512bb.jpg",
       "provider": "apple_music",
       "played_at": "2026-12-02T12:20:40.346Z"
-    },
-    {
-      "title": "bargad",
-      "artist": "sufr, Arpit Bala & toorjo dey",
-      "album": "bargad - Single",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/7f/82/1e/7f821e9a-695f-45cf-ce8b-49e03c0d026e/8721416038204.jpg/512x512bb.jpg",
-      "provider": "apple_music",
-      "played_at": "2026-12-02T12:17:45.684Z"
     }
   ]
 }
