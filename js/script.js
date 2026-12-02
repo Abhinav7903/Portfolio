@@ -1120,7 +1120,18 @@ if (terminalText && terminalHistory && terminalBody) {
 
   /* ── render the JSON data ── */
   function renderCurrent(data) {
-    const track = normalizeTrack(data.currently_playing, data.provider);
+    // Prefer currently_playing; fall back to first recently_played if absent
+    let track = data.currently_playing
+      ? normalizeTrack(data.currently_playing, data.provider)
+      : null;
+
+    if (!track) {
+      const recent = Array.isArray(data.recently_played) ? data.recently_played : [];
+      if (recent.length) {
+        track = normalizeTrack(recent[0], data.provider);
+      }
+    }
+
     if (track) state.current = track;
     const t = state.current;
     if (!t) return;
@@ -1225,10 +1236,10 @@ if (terminalText && terminalHistory && terminalBody) {
   async function loadMusic() {
     // On the live site use the same-origin file. When opened via file://,
     // fetch the raw GitHub version instead (local file:// fetch is blocked).
-    const sourceUrl = /^https?:$/.test(window.location.protocol)
-      ? JSON_URL
-      : GIT_JSON_URL;
-
+  //  const sourceUrl = /^https?:$/.test(window.location.protocol)
+    //  ? JSON_URL
+      //: GIT_JSON_URL;
+      const sourceUrl = GIT_JSON_URL;
     try {
       const res = await fetch(`${sourceUrl}?t=${Date.now()}`, {
         cache: 'no-store',
