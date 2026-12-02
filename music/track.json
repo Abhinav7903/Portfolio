@@ -1,16 +1,23 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-02T11:23:54.903Z",
+  "last_updated": "2026-12-02T11:29:30.452Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "Labon Ko",
-    "artist": "Pritam & KK",
-    "album": "Bhool Bhulaiyaa (Original Motion Picture Soundtrack)",
+    "title": "Jhoom",
+    "artist": "Ali Zafar",
+    "album": "Jhoom",
     "is_playing": true,
-    "started_at": "2026-12-02T11:23:54.487Z",
-    "duration_ms": 341027
+    "started_at": "2026-12-02T11:29:30.182Z",
+    "duration_ms": 389213
   },
   "recently_played": [
+    {
+      "title": "Jhoom",
+      "artist": "Ali Zafar",
+      "album": "Jhoom",
+      "provider": "apple_music",
+      "played_at": "2026-12-02T11:29:30.182Z"
+    },
     {
       "title": "Labon Ko",
       "artist": "Pritam & KK",
@@ -73,13 +80,6 @@
       "album": "Aalas Ka Pedh",
       "provider": "apple_music",
       "played_at": "2026-12-02T10:48:52.937Z"
-    },
-    {
-      "title": "Dhoondta Rahu",
-      "artist": "sha",
-      "album": "Dhoondta Rahu - Single",
-      "provider": "apple_music",
-      "played_at": "2026-12-02T10:38:21.331Z"
     }
   ]
 }
