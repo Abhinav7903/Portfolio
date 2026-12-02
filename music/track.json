@@ -1,16 +1,23 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-02T10:11:17.061Z",
+  "last_updated": "2026-12-02T10:18:24.111Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "Us Mod Se Shuroo Karen",
-    "artist": "Jagjit Singh & Chitra Singh",
-    "album": "MasterWorks - Jagjit Singh",
+    "title": "Wavy",
+    "artist": "Karan Aujla & Jay Trak",
+    "album": "Wavy - Single",
     "is_playing": true,
-    "started_at": "2026-12-02T10:11:06.480Z",
-    "duration_ms": 339132
+    "started_at": "2026-12-02T10:16:42.477Z",
+    "duration_ms": 160999
   },
   "recently_played": [
+    {
+      "title": "Wavy",
+      "artist": "Karan Aujla & Jay Trak",
+      "album": "Wavy - Single",
+      "provider": "apple_music",
+      "played_at": "2026-12-02T10:16:42.477Z"
+    },
     {
       "title": "Us Mod Se Shuroo Karen",
       "artist": "Jagjit Singh & Chitra Singh",
@@ -74,13 +81,6 @@
       "album": "ABBA Gold: Greatest Hits",
       "provider": "apple_music",
       "played_at": "2026-12-02T09:38:18.053Z"
-    },
-    {
-      "title": "Saajna Re",
-      "artist": "Gajendra Verma",
-      "album": "Saajna Re - Single",
-      "provider": "apple_music",
-      "played_at": "2026-12-02T09:34:26.190Z"
     }
   ]
 }
