@@ -1601,4 +1601,5 @@ if (terminalText && terminalHistory && terminalBody) {
   el.audio.volume = state.lastVolume;
   setRangeFill(el.volume, state.lastVolume * 100);
   loadMusic();
+  setInterval(loadMusic, 180000);
 })();
