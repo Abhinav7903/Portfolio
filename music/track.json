@@ -1,16 +1,48 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-02T04:11:39.705Z",
+  "last_updated": "2026-12-02T04:33:14.540Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "Woh Ladki Hai Kahan",
-    "artist": "Shaan & Kavita Subrahmanyam",
-    "album": "Dil Chahta Hai (Original Motion Picture Soundtrack)",
+    "title": "Jhoom",
+    "artist": "Ali Zafar",
+    "album": "Jhoom",
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/8e/56/4c/8e564c25-0f3e-600f-8d57-21cf5cbda747/7316470424158.jpg/512x512bb.jpg",
     "is_playing": true,
-    "started_at": "2026-12-02T04:06:47.040Z",
-    "duration_ms": 306133
+    "started_at": "2026-12-02T04:21:04.250Z",
+    "duration_ms": 389213
   },
   "recently_played": [
+    {
+      "title": "Jhoom",
+      "artist": "Ali Zafar",
+      "album": "Jhoom",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/8e/56/4c/8e564c25-0f3e-600f-8d57-21cf5cbda747/7316470424158.jpg/512x512bb.jpg",
+      "provider": "apple_music",
+      "played_at": "2026-12-02T04:21:04.250Z"
+    },
+    {
+      "title": "Bairan",
+      "artist": "Banjaare",
+      "album": "Bairan - Single",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/3c/bd/01/3cbd01ad-1bbd-14b5-fb72-1d61c101d49d/821530642238.jpg/512x512bb.jpg",
+      "provider": "apple_music",
+      "played_at": "2026-12-02T04:18:41.514Z"
+    },
+    {
+      "title": "The Winner Takes It All",
+      "artist": "ABBA",
+      "album": "ABBA Gold: Greatest Hits",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/60/f8/a6/60f8a6bc-e875-238d-f2f8-f34a6034e6d2/14UMGIM07615.rgb.jpg/512x512bb.jpg",
+      "provider": "apple_music",
+      "played_at": "2026-12-02T04:12:05.307Z"
+    },
+    {
+      "title": "Mitwa",
+      "artist": "Caralisa Monteiro, Shafqat Amanat Ali, Shankar Mahadevan & Shankar Ehsaan Loy",
+      "album": "Kabhi Alvida Naa Kehna (Original Motion Picture Soundtrack)",
+      "provider": "apple_music",
+      "played_at": "2026-12-02T04:12:05.197Z"
+    },
     {
       "title": "Woh Ladki Hai Kahan",
       "artist": "Shaan & Kavita Subrahmanyam",
@@ -52,34 +84,6 @@
       "album": "Chup Chup Ke (Original Motion Picture Soundtrack)",
       "provider": "apple_music",
       "played_at": "2026-12-02T03:44:18.940Z"
-    },
-    {
-      "title": "Pretty Woman",
-      "artist": "Shankar Ehsaan Loy, Shankar Mahadevan & Ravi 'Rags' Khote",
-      "album": "Kal Ho Naa Ho (Original Motion Picture Soundtrack)",
-      "provider": "apple_music",
-      "played_at": "2026-12-02T03:37:48.362Z"
-    },
-    {
-      "title": "Khudaya Khair",
-      "artist": "Pritam, Soham, Akriti Kakkar & Monali",
-      "album": "Billu (Original Motion Picture Soundtrack)",
-      "provider": "apple_music",
-      "played_at": "2026-12-02T03:33:12.764Z"
-    },
-    {
-      "title": "Rishte Naate",
-      "artist": "Rahat Fateh Ali Khan & Suzanne Demello",
-      "album": "De Dana Dan (Original Motion Picture Soundtrack)",
-      "provider": "apple_music",
-      "played_at": "2026-12-02T03:28:22.503Z"
-    },
-    {
-      "title": "Tera Hone Laga Hoon",
-      "artist": "Atif Aslam, Alisha Chinai & Pritam",
-      "album": "Ajab Prem Ki Ghazab Kahani (Original Motion Picture Soundtrack)",
-      "provider": "apple_music",
-      "played_at": "2026-12-02T03:23:07.791Z"
     }
   ]
 }
