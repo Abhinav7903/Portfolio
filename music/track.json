@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-02T15:02:03.876Z",
+  "last_updated": "2026-12-02T15:32:26.584Z",
   "provider": "apple_music",
   "currently_playing": {
     "title": "Tera Mera Rishta",
     "artist": "Pritam & Mustafa Zahid",
     "album": "Awarapan (Original Motion Picture Soundtrack)",
     "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/9d/e5/30/9de5309c-695d-860b-86aa-98d79800d6bb/5054197132803.jpg/512x512bb.jpg",
-    "is_playing": false,
-    "started_at": "2026-12-02T15:01:53.604Z",
+    "is_playing": true,
+    "started_at": "2026-12-02T15:32:15.768Z",
     "duration_ms": 347087
   },
   "recently_played": [
@@ -18,7 +18,7 @@
       "album": "Awarapan (Original Motion Picture Soundtrack)",
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/9d/e5/30/9de5309c-695d-860b-86aa-98d79800d6bb/5054197132803.jpg/512x512bb.jpg",
       "provider": "apple_music",
-      "played_at": "2026-12-02T14:02:19.881Z"
+      "played_at": "2026-12-02T15:32:15.768Z"
     },
     {
       "title": "Tere Liye",
