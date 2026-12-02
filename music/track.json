@@ -1,17 +1,33 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-02T12:04:07.982Z",
+  "last_updated": "2026-12-02T12:10:52.850Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "Choo Lo",
-    "artist": "The Local Train",
-    "album": "Aalas Ka Pedh",
-    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/b4/ab/c3/b4abc3c3-bd25-b8cb-0011-4311e3f9497e/197189936111.jpg/512x512bb.jpg",
+    "title": "Sheesha (Aakhya Mai Aakh Ghali Jo Beran)",
+    "artist": "Mitta Ror & Swara Verma",
+    "album": "Sheesha (Aakhya Mai Aakh Ghali Jo Beran) - Single",
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/65/21/5b/65215b1d-1609-70ce-a01e-15bf41ef593b/859794030034.jpg/512x512bb.jpg",
     "is_playing": true,
-    "started_at": "2026-12-02T12:01:37.829Z",
-    "duration_ms": 233630
+    "started_at": "2026-12-02T12:10:52.628Z",
+    "duration_ms": 196297
   },
   "recently_played": [
+    {
+      "title": "Sheesha (Aakhya Mai Aakh Ghali Jo Beran)",
+      "artist": "Mitta Ror & Swara Verma",
+      "album": "Sheesha (Aakhya Mai Aakh Ghali Jo Beran) - Single",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/65/21/5b/65215b1d-1609-70ce-a01e-15bf41ef593b/859794030034.jpg/512x512bb.jpg",
+      "provider": "apple_music",
+      "played_at": "2026-12-02T12:10:52.628Z"
+    },
+    {
+      "title": "Humnava",
+      "artist": "Mithoon & Papon",
+      "album": "Hamari Adhuri Kahani (Original Motion Picture Soundtrack)",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/28/94/26/28942687-425c-d8d0-4284-3a54e4d1170b/886445273656.jpg/512x512bb.jpg",
+      "provider": "apple_music",
+      "played_at": "2026-12-02T12:05:26.270Z"
+    },
     {
       "title": "Choo Lo",
       "artist": "The Local Train",
@@ -74,20 +90,6 @@
       "album": "Dil Ek Mandir (Original Motion Picture Soundtrack)",
       "provider": "apple_music",
       "played_at": "2026-12-02T11:37:51.890Z"
-    },
-    {
-      "title": "Labon Ko",
-      "artist": "Pritam & KK",
-      "album": "Bhool Bhulaiyaa (Original Motion Picture Soundtrack)",
-      "provider": "apple_music",
-      "played_at": "2026-12-02T11:23:54.487Z"
-    },
-    {
-      "title": "Haan Tu Hain",
-      "artist": "KK & Pritam",
-      "album": "Jannat (Original Motion Picture Soundtrack)",
-      "provider": "apple_music",
-      "played_at": "2026-12-02T11:18:35.084Z"
     }
   ]
 }
