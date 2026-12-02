@@ -1,17 +1,25 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-02T11:53:57.034Z",
+  "last_updated": "2026-12-02T11:57:13.398Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "Mann Mera",
-    "artist": "Gajendra Verma",
-    "album": "Table No. 21 (Original Motion Picture Soundtrack) - EP",
-    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/8b/f8/1f/8bf81ff0-3576-db66-1ad8-33e02dcd3c47/196871086196.jpg/512x512bb.jpg",
+    "title": "Rakhlo Tum Chupaake",
+    "artist": "Arpit Bala & Adil",
+    "album": "Keychain Laalu",
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/a8/a4/cf/a8a4cfa5-ac8b-922a-1f5e-7d10c7cedf49/8721465049237.jpg/512x512bb.jpg",
     "is_playing": true,
-    "started_at": "2026-12-02T11:53:56.741Z",
-    "duration_ms": 200119
+    "started_at": "2026-12-02T11:57:13.142Z",
+    "duration_ms": 205800
   },
   "recently_played": [
+    {
+      "title": "Rakhlo Tum Chupaake",
+      "artist": "Arpit Bala & Adil",
+      "album": "Keychain Laalu",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/a8/a4/cf/a8a4cfa5-ac8b-922a-1f5e-7d10c7cedf49/8721465049237.jpg/512x512bb.jpg",
+      "provider": "apple_music",
+      "played_at": "2026-12-02T11:57:13.142Z"
+    },
     {
       "title": "Mann Mera",
       "artist": "Gajendra Verma",
@@ -79,13 +87,6 @@
       "album": "Duniya Jise Kahte Hain",
       "provider": "apple_music",
       "played_at": "2026-12-02T11:12:26.298Z"
-    },
-    {
-      "title": "Zara Sa",
-      "artist": "KK & Pritam",
-      "album": "Jannat (Original Motion Picture Soundtrack)",
-      "provider": "apple_music",
-      "played_at": "2026-12-02T11:08:00.295Z"
     }
   ]
 }
