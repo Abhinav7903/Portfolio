@@ -1601,6 +1601,4 @@ if (terminalText && terminalHistory && terminalBody) {
   el.audio.volume = state.lastVolume;
   setRangeFill(el.volume, state.lastVolume * 100);
   loadMusic();
-  // Unauthenticated GitHub API allows 60 requests/hour per IP — poll every 5 minutes.
-  setInterval(loadMusic, 300000);
 })();
