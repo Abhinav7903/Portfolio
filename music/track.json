@@ -1,16 +1,30 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-02T10:52:53.148Z",
+  "last_updated": "2026-12-02T10:59:04.298Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "Kya Mujhe Pyaar Hai",
-    "artist": "Pritam & KK",
-    "album": "Woh Lamhe (Original Motion Picture Soundtrack)",
+    "title": "Tujhe Sochta Hoon",
+    "artist": "KK & Pritam",
+    "album": "Jannat 2 (Original Motion Picture Soundtrack)",
     "is_playing": true,
-    "started_at": "2026-12-02T10:52:42.864Z",
-    "duration_ms": 266653
+    "started_at": "2026-12-02T10:59:03.985Z",
+    "duration_ms": 313933
   },
   "recently_played": [
+    {
+      "title": "Tujhe Sochta Hoon",
+      "artist": "KK & Pritam",
+      "album": "Jannat 2 (Original Motion Picture Soundtrack)",
+      "provider": "apple_music",
+      "played_at": "2026-12-02T10:59:03.985Z"
+    },
+    {
+      "title": "Mrignaini (feat. Nanku)",
+      "artist": "Karun",
+      "album": "Saugaat",
+      "provider": "apple_music",
+      "played_at": "2026-12-02T10:57:00.537Z"
+    },
     {
       "title": "Kya Mujhe Pyaar Hai",
       "artist": "Pritam & KK",
@@ -67,20 +81,6 @@
       "album": "Saajna Re - Single",
       "provider": "apple_music",
       "played_at": "2026-12-02T10:19:19.128Z"
-    },
-    {
-      "title": "Wavy",
-      "artist": "Karan Aujla & Jay Trak",
-      "album": "Wavy - Single",
-      "provider": "apple_music",
-      "played_at": "2026-12-02T10:16:42.477Z"
-    },
-    {
-      "title": "Us Mod Se Shuroo Karen",
-      "artist": "Jagjit Singh & Chitra Singh",
-      "album": "MasterWorks - Jagjit Singh",
-      "provider": "apple_music",
-      "played_at": "2026-12-02T10:11:06.480Z"
     }
   ]
 }
