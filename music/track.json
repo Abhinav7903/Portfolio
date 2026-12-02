@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-02T15:45:30.081Z",
+  "last_updated": "2026-12-02T15:47:13.337Z",
   "provider": "apple_music",
   "currently_playing": {
     "title": "O Mere Khuda",
     "artist": "Atif Aslam & Garima Jhingon",
     "album": "Prince (Original Motion Picture Soundtrack)",
     "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/88/92/1d/88921d57-d5b1-25f7-8897-3dbb3858e1d4/8901854003938.jpg/512x512bb.jpg",
-    "is_playing": true,
+    "is_playing": false,
     "started_at": "2026-12-02T15:42:56.060Z",
     "duration_ms": 202064
   },
