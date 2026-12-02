@@ -1,17 +1,25 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-02T12:25:39.191Z",
+  "last_updated": "2026-12-02T12:29:19.148Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "Mann Mera (Original Version)",
-    "artist": "Gajendra Verma",
-    "album": "Mann Mera (Original Version) - Single",
-    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/8d/56/16/8d561645-95ea-61d5-589e-e9baf25ac9a9/196873134451.jpg/512x512bb.jpg",
+    "title": "O Sanam",
+    "artist": "Lucky Ali",
+    "album": "Sunoh",
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/12/81/f2/1281f22f-db57-8519-a2b4-405df48217aa/886445838497.jpg/512x512bb.jpg",
     "is_playing": true,
-    "started_at": "2026-12-02T12:25:21.215Z",
-    "duration_ms": 228000
+    "started_at": "2026-12-02T12:29:05.838Z",
+    "duration_ms": 223091
   },
   "recently_played": [
+    {
+      "title": "O Sanam",
+      "artist": "Lucky Ali",
+      "album": "Sunoh",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/12/81/f2/1281f22f-db57-8519-a2b4-405df48217aa/886445838497.jpg/512x512bb.jpg",
+      "provider": "apple_music",
+      "played_at": "2026-12-02T12:29:05.838Z"
+    },
     {
       "title": "Mann Mera (Original Version)",
       "artist": "Gajendra Verma",
@@ -83,14 +91,6 @@
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/8b/f8/1f/8bf81ff0-3576-db66-1ad8-33e02dcd3c47/196871086196.jpg/512x512bb.jpg",
       "provider": "apple_music",
       "played_at": "2026-12-02T11:53:56.741Z"
-    },
-    {
-      "title": "The Last Letter",
-      "artist": "Maan Panu",
-      "album": "The Last Letter - Single",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/83/c0/e6/83c0e64e-8502-cd9d-262b-a85a5ac704be/196874116234.jpg/512x512bb.jpg",
-      "provider": "apple_music",
-      "played_at": "2026-12-02T11:51:13.142Z"
     }
   ]
 }
