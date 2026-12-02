@@ -1,16 +1,23 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-02T09:56:44.080Z",
+  "last_updated": "2026-12-02T10:02:04.529Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "Bolve",
-    "artist": "Madan Maddi & Sukshinder Shinda",
-    "album": "Moving & Grooving",
+    "title": "Shankar Teri Jata Me (Bhajan) [Live]",
+    "artist": "Pujya Rajan Ji Official",
+    "album": "Shankar Teri Jata Me (Bhajan) [Live] - Single",
     "is_playing": true,
-    "started_at": "2026-12-02T09:56:43.802Z",
-    "duration_ms": 312466
+    "started_at": "2026-12-02T10:01:53.936Z",
+    "duration_ms": 272892
   },
   "recently_played": [
+    {
+      "title": "Shankar Teri Jata Me (Bhajan) [Live]",
+      "artist": "Pujya Rajan Ji Official",
+      "album": "Shankar Teri Jata Me (Bhajan) [Live] - Single",
+      "provider": "apple_music",
+      "played_at": "2026-12-02T10:01:53.936Z"
+    },
     {
       "title": "Bolve",
       "artist": "Madan Maddi & Sukshinder Shinda",
@@ -74,13 +81,6 @@
       "album": "MasterWorks - Jagjit Singh",
       "provider": "apple_music",
       "played_at": "2026-12-02T09:26:13.958Z"
-    },
-    {
-      "title": "Parvati",
-      "artist": "Sadhu Tiwari",
-      "album": "Hanuman Ansh (Original Motion Picture Soundtrack)",
-      "provider": "apple_music",
-      "played_at": "2026-12-02T09:21:32.904Z"
     }
   ]
 }
