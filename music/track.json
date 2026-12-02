@@ -1,16 +1,23 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-02T10:23:11.382Z",
+  "last_updated": "2026-12-02T10:27:52.352Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "The Winner Takes It All",
-    "artist": "ABBA",
-    "album": "ABBA Gold: Greatest Hits",
+    "title": "Shankar Teri Jata Me (Bhajan) [Live]",
+    "artist": "Pujya Rajan Ji Official",
+    "album": "Shankar Teri Jata Me (Bhajan) [Live] - Single",
     "is_playing": true,
-    "started_at": "2026-12-02T10:23:10.972Z",
-    "duration_ms": 294806
+    "started_at": "2026-12-02T10:27:52.126Z",
+    "duration_ms": 272844
   },
   "recently_played": [
+    {
+      "title": "Shankar Teri Jata Me (Bhajan) [Live]",
+      "artist": "Pujya Rajan Ji Official",
+      "album": "Shankar Teri Jata Me (Bhajan) [Live] - Single",
+      "provider": "apple_music",
+      "played_at": "2026-12-02T10:27:52.126Z"
+    },
     {
       "title": "The Winner Takes It All",
       "artist": "ABBA",
@@ -45,13 +52,6 @@
       "album": "Hanuman Ansh (Original Motion Picture Soundtrack)",
       "provider": "apple_music",
       "played_at": "2026-12-02T10:06:23.965Z"
-    },
-    {
-      "title": "Shankar Teri Jata Me (Bhajan) [Live]",
-      "artist": "Pujya Rajan Ji Official",
-      "album": "Shankar Teri Jata Me (Bhajan) [Live] - Single",
-      "provider": "apple_music",
-      "played_at": "2026-12-02T10:01:53.936Z"
     },
     {
       "title": "Bolve",
