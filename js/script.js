@@ -947,9 +947,6 @@ if (terminalText && terminalHistory && terminalBody) {
    shared-element expand/collapse transition
    ═══════════════════════════════════════ */
 (function initMusic() {
-  const JSON_URL    = 'music/track.json';
-  // Raw equivalent of https://github.com/Abhinav7903/Portfolio/blob/main/music/track.json
-  const GIT_JSON_URL = 'https://raw.githubusercontent.com/Abhinav7903/Portfolio/main/music/track.json';
   const ITUNES_URL  = 'https://itunes.apple.com/search';
   const byId = (id) => document.getElementById(id);
 
@@ -1234,22 +1231,38 @@ if (terminalText && terminalHistory && terminalBody) {
   }
 
   async function loadMusic() {
-    // On the live site use the same-origin file. When opened via file://,
-    // fetch the raw GitHub version instead (local file:// fetch is blocked).
-  //  const sourceUrl = /^https?:$/.test(window.location.protocol)
-    //  ? JSON_URL
-      //: GIT_JSON_URL;
-      const sourceUrl = GIT_JSON_URL;
+    const API_URL =
+      'https://api.github.com/repos/Abhinav7903/Portfolio/contents/music/track.json?ref=main';
+
     try {
-      const res = await fetch(`${sourceUrl}?t=${Date.now()}`, {
+      const res = await fetch(API_URL, {
         cache: 'no-store',
-        headers: { Accept: 'application/json' },
+        headers: {
+          Accept: 'application/vnd.github+json'
+        }
       });
+
       if (!res.ok) throw new Error(`HTTP ${res.status}`);
-      const data = await res.json();
-      if (!data || typeof data !== 'object') throw new Error('Invalid music data');
+
+      const file = await res.json();
+
+      if (file.encoding !== 'base64' || !file.content) {
+        throw new Error('Invalid GitHub API response');
+      }
+
+      const binary = atob(file.content.replace(/\s/g, ''));
+      const bytes = Uint8Array.from(binary, c => c.charCodeAt(0));
+      const data = JSON.parse(
+        new TextDecoder().decode(bytes)
+      );
+
+      if (!data || typeof data !== 'object') {
+        throw new Error('Invalid music data');
+      }
+
       renderCurrent(data);
       renderRecent(data);
+
     } catch (err) {
       console.warn('Music data unavailable:', err);
       el.title.textContent = 'Music unavailable';
@@ -1588,5 +1601,6 @@ if (terminalText && terminalHistory && terminalBody) {
   el.audio.volume = state.lastVolume;
   setRangeFill(el.volume, state.lastVolume * 100);
   loadMusic();
-  setInterval(loadMusic, 60000);
+  // Unauthenticated GitHub API allows 60 requests/hour per IP — poll every 5 minutes.
+  setInterval(loadMusic, 300000);
 })();
