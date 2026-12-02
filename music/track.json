@@ -1,16 +1,44 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-02T03:37:11.209Z",
+  "last_updated": "2026-12-02T03:54:14.727Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "Khudaya Khair",
-    "artist": "Pritam, Soham, Akriti Kakkar & Monali",
-    "album": "Billu (Original Motion Picture Soundtrack)",
+    "title": "Uden Jab Jab Zulfen Teri (From \"Naya Daur\")",
+    "artist": "Mohd. Rafi & Asha Bhosle",
+    "album": "King of Romance - Dilip Kumar",
     "is_playing": true,
-    "started_at": "2026-12-02T03:33:12.764Z",
-    "duration_ms": 280557
+    "started_at": "2026-12-02T03:54:14.396Z",
+    "duration_ms": 295926
   },
   "recently_played": [
+    {
+      "title": "Uden Jab Jab Zulfen Teri (From \"Naya Daur\")",
+      "artist": "Mohd. Rafi & Asha Bhosle",
+      "album": "King of Romance - Dilip Kumar",
+      "provider": "apple_music",
+      "played_at": "2026-12-02T03:54:14.396Z"
+    },
+    {
+      "title": "Zoobi Doobi",
+      "artist": "Sonu Nigam & Shreya Ghoshal",
+      "album": "3 Idiots (Original Motion Picture Soundtrack)",
+      "provider": "apple_music",
+      "played_at": "2026-12-02T03:50:10.982Z"
+    },
+    {
+      "title": "Mausam Hai Bada Qatil",
+      "artist": "Sonu Nigam",
+      "album": "Chup Chup Ke (Original Motion Picture Soundtrack)",
+      "provider": "apple_music",
+      "played_at": "2026-12-02T03:44:18.940Z"
+    },
+    {
+      "title": "Pretty Woman",
+      "artist": "Shankar Ehsaan Loy, Shankar Mahadevan & Ravi 'Rags' Khote",
+      "album": "Kal Ho Naa Ho (Original Motion Picture Soundtrack)",
+      "provider": "apple_music",
+      "played_at": "2026-12-02T03:37:48.362Z"
+    },
     {
       "title": "Khudaya Khair",
       "artist": "Pritam, Soham, Akriti Kakkar & Monali",
@@ -52,34 +80,6 @@
       "album": "Rehnaa Hai Terre Dil Mein (Original Motion Picture Soundtrack)",
       "provider": "apple_music",
       "played_at": "2026-12-01T15:33:49.622Z"
-    },
-    {
-      "title": "Teri Yaadon Mein",
-      "artist": "KK & Shreya Ghoshal",
-      "album": "The Killer (Original Motion Picture Soundtrack)",
-      "provider": "apple_music",
-      "played_at": "2026-12-01T15:29:12.623Z"
-    },
-    {
-      "title": "Tere Naina",
-      "artist": "Shankar Ehsaan Loy & Shafqat Amanat Ali",
-      "album": "My Name Is Khan (Original Motion Picture Soundtrack) - EP",
-      "provider": "apple_music",
-      "played_at": "2026-12-01T15:15:06.403Z"
-    },
-    {
-      "title": "Zara Zara",
-      "artist": "Bombay Jayashri",
-      "album": "Rehnaa Hai Terre Dil Mein (Original Motion Picture Soundtrack)",
-      "provider": "apple_music",
-      "played_at": "2026-12-01T15:10:08.642Z"
-    },
-    {
-      "title": "Woh Lamhe Woh Baatein (Lofi Flip \\ From \"Zeher\")",
-      "artist": "Atif Aslam, Mithun Sharma & VIBIE",
-      "album": "Woh Lamhe Woh Baatein (Lofi Flip \\ From \"Zeher\") - Single",
-      "provider": "apple_music",
-      "played_at": "2026-12-01T15:08:57.313Z"
     }
   ]
 }
