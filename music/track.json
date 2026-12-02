@@ -1,16 +1,37 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-02T03:54:14.727Z",
+  "last_updated": "2026-12-02T04:11:39.705Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "Uden Jab Jab Zulfen Teri (From \"Naya Daur\")",
-    "artist": "Mohd. Rafi & Asha Bhosle",
-    "album": "King of Romance - Dilip Kumar",
+    "title": "Woh Ladki Hai Kahan",
+    "artist": "Shaan & Kavita Subrahmanyam",
+    "album": "Dil Chahta Hai (Original Motion Picture Soundtrack)",
     "is_playing": true,
-    "started_at": "2026-12-02T03:54:14.396Z",
-    "duration_ms": 295926
+    "started_at": "2026-12-02T04:06:47.040Z",
+    "duration_ms": 306133
   },
   "recently_played": [
+    {
+      "title": "Woh Ladki Hai Kahan",
+      "artist": "Shaan & Kavita Subrahmanyam",
+      "album": "Dil Chahta Hai (Original Motion Picture Soundtrack)",
+      "provider": "apple_music",
+      "played_at": "2026-12-02T04:06:47.040Z"
+    },
+    {
+      "title": "Kabhi Kabhi Aditi",
+      "artist": "Rashid Ali",
+      "album": "Jaane Tu... Ya Jaane Na (Original Motion Picture Soundtrack)",
+      "provider": "apple_music",
+      "played_at": "2026-12-02T04:03:14.224Z"
+    },
+    {
+      "title": "Sawaar Loon",
+      "artist": "Monali Thakur & Amit Trivedi",
+      "album": "Lootera (Original Motion Picture Soundtrack)",
+      "provider": "apple_music",
+      "played_at": "2026-12-02T03:59:08.745Z"
+    },
     {
       "title": "Uden Jab Jab Zulfen Teri (From \"Naya Daur\")",
       "artist": "Mohd. Rafi & Asha Bhosle",
@@ -59,27 +80,6 @@
       "album": "Ajab Prem Ki Ghazab Kahani (Original Motion Picture Soundtrack)",
       "provider": "apple_music",
       "played_at": "2026-12-02T03:23:07.791Z"
-    },
-    {
-      "title": "Dagabaaz Re",
-      "artist": "Rahat Fateh Ali Khan & Shreya Ghoshal",
-      "album": "Dabangg 2 (Original Motion Picture Soundtrack)",
-      "provider": "apple_music",
-      "played_at": "2026-12-02T03:18:22.604Z"
-    },
-    {
-      "title": "Bol Na Halke Halke (From \"Jhoom Barabar Jhoom\")",
-      "artist": "Rahat Fateh Ali Khan & Mahalakshmi Iyer",
-      "album": "Hits Penned By Gulzar",
-      "provider": "apple_music",
-      "played_at": "2026-12-02T03:16:02.037Z"
-    },
-    {
-      "title": "Dilko Tumse Pyar Hua",
-      "artist": "Roop Kumar Rathod",
-      "album": "Rehnaa Hai Terre Dil Mein (Original Motion Picture Soundtrack)",
-      "provider": "apple_music",
-      "played_at": "2026-12-01T15:33:49.622Z"
     }
   ]
 }
