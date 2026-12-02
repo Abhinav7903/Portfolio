@@ -1,15 +1,15 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-02T06:59:05.301Z",
+  "last_updated": "2026-12-02T07:04:08.479Z",
   "provider": "apple_music",
   "currently_playing": {
     "title": "52 Gaj Ka Daman",
     "artist": "Renuka Panwar & MJ",
     "album": "52 Gaj Ka Daman - Single",
     "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/03/ff/ba/03ffba8e-2876-4fa9-9fc4-152b0e684b50/52_Gaj_Ka_Daman.jpg/512x512bb.jpg",
-    "is_playing": true,
+    "is_playing": false,
     "started_at": "2026-12-02T06:58:54.538Z",
-    "duration_ms": 163000
+    "duration_ms": 163120
   },
   "recently_played": [
     {
