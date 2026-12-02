@@ -1,17 +1,23 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-02T10:37:36.846Z",
+  "last_updated": "2026-12-02T10:38:31.632Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "Bhojpuri Mashup 2024",
-    "artist": "DJ Bhojpuri",
-    "album": "Bhojpuri Mashup 2024 - Single",
-    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/6f/4b/ce/6f4bceb7-7c0a-09ce-783b-510ddf45f24a/5063549235857_cover.jpg/512x512bb.jpg",
+    "title": "Dhoondta Rahu",
+    "artist": "sha",
+    "album": "Dhoondta Rahu - Single",
     "is_playing": true,
-    "started_at": "2026-12-02T10:37:26.349Z",
-    "duration_ms": 308012
+    "started_at": "2026-12-02T10:38:21.331Z",
+    "duration_ms": 151000
   },
   "recently_played": [
+    {
+      "title": "Dhoondta Rahu",
+      "artist": "sha",
+      "album": "Dhoondta Rahu - Single",
+      "provider": "apple_music",
+      "played_at": "2026-12-02T10:38:21.331Z"
+    },
     {
       "title": "Bhojpuri Mashup 2024",
       "artist": "DJ Bhojpuri",
@@ -75,13 +81,6 @@
       "album": "Moving & Grooving",
       "provider": "apple_music",
       "played_at": "2026-12-02T09:56:43.802Z"
-    },
-    {
-      "title": "Mann Mera (Original Version)",
-      "artist": "Gajendra Verma",
-      "album": "Mann Mera (Original Version) - Single",
-      "provider": "apple_music",
-      "played_at": "2026-12-02T09:52:59.974Z"
     }
   ]
 }
