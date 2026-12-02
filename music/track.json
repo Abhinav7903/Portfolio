@@ -1,17 +1,25 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-02T06:40:07.198Z",
+  "last_updated": "2026-12-02T06:43:04.220Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "Dancer",
-    "artist": "Claire Rosinkranz",
-    "album": "Dancer - Single",
-    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/b1/9c/23/b19c23e1-10c3-32aa-9d5d-db61ccb396d7/810129973228.jpg/512x512bb.jpg",
+    "title": "Holy Blindfold",
+    "artist": "Chris Brown",
+    "album": "Holy Blindfold - Single",
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/b4/8b/b3/b48bb3e6-28be-8a87-7929-7bdd7a848e1a/196873237800.jpg/512x512bb.jpg",
     "is_playing": true,
-    "started_at": "2026-12-02T06:39:56.707Z",
-    "duration_ms": 180160
+    "started_at": "2026-12-02T06:42:53.760Z",
+    "duration_ms": 170443
   },
   "recently_played": [
+    {
+      "title": "Holy Blindfold",
+      "artist": "Chris Brown",
+      "album": "Holy Blindfold - Single",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/b4/8b/b3/b48bb3e6-28be-8a87-7929-7bdd7a848e1a/196873237800.jpg/512x512bb.jpg",
+      "provider": "apple_music",
+      "played_at": "2026-12-02T06:42:53.760Z"
+    },
     {
       "title": "Dancer",
       "artist": "Claire Rosinkranz",
@@ -83,14 +91,6 @@
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/9f/04/9c/9f049c35-b942-7c37-59c4-70bb2cdf6084/196874284360.jpg/512x512bb.jpg",
       "provider": "apple_music",
       "played_at": "2026-12-02T06:14:00.668Z"
-    },
-    {
-      "title": "Raga of Revenge",
-      "artist": "Anirudh Ravichander",
-      "album": "DC (Original Motion Picture Soundtrack)",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/55/25/b4/5525b4ec-5854-7526-a2c9-df9d78fc89ec/885288108606.jpg/512x512bb.jpg",
-      "provider": "apple_music",
-      "played_at": "2026-12-02T06:13:39.563Z"
     }
   ]
 }
