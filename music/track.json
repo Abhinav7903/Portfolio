@@ -1,16 +1,23 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-02T10:27:52.352Z",
+  "last_updated": "2026-12-02T10:32:32.198Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "Shankar Teri Jata Me (Bhajan) [Live]",
-    "artist": "Pujya Rajan Ji Official",
-    "album": "Shankar Teri Jata Me (Bhajan) [Live] - Single",
+    "title": "Chalo Jaane Do",
+    "artist": "Amitabh Bachchan, Juhi Chawla & Vishal & Shekhar",
+    "album": "Bhoothnath (Original Motion Picture Soundtrack) - EP",
     "is_playing": true,
-    "started_at": "2026-12-02T10:27:52.126Z",
-    "duration_ms": 272844
+    "started_at": "2026-12-02T10:32:21.523Z",
+    "duration_ms": 304761
   },
   "recently_played": [
+    {
+      "title": "Chalo Jaane Do",
+      "artist": "Amitabh Bachchan, Juhi Chawla & Vishal & Shekhar",
+      "album": "Bhoothnath (Original Motion Picture Soundtrack) - EP",
+      "provider": "apple_music",
+      "played_at": "2026-12-02T10:32:21.523Z"
+    },
     {
       "title": "Shankar Teri Jata Me (Bhajan) [Live]",
       "artist": "Pujya Rajan Ji Official",
@@ -73,13 +80,6 @@
       "album": "Laal Rang (Original Motion Picture Soundtrack)",
       "provider": "apple_music",
       "played_at": "2026-12-02T09:50:39.992Z"
-    },
-    {
-      "title": "Lamba Lamba Ghunghat (feat. Kavita Joshi)",
-      "artist": "Ajay Hooda, Harjeet Deewana & Komal Chaudhary",
-      "album": "Lamba Lamba Ghunghat (feat. Kavita Joshi) - Single",
-      "provider": "apple_music",
-      "played_at": "2026-12-02T09:48:01.744Z"
     }
   ]
 }
