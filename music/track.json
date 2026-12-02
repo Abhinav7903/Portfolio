@@ -1,16 +1,30 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-02T11:12:37.419Z",
+  "last_updated": "2026-12-02T11:23:54.903Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "Kal Chaudhvin Ki Raat Thi",
-    "artist": "Jagjit Singh",
-    "album": "Duniya Jise Kahte Hain",
+    "title": "Labon Ko",
+    "artist": "Pritam & KK",
+    "album": "Bhool Bhulaiyaa (Original Motion Picture Soundtrack)",
     "is_playing": true,
-    "started_at": "2026-12-02T11:12:26.298Z",
-    "duration_ms": 371893
+    "started_at": "2026-12-02T11:23:54.487Z",
+    "duration_ms": 341027
   },
   "recently_played": [
+    {
+      "title": "Labon Ko",
+      "artist": "Pritam & KK",
+      "album": "Bhool Bhulaiyaa (Original Motion Picture Soundtrack)",
+      "provider": "apple_music",
+      "played_at": "2026-12-02T11:23:54.487Z"
+    },
+    {
+      "title": "Haan Tu Hain",
+      "artist": "KK & Pritam",
+      "album": "Jannat (Original Motion Picture Soundtrack)",
+      "provider": "apple_music",
+      "played_at": "2026-12-02T11:18:35.084Z"
+    },
     {
       "title": "Kal Chaudhvin Ki Raat Thi",
       "artist": "Jagjit Singh",
@@ -66,21 +80,6 @@
       "album": "Dhoondta Rahu - Single",
       "provider": "apple_music",
       "played_at": "2026-12-02T10:38:21.331Z"
-    },
-    {
-      "title": "Bhojpuri Mashup 2024",
-      "artist": "DJ Bhojpuri",
-      "album": "Bhojpuri Mashup 2024 - Single",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/6f/4b/ce/6f4bceb7-7c0a-09ce-783b-510ddf45f24a/5063549235857_cover.jpg/512x512bb.jpg",
-      "provider": "apple_music",
-      "played_at": "2026-12-02T10:37:26.349Z"
-    },
-    {
-      "title": "Chalo Jaane Do",
-      "artist": "Amitabh Bachchan, Juhi Chawla & Vishal & Shekhar",
-      "album": "Bhoothnath (Original Motion Picture Soundtrack) - EP",
-      "provider": "apple_music",
-      "played_at": "2026-12-02T10:32:21.523Z"
     }
   ]
 }
