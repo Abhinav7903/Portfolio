@@ -1,17 +1,25 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-02T06:31:36.073Z",
+  "last_updated": "2026-12-02T06:34:04.653Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "11/10",
-    "artist": "Mackenzy Mackay",
-    "album": "11/10 - Single",
-    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/10/3c/12/103c128b-1b20-e101-c88b-1fe48f8d1be8/196874522721.jpg/512x512bb.jpg",
+    "title": "LIVING ROOM (Sadder Version)",
+    "artist": "maryjo",
+    "album": "LIVING ROOM (Sadder Version) - Single",
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/26/62/d5/2662d5b2-32b8-e55a-97b9-07975126a2b0/199806486535.jpg/512x512bb.jpg",
     "is_playing": true,
-    "started_at": "2026-12-02T06:31:25.741Z",
-    "duration_ms": 153076
+    "started_at": "2026-12-02T06:33:57.243Z",
+    "duration_ms": 181548
   },
   "recently_played": [
+    {
+      "title": "LIVING ROOM (Sadder Version)",
+      "artist": "maryjo",
+      "album": "LIVING ROOM (Sadder Version) - Single",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/26/62/d5/2662d5b2-32b8-e55a-97b9-07975126a2b0/199806486535.jpg/512x512bb.jpg",
+      "provider": "apple_music",
+      "played_at": "2026-12-02T06:33:57.243Z"
+    },
     {
       "title": "11/10",
       "artist": "Mackenzy Mackay",
@@ -83,14 +91,6 @@
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music/be/9d/1d/mzi.verowasa.tif/512x512bb.jpg",
       "provider": "apple_music",
       "played_at": "2026-12-02T06:08:03.980Z"
-    },
-    {
-      "title": "Jhoom",
-      "artist": "Ali Zafar",
-      "album": "Jhoom",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/8e/56/4c/8e564c25-0f3e-600f-8d57-21cf5cbda747/7316470424158.jpg/512x512bb.jpg",
-      "provider": "apple_music",
-      "played_at": "2026-12-02T06:03:36.293Z"
     }
   ]
 }
