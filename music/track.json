@@ -1,16 +1,30 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-02T10:18:24.111Z",
+  "last_updated": "2026-12-02T10:23:11.382Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "Wavy",
-    "artist": "Karan Aujla & Jay Trak",
-    "album": "Wavy - Single",
+    "title": "The Winner Takes It All",
+    "artist": "ABBA",
+    "album": "ABBA Gold: Greatest Hits",
     "is_playing": true,
-    "started_at": "2026-12-02T10:16:42.477Z",
-    "duration_ms": 160999
+    "started_at": "2026-12-02T10:23:10.972Z",
+    "duration_ms": 294806
   },
   "recently_played": [
+    {
+      "title": "The Winner Takes It All",
+      "artist": "ABBA",
+      "album": "ABBA Gold: Greatest Hits",
+      "provider": "apple_music",
+      "played_at": "2026-12-02T10:23:10.972Z"
+    },
+    {
+      "title": "Saajna Re",
+      "artist": "Gajendra Verma",
+      "album": "Saajna Re - Single",
+      "provider": "apple_music",
+      "played_at": "2026-12-02T10:19:19.128Z"
+    },
     {
       "title": "Wavy",
       "artist": "Karan Aujla & Jay Trak",
@@ -66,21 +80,6 @@
       "album": "Lamba Lamba Ghunghat (feat. Kavita Joshi) - Single",
       "provider": "apple_music",
       "played_at": "2026-12-02T09:48:01.744Z"
-    },
-    {
-      "title": "Bhojpuri Mashup 2024",
-      "artist": "DJ Bhojpuri",
-      "album": "Bhojpuri Mashup 2024 - Single",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/6f/4b/ce/6f4bceb7-7c0a-09ce-783b-510ddf45f24a/5063549235857_cover.jpg/512x512bb.jpg",
-      "provider": "apple_music",
-      "played_at": "2026-12-02T09:42:59.301Z"
-    },
-    {
-      "title": "The Winner Takes It All",
-      "artist": "ABBA",
-      "album": "ABBA Gold: Greatest Hits",
-      "provider": "apple_music",
-      "played_at": "2026-12-02T09:38:18.053Z"
     }
   ]
 }
