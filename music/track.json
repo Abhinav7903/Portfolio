@@ -1,17 +1,25 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-03T14:50:02.246Z",
+  "last_updated": "2026-12-03T14:55:38.148Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "Such Keh Raha Hai",
-    "artist": "KK",
-    "album": "Rehnaa Hai Terre Dil Mein (Original Motion Picture Soundtrack)",
-    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/0e/25/2b/0e252b14-76a3-1ef4-ab77-45f45637bbc5/196925034876.jpg/512x512bb.jpg",
+    "title": "Jai Bhavani Jai Shivaji",
+    "artist": "PRNV",
+    "album": "Jai Bhavani Jai Shivaji - Single",
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/ce/19/f3/ce19f302-abe8-7b19-2053-635953a516e8/artwork.jpg/512x512bb.jpg",
     "is_playing": true,
-    "started_at": "2026-12-03T14:50:02.082Z",
-    "duration_ms": 328879
+    "started_at": "2026-12-03T14:55:27.901Z",
+    "duration_ms": 150308
   },
   "recently_played": [
+    {
+      "title": "Jai Bhavani Jai Shivaji",
+      "artist": "PRNV",
+      "album": "Jai Bhavani Jai Shivaji - Single",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/ce/19/f3/ce19f302-abe8-7b19-2053-635953a516e8/artwork.jpg/512x512bb.jpg",
+      "provider": "apple_music",
+      "played_at": "2026-12-03T14:55:27.901Z"
+    },
     {
       "title": "Such Keh Raha Hai",
       "artist": "KK",
@@ -83,14 +91,6 @@
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/21/5f/6a/215f6a92-d563-9b8d-7fd3-49035f5a9ba6/7300344173549.jpg/512x512bb.jpg",
       "provider": "apple_music",
       "played_at": "2026-12-03T14:11:05.225Z"
-    },
-    {
-      "title": "Meri Kahani",
-      "artist": "Atif Aslam",
-      "album": "Meri Kahani",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/ea/d6/be/ead6be34-3386-51c9-259d-e4c8411a61db/8901854004850.jpg/512x512bb.jpg",
-      "provider": "apple_music",
-      "played_at": "2026-12-03T14:07:58.504Z"
     }
   ]
 }
