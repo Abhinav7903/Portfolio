@@ -1,17 +1,33 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-03T13:49:39.631Z",
+  "last_updated": "2026-12-03T13:57:11.228Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "Aarzu",
-    "artist": "Khan, Noor & Madhurxo",
-    "album": "Aarzu - EP",
-    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f7/be/35/f7be358b-63b0-e992-d45b-4e33827fe29e/26UMGIM13781.rgb.jpg/512x512bb.jpg",
+    "title": "Jaat Gelya Yaari",
+    "artist": "Naveen Punia",
+    "album": "Jaat Gelya Yaari - Single",
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e2/5b/44/e25b44c4-58d9-f3e5-aa30-b5e6488296a0/3617053566888_cover.jpg/512x512bb.jpg",
     "is_playing": true,
-    "started_at": "2026-12-03T13:49:29.254Z",
-    "duration_ms": 187615
+    "started_at": "2026-12-03T13:57:10.977Z",
+    "duration_ms": 276574
   },
   "recently_played": [
+    {
+      "title": "Jaat Gelya Yaari",
+      "artist": "Naveen Punia",
+      "album": "Jaat Gelya Yaari - Single",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e2/5b/44/e25b44c4-58d9-f3e5-aa30-b5e6488296a0/3617053566888_cover.jpg/512x512bb.jpg",
+      "provider": "apple_music",
+      "played_at": "2026-12-03T13:57:10.977Z"
+    },
+    {
+      "title": "Parvati",
+      "artist": "Sadhu Tiwari",
+      "album": "Hanuman Ansh (Original Motion Picture Soundtrack)",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/47/20/98/472098ba-3557-4af7-42c2-55df4e874fe6/8902633457058.jpg/512x512bb.jpg",
+      "provider": "apple_music",
+      "played_at": "2026-12-03T13:52:29.564Z"
+    },
     {
       "title": "Aarzu",
       "artist": "Khan, Noor & Madhurxo",
@@ -75,22 +91,6 @@
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/4c/16/13/4c161318-5bf1-ea55-774d-2f55e2361d10/8902894623179_cover.jpg/512x512bb.jpg",
       "provider": "apple_music",
       "played_at": "2026-12-03T13:03:26.099Z"
-    },
-    {
-      "title": "Jhoom (R&B Mix)",
-      "artist": "Ali Zafar",
-      "album": "Jhoom",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/8e/56/4c/8e564c25-0f3e-600f-8d57-21cf5cbda747/7316470424158.jpg/512x512bb.jpg",
-      "provider": "apple_music",
-      "played_at": "2026-12-03T12:58:35.202Z"
-    },
-    {
-      "title": "Tu Jaane Na",
-      "artist": "Atif Aslam & Pritam",
-      "album": "Ajab Prem Ki Ghazab Kahani (Original Motion Picture Soundtrack)",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/43/fb/d8/43fbd870-9a3b-ccd9-8866-2a2c6dc48287/8901854003792.jpg/512x512bb.jpg",
-      "provider": "apple_music",
-      "played_at": "2026-12-03T12:53:02.896Z"
     }
   ]
 }
