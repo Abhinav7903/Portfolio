@@ -1,17 +1,25 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-03T15:13:36.997Z",
+  "last_updated": "2026-12-03T15:16:15.736Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "Babam Bam",
-    "artist": "Kailash Kher",
-    "album": "Kailasa Jhoomo Re",
-    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/74/f3/9e/74f39e2d-783a-64d1-05bf-081b97336557/886443082052.jpg/512x512bb.jpg",
+    "title": "Sajde",
+    "artist": "Pritam, KK & Sunidhi Chauhan",
+    "album": "Khatta Meetha (Original Motion Picture Soundtrack)",
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/c1/ed/9a/c1ed9ab3-5c73-5153-67a7-baca56057417/8902894688413_cover.jpg/512x512bb.jpg",
     "is_playing": true,
-    "started_at": "2026-12-03T15:10:04.648Z",
-    "duration_ms": 316986
+    "started_at": "2026-12-03T15:15:17.056Z",
+    "duration_ms": 305583
   },
   "recently_played": [
+    {
+      "title": "Sajde",
+      "artist": "Pritam, KK & Sunidhi Chauhan",
+      "album": "Khatta Meetha (Original Motion Picture Soundtrack)",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/c1/ed/9a/c1ed9ab3-5c73-5153-67a7-baca56057417/8902894688413_cover.jpg/512x512bb.jpg",
+      "provider": "apple_music",
+      "played_at": "2026-12-03T15:15:17.056Z"
+    },
     {
       "title": "Babam Bam",
       "artist": "Kailash Kher",
@@ -83,14 +91,6 @@
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/0b/10/16/0b10164d-0dc4-aac1-c0b0-66f5af8de4bd/859796872021_cover.jpg/512x512bb.jpg",
       "provider": "apple_music",
       "played_at": "2026-12-03T14:25:24.488Z"
-    },
-    {
-      "title": "Saudebazi (Encore)",
-      "artist": "Pritam & Javed Ali",
-      "album": "Aakrosh (Original Motion Picture Soundtrack)",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/74/e6/a8/74e6a883-2c78-b7ae-d3e6-a3b5d0febfe3/8902894689427_cover.jpg/512x512bb.jpg",
-      "provider": "apple_music",
-      "played_at": "2026-12-03T14:19:32.023Z"
     }
   ]
 }
