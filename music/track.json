@@ -1,17 +1,33 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-03T06:54:11.277Z",
+  "last_updated": "2026-12-03T07:02:52.429Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "Bairan",
-    "artist": "Banjaare",
-    "album": "Bairan - Single",
-    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/3c/bd/01/3cbd01ad-1bbd-14b5-fb72-1d61c101d49d/821530642238.jpg/512x512bb.jpg",
+    "title": "Kya Mujhe Pyaar Hai",
+    "artist": "Pritam & KK",
+    "album": "Woh Lamhe (Original Motion Picture Soundtrack)",
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/23/f2/02/23f2021c-ae86-a637-ee5a-6e9e9b1bcc26/8902894601832_cover.jpg/512x512bb.jpg",
     "is_playing": true,
-    "started_at": "2026-12-03T06:54:01.076Z",
-    "duration_ms": 150000
+    "started_at": "2026-12-03T07:02:52.080Z",
+    "duration_ms": 266653
   },
   "recently_played": [
+    {
+      "title": "Kya Mujhe Pyaar Hai",
+      "artist": "Pritam & KK",
+      "album": "Woh Lamhe (Original Motion Picture Soundtrack)",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/23/f2/02/23f2021c-ae86-a637-ee5a-6e9e9b1bcc26/8902894601832_cover.jpg/512x512bb.jpg",
+      "provider": "apple_music",
+      "played_at": "2026-12-03T07:02:52.080Z"
+    },
+    {
+      "title": "Jhoom",
+      "artist": "Ali Zafar",
+      "album": "Jhoom",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/8e/56/4c/8e564c25-0f3e-600f-8d57-21cf5cbda747/7316470424158.jpg/512x512bb.jpg",
+      "provider": "apple_music",
+      "played_at": "2026-12-03T06:56:32.453Z"
+    },
     {
       "title": "Bairan",
       "artist": "Banjaare",
@@ -75,22 +91,6 @@
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/88/92/1d/88921d57-d5b1-25f7-8897-3dbb3858e1d4/8901854003938.jpg/512x512bb.jpg",
       "provider": "apple_music",
       "played_at": "2026-12-02T13:56:46.527Z"
-    },
-    {
-      "title": "Saajna Re",
-      "artist": "Gajendra Verma",
-      "album": "Saajna Re - Single",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Features4/v4/1e/96/46/1e96463d-506c-dcfc-7d10-dc95d3a78a7e/dj.sqnctxra.jpg/512x512bb.jpg",
-      "provider": "apple_music",
-      "played_at": "2026-12-02T13:49:30.790Z"
-    },
-    {
-      "title": "Ajab Si",
-      "artist": "KK & Vishal & Shekhar",
-      "album": "Om Shanti Om (Original Motion Picture Soundtrack)",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/4c/16/13/4c161318-5bf1-ea55-774d-2f55e2361d10/8902894623179_cover.jpg/512x512bb.jpg",
-      "provider": "apple_music",
-      "played_at": "2026-12-02T13:38:52.342Z"
     }
   ]
 }
