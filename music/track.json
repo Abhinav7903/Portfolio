@@ -1,17 +1,25 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-03T14:59:45.750Z",
+  "last_updated": "2026-12-03T15:13:36.997Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "Toh Phir Aao",
-    "artist": "Pritam & Mustafa Zahid",
-    "album": "Awarapan (Original Motion Picture Soundtrack)",
-    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/9d/e5/30/9de5309c-695d-860b-86aa-98d79800d6bb/5054197132803.jpg/512x512bb.jpg",
+    "title": "Babam Bam",
+    "artist": "Kailash Kher",
+    "album": "Kailasa Jhoomo Re",
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/74/f3/9e/74f39e2d-783a-64d1-05bf-081b97336557/886443082052.jpg/512x512bb.jpg",
     "is_playing": true,
-    "started_at": "2026-12-03T14:57:53.342Z",
-    "duration_ms": 348279
+    "started_at": "2026-12-03T15:10:04.648Z",
+    "duration_ms": 316986
   },
   "recently_played": [
+    {
+      "title": "Babam Bam",
+      "artist": "Kailash Kher",
+      "album": "Kailasa Jhoomo Re",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/74/f3/9e/74f39e2d-783a-64d1-05bf-081b97336557/886443082052.jpg/512x512bb.jpg",
+      "provider": "apple_music",
+      "played_at": "2026-12-03T15:10:04.648Z"
+    },
     {
       "title": "Toh Phir Aao",
       "artist": "Pritam & Mustafa Zahid",
@@ -83,14 +91,6 @@
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/74/e6/a8/74e6a883-2c78-b7ae-d3e6-a3b5d0febfe3/8902894689427_cover.jpg/512x512bb.jpg",
       "provider": "apple_music",
       "played_at": "2026-12-03T14:19:32.023Z"
-    },
-    {
-      "title": "Aaoge Tum Kabhi",
-      "artist": "The Local Train",
-      "album": "Aalas Ka Pedh",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/b4/ab/c3/b4abc3c3-bd25-b8cb-0011-4311e3f9497e/197189936111.jpg/512x512bb.jpg",
-      "provider": "apple_music",
-      "played_at": "2026-12-03T14:14:27.589Z"
     }
   ]
 }
