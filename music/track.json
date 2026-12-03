@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-03T12:29:25.526Z",
+  "last_updated": "2026-12-03T12:31:23.954Z",
   "provider": "apple_music",
   "currently_playing": {
     "title": "Tu Na Samjhe",
     "artist": "Hellow Raja & MaxxTurnn",
     "album": "Tu Na Samjhe - Single",
     "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/88/33/4a/88334a7b-676e-972b-a04b-b5baf95657a6/3618025994791.jpg/512x512bb.jpg",
-    "is_playing": true,
+    "is_playing": false,
     "started_at": "2026-12-03T12:29:14.589Z",
     "duration_ms": 150505
   },
