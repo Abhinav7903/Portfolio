@@ -1,17 +1,25 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-03T12:49:05.098Z",
+  "last_updated": "2026-12-03T12:53:43.588Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "Mere Nishan",
-    "artist": "Mohammed",
-    "album": "Mere Nishan - Single",
-    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/cf/6f/92/cf6f927e-cca1-b86a-b8ff-c2227cf05cd1/8445888034181.png/512x512bb.jpg",
+    "title": "Tu Jaane Na",
+    "artist": "Atif Aslam & Pritam",
+    "album": "Ajab Prem Ki Ghazab Kahani (Original Motion Picture Soundtrack)",
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/43/fb/d8/43fbd870-9a3b-ccd9-8866-2a2c6dc48287/8901854003792.jpg/512x512bb.jpg",
     "is_playing": true,
-    "started_at": "2026-12-03T12:48:54.702Z",
-    "duration_ms": 250574
+    "started_at": "2026-12-03T12:53:02.896Z",
+    "duration_ms": 341064
   },
   "recently_played": [
+    {
+      "title": "Tu Jaane Na",
+      "artist": "Atif Aslam & Pritam",
+      "album": "Ajab Prem Ki Ghazab Kahani (Original Motion Picture Soundtrack)",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/43/fb/d8/43fbd870-9a3b-ccd9-8866-2a2c6dc48287/8901854003792.jpg/512x512bb.jpg",
+      "provider": "apple_music",
+      "played_at": "2026-12-03T12:53:02.896Z"
+    },
     {
       "title": "Mere Nishan",
       "artist": "Mohammed",
@@ -83,14 +91,6 @@
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music20/v4/c9/5d/ca/c95dca2a-6bf3-2f73-5899-2f900ce081d2/886445994339.jpg/512x512bb.jpg",
       "provider": "apple_music",
       "played_at": "2026-12-03T12:00:59.745Z"
-    },
-    {
-      "title": "Kharch Karod (Slow Version)",
-      "artist": "Vikas Kumar",
-      "album": "Laal Rang (Original Motion Picture Soundtrack)",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music20/v4/91/c6/6c/91c66cc0-1cc6-0763-b0d4-f98c9ef6fab6/8902894357975_cover.jpg/512x512bb.jpg",
-      "provider": "apple_music",
-      "played_at": "2026-12-03T11:58:37.822Z"
     }
   ]
 }
