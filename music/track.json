@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-03T00:39:05.289Z",
+  "last_updated": "2026-12-03T01:16:09.452Z",
   "provider": "apple_music",
   "currently_playing": {
     "title": "Parvati",
@@ -8,7 +8,7 @@
     "album": "Hanuman Ansh (Original Motion Picture Soundtrack)",
     "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/47/20/98/472098ba-3557-4af7-42c2-55df4e874fe6/8902633457058.jpg/512x512bb.jpg",
     "is_playing": false,
-    "started_at": "2026-12-03T00:39:01.869Z",
+    "started_at": "2026-12-03T01:16:08.221Z",
     "duration_ms": 284000
   },
   "recently_played": [
