@@ -1,17 +1,25 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-03T13:57:11.228Z",
+  "last_updated": "2026-12-03T14:01:42.570Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "Jaat Gelya Yaari",
-    "artist": "Naveen Punia",
-    "album": "Jaat Gelya Yaari - Single",
-    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e2/5b/44/e25b44c4-58d9-f3e5-aa30-b5e6488296a0/3617053566888_cover.jpg/512x512bb.jpg",
+    "title": "Haaye Re",
+    "artist": "Banjaare, Swati Shukla & MaxxTurnn",
+    "album": "Haaye Re - Single",
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/c4/dd/e7/c4dde789-e4a3-2325-249d-e5fa6b4a8f90/5026854206486.jpg/512x512bb.jpg",
     "is_playing": true,
-    "started_at": "2026-12-03T13:57:10.977Z",
-    "duration_ms": 276574
+    "started_at": "2026-12-03T14:01:42.356Z",
+    "duration_ms": 156488
   },
   "recently_played": [
+    {
+      "title": "Haaye Re",
+      "artist": "Banjaare, Swati Shukla & MaxxTurnn",
+      "album": "Haaye Re - Single",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/c4/dd/e7/c4dde789-e4a3-2325-249d-e5fa6b4a8f90/5026854206486.jpg/512x512bb.jpg",
+      "provider": "apple_music",
+      "played_at": "2026-12-03T14:01:42.356Z"
+    },
     {
       "title": "Jaat Gelya Yaari",
       "artist": "Naveen Punia",
@@ -83,14 +91,6 @@
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Features4/v4/1e/96/46/1e96463d-506c-dcfc-7d10-dc95d3a78a7e/dj.sqnctxra.jpg/512x512bb.jpg",
       "provider": "apple_music",
       "played_at": "2026-12-03T13:07:20.127Z"
-    },
-    {
-      "title": "Ajab Si",
-      "artist": "KK & Vishal & Shekhar",
-      "album": "Om Shanti Om (Original Motion Picture Soundtrack)",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/4c/16/13/4c161318-5bf1-ea55-774d-2f55e2361d10/8902894623179_cover.jpg/512x512bb.jpg",
-      "provider": "apple_music",
-      "played_at": "2026-12-03T13:03:26.099Z"
     }
   ]
 }
