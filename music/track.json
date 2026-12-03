@@ -1,17 +1,25 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-03T12:46:26.329Z",
+  "last_updated": "2026-12-03T12:49:05.098Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "Good Luck Charm",
-    "artist": "Aman Hayer, K.S. Makhan & Roach Killa",
-    "album": "Good Luck Charm",
-    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music/be/9d/1d/mzi.verowasa.tif/512x512bb.jpg",
-    "is_playing": false,
-    "started_at": "2026-12-03T12:34:59.781Z",
-    "duration_ms": 269573
+    "title": "Mere Nishan",
+    "artist": "Mohammed",
+    "album": "Mere Nishan - Single",
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/cf/6f/92/cf6f927e-cca1-b86a-b8ff-c2227cf05cd1/8445888034181.png/512x512bb.jpg",
+    "is_playing": true,
+    "started_at": "2026-12-03T12:48:54.702Z",
+    "duration_ms": 250574
   },
   "recently_played": [
+    {
+      "title": "Mere Nishan",
+      "artist": "Mohammed",
+      "album": "Mere Nishan - Single",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/cf/6f/92/cf6f927e-cca1-b86a-b8ff-c2227cf05cd1/8445888034181.png/512x512bb.jpg",
+      "provider": "apple_music",
+      "played_at": "2026-12-03T12:48:54.702Z"
+    },
     {
       "title": "Good Luck Charm",
       "artist": "Aman Hayer, K.S. Makhan & Roach Killa",
@@ -83,14 +91,6 @@
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music20/v4/91/c6/6c/91c66cc0-1cc6-0763-b0d4-f98c9ef6fab6/8902894357975_cover.jpg/512x512bb.jpg",
       "provider": "apple_music",
       "played_at": "2026-12-03T11:58:37.822Z"
-    },
-    {
-      "title": "O Sanam",
-      "artist": "Lucky Ali",
-      "album": "Sunoh",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/12/81/f2/1281f22f-db57-8519-a2b4-405df48217aa/886445838497.jpg/512x512bb.jpg",
-      "provider": "apple_music",
-      "played_at": "2026-12-03T11:55:00.730Z"
     }
   ]
 }
