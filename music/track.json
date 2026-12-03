@@ -1,17 +1,25 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-03T12:23:48.914Z",
+  "last_updated": "2026-12-03T12:29:25.526Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "Labon Ko",
-    "artist": "Pritam & KK",
-    "album": "Bhool Bhulaiyaa (Original Motion Picture Soundtrack)",
-    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/eb/1b/38/eb1b3835-41fd-de2e-2550-4e9780fa6443/8902894623056_cover.jpg/512x512bb.jpg",
+    "title": "Tu Na Samjhe",
+    "artist": "Hellow Raja & MaxxTurnn",
+    "album": "Tu Na Samjhe - Single",
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/88/33/4a/88334a7b-676e-972b-a04b-b5baf95657a6/3618025994791.jpg/512x512bb.jpg",
     "is_playing": true,
-    "started_at": "2026-12-03T12:23:38.529Z",
-    "duration_ms": 341027
+    "started_at": "2026-12-03T12:29:14.589Z",
+    "duration_ms": 150505
   },
   "recently_played": [
+    {
+      "title": "Tu Na Samjhe",
+      "artist": "Hellow Raja & MaxxTurnn",
+      "album": "Tu Na Samjhe - Single",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/88/33/4a/88334a7b-676e-972b-a04b-b5baf95657a6/3618025994791.jpg/512x512bb.jpg",
+      "provider": "apple_music",
+      "played_at": "2026-12-03T12:29:14.589Z"
+    },
     {
       "title": "Labon Ko",
       "artist": "Pritam & KK",
@@ -83,14 +91,6 @@
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/8d/56/16/8d561645-95ea-61d5-589e-e9baf25ac9a9/196873134451.jpg/512x512bb.jpg",
       "provider": "apple_music",
       "played_at": "2026-12-03T11:51:15.841Z"
-    },
-    {
-      "title": "The Winner Takes It All",
-      "artist": "ABBA",
-      "album": "ABBA Gold: Greatest Hits",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/60/f8/a6/60f8a6bc-e875-238d-f2f8-f34a6034e6d2/14UMGIM07615.rgb.jpg/512x512bb.jpg",
-      "provider": "apple_music",
-      "played_at": "2026-12-03T11:46:35.413Z"
     }
   ]
 }
