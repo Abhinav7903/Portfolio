@@ -1,17 +1,33 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-03T14:38:22.935Z",
+  "last_updated": "2026-12-03T14:43:40.884Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "Teri Yaadon Mein",
-    "artist": "KK & Shreya Ghoshal",
-    "album": "The Killer (Original Motion Picture Soundtrack)",
-    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music20/v4/ae/03/5f/ae035ff8-6527-6ed0-160c-5a32033f3be4/8902894601504_cover.jpg/512x512bb.jpg",
+    "title": "Tu Hi Meri Shab Hai",
+    "artist": "Pritam & KK",
+    "album": "Gangster (Original Motion Picture Soundtrack)",
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/e3/42/b4/e342b46e-fd2c-8659-703c-ebc2af4df418/0602465585810.jpg/512x512bb.jpg",
     "is_playing": true,
-    "started_at": "2026-12-03T14:35:04.231Z",
-    "duration_ms": 287213
+    "started_at": "2026-12-03T14:43:40.720Z",
+    "duration_ms": 387947
   },
   "recently_played": [
+    {
+      "title": "Tu Hi Meri Shab Hai",
+      "artist": "Pritam & KK",
+      "album": "Gangster (Original Motion Picture Soundtrack)",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/e3/42/b4/e342b46e-fd2c-8659-703c-ebc2af4df418/0602465585810.jpg/512x512bb.jpg",
+      "provider": "apple_music",
+      "played_at": "2026-12-03T14:43:40.720Z"
+    },
+    {
+      "title": "Teri Yaadein",
+      "artist": "Lucky Ali",
+      "album": "Sifar",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/52/9d/c6/529dc65d-efd9-a4b6-cdeb-07180d3575dd/mzi.sxybrmib.jpg/512x512bb.jpg",
+      "provider": "apple_music",
+      "played_at": "2026-12-03T14:39:42.607Z"
+    },
     {
       "title": "Teri Yaadon Mein",
       "artist": "KK & Shreya Ghoshal",
@@ -75,22 +91,6 @@
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/c4/dd/e7/c4dde789-e4a3-2325-249d-e5fa6b4a8f90/5026854206486.jpg/512x512bb.jpg",
       "provider": "apple_music",
       "played_at": "2026-12-03T14:01:42.356Z"
-    },
-    {
-      "title": "Jaat Gelya Yaari",
-      "artist": "Naveen Punia",
-      "album": "Jaat Gelya Yaari - Single",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e2/5b/44/e25b44c4-58d9-f3e5-aa30-b5e6488296a0/3617053566888_cover.jpg/512x512bb.jpg",
-      "provider": "apple_music",
-      "played_at": "2026-12-03T13:57:10.977Z"
-    },
-    {
-      "title": "Parvati",
-      "artist": "Sadhu Tiwari",
-      "album": "Hanuman Ansh (Original Motion Picture Soundtrack)",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/47/20/98/472098ba-3557-4af7-42c2-55df4e874fe6/8902633457058.jpg/512x512bb.jpg",
-      "provider": "apple_music",
-      "played_at": "2026-12-03T13:52:29.564Z"
     }
   ]
 }
