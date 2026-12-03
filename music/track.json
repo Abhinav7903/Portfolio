@@ -1,17 +1,25 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-03T13:48:07.818Z",
+  "last_updated": "2026-12-03T13:49:39.631Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "Haan Tu Hain",
-    "artist": "KK & Pritam",
-    "album": "Jannat (Original Motion Picture Soundtrack)",
-    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/e9/a3/cf/e9a3cf5e-09c3-3d6b-3bf2-c609475b6543/888880551801.jpg/512x512bb.jpg",
-    "is_playing": false,
-    "started_at": "2026-12-03T13:42:38.845Z",
-    "duration_ms": 324879
+    "title": "Aarzu",
+    "artist": "Khan, Noor & Madhurxo",
+    "album": "Aarzu - EP",
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f7/be/35/f7be358b-63b0-e992-d45b-4e33827fe29e/26UMGIM13781.rgb.jpg/512x512bb.jpg",
+    "is_playing": true,
+    "started_at": "2026-12-03T13:49:29.254Z",
+    "duration_ms": 187615
   },
   "recently_played": [
+    {
+      "title": "Aarzu",
+      "artist": "Khan, Noor & Madhurxo",
+      "album": "Aarzu - EP",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f7/be/35/f7be358b-63b0-e992-d45b-4e33827fe29e/26UMGIM13781.rgb.jpg/512x512bb.jpg",
+      "provider": "apple_music",
+      "played_at": "2026-12-03T13:49:29.254Z"
+    },
     {
       "title": "Haan Tu Hain",
       "artist": "KK & Pritam",
@@ -83,14 +91,6 @@
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/43/fb/d8/43fbd870-9a3b-ccd9-8866-2a2c6dc48287/8901854003792.jpg/512x512bb.jpg",
       "provider": "apple_music",
       "played_at": "2026-12-03T12:53:02.896Z"
-    },
-    {
-      "title": "Mere Nishan",
-      "artist": "Mohammed",
-      "album": "Mere Nishan - Single",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/cf/6f/92/cf6f927e-cca1-b86a-b8ff-c2227cf05cd1/8445888034181.png/512x512bb.jpg",
-      "provider": "apple_music",
-      "played_at": "2026-12-03T12:48:54.702Z"
     }
   ]
 }
