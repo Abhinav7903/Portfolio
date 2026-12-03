@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-03T12:36:12.168Z",
+  "last_updated": "2026-12-03T12:46:26.329Z",
   "provider": "apple_music",
   "currently_playing": {
     "title": "Good Luck Charm",
     "artist": "Aman Hayer, K.S. Makhan & Roach Killa",
     "album": "Good Luck Charm",
     "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music/be/9d/1d/mzi.verowasa.tif/512x512bb.jpg",
-    "is_playing": true,
+    "is_playing": false,
     "started_at": "2026-12-03T12:34:59.781Z",
     "duration_ms": 269573
   },
