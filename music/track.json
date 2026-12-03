@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-03T15:25:11.464Z",
+  "last_updated": "2026-12-03T15:32:37.934Z",
   "provider": "apple_music",
   "currently_playing": {
     "title": "Bam Lehri",
@@ -8,7 +8,7 @@
     "album": "Bam Lehri",
     "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/aa/36/0e/aa360e9d-5f63-4d81-52db-c254a9d3ad7c/7352288987652.jpg/512x512bb.jpg",
     "is_playing": false,
-    "started_at": "2026-12-03T15:20:14.962Z",
+    "started_at": "2026-12-03T15:32:26.967Z",
     "duration_ms": 1212214
   },
   "recently_played": [
