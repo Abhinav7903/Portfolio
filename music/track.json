@@ -1,7 +1,16 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-03T10:51:50.307Z",
+  "last_updated": "2026-12-03T11:28:50.549Z",
   "provider": "apple_music",
+  "currently_playing": {
+    "title": "Choo Lo",
+    "artist": "The Local Train",
+    "album": "Aalas Ka Pedh",
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/b4/ab/c3/b4abc3c3-bd25-b8cb-0011-4311e3f9497e/197189936111.jpg/512x512bb.jpg",
+    "is_playing": true,
+    "started_at": "2026-12-03T11:28:39.789Z",
+    "duration_ms": 233000
+  },
   "recently_played": [
     {
       "title": "Choo Lo",
@@ -9,7 +18,7 @@
       "album": "Aalas Ka Pedh",
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/b4/ab/c3/b4abc3c3-bd25-b8cb-0011-4311e3f9497e/197189936111.jpg/512x512bb.jpg",
       "provider": "apple_music",
-      "played_at": "2026-12-03T07:16:26.285Z"
+      "played_at": "2026-12-03T11:28:42.910Z"
     },
     {
       "title": "Mann Mera",
