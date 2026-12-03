@@ -1,17 +1,25 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-03T15:16:15.736Z",
+  "last_updated": "2026-12-03T15:21:49.791Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "Sajde",
-    "artist": "Pritam, KK & Sunidhi Chauhan",
-    "album": "Khatta Meetha (Original Motion Picture Soundtrack)",
-    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/c1/ed/9a/c1ed9ab3-5c73-5153-67a7-baca56057417/8902894688413_cover.jpg/512x512bb.jpg",
+    "title": "Bam Lehri",
+    "artist": "Gajender Phogat",
+    "album": "Bam Lehri",
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/aa/36/0e/aa360e9d-5f63-4d81-52db-c254a9d3ad7c/7352288987652.jpg/512x512bb.jpg",
     "is_playing": true,
-    "started_at": "2026-12-03T15:15:17.056Z",
-    "duration_ms": 305583
+    "started_at": "2026-12-03T15:20:14.962Z",
+    "duration_ms": 1212214
   },
   "recently_played": [
+    {
+      "title": "Bam Lehri",
+      "artist": "Gajender Phogat",
+      "album": "Bam Lehri",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/aa/36/0e/aa360e9d-5f63-4d81-52db-c254a9d3ad7c/7352288987652.jpg/512x512bb.jpg",
+      "provider": "apple_music",
+      "played_at": "2026-12-03T15:20:14.962Z"
+    },
     {
       "title": "Sajde",
       "artist": "Pritam, KK & Sunidhi Chauhan",
@@ -83,14 +91,6 @@
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/b1/d5/79/b1d57970-e654-cca7-59b5-a8d018ba5bc0/12UMGIM15594.rgb.jpg/512x512bb.jpg",
       "provider": "apple_music",
       "played_at": "2026-12-03T14:29:40.876Z"
-    },
-    {
-      "title": "Bhaang Ragad Ke Piya Karu",
-      "artist": "Gaamdi Aala",
-      "album": "Bhaang Ragad Ke Piya Karu - Single",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/0b/10/16/0b10164d-0dc4-aac1-c0b0-66f5af8de4bd/859796872021_cover.jpg/512x512bb.jpg",
-      "provider": "apple_music",
-      "played_at": "2026-12-03T14:25:24.488Z"
     }
   ]
 }
