@@ -1,17 +1,25 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-03T14:30:22.436Z",
+  "last_updated": "2026-12-03T14:38:22.935Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "Pal Pal Dil Ke Paas (From \"Blackmail\")",
-    "artist": "Kishore Kumar",
-    "album": "Master Blaster - Kishore Kumar",
-    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/b1/d5/79/b1d57970-e654-cca7-59b5-a8d018ba5bc0/12UMGIM15594.rgb.jpg/512x512bb.jpg",
+    "title": "Teri Yaadon Mein",
+    "artist": "KK & Shreya Ghoshal",
+    "album": "The Killer (Original Motion Picture Soundtrack)",
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music20/v4/ae/03/5f/ae035ff8-6527-6ed0-160c-5a32033f3be4/8902894601504_cover.jpg/512x512bb.jpg",
     "is_playing": true,
-    "started_at": "2026-12-03T14:29:40.876Z",
-    "duration_ms": 328527
+    "started_at": "2026-12-03T14:35:04.231Z",
+    "duration_ms": 287213
   },
   "recently_played": [
+    {
+      "title": "Teri Yaadon Mein",
+      "artist": "KK & Shreya Ghoshal",
+      "album": "The Killer (Original Motion Picture Soundtrack)",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music20/v4/ae/03/5f/ae035ff8-6527-6ed0-160c-5a32033f3be4/8902894601504_cover.jpg/512x512bb.jpg",
+      "provider": "apple_music",
+      "played_at": "2026-12-03T14:35:04.231Z"
+    },
     {
       "title": "Pal Pal Dil Ke Paas (From \"Blackmail\")",
       "artist": "Kishore Kumar",
@@ -83,14 +91,6 @@
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/47/20/98/472098ba-3557-4af7-42c2-55df4e874fe6/8902633457058.jpg/512x512bb.jpg",
       "provider": "apple_music",
       "played_at": "2026-12-03T13:52:29.564Z"
-    },
-    {
-      "title": "Aarzu",
-      "artist": "Khan, Noor & Madhurxo",
-      "album": "Aarzu - EP",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f7/be/35/f7be358b-63b0-e992-d45b-4e33827fe29e/26UMGIM13781.rgb.jpg/512x512bb.jpg",
-      "provider": "apple_music",
-      "played_at": "2026-12-03T13:49:29.254Z"
     }
   ]
 }
