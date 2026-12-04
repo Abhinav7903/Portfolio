@@ -4150,6 +4150,10 @@ textarea {
   color: var(--text-tertiary);
 }
 
+.music-empty[hidden] {
+  display: none;
+}
+
 .music-empty i {
   font-size: 1.8rem;
   opacity: 0.5;
