@@ -1,17 +1,25 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-04T08:00:19.288Z",
+  "last_updated": "2026-12-04T08:00:51.706Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "Aao Chalein",
-    "artist": "Taba Chake",
-    "album": "Bombay Dreams",
-    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/dd/35/64/dd356494-7567-5210-ff3e-a90fd5c142e8/cover.jpg/512x512bb.jpg",
+    "title": "Aye Khuda",
+    "artist": "Salim Merchant",
+    "album": "Paathshaala (Original Motion Picture Soundtrack)",
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music60/v4/05/75/9d/05759d51-facb-2e55-4a86-84adcf9c34b7/8902894686877_cover.jpg/512x512bb.jpg",
     "is_playing": true,
-    "started_at": "2026-12-04T07:57:37.419Z",
-    "duration_ms": 185353
+    "started_at": "2026-12-04T08:00:41.408Z",
+    "duration_ms": 280544
   },
   "recently_played": [
+    {
+      "title": "Aye Khuda",
+      "artist": "Salim Merchant",
+      "album": "Paathshaala (Original Motion Picture Soundtrack)",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music60/v4/05/75/9d/05759d51-facb-2e55-4a86-84adcf9c34b7/8902894686877_cover.jpg/512x512bb.jpg",
+      "provider": "apple_music",
+      "played_at": "2026-12-04T08:00:41.408Z"
+    },
     {
       "title": "Aao Chalein",
       "artist": "Taba Chake",
@@ -83,14 +91,6 @@
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/03/ff/ba/03ffba8e-2876-4fa9-9fc4-152b0e684b50/52_Gaj_Ka_Daman.jpg/512x512bb.jpg",
       "provider": "apple_music",
       "played_at": "2026-12-04T06:07:38.012Z"
-    },
-    {
-      "title": "Bhojpuri Mashup 2024",
-      "artist": "DJ Bhojpuri",
-      "album": "Bhojpuri Mashup 2024 - Single",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/6f/4b/ce/6f4bceb7-7c0a-09ce-783b-510ddf45f24a/5063549235857_cover.jpg/512x512bb.jpg",
-      "provider": "apple_music",
-      "played_at": "2026-12-04T05:56:49.516Z"
     }
   ]
 }
