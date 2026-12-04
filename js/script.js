@@ -1231,38 +1231,47 @@ if (terminalText && terminalHistory && terminalBody) {
   }
 
   async function loadMusic() {
+    const LOCAL_URL = 'music/track.json';
     const API_URL =
       'https://api.github.com/repos/Abhinav7903/Portfolio/contents/music/track.json?ref=main';
 
-    try {
-      const res = await fetch(API_URL, {
-        cache: 'no-store',
-        headers: {
-          Accept: 'application/vnd.github+json'
-        }
-      });
-
-      if (!res.ok) throw new Error(`HTTP ${res.status}`);
-
-      const file = await res.json();
-
-      if (file.encoding !== 'base64' || !file.content) {
+    const parseGithubFile = (file) => {
+      if (!file || file.encoding !== 'base64' || !file.content) {
         throw new Error('Invalid GitHub API response');
       }
-
       const binary = atob(file.content.replace(/\s/g, ''));
-      const bytes = Uint8Array.from(binary, c => c.charCodeAt(0));
-      const data = JSON.parse(
-        new TextDecoder().decode(bytes)
-      );
+      const bytes = Uint8Array.from(binary, (c) => c.charCodeAt(0));
+      return JSON.parse(new TextDecoder().decode(bytes));
+    };
 
-      if (!data || typeof data !== 'object') {
-        throw new Error('Invalid music data');
+    const loadData = async () => {
+      try {
+        const res = await fetch(LOCAL_URL, { cache: 'no-store' });
+        if (!res.ok) throw new Error(`HTTP ${res.status}`);
+        const data = await res.json();
+        if (!data || typeof data !== 'object' || Array.isArray(data)) {
+          throw new Error('Invalid music data');
+        }
+        return data;
+      } catch (localErr) {
+        console.warn('Local music data unavailable, trying GitHub API:', localErr);
+        const res = await fetch(API_URL, {
+          cache: 'no-store',
+          headers: { Accept: 'application/vnd.github+json' },
+        });
+        if (!res.ok) throw new Error(`HTTP ${res.status}`);
+        const data = parseGithubFile(await res.json());
+        if (!data || typeof data !== 'object' || Array.isArray(data)) {
+          throw new Error('Invalid music data');
+        }
+        return data;
       }
+    };
 
+    try {
+      const data = await loadData();
       renderCurrent(data);
       renderRecent(data);
-
     } catch (err) {
       console.warn('Music data unavailable:', err);
       el.title.textContent = 'Music unavailable';
@@ -1274,6 +1283,7 @@ if (terminalText && terminalHistory && terminalBody) {
       el.progress.hidden = true;
       el.times.hidden = true;
       el.updated.textContent = 'Check music/track.json';
+      renderRecent({ recently_played: [] });
     }
   }
 
