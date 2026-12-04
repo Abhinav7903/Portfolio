@@ -4528,8 +4528,8 @@ textarea {
 
 .blog-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-  gap: 20px;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 340px));
+  gap: 16px;
   align-items: stretch;
 }
 
@@ -4556,26 +4556,26 @@ textarea {
 
 .blog-card-image {
   width: 100%;
-  height: 160px;
+  height: 120px;
   object-fit: cover;
   display: block;
   background: var(--bg-tertiary);
 }
 
 .blog-card-body {
-  padding: 16px;
+  padding: 14px;
   display: flex;
   flex-direction: column;
-  gap: 10px;
+  gap: 8px;
   flex: 1;
 }
 
 .blog-card-meta {
   display: flex;
   flex-wrap: wrap;
-  gap: 10px 14px;
+  gap: 8px 12px;
   font-family: var(--mono);
-  font-size: 0.72rem;
+  font-size: 0.68rem;
   color: var(--text-tertiary);
 }
 
@@ -4596,10 +4596,10 @@ textarea {
 
 .blog-card-excerpt {
   color: var(--text-secondary);
-  font-size: 0.9rem;
-  line-height: 1.6;
+  font-size: 0.84rem;
+  line-height: 1.5;
   display: -webkit-box;
-  -webkit-line-clamp: 3;
+  -webkit-line-clamp: 2;
   -webkit-box-orient: vertical;
   overflow: hidden;
 }
@@ -4665,7 +4665,8 @@ textarea {
 }
 
 @media (max-width: 640px) {
-  .blog-card-image { height: 150px; }
+  .blog-grid { grid-template-columns: 1fr; }
+  .blog-card-image { height: 120px; }
 }
 
 /* ── Accessibility: Reduced Motion Support ── */
