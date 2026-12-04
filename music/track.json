@@ -1,17 +1,25 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-04T05:56:55.308Z",
+  "last_updated": "2026-12-04T06:02:49.442Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "Bhojpuri Mashup 2024",
-    "artist": "DJ Bhojpuri",
-    "album": "Bhojpuri Mashup 2024 - Single",
-    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/6f/4b/ce/6f4bceb7-7c0a-09ce-783b-510ddf45f24a/5063549235857_cover.jpg/512x512bb.jpg",
+    "title": "52 Gaj Ka Daman",
+    "artist": "Renuka Panwar & MJ",
+    "album": "52 Gaj Ka Daman - Single",
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/03/ff/ba/03ffba8e-2876-4fa9-9fc4-152b0e684b50/52_Gaj_Ka_Daman.jpg/512x512bb.jpg",
     "is_playing": true,
-    "started_at": "2026-12-04T05:56:49.516Z",
-    "duration_ms": 308060
+    "started_at": "2026-12-04T06:02:39.184Z",
+    "duration_ms": 163000
   },
   "recently_played": [
+    {
+      "title": "52 Gaj Ka Daman",
+      "artist": "Renuka Panwar & MJ",
+      "album": "52 Gaj Ka Daman - Single",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/03/ff/ba/03ffba8e-2876-4fa9-9fc4-152b0e684b50/52_Gaj_Ka_Daman.jpg/512x512bb.jpg",
+      "provider": "apple_music",
+      "played_at": "2026-12-04T06:02:39.184Z"
+    },
     {
       "title": "Bhojpuri Mashup 2024",
       "artist": "DJ Bhojpuri",
@@ -83,14 +91,6 @@
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/52/9d/c6/529dc65d-efd9-a4b6-cdeb-07180d3575dd/mzi.sxybrmib.jpg/512x512bb.jpg",
       "provider": "apple_music",
       "played_at": "2026-12-03T14:39:42.607Z"
-    },
-    {
-      "title": "Teri Yaadon Mein",
-      "artist": "KK & Shreya Ghoshal",
-      "album": "The Killer (Original Motion Picture Soundtrack)",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music20/v4/ae/03/5f/ae035ff8-6527-6ed0-160c-5a32033f3be4/8902894601504_cover.jpg/512x512bb.jpg",
-      "provider": "apple_music",
-      "played_at": "2026-12-03T14:35:04.231Z"
     }
   ]
 }
