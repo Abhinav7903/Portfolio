@@ -1,17 +1,25 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-04T14:15:01.719Z",
+  "last_updated": "2026-12-04T14:20:30.496Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "Beete Lamhein",
-    "artist": "KK",
-    "album": "The Train (Original Motion Picture Soundtrack)",
-    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/24/b7/c5/24b7c575-6e67-e5ea-2419-7d8aebb9c90f/8902894621069_cover.jpg/512x512bb.jpg",
+    "title": "Bairan",
+    "artist": "Banjaare",
+    "album": "Bairan - Single",
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/3c/bd/01/3cbd01ad-1bbd-14b5-fb72-1d61c101d49d/821530642238.jpg/512x512bb.jpg",
     "is_playing": true,
-    "started_at": "2026-12-04T14:14:52.646Z",
-    "duration_ms": 298000
+    "started_at": "2026-12-04T14:19:47.205Z",
+    "duration_ms": 150900
   },
   "recently_played": [
+    {
+      "title": "Bairan",
+      "artist": "Banjaare",
+      "album": "Bairan - Single",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/3c/bd/01/3cbd01ad-1bbd-14b5-fb72-1d61c101d49d/821530642238.jpg/512x512bb.jpg",
+      "provider": "apple_music",
+      "played_at": "2026-12-04T14:19:47.205Z"
+    },
     {
       "title": "Beete Lamhein",
       "artist": "KK",
@@ -83,14 +91,6 @@
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f2/f9/77/f2f97766-1af8-3b22-e947-2f0cfb4ea8ee/1200220393855.jpg/512x512bb.jpg",
       "provider": "apple_music",
       "played_at": "2026-12-04T13:35:22.704Z"
-    },
-    {
-      "title": "Man Ka Chakravyuh",
-      "artist": "Raanjha",
-      "album": "Man Ka Chakravyuh - Single",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/cf/ed/be/cfedbe0a-280d-7e12-995e-4223692ae3bb/1200220589340.jpg/512x512bb.jpg",
-      "provider": "apple_music",
-      "played_at": "2026-12-04T13:32:03.310Z"
     }
   ]
 }
