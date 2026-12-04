@@ -1,0 +1,311 @@
+/* ═══════════════════════════════════════════════════════
+   MAGIC LAYER — effects on top of style.css
+   To remove: delete this file, js/magic.js and their tags.
+   ═══════════════════════════════════════════════════════ */
+
+/* ── Scroll progress ── */
+.fx-progress {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 3px;
+  background: var(--gradient);
+  transform-origin: left;
+  transform: scaleX(0);
+  z-index: 1100;
+  pointer-events: none;
+}
+
+/* ── Hero: grid backdrop that lights up around the cursor ── */
+.hero { overflow: hidden; --hx: 70%; --hy: 40%; }
+.hero > .container { position: relative; z-index: 1; }
+
+.fx-grid,
+.fx-grid-lit {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background-size: 48px 48px;
+}
+
+.fx-grid {
+  background-image:
+    linear-gradient(var(--border-subtle) 1px, transparent 1px),
+    linear-gradient(90deg, var(--border-subtle) 1px, transparent 1px);
+  -webkit-mask-image: radial-gradient(ellipse 70% 60% at 50% 45%, #000, transparent);
+  mask-image: radial-gradient(ellipse 70% 60% at 50% 45%, #000, transparent);
+}
+
+.fx-grid-lit {
+  background-image:
+    linear-gradient(rgba(212, 175, 55, 0.35) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(212, 175, 55, 0.35) 1px, transparent 1px);
+  -webkit-mask-image: radial-gradient(240px circle at var(--hx) var(--hy), #000, transparent);
+  mask-image: radial-gradient(240px circle at var(--hx) var(--hy), #000, transparent);
+}
+
+/* ── Hero: blade slash across the name (the signature moment) ── */
+.fx-name {
+  position: relative;
+  display: inline-block;
+}
+
+.fx-name::after {
+  content: '';
+  position: absolute;
+  left: -6%;
+  top: 52%;
+  width: 112%;
+  height: 3px;
+  border-radius: 50%;
+  background: linear-gradient(90deg, transparent, #fff 40%, #ffe9a8 70%, transparent);
+  filter: drop-shadow(0 0 8px rgba(255, 220, 130, 0.9));
+  transform: rotate(-7deg) scaleX(0);
+  transform-origin: left;
+  opacity: 0;
+  pointer-events: none;
+}
+
+.fx-name.fx-slash::after { animation: fxSlash 0.75s cubic-bezier(0.7, 0, 0.2, 1) forwards; }
+.fx-name.fx-slash .grad { animation: fxHit 0.5s 0.28s ease-out; }
+
+@keyframes fxSlash {
+  0%   { opacity: 1; transform: rotate(-7deg) scaleX(0); transform-origin: left; }
+  45%  { opacity: 1; transform: rotate(-7deg) scaleX(1); transform-origin: left; }
+  46%  { transform-origin: right; }
+  100% { opacity: 0; transform: rotate(-7deg) scaleX(0); transform-origin: right; }
+}
+
+.fx-name .grad { display: inline-block; }
+
+@keyframes fxHit {
+  0%   { transform: none; filter: brightness(1); }
+  25%  { transform: translate(6px, -2px) skewX(-6deg); filter: brightness(1.8); }
+  100% { transform: none; filter: brightness(1); }
+}
+
+/* ── Border beam ── */
+@property --fx-angle {
+  syntax: '<angle>';
+  initial-value: 0deg;
+  inherits: false;
+}
+
+.fx-beam { position: relative; }
+
+.fx-beam-line {
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  padding: 1.5px;
+  background: conic-gradient(from var(--fx-angle), transparent 0 72%, var(--accent) 84%, #ffd76a 94%, transparent);
+  -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
+  -webkit-mask-composite: xor;
+  mask-composite: exclude;
+  animation: fxBeam 5s linear infinite;
+  pointer-events: none;
+  z-index: 3;
+}
+
+@keyframes fxBeam { to { --fx-angle: 360deg; } }
+
+/* ── Spotlight cards ── */
+.fx-card { position: relative; }
+
+.fx-spot {
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  pointer-events: none;
+  opacity: 0;
+  transition: opacity 0.3s;
+  background: radial-gradient(320px circle at var(--mx) var(--my), rgba(212, 175, 55, 0.11), transparent 60%);
+}
+
+.fx-spot::after {
+  content: '';
+  position: absolute;
+  inset: -1px;
+  border-radius: inherit;
+  padding: 1px;
+  background: radial-gradient(200px circle at var(--mx) var(--my), var(--accent-2), transparent 70%);
+  -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
+  -webkit-mask-composite: xor;
+  mask-composite: exclude;
+}
+
+.fx-card:hover > .fx-spot { opacity: 1; }
+
+/* ── Primary buttons: sheen ── */
+.hero-ctas .btn-primary { position: relative; overflow: hidden; }
+
+.hero-ctas .btn-primary::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(110deg, transparent 35%, rgba(255, 255, 255, 0.55) 50%, transparent 65%);
+  transform: translateX(-120%);
+  animation: fxSheen 3.6s ease-in-out infinite;
+  pointer-events: none;
+}
+
+@keyframes fxSheen {
+  0%, 60% { transform: translateX(-120%); }
+  100%    { transform: translateX(120%); }
+}
+
+/* ── Sliding nav pill ── */
+.header .nav-list { position: relative; isolation: isolate; }
+.header .nav-link.active-link::after { display: none; }
+
+.fx-pill {
+  position: absolute;
+  top: 0;
+  left: 0;
+  height: 100%;
+  width: 0;
+  border-radius: var(--r-full);
+  background: var(--bg-card-hover);
+  border: 1px solid var(--border-glass);
+  box-shadow: inset 0 -2px 0 var(--accent);
+  transition: transform 0.35s var(--ease-spring), width 0.35s var(--ease-spring);
+  z-index: -1;
+  pointer-events: none;
+}
+
+/* ── Timeline draws as you scroll ── */
+.timeline-wrap::before {
+  transform: scaleY(var(--fx-draw, 1));
+  transform-origin: top;
+}
+
+/* ── Project cards ── */
+.proj-card { cursor: pointer; animation: fxCardIn 0.45s var(--ease-smooth) backwards; }
+.proj-card:nth-child(2) { animation-delay: 0.06s; }
+.proj-card:nth-child(3) { animation-delay: 0.12s; }
+.proj-card:nth-child(4) { animation-delay: 0.18s; }
+.proj-card:nth-child(5) { animation-delay: 0.24s; }
+.proj-card:nth-child(6) { animation-delay: 0.3s; }
+
+@keyframes fxCardIn {
+  from { opacity: 0; transform: translateY(14px) scale(0.97); }
+}
+
+/* ── Terminal command chips ── */
+.fx-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  padding: 10px 14px 14px;
+  border-top: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+.fx-chip {
+  font-family: var(--mono);
+  font-size: 0.72rem;
+  color: #c8c8d0;
+  padding: 5px 10px;
+  border-radius: 6px;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  transition: border-color 0.2s, color 0.2s;
+}
+
+.fx-chip:hover { border-color: #d4af37; color: #ffd76a; }
+
+.hero-terminal .terminal-output { overflow-wrap: anywhere; }
+
+/* ── Command palette ── */
+.fx-kbtn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  height: 36px;
+  padding: 0 10px;
+  border-radius: var(--r-full);
+  border: 1px solid var(--border-glass);
+  background: var(--bg-card);
+  color: var(--text-secondary);
+  font-size: 0.75rem;
+}
+
+.fx-kbtn:hover { color: var(--text-primary); border-color: var(--accent-2); }
+
+.fx-palette {
+  width: min(520px, calc(100vw - 32px));
+  margin: 14vh auto auto;
+  padding: 0;
+  border-radius: 14px;
+  border: 1px solid var(--border-glass);
+  background: var(--bg-secondary);
+  color: var(--text-primary);
+  box-shadow: var(--shadow-lg), var(--shadow-glow);
+}
+
+.fx-palette[open] { animation: fxPop 0.22s var(--ease-smooth); }
+.fx-palette::backdrop { background: rgba(0, 0, 0, 0.55); backdrop-filter: blur(5px); }
+
+@keyframes fxPop { from { opacity: 0; transform: scale(0.96) translateY(-8px); } }
+
+.fx-palette input {
+  width: 100%;
+  padding: 16px 18px;
+  border: 0;
+  border-bottom: 1px solid var(--border-glass);
+  background: transparent;
+  color: inherit;
+  outline: none;
+}
+
+.fx-palette ul { max-height: 46vh; overflow-y: auto; padding: 8px; }
+
+.fx-palette li {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 10px 12px;
+  border-radius: 8px;
+  font-size: 0.9rem;
+  color: var(--text-secondary);
+  cursor: pointer;
+}
+
+.fx-palette li i { width: 18px; text-align: center; }
+.fx-palette li[aria-selected="true"] { background: var(--glow); color: var(--text-primary); }
+.fx-palette li.fx-none { cursor: default; }
+
+/* ── Theme switch: circular reveal ── */
+html.fx-theming,
+html.fx-theming * { transition: none !important; }
+html.fx-theming::view-transition-old(root),
+html.fx-theming::view-transition-new(root) { animation: none; mix-blend-mode: normal; }
+html.fx-theming::view-transition-new(root) {
+  animation: fxReveal 0.55s ease-in-out;
+}
+
+@keyframes fxReveal {
+  from { clip-path: circle(0 at var(--tx) var(--ty)); }
+  to   { clip-path: circle(150vmax at var(--tx) var(--ty)); }
+}
+
+/* ── Tablet & phone: introduce yourself before the terminal ── */
+@media (max-width: 1024px) {
+  .fx-kbtn { display: none; }
+  .hero .hero-visual-wrap { order: 1; }
+  .hero .terminal-avatar { display: none; }
+  .hero .hero-terminal { animation: none; }
+  .hero .hero-stats { flex-direction: row; flex-wrap: nowrap; }
+  .hero .hero-stat { flex: 1; min-width: 0; padding-left: 8px; padding-right: 8px; text-align: center; border-bottom: 0; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .fx-beam-line,
+  .fx-name::after,
+  .hero-ctas .btn-primary::after { display: none; }
+  .proj-card, .fx-palette[open] { animation: none; }
+  .fx-pill { transition: none; }
+}
+
+/* Hold still while someone is using it */
+.hero-terminal:hover,
+.hero-terminal:focus-within { animation-play-state: paused; }

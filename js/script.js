@@ -289,9 +289,7 @@ function makeCard(repo){
         ${repo.name.replace(/[-_]/g," ")}
       </h3>
 
-      <p class="pc-desc">
-        ${repo.description || "No description provided"}
-      </p>
+      ${repo.description ? `<p class="pc-desc">${repo.description}</p>` : ""}
 
     </div>
 
@@ -561,14 +559,14 @@ loadProjects();
     const shoot = confetti.create(confettiCanvas, { resize: true, useWorker: false });
     // Centre burst
     shoot({ particleCount: 90, spread: 70, origin: { y: 0.55 },
-            colors: ['#7c6fff','#00e5c0','#ff6b9d','#ffffff','#fbbf24'],
+            colors: ['#c62828','#d4af37','#e65100','#ffffff','#fbbf24'],
             startVelocity: 38, ticks: 200 });
     // Side bursts
     setTimeout(() => {
       shoot({ particleCount: 45, angle: 60, spread: 58,
-               origin: { x: 0.1, y: 0.6 }, colors: ['#7c6fff','#00e5c0','#ff6b9d'] });
+               origin: { x: 0.1, y: 0.6 }, colors: ['#c62828','#d4af37','#ff6b9d'] });
       shoot({ particleCount: 45, angle: 120, spread: 58,
-               origin: { x: 0.9, y: 0.6 }, colors: ['#7c6fff','#00e5c0','#ff6b9d'] });
+               origin: { x: 0.9, y: 0.6 }, colors: ['#c62828','#d4af37','#ff6b9d'] });
     }, 180);
   }
 
@@ -778,6 +776,9 @@ if (terminalText && terminalHistory && terminalBody) {
     const tag = document.activeElement.tagName;
     // Skip if ANY input/textarea has focus — those have their own handlers
     if (tag === 'INPUT' || tag === 'TEXTAREA') return;
+    // Enter on a focused button or link, or typing in an open dialog, is not a command
+    if (e.key === 'Enter' && (tag === 'BUTTON' || tag === 'A')) return;
+    if (document.querySelector('dialog[open], .music-modal.open')) return;
 
     if (e.key === 'Backspace') {
       e.preventDefault();
@@ -861,13 +862,13 @@ if (terminalText && terminalHistory && terminalBody) {
       /* Colour + glow by depth — front = accent neon, back = muted */
       if (z2 > 0.35) {
         el.style.color       = 'var(--accent)';
-        el.style.borderColor = 'rgba(124,111,255,0.55)';
-        el.style.textShadow  = '0 0 8px rgba(124,111,255,0.7), 0 0 2px rgba(0,229,192,0.4)';
-        el.style.background  = 'rgba(124,111,255,0.12)';
+        el.style.borderColor = 'rgba(198, 40, 40,0.55)';
+        el.style.textShadow  = '0 0 8px rgba(198, 40, 40,0.7), 0 0 2px rgba(0,229,192,0.4)';
+        el.style.background  = 'rgba(198, 40, 40,0.12)';
       } else if (z2 > -0.1) {
         el.style.color       = 'var(--text-secondary)';
         el.style.borderColor = 'rgba(255,255,255,0.1)';
-        el.style.textShadow  = '0 0 4px rgba(124,111,255,0.25)';
+        el.style.textShadow  = '0 0 4px rgba(198, 40, 40,0.25)';
         el.style.background  = 'rgba(11,11,24,0.85)';
       } else {
         el.style.color       = 'var(--text-tertiary)';

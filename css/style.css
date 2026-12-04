@@ -607,12 +607,12 @@ textarea {
 
   0%,
   100% {
-    filter: drop-shadow(0 0 2px #00e5c0);
+    filter: drop-shadow(0 0 2px #d4af37);
   }
 
   50% {
     filter:
-      drop-shadow(0 0 6px #00e5c0) drop-shadow(0 0 12px #00e5c0) drop-shadow(0 0 20px #00e5c0);
+      drop-shadow(0 0 6px #d4af37) drop-shadow(0 0 12px #d4af37) drop-shadow(0 0 20px #d4af37);
   }
 
 }
@@ -796,7 +796,7 @@ textarea {
   align-items: center;
   justify-content: center;
   padding: 28px;
-  background: radial-gradient(ellipse at 50% 40%, rgba(124, 111, 255, 0.12) 0%, transparent 65%);
+  background: radial-gradient(ellipse at 50% 40%, rgba(198, 40, 40, 0.12) 0%, transparent 65%);
   position: relative;
 }
 
@@ -812,8 +812,8 @@ textarea {
   height: 180px;
   border-radius: var(--r-xl);
   object-fit: cover;
-  border: 1px solid rgba(124, 111, 255, 0.25);
-  box-shadow: 0 0 40px rgba(124, 111, 255, 0.25), 0 0 0 1px rgba(124, 111, 255, 0.1);
+  border: 1px solid rgba(198, 40, 40, 0.25);
+  box-shadow: 0 0 40px rgba(198, 40, 40, 0.25), 0 0 0 1px rgba(198, 40, 40, 0.1);
   position: relative;
   z-index: 1;
 }
@@ -1090,13 +1090,13 @@ textarea {
 .btn-primary {
   background: var(--gradient);
   color: #fff;
-  box-shadow: 0 4px 18px rgba(124, 111, 255, 0.35);
+  box-shadow: 0 4px 18px rgba(198, 40, 40, 0.35);
 }
 
 .btn-primary:hover {
   background: var(--gradient-hover);
   transform: translateY(-2px);
-  box-shadow: 0 8px 28px rgba(124, 111, 255, 0.45);
+  box-shadow: 0 8px 28px rgba(198, 40, 40, 0.45);
 }
 
 .btn-ghost {
@@ -1162,7 +1162,7 @@ textarea {
 
 .gc:hover {
   background: var(--bg-card-hover);
-  border-color: rgba(124, 111, 255, 0.15);
+  border-color: rgba(198, 40, 40, 0.15);
   box-shadow: var(--shadow-glow);
 }
 
@@ -1302,7 +1302,7 @@ textarea {
 }
 
 .skill-cat:hover {
-  border-color: rgba(124, 111, 255, 0.2);
+  border-color: rgba(198, 40, 40, 0.2);
   transform: translateY(-4px);
   box-shadow: var(--shadow-glow);
 }
@@ -1468,7 +1468,7 @@ textarea {
   color: #fff;
   background: var(--gradient);
   border-color: transparent;
-  box-shadow: 0 4px 16px rgba(124, 111, 255, 0.35);
+  box-shadow: 0 4px 16px rgba(198, 40, 40, 0.35);
 }
 
 .proj-grid {
@@ -1526,7 +1526,7 @@ textarea {
 
 .proj-card:hover {
   transform: translateY(-6px);
-  border-color: rgba(124, 111, 255, 0.3);
+  border-color: rgba(198, 40, 40, 0.3);
   box-shadow: var(--shadow-glow);
 }
 
@@ -1672,7 +1672,7 @@ textarea {
   transform: translateY(16px);
   transition: all var(--t-base) var(--ease-smooth);
   z-index: 999;
-  box-shadow: 0 4px 20px rgba(124, 111, 255, 0.4);
+  box-shadow: 0 4px 20px rgba(198, 40, 40, 0.4);
 }
 
 .scroll-top.show {
@@ -1683,7 +1683,7 @@ textarea {
 
 .scroll-top:hover {
   transform: translateY(-4px);
-  box-shadow: 0 8px 28px rgba(124, 111, 255, 0.5);
+  box-shadow: 0 8px 28px rgba(198, 40, 40, 0.5);
 }
 
 /* ===== MOBILE NAV OVERLAY ===== */
@@ -2622,7 +2622,7 @@ textarea {
   position: absolute;
   inset: 0;
   border-radius: 50%;
-  background-image: radial-gradient(circle, rgba(124, 111, 255, 0.12) 1px, transparent 1px);
+  background-image: radial-gradient(circle, rgba(198, 40, 40, 0.12) 1px, transparent 1px);
   background-size: 24px 24px;
   mask-image: radial-gradient(circle at 50% 50%, black 40%, transparent 72%);
   -webkit-mask-image: radial-gradient(circle at 50% 50%, black 40%, transparent 72%);
@@ -2679,7 +2679,7 @@ textarea {
   height: 280px;
   border-radius: 50%;
   background: radial-gradient(circle,
-      rgba(124, 111, 255, 0.22) 0%,
+      rgba(198, 40, 40, 0.22) 0%,
       rgba(0, 229, 192, 0.10) 45%,
       transparent 72%);
   filter: blur(40px);
@@ -2711,7 +2711,7 @@ textarea {
   width: min(420px, 90vw);
   height: min(420px, 90vw);
   border-radius: 50%;
-  background: radial-gradient(circle, rgba(124, 111, 255, 0.18), transparent 70%);
+  background: radial-gradient(circle, rgba(198, 40, 40, 0.18), transparent 70%);
   filter: blur(70px);
   z-index: -1;
 }
@@ -2731,12 +2731,12 @@ textarea {
 }
 
 [data-theme="light"] .sphere-glow {
-  background: radial-gradient(circle, rgba(91, 80, 224, 0.15), transparent 70%);
+  background: radial-gradient(circle, rgba(198, 40, 40, 0.15), transparent 70%);
 }
 
 .skill-pill:hover {
   transform: translateY(-3px) scale(1.05);
-  box-shadow: 0 6px 16px rgba(124, 111, 255, 0.25);
+  box-shadow: 0 6px 16px rgba(198, 40, 40, 0.25);
 }
 
 .tl-org a {
@@ -2810,7 +2810,7 @@ textarea {
 
   background: linear-gradient(120deg,
       transparent,
-      rgba(139, 92, 246, .5),
+      rgba(198, 40, 40, .5),
       transparent);
 
   opacity: 0;
@@ -2823,12 +2823,12 @@ textarea {
   transform: translateY(-6px);
 
   box-shadow:
-    0 10px 40px rgba(124, 58, 237, .3);
+    0 10px 40px rgba(198, 40, 40, .25);
 
 }
 
 .proj-card:hover::before {
-  opacity: 1;
+  opacity: 0.06;
 }
 
 .proj-title {
@@ -2910,8 +2910,8 @@ textarea {
   position: absolute;
   inset: 0;
   background-image:
-    linear-gradient(rgba(124, 111, 255, 0.05) 1px, transparent 1px),
-    linear-gradient(90deg, rgba(124, 111, 255, 0.05) 1px, transparent 1px);
+    linear-gradient(rgba(198, 40, 40, 0.05) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(198, 40, 40, 0.05) 1px, transparent 1px);
   background-size: 52px 52px;
   mask-image: radial-gradient(ellipse 80% 80% at 50% 50%, black, transparent);
   -webkit-mask-image: radial-gradient(ellipse 80% 80% at 50% 50%, black, transparent);
@@ -3009,7 +3009,7 @@ textarea {
 
 .copy-email-btn:hover {
   background: var(--glow);
-  border-color: rgba(124, 111, 255, 0.3);
+  border-color: rgba(198, 40, 40, 0.3);
   color: var(--accent);
   transform: scale(1.07);
 }
@@ -3035,7 +3035,7 @@ textarea {
 
 .ci-link:hover {
   background: var(--bg-card-hover);
-  border-color: rgba(124, 111, 255, 0.22);
+  border-color: rgba(198, 40, 40, 0.22);
   transform: translateX(6px);
   box-shadow: var(--shadow-glow);
 }
@@ -3183,7 +3183,7 @@ textarea {
 
 .cf-input:focus {
   border-color: var(--accent);
-  background: rgba(124, 111, 255, 0.04);
+  background: rgba(198, 40, 40, 0.04);
 }
 
 /* Floating label */
@@ -3263,13 +3263,13 @@ textarea {
   border-radius: var(--r-full);
   cursor: pointer;
   overflow: hidden;
-  box-shadow: 0 4px 24px rgba(124, 111, 255, 0.4);
+  box-shadow: 0 4px 24px rgba(198, 40, 40, 0.4);
   transition: box-shadow 0.3s, background 0.3s;
   will-change: transform;
 }
 
 .send-btn:hover {
-  box-shadow: 0 8px 40px rgba(124, 111, 255, 0.6);
+  box-shadow: 0 8px 40px rgba(198, 40, 40, 0.6);
 }
 
 /* Paper plane SVG */
@@ -3505,12 +3505,12 @@ textarea {
   cursor: pointer;
   margin-bottom: 20px;
   transition: all 0.25s;
-  box-shadow: 0 4px 16px rgba(124, 111, 255, 0.3);
+  box-shadow: 0 4px 16px rgba(198, 40, 40, 0.3);
 }
 
 .sm-close:hover {
   transform: translateY(-2px);
-  box-shadow: 0 8px 24px rgba(124, 111, 255, 0.5);
+  box-shadow: 0 8px 24px rgba(198, 40, 40, 0.5);
 }
 
 /* Auto-dismiss progress bar */
@@ -4541,4 +4541,4 @@ textarea {
   .ts-sphere {
     animation: none !important;
   }
-}
+}
