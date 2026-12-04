@@ -1,17 +1,25 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-04T13:13:32.085Z",
+  "last_updated": "2026-12-04T13:16:38.920Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "Banjaara Mai Tera",
-    "artist": "Banjaare & Roni",
-    "album": "Banjaara Mai Tera - Single",
-    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/68/fd/a0/68fda0a5-c529-98d0-51ac-5c6f8336697b/196874991695.jpg/512x512bb.jpg",
+    "title": "saazishein",
+    "artist": "sufr",
+    "album": "calcuttakiss",
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/44/2b/c6/442bc665-b59b-4a9d-1e1f-ec988c97e55c/8447721999152.jpg/512x512bb.jpg",
     "is_playing": true,
-    "started_at": "2026-12-04T13:13:31.925Z",
-    "duration_ms": 177788
+    "started_at": "2026-12-04T13:16:24.890Z",
+    "duration_ms": 176847
   },
   "recently_played": [
+    {
+      "title": "saazishein",
+      "artist": "sufr",
+      "album": "calcuttakiss",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/44/2b/c6/442bc665-b59b-4a9d-1e1f-ec988c97e55c/8447721999152.jpg/512x512bb.jpg",
+      "provider": "apple_music",
+      "played_at": "2026-12-04T13:16:24.890Z"
+    },
     {
       "title": "Banjaara Mai Tera",
       "artist": "Banjaare & Roni",
@@ -83,14 +91,6 @@
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/dc/ae/b7/dcaeb77a-0d81-2ca6-941a-f6a9ac7b1197/26UMGIM64188.rgb.jpg/512x512bb.jpg",
       "provider": "apple_music",
       "played_at": "2026-12-04T11:56:18.671Z"
-    },
-    {
-      "title": "Maruti",
-      "artist": "Dhanda Nyoliwala, Ron Likhari & Miki Malang",
-      "album": "Maruti - Single",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/a3/62/53/a3625300-63d6-fb99-9ed4-e70258d08ac6/25UM1IM24416.rgb.jpg/512x512bb.jpg",
-      "provider": "apple_music",
-      "played_at": "2026-12-04T11:52:54.496Z"
     }
   ]
 }
