@@ -1,17 +1,25 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-04T11:49:29.977Z",
+  "last_updated": "2026-12-04T11:53:05.099Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "Rao Sahab Retro",
-    "artist": "Vikram Sarkar & Daulatpuria",
-    "album": "Rao Sahab Retro - Single",
-    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/d2/e8/da/d2e8da1b-3b7c-cd3c-03d0-a52b0478daff/085365510074_Cover.jpg/512x512bb.jpg",
+    "title": "Maruti",
+    "artist": "Dhanda Nyoliwala, Ron Likhari & Miki Malang",
+    "album": "Maruti - Single",
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/a3/62/53/a3625300-63d6-fb99-9ed4-e70258d08ac6/25UM1IM24416.rgb.jpg/512x512bb.jpg",
     "is_playing": true,
-    "started_at": "2026-12-04T11:49:29.801Z",
-    "duration_ms": 190957
+    "started_at": "2026-12-04T11:52:54.496Z",
+    "duration_ms": 213000
   },
   "recently_played": [
+    {
+      "title": "Maruti",
+      "artist": "Dhanda Nyoliwala, Ron Likhari & Miki Malang",
+      "album": "Maruti - Single",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/a3/62/53/a3625300-63d6-fb99-9ed4-e70258d08ac6/25UM1IM24416.rgb.jpg/512x512bb.jpg",
+      "provider": "apple_music",
+      "played_at": "2026-12-04T11:52:54.496Z"
+    },
     {
       "title": "Rao Sahab Retro",
       "artist": "Vikram Sarkar & Daulatpuria",
@@ -83,14 +91,6 @@
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/9e/72/a0/9e72a0e7-eb6f-e576-47b1-2ae26a007dac/886444018869.jpg/512x512bb.jpg",
       "provider": "apple_music",
       "played_at": "2026-12-04T08:17:08.698Z"
-    },
-    {
-      "title": "Kya Soorat Hai",
-      "artist": "Bombay Vikings",
-      "album": "Kya Surat Hai",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Features124/v4/a8/65/bc/a865bcc7-da10-ee93-8ac3-55e1215de629/dj.txqmnhjh.jpg/512x512bb.jpg",
-      "provider": "apple_music",
-      "played_at": "2026-12-04T08:08:34.409Z"
     }
   ]
 }
