@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-04T14:20:59.786Z",
+  "last_updated": "2026-12-04T14:31:55.570Z",
   "provider": "apple_music",
   "currently_playing": {
     "title": "Bairan",
@@ -8,7 +8,7 @@
     "album": "Bairan - Single",
     "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/3c/bd/01/3cbd01ad-1bbd-14b5-fb72-1d61c101d49d/821530642238.jpg/512x512bb.jpg",
     "is_playing": false,
-    "started_at": "2026-12-04T14:19:47.205Z",
+    "started_at": "2026-12-04T14:31:45.201Z",
     "duration_ms": 150900
   },
   "recently_played": [
