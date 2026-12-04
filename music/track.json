@@ -1,17 +1,25 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-04T13:32:03.551Z",
+  "last_updated": "2026-12-04T13:35:23.005Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "Man Ka Chakravyuh",
-    "artist": "Raanjha",
-    "album": "Man Ka Chakravyuh - Single",
-    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/cf/ed/be/cfedbe0a-280d-7e12-995e-4223692ae3bb/1200220589340.jpg/512x512bb.jpg",
+    "title": "Kuwari",
+    "artist": "Renuka Panwar & Khotu Kharkhada",
+    "album": "Kuwari - Single",
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f2/f9/77/f2f97766-1af8-3b22-e947-2f0cfb4ea8ee/1200220393855.jpg/512x512bb.jpg",
     "is_playing": true,
-    "started_at": "2026-12-04T13:32:03.310Z",
-    "duration_ms": 207797
+    "started_at": "2026-12-04T13:35:22.704Z",
+    "duration_ms": 148823
   },
   "recently_played": [
+    {
+      "title": "Kuwari",
+      "artist": "Renuka Panwar & Khotu Kharkhada",
+      "album": "Kuwari - Single",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f2/f9/77/f2f97766-1af8-3b22-e947-2f0cfb4ea8ee/1200220393855.jpg/512x512bb.jpg",
+      "provider": "apple_music",
+      "played_at": "2026-12-04T13:35:22.704Z"
+    },
     {
       "title": "Man Ka Chakravyuh",
       "artist": "Raanjha",
@@ -83,14 +91,6 @@
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/20/0d/65/200d657f-a60f-1dd8-3429-9f03008a6458/5037005000907_cover.jpg/512x512bb.jpg",
       "provider": "apple_music",
       "played_at": "2026-12-04T13:09:20.482Z"
-    },
-    {
-      "title": "Ego Killer",
-      "artist": "Dhanda Nyoliwala",
-      "album": "Ego Killer - Single",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/87/98/5e/87985e60-0607-58b8-27e6-78e8711fec41/24UMGIM49646.rgb.jpg/512x512bb.jpg",
-      "provider": "apple_music",
-      "played_at": "2026-12-04T12:02:54.812Z"
     }
   ]
 }
