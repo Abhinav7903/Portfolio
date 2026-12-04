@@ -1,17 +1,25 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-04T13:29:43.439Z",
+  "last_updated": "2026-12-04T13:32:03.551Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "Kaafi Hai Baaki Hai",
-    "artist": "Javed Ali, Neeti Mohan & Raajeev V Bhalla",
-    "album": "Kaafi Hai Baaki Hai - Single",
-    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/ed/e1/5a/ede15a16-9a97-2083-9963-8fdd7e86f3b0/8909734046563.jpg/512x512bb.jpg",
+    "title": "Man Ka Chakravyuh",
+    "artist": "Raanjha",
+    "album": "Man Ka Chakravyuh - Single",
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/cf/ed/be/cfedbe0a-280d-7e12-995e-4223692ae3bb/1200220589340.jpg/512x512bb.jpg",
     "is_playing": true,
-    "started_at": "2026-12-04T13:29:43.291Z",
-    "duration_ms": 145942
+    "started_at": "2026-12-04T13:32:03.310Z",
+    "duration_ms": 207797
   },
   "recently_played": [
+    {
+      "title": "Man Ka Chakravyuh",
+      "artist": "Raanjha",
+      "album": "Man Ka Chakravyuh - Single",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/cf/ed/be/cfedbe0a-280d-7e12-995e-4223692ae3bb/1200220589340.jpg/512x512bb.jpg",
+      "provider": "apple_music",
+      "played_at": "2026-12-04T13:32:03.310Z"
+    },
     {
       "title": "Kaafi Hai Baaki Hai",
       "artist": "Javed Ali, Neeti Mohan & Raajeev V Bhalla",
@@ -83,14 +91,6 @@
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/87/98/5e/87985e60-0607-58b8-27e6-78e8711fec41/24UMGIM49646.rgb.jpg/512x512bb.jpg",
       "provider": "apple_music",
       "played_at": "2026-12-04T12:02:54.812Z"
-    },
-    {
-      "title": "BLACK RIDE",
-      "artist": "Dhanda Nyoliwala & Hammy Muzic",
-      "album": "BLACK RIDE - Single",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/00/ce/36/00ce3668-0448-2001-4afb-dc8ccc3f1a14/25UM1IM52042.rgb.jpg/512x512bb.jpg",
-      "provider": "apple_music",
-      "played_at": "2026-12-04T12:02:31.609Z"
     }
   ]
 }
