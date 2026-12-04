@@ -1,15 +1,15 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-04T14:52:25.007Z",
+  "last_updated": "2026-12-04T18:06:11.112Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "Bairan",
-    "artist": "Banjaare",
-    "album": "Bairan - Single",
-    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/3c/bd/01/3cbd01ad-1bbd-14b5-fb72-1d61c101d49d/821530642238.jpg/512x512bb.jpg",
+    "title": "Jhoom",
+    "artist": "Ali Zafar",
+    "album": "Jhoom",
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/8e/56/4c/8e564c25-0f3e-600f-8d57-21cf5cbda747/7316470424158.jpg/512x512bb.jpg",
     "is_playing": false,
-    "started_at": "2026-12-04T14:52:20.857Z",
-    "duration_ms": 150900
+    "started_at": "2026-12-04T18:06:02.383Z",
+    "duration_ms": 389000
   },
   "recently_played": [
     {
