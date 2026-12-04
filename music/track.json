@@ -1,17 +1,25 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-04T07:39:26.312Z",
+  "last_updated": "2026-12-04T07:44:30.194Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "Khudi",
-    "artist": "The Local Train",
-    "album": "Vaaqif",
-    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/6e/4c/59/6e4c59e9-342c-3da7-fc09-61959c95dcb5/197189936456.jpg/512x512bb.jpg",
+    "title": "Aashiq Awara",
+    "artist": "Banjaare",
+    "album": "Aashiq Awara - Single",
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/37/6c/d2/376cd263-7540-a4a3-09cb-98ae6e868e23/artwork.jpg/512x512bb.jpg",
     "is_playing": true,
-    "started_at": "2026-12-04T07:39:19.907Z",
-    "duration_ms": 297000
+    "started_at": "2026-12-04T07:44:19.593Z",
+    "duration_ms": 138991
   },
   "recently_played": [
+    {
+      "title": "Aashiq Awara",
+      "artist": "Banjaare",
+      "album": "Aashiq Awara - Single",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/37/6c/d2/376cd263-7540-a4a3-09cb-98ae6e868e23/artwork.jpg/512x512bb.jpg",
+      "provider": "apple_music",
+      "played_at": "2026-12-04T07:44:19.593Z"
+    },
     {
       "title": "Khudi",
       "artist": "The Local Train",
@@ -83,14 +91,6 @@
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/9d/e5/30/9de5309c-695d-860b-86aa-98d79800d6bb/5054197132803.jpg/512x512bb.jpg",
       "provider": "apple_music",
       "played_at": "2026-12-03T14:57:53.342Z"
-    },
-    {
-      "title": "Jai Bhavani Jai Shivaji",
-      "artist": "PRNV",
-      "album": "Jai Bhavani Jai Shivaji - Single",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/ce/19/f3/ce19f302-abe8-7b19-2053-635953a516e8/artwork.jpg/512x512bb.jpg",
-      "provider": "apple_music",
-      "played_at": "2026-12-03T14:55:27.901Z"
     }
   ]
 }
