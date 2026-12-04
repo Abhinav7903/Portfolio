@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-04T12:28:24.963Z",
+  "last_updated": "2026-12-04T12:33:40.463Z",
   "provider": "apple_music",
   "currently_playing": {
     "title": "Kali Kali Zulfon Ke Phande Nah Dalo",
@@ -8,7 +8,7 @@
     "album": "Shahen-Shah (Real World Gold)",
     "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/20/0d/65/200d657f-a60f-1dd8-3429-9f03008a6458/5037005000907_cover.jpg/512x512bb.jpg",
     "is_playing": false,
-    "started_at": "2026-12-04T12:03:08.485Z",
+    "started_at": "2026-12-04T12:33:30.142Z",
     "duration_ms": 706000
   },
   "recently_played": [
