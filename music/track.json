@@ -1,15 +1,15 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-04T05:42:22.029Z",
+  "last_updated": "2026-12-04T05:46:57.808Z",
   "provider": "apple_music",
   "currently_playing": {
     "title": "Bhojpuri Mashup 2024",
     "artist": "DJ Bhojpuri",
     "album": "Bhojpuri Mashup 2024 - Single",
     "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/6f/4b/ce/6f4bceb7-7c0a-09ce-783b-510ddf45f24a/5063549235857_cover.jpg/512x512bb.jpg",
-    "is_playing": true,
+    "is_playing": false,
     "started_at": "2026-12-04T05:42:11.831Z",
-    "duration_ms": 308000
+    "duration_ms": 308060
   },
   "recently_played": [
     {
