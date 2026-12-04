@@ -1,17 +1,25 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-04T11:53:05.099Z",
+  "last_updated": "2026-12-04T11:56:19.120Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "Maruti",
-    "artist": "Dhanda Nyoliwala, Ron Likhari & Miki Malang",
-    "album": "Maruti - Single",
-    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/a3/62/53/a3625300-63d6-fb99-9ed4-e70258d08ac6/25UM1IM24416.rgb.jpg/512x512bb.jpg",
+    "title": "Kath Lagda",
+    "artist": "Navaan Sandhu, Dhanda Nyoliwala, RXTRO & Sanya Dandona",
+    "album": "Bipolar",
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/dc/ae/b7/dcaeb77a-0d81-2ca6-941a-f6a9ac7b1197/26UMGIM64188.rgb.jpg/512x512bb.jpg",
     "is_playing": true,
-    "started_at": "2026-12-04T11:52:54.496Z",
-    "duration_ms": 213000
+    "started_at": "2026-12-04T11:56:18.671Z",
+    "duration_ms": 312043
   },
   "recently_played": [
+    {
+      "title": "Kath Lagda",
+      "artist": "Navaan Sandhu, Dhanda Nyoliwala, RXTRO & Sanya Dandona",
+      "album": "Bipolar",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/dc/ae/b7/dcaeb77a-0d81-2ca6-941a-f6a9ac7b1197/26UMGIM64188.rgb.jpg/512x512bb.jpg",
+      "provider": "apple_music",
+      "played_at": "2026-12-04T11:56:18.671Z"
+    },
     {
       "title": "Maruti",
       "artist": "Dhanda Nyoliwala, Ron Likhari & Miki Malang",
@@ -83,14 +91,6 @@
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/69/1a/1e/691a1ec2-cae5-4923-4a43-72b1155c004f/8902633269552.jpg/512x512bb.jpg",
       "provider": "apple_music",
       "played_at": "2026-12-04T08:17:08.740Z"
-    },
-    {
-      "title": "Tum Tak",
-      "artist": "A.R. Rahman, Javed Ali, Kirti Sagathia & Pooja AV",
-      "album": "Raanjhanaa (Original Motion Picture Soundtrack)",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/9e/72/a0/9e72a0e7-eb6f-e576-47b1-2ae26a007dac/886444018869.jpg/512x512bb.jpg",
-      "provider": "apple_music",
-      "played_at": "2026-12-04T08:17:08.698Z"
     }
   ]
 }
