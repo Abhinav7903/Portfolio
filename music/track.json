@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-04T11:24:23.776Z",
+  "last_updated": "2026-12-04T11:31:52.611Z",
   "provider": "apple_music",
   "currently_playing": {
     "title": "Dupatta Tera Nau Rang Da",
     "artist": "Sonu Nigam, Kunal Ganjawala, Shreya Ghoshal & Suzi Q",
     "album": "Partner (Original Motion Picture Soundtrack)",
     "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music18/v4/1c/19/79/1c197964-2718-ed49-f31a-13fc71739f95/8902894836487_cover.jpg/512x512bb.jpg",
-    "is_playing": false,
-    "started_at": "2026-12-04T11:24:13.519Z",
+    "is_playing": true,
+    "started_at": "2026-12-04T11:31:42.150Z",
     "duration_ms": 303000
   },
   "recently_played": [
@@ -18,7 +18,7 @@
       "album": "Partner (Original Motion Picture Soundtrack)",
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music18/v4/1c/19/79/1c197964-2718-ed49-f31a-13fc71739f95/8902894836487_cover.jpg/512x512bb.jpg",
       "provider": "apple_music",
-      "played_at": "2026-12-04T11:12:02.036Z"
+      "played_at": "2026-12-04T11:31:42.150Z"
     },
     {
       "title": "Chubhur Chubhur Gade",
