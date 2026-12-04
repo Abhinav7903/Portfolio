@@ -1,17 +1,25 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-04T14:08:15.511Z",
+  "last_updated": "2026-12-04T14:15:01.719Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "Jhoom",
-    "artist": "Ali Zafar",
-    "album": "Jhoom",
-    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/8e/56/4c/8e564c25-0f3e-600f-8d57-21cf5cbda747/7316470424158.jpg/512x512bb.jpg",
-    "is_playing": false,
-    "started_at": "2026-12-04T14:08:05.105Z",
-    "duration_ms": 389213
+    "title": "Beete Lamhein",
+    "artist": "KK",
+    "album": "The Train (Original Motion Picture Soundtrack)",
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/24/b7/c5/24b7c575-6e67-e5ea-2419-7d8aebb9c90f/8902894621069_cover.jpg/512x512bb.jpg",
+    "is_playing": true,
+    "started_at": "2026-12-04T14:14:52.646Z",
+    "duration_ms": 298000
   },
   "recently_played": [
+    {
+      "title": "Beete Lamhein",
+      "artist": "KK",
+      "album": "The Train (Original Motion Picture Soundtrack)",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/24/b7/c5/24b7c575-6e67-e5ea-2419-7d8aebb9c90f/8902894621069_cover.jpg/512x512bb.jpg",
+      "provider": "apple_music",
+      "played_at": "2026-12-04T14:14:52.646Z"
+    },
     {
       "title": "Jhoom",
       "artist": "Ali Zafar",
@@ -83,14 +91,6 @@
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/cf/ed/be/cfedbe0a-280d-7e12-995e-4223692ae3bb/1200220589340.jpg/512x512bb.jpg",
       "provider": "apple_music",
       "played_at": "2026-12-04T13:32:03.310Z"
-    },
-    {
-      "title": "Kaafi Hai Baaki Hai",
-      "artist": "Javed Ali, Neeti Mohan & Raajeev V Bhalla",
-      "album": "Kaafi Hai Baaki Hai - Single",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/ed/e1/5a/ede15a16-9a97-2083-9963-8fdd7e86f3b0/8909734046563.jpg/512x512bb.jpg",
-      "provider": "apple_music",
-      "played_at": "2026-12-04T13:29:43.291Z"
     }
   ]
 }
