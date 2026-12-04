@@ -1,17 +1,41 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-04T11:56:19.120Z",
+  "last_updated": "2026-12-04T11:59:51.720Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "Kath Lagda",
-    "artist": "Navaan Sandhu, Dhanda Nyoliwala, RXTRO & Sanya Dandona",
-    "album": "Bipolar",
-    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/dc/ae/b7/dcaeb77a-0d81-2ca6-941a-f6a9ac7b1197/26UMGIM64188.rgb.jpg/512x512bb.jpg",
+    "title": "Do Numbari (From “Mirzapur The Movie”)",
+    "artist": "Dhanda Nyoliwala",
+    "album": "Do Numbari (From “Mirzapur The Movie”) - Single",
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/4c/54/92/4c549254-a814-eb29-5143-4c1c5e934bcd/26UM1IM01491.rgb.jpg/512x512bb.jpg",
     "is_playing": true,
-    "started_at": "2026-12-04T11:56:18.671Z",
-    "duration_ms": 312043
+    "started_at": "2026-12-04T11:59:51.631Z",
+    "duration_ms": 163739
   },
   "recently_played": [
+    {
+      "title": "Do Numbari (From “Mirzapur The Movie”)",
+      "artist": "Dhanda Nyoliwala",
+      "album": "Do Numbari (From “Mirzapur The Movie”) - Single",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/4c/54/92/4c549254-a814-eb29-5143-4c1c5e934bcd/26UM1IM01491.rgb.jpg/512x512bb.jpg",
+      "provider": "apple_music",
+      "played_at": "2026-12-04T11:59:51.631Z"
+    },
+    {
+      "title": "Russian Bandana",
+      "artist": "Dhanda Nyoliwala",
+      "album": "Russian Bandana - Single",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/bf/0d/15/bf0d1594-b24c-73cb-d440-13d422c40b4b/24UMGIM96203.rgb.jpg/512x512bb.jpg",
+      "provider": "apple_music",
+      "played_at": "2026-12-04T11:56:34.052Z"
+    },
+    {
+      "title": "Knife Brows",
+      "artist": "Dhanda Nyoliwala",
+      "album": "DNW Vol. 1 - EP",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/82/fd/c8/82fdc8b3-0ed3-d5d8-a0c5-32f0bd8e27e0/24UM1IM13158.rgb.jpg/512x512bb.jpg",
+      "provider": "apple_music",
+      "played_at": "2026-12-04T11:56:31.918Z"
+    },
     {
       "title": "Kath Lagda",
       "artist": "Navaan Sandhu, Dhanda Nyoliwala, RXTRO & Sanya Dandona",
@@ -67,30 +91,6 @@
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e2/5b/44/e25b44c4-58d9-f3e5-aa30-b5e6488296a0/3617053566888_cover.jpg/512x512bb.jpg",
       "provider": "apple_music",
       "played_at": "2026-12-04T11:36:21.464Z"
-    },
-    {
-      "title": "Dupatta Tera Nau Rang Da",
-      "artist": "Sonu Nigam, Kunal Ganjawala, Shreya Ghoshal & Suzi Q",
-      "album": "Partner (Original Motion Picture Soundtrack)",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music18/v4/1c/19/79/1c197964-2718-ed49-f31a-13fc71739f95/8902894836487_cover.jpg/512x512bb.jpg",
-      "provider": "apple_music",
-      "played_at": "2026-12-04T11:31:42.150Z"
-    },
-    {
-      "title": "Chubhur Chubhur Gade",
-      "artist": "Arvind Akela Kallu Ji & Nisha",
-      "album": "Jila Top Lageli",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/c0/4c/df/c04cdf22-1dfd-5006-3862-ae3281f11dbb/7552237969832.jpg/512x512bb.jpg",
-      "provider": "apple_music",
-      "played_at": "2026-12-04T08:20:15.121Z"
-    },
-    {
-      "title": "Dope Shope",
-      "artist": "Yo Yo Honey Singh & Deep Money",
-      "album": "International Villager",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/69/1a/1e/691a1ec2-cae5-4923-4a43-72b1155c004f/8902633269552.jpg/512x512bb.jpg",
-      "provider": "apple_music",
-      "played_at": "2026-12-04T08:17:08.740Z"
     }
   ]
 }
