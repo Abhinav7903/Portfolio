@@ -1660,8 +1660,8 @@ if (terminalText && terminalHistory && terminalBody) {
       const link = esc(post.link || '#');
       const date = esc(fmtDate(post.pubDate || post.published || ''));
       const img = post.thumbnail ? `<img class="blog-card-image" src="${esc(post.thumbnail)}" alt="${title} cover" loading="lazy" decoding="async">` : '';
-      const tags = Array.isArray(post.categories) ? post.categories.slice(0,2).map(t => `<span class="blog-tag">${esc(t)}</span>`).join('') : '';
-      const ex = esc(excerpt(post.description || post.content || '', 120));
+      const tags = Array.isArray(post.categories) ? post.categories.slice(0,1).map(t => `<span class=\"blog-tag\">${esc(t)}</span>`).join('') : '';
+      const ex = esc(excerpt(post.description || post.content || '', 85));
       const rt = esc(readTime(post.description || post.content || ''));
       return `
         <article class="blog-card gc" data-reveal>
