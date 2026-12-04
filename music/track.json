@@ -1,17 +1,25 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-04T08:08:34.541Z",
+  "last_updated": "2026-12-04T08:14:03.916Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "Kya Soorat Hai",
-    "artist": "Bombay Vikings",
-    "album": "Kya Surat Hai",
-    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Features124/v4/a8/65/bc/a865bcc7-da10-ee93-8ac3-55e1215de629/dj.txqmnhjh.jpg/512x512bb.jpg",
+    "title": "Tum Tak",
+    "artist": "A.R. Rahman, Javed Ali, Kirti Sagathia & Pooja AV",
+    "album": "Raanjhanaa (Original Motion Picture Soundtrack)",
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/9e/72/a0/9e72a0e7-eb6f-e576-47b1-2ae26a007dac/886444018869.jpg/512x512bb.jpg",
     "is_playing": true,
-    "started_at": "2026-12-04T08:08:34.409Z",
-    "duration_ms": 233128
+    "started_at": "2026-12-04T08:12:13.830Z",
+    "duration_ms": 304506
   },
   "recently_played": [
+    {
+      "title": "Tum Tak",
+      "artist": "A.R. Rahman, Javed Ali, Kirti Sagathia & Pooja AV",
+      "album": "Raanjhanaa (Original Motion Picture Soundtrack)",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/9e/72/a0/9e72a0e7-eb6f-e576-47b1-2ae26a007dac/886444018869.jpg/512x512bb.jpg",
+      "provider": "apple_music",
+      "played_at": "2026-12-04T08:12:13.830Z"
+    },
     {
       "title": "Kya Soorat Hai",
       "artist": "Bombay Vikings",
@@ -83,14 +91,6 @@
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/6e/4c/59/6e4c59e9-342c-3da7-fc09-61959c95dcb5/197189936456.jpg/512x512bb.jpg",
       "provider": "apple_music",
       "played_at": "2026-12-04T07:39:19.907Z"
-    },
-    {
-      "title": "Die For You",
-      "artist": "Joji",
-      "album": "SMITHEREENS",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/d0/2a/43/d02a433a-3ab8-9a94-b07d-1dc599b64966/93624864387.jpg/512x512bb.jpg",
-      "provider": "apple_music",
-      "played_at": "2026-12-04T07:39:19.836Z"
     }
   ]
 }
