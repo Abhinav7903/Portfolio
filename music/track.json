@@ -1,17 +1,25 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-04T08:20:25.545Z",
+  "last_updated": "2026-12-04T08:28:07.725Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "Chubhur Chubhur Gade",
-    "artist": "Arvind Akela Kallu Ji & Nisha",
-    "album": "Jila Top Lageli",
-    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/c0/4c/df/c04cdf22-1dfd-5006-3862-ae3281f11dbb/7552237969832.jpg/512x512bb.jpg",
-    "is_playing": true,
-    "started_at": "2026-12-04T08:20:15.121Z",
-    "duration_ms": 441222
+    "title": "Dupatta Tera Nau Rang Da",
+    "artist": "Sonu Nigam, Kunal Ganjawala, Shreya Ghoshal & Suzi Q",
+    "album": "Partner (Original Motion Picture Soundtrack)",
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music18/v4/1c/19/79/1c197964-2718-ed49-f31a-13fc71739f95/8902894836487_cover.jpg/512x512bb.jpg",
+    "is_playing": false,
+    "started_at": "2026-12-04T08:27:26.553Z",
+    "duration_ms": 303661
   },
   "recently_played": [
+    {
+      "title": "Dupatta Tera Nau Rang Da",
+      "artist": "Sonu Nigam, Kunal Ganjawala, Shreya Ghoshal & Suzi Q",
+      "album": "Partner (Original Motion Picture Soundtrack)",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music18/v4/1c/19/79/1c197964-2718-ed49-f31a-13fc71739f95/8902894836487_cover.jpg/512x512bb.jpg",
+      "provider": "apple_music",
+      "played_at": "2026-12-04T08:27:26.553Z"
+    },
     {
       "title": "Chubhur Chubhur Gade",
       "artist": "Arvind Akela Kallu Ji & Nisha",
@@ -83,14 +91,6 @@
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/e9/a3/cf/e9a3cf5e-09c3-3d6b-3bf2-c609475b6543/888880551801.jpg/512x512bb.jpg",
       "provider": "apple_music",
       "played_at": "2026-12-04T07:44:49.510Z"
-    },
-    {
-      "title": "Mohabbat Zindagi (feat. Mikey McCleary)",
-      "artist": "Lucky Ali",
-      "album": "Subah Ke Taare (feat. Mikey McCleary)",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/67/d5/e9/67d5e94e-a5f2-c0be-ce43-2d3c5855617f/cover.jpg/512x512bb.jpg",
-      "provider": "apple_music",
-      "played_at": "2026-12-04T07:44:43.425Z"
     }
   ]
 }
