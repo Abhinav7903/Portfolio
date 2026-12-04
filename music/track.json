@@ -1,17 +1,25 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-04T13:26:34.879Z",
+  "last_updated": "2026-12-04T13:29:43.439Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "Yeh Dil",
-    "artist": "Gajendra Verma, Showkidd & Diljan",
-    "album": "In Between - EP",
-    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/c6/55/47/c655471f-861c-fde5-6b66-3b531a989e72/196875053002.jpg/512x512bb.jpg",
+    "title": "Kaafi Hai Baaki Hai",
+    "artist": "Javed Ali, Neeti Mohan & Raajeev V Bhalla",
+    "album": "Kaafi Hai Baaki Hai - Single",
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/ed/e1/5a/ede15a16-9a97-2083-9963-8fdd7e86f3b0/8909734046563.jpg/512x512bb.jpg",
     "is_playing": true,
-    "started_at": "2026-12-04T13:26:34.734Z",
-    "duration_ms": 191064
+    "started_at": "2026-12-04T13:29:43.291Z",
+    "duration_ms": 145942
   },
   "recently_played": [
+    {
+      "title": "Kaafi Hai Baaki Hai",
+      "artist": "Javed Ali, Neeti Mohan & Raajeev V Bhalla",
+      "album": "Kaafi Hai Baaki Hai - Single",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/ed/e1/5a/ede15a16-9a97-2083-9963-8fdd7e86f3b0/8909734046563.jpg/512x512bb.jpg",
+      "provider": "apple_music",
+      "played_at": "2026-12-04T13:29:43.291Z"
+    },
     {
       "title": "Yeh Dil",
       "artist": "Gajendra Verma, Showkidd & Diljan",
@@ -83,14 +91,6 @@
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/00/ce/36/00ce3668-0448-2001-4afb-dc8ccc3f1a14/25UM1IM52042.rgb.jpg/512x512bb.jpg",
       "provider": "apple_music",
       "played_at": "2026-12-04T12:02:31.609Z"
-    },
-    {
-      "title": "Do Numbari (From “Mirzapur The Movie”)",
-      "artist": "Dhanda Nyoliwala",
-      "album": "Do Numbari (From “Mirzapur The Movie”) - Single",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/4c/54/92/4c549254-a814-eb29-5143-4c1c5e934bcd/26UM1IM01491.rgb.jpg/512x512bb.jpg",
-      "provider": "apple_music",
-      "played_at": "2026-12-04T11:59:51.631Z"
     }
   ]
 }
