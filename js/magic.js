@@ -171,7 +171,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
   const commands = [
     ...[['hero', 'Home', 'house'], ['about', 'About', 'user'], ['skills', 'Skills', 'screwdriver-wrench'],
-      ['experience', 'Experience', 'timeline'], ['projects', 'Projects', 'cube'], ['music', 'Music', 'music'],
+      ['experience', 'Experience', 'timeline'], ['projects', 'Projects', 'cube'], ['blog', 'Blog', 'newspaper'], ['music', 'Music', 'music'],
       ['contact', 'Contact', 'paper-plane']]
       .map(([id, name, icon]) => ({ label: `Go to ${name}`, icon: `fas fa-${icon}`, run: () => goTo(id) })),
     { label: 'Open resume', icon: 'fas fa-file-arrow-down', run: () => openUrl('asset/Abhinav.pdf') },

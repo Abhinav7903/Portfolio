@@ -1614,3 +1614,87 @@ if (terminalText && terminalHistory && terminalBody) {
   loadMusic();
   setInterval(loadMusic, 180000);
 })();
+
+// ---------------- BLOG (Medium RSS frontend fetch) ----------------
+(async function blogSection(){
+  const grid = document.getElementById('blog-grid');
+  if (!grid) return;
+
+  const FEED = 'https://medium.com/feed/@abhinavashish4';
+  // Public RSS->JSON bridge; avoids browser CORS on Medium feed.
+  const API = 'https://api.rss2json.com/v1/api.json?rss_url=' + encodeURIComponent(FEED);
+
+  const esc = (s='') => String(s)
+    .replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;')
+    .replace(/"/g,'&quot;').replace(/'/g,'&#39;');
+
+  const strip = (html='') => {
+    const div = document.createElement('div');
+    div.innerHTML = html;
+    return (div.textContent || div.innerText || '').replace(/\s+/g,' ').trim();
+  };
+
+  const excerpt = (html='', n=170) => {
+    const t = strip(html);
+    return t.length > n ? t.slice(0, n).replace(/\s+\S*$/, '') + '…' : t;
+  };
+
+  const fmtDate = (d) => {
+    const dt = new Date(d);
+    if (Number.isNaN(dt.getTime())) return '';
+    return dt.toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric' });
+  };
+
+  const readTime = (html='') => {
+    const words = strip(html).split(/\s+/).filter(Boolean).length;
+    return Math.max(1, Math.round(words / 220)) + ' min read';
+  };
+
+  const render = (items) => {
+    if (!items.length) {
+      grid.innerHTML = `<div class="blog-empty gc"><p>No posts found right now. <a href="https://medium.com/@abhinavashish4" target="_blank" rel="noopener noreferrer">Read on Medium</a>.</p></div>`;
+      return;
+    }
+    grid.innerHTML = items.slice(0, 4).map((post, i) => {
+      const title = esc(post.title || 'Untitled');
+      const link = esc(post.link || '#');
+      const date = esc(fmtDate(post.pubDate || post.published || ''));
+      const img = post.thumbnail ? `<img class="blog-card-image" src="${esc(post.thumbnail)}" alt="${title} cover" loading="lazy" decoding="async">` : '';
+      const tags = Array.isArray(post.categories) ? post.categories.slice(0,3).map(t => `<span class="blog-tag">${esc(t)}</span>`).join('') : '';
+      const ex = esc(excerpt(post.description || post.content || ''));
+      const rt = esc(readTime(post.description || post.content || ''));
+      const featured = i === 0 ? ' featured blog-card-featured' : '';
+      return `
+        <article class="blog-card gc${featured}" data-reveal>
+          ${img}
+          <div class="blog-card-body">
+            <div class="blog-card-meta">
+              ${date ? `<span><i class="far fa-calendar"></i> ${date}</span>` : ''}
+              <span><i class="far fa-clock"></i> ${rt}</span>
+            </div>
+            <h3 class="blog-card-title">${title}</h3>
+            <p class="blog-card-excerpt">${ex}</p>
+            ${tags ? `<div class="blog-card-tags">${tags}</div>` : ''}
+            <a class="blog-card-link" href="${link}" target="_blank" rel="noopener noreferrer">Read on Medium <i class="fas fa-arrow-right"></i></a>
+          </div>
+        </article>`;
+    }).join('');
+
+    // reveal newly inserted cards
+    grid.querySelectorAll('[data-reveal]').forEach(el => el.classList.add('in'));
+  };
+
+  try {
+    const res = await fetch(API, { headers: { 'Accept': 'application/json' }});
+    if (!res.ok) throw new Error('HTTP ' + res.status);
+    const data = await res.json();
+    const items = Array.isArray(data.items) ? data.items : [];
+    render(items);
+  } catch (err) {
+    console.warn('Blog feed failed:', err);
+    grid.innerHTML = `<div class="blog-empty gc">
+      <p>Couldn't load Medium posts right now.</p>
+      <p><a href="https://medium.com/@abhinavashish4" target="_blank" rel="noopener noreferrer" class="blog-card-link">Open Medium profile <i class="fas fa-arrow-up-right-from-square"></i></a></p>
+    </div>`;
+  }
+})();
