@@ -1,17 +1,25 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-04T11:59:51.720Z",
+  "last_updated": "2026-12-04T12:02:41.848Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "Do Numbari (From “Mirzapur The Movie”)",
-    "artist": "Dhanda Nyoliwala",
-    "album": "Do Numbari (From “Mirzapur The Movie”) - Single",
-    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/4c/54/92/4c549254-a814-eb29-5143-4c1c5e934bcd/26UM1IM01491.rgb.jpg/512x512bb.jpg",
+    "title": "BLACK RIDE",
+    "artist": "Dhanda Nyoliwala & Hammy Muzic",
+    "album": "BLACK RIDE - Single",
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/00/ce/36/00ce3668-0448-2001-4afb-dc8ccc3f1a14/25UM1IM52042.rgb.jpg/512x512bb.jpg",
     "is_playing": true,
-    "started_at": "2026-12-04T11:59:51.631Z",
-    "duration_ms": 163739
+    "started_at": "2026-12-04T12:02:31.609Z",
+    "duration_ms": 169847
   },
   "recently_played": [
+    {
+      "title": "BLACK RIDE",
+      "artist": "Dhanda Nyoliwala & Hammy Muzic",
+      "album": "BLACK RIDE - Single",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/00/ce/36/00ce3668-0448-2001-4afb-dc8ccc3f1a14/25UM1IM52042.rgb.jpg/512x512bb.jpg",
+      "provider": "apple_music",
+      "played_at": "2026-12-04T12:02:31.609Z"
+    },
     {
       "title": "Do Numbari (From “Mirzapur The Movie”)",
       "artist": "Dhanda Nyoliwala",
@@ -83,14 +91,6 @@
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/4b/2a/5c/4b2a5caa-24f5-be60-c904-2fad7d72b3b3/cover.jpg/512x512bb.jpg",
       "provider": "apple_music",
       "played_at": "2026-12-04T11:40:55.108Z"
-    },
-    {
-      "title": "Jaat Gelya Yaari",
-      "artist": "Naveen Punia",
-      "album": "Jaat Gelya Yaari - Single",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e2/5b/44/e25b44c4-58d9-f3e5-aa30-b5e6488296a0/3617053566888_cover.jpg/512x512bb.jpg",
-      "provider": "apple_music",
-      "played_at": "2026-12-04T11:36:21.464Z"
     }
   ]
 }
