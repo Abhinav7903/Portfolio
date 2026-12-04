@@ -1,17 +1,25 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-04T11:41:35.234Z",
+  "last_updated": "2026-12-04T11:45:00.088Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "Pandeyji Ka Beta Hoon With Dialogues",
-    "artist": "Ritesh Pandey, Indu Sonali & Pradeep Panday Chintu",
-    "album": "Mai Re Mai Hamara Uhe Laiki Chahi (Original Motion Picture Soundtrack)",
-    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/4b/2a/5c/4b2a5caa-24f5-be60-c904-2fad7d72b3b3/cover.jpg/512x512bb.jpg",
-    "is_playing": true,
-    "started_at": "2026-12-04T11:40:55.108Z",
-    "duration_ms": 233047
+    "title": "Suit Suit (feat. Arjun) [from \"Hindi Medium\"]",
+    "artist": "Guru Randhawa",
+    "album": "Break Out Artist 2017 - Guru Randhawa",
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/7c/7c/69/7c7c69c5-53af-f768-4124-c3c76a5aa806/8903431663443_cover.jpg/512x512bb.jpg",
+    "is_playing": false,
+    "started_at": "2026-12-04T11:44:49.667Z",
+    "duration_ms": 190179
   },
   "recently_played": [
+    {
+      "title": "Suit Suit (feat. Arjun) [from \"Hindi Medium\"]",
+      "artist": "Guru Randhawa",
+      "album": "Break Out Artist 2017 - Guru Randhawa",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/7c/7c/69/7c7c69c5-53af-f768-4124-c3c76a5aa806/8903431663443_cover.jpg/512x512bb.jpg",
+      "provider": "apple_music",
+      "played_at": "2026-12-04T11:44:49.667Z"
+    },
     {
       "title": "Pandeyji Ka Beta Hoon With Dialogues",
       "artist": "Ritesh Pandey, Indu Sonali & Pradeep Panday Chintu",
@@ -83,14 +91,6 @@
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music60/v4/05/75/9d/05759d51-facb-2e55-4a86-84adcf9c34b7/8902894686877_cover.jpg/512x512bb.jpg",
       "provider": "apple_music",
       "played_at": "2026-12-04T08:00:41.408Z"
-    },
-    {
-      "title": "Aao Chalein",
-      "artist": "Taba Chake",
-      "album": "Bombay Dreams",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/dd/35/64/dd356494-7567-5210-ff3e-a90fd5c142e8/cover.jpg/512x512bb.jpg",
-      "provider": "apple_music",
-      "played_at": "2026-12-04T07:57:37.419Z"
     }
   ]
 }
