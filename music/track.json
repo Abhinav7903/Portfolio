@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-04T09:02:22.233Z",
+  "last_updated": "2026-12-04T11:12:12.846Z",
   "provider": "apple_music",
   "currently_playing": {
     "title": "Dupatta Tera Nau Rang Da",
@@ -8,8 +8,8 @@
     "album": "Partner (Original Motion Picture Soundtrack)",
     "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music18/v4/1c/19/79/1c197964-2718-ed49-f31a-13fc71739f95/8902894836487_cover.jpg/512x512bb.jpg",
     "is_playing": false,
-    "started_at": "2026-12-04T09:02:11.843Z",
-    "duration_ms": 303661
+    "started_at": "2026-12-04T11:12:02.036Z",
+    "duration_ms": 303000
   },
   "recently_played": [
     {
@@ -18,7 +18,7 @@
       "album": "Partner (Original Motion Picture Soundtrack)",
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music18/v4/1c/19/79/1c197964-2718-ed49-f31a-13fc71739f95/8902894836487_cover.jpg/512x512bb.jpg",
       "provider": "apple_music",
-      "played_at": "2026-12-04T08:27:26.553Z"
+      "played_at": "2026-12-04T11:12:02.036Z"
     },
     {
       "title": "Chubhur Chubhur Gade",
