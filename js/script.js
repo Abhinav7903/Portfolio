@@ -1655,17 +1655,16 @@ if (terminalText && terminalHistory && terminalBody) {
       grid.innerHTML = `<div class="blog-empty gc"><p>No posts found right now. <a href="https://medium.com/@abhinavashish4" target="_blank" rel="noopener noreferrer">Read on Medium</a>.</p></div>`;
       return;
     }
-    grid.innerHTML = items.slice(0, 4).map((post, i) => {
+    grid.innerHTML = items.slice(0, 3).map((post) => {
       const title = esc(post.title || 'Untitled');
       const link = esc(post.link || '#');
       const date = esc(fmtDate(post.pubDate || post.published || ''));
       const img = post.thumbnail ? `<img class="blog-card-image" src="${esc(post.thumbnail)}" alt="${title} cover" loading="lazy" decoding="async">` : '';
-      const tags = Array.isArray(post.categories) ? post.categories.slice(0,3).map(t => `<span class="blog-tag">${esc(t)}</span>`).join('') : '';
-      const ex = esc(excerpt(post.description || post.content || ''));
+      const tags = Array.isArray(post.categories) ? post.categories.slice(0,2).map(t => `<span class="blog-tag">${esc(t)}</span>`).join('') : '';
+      const ex = esc(excerpt(post.description || post.content || '', 120));
       const rt = esc(readTime(post.description || post.content || ''));
-      const featured = i === 0 ? ' featured blog-card-featured' : '';
       return `
-        <article class="blog-card gc${featured}" data-reveal>
+        <article class="blog-card gc" data-reveal>
           ${img}
           <div class="blog-card-body">
             <div class="blog-card-meta">
