@@ -1,17 +1,25 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-04T13:44:55.721Z",
+  "last_updated": "2026-12-04T13:46:52.517Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "Neeyum Naanum - Vocals Only",
-    "artist": "Anirudh Ravichander, Vignesh Shivan & Ency Latra",
-    "album": "Neeyum Naanum - Vocals Only - Single",
-    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/d6/27/9a/d6279a74-b8c1-1cf5-e724-1f1c99f64618/1200220563340.jpg/512x512bb.jpg",
+    "title": "Pahadon Mein (feat. Prakriti Giri)",
+    "artist": "Shankar Mahadevan & Sameer Anjaan",
+    "album": "Pahadon Mein (feat. Prakriti Giri) - Single",
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a7/b6/c9/a7b6c99d-d644-4b14-5b15-f786a152c321/8906221030357.jpg/512x512bb.jpg",
     "is_playing": true,
-    "started_at": "2026-12-04T13:44:55.567Z",
-    "duration_ms": 118996
+    "started_at": "2026-12-04T13:46:52.266Z",
+    "duration_ms": 254911
   },
   "recently_played": [
+    {
+      "title": "Pahadon Mein (feat. Prakriti Giri)",
+      "artist": "Shankar Mahadevan & Sameer Anjaan",
+      "album": "Pahadon Mein (feat. Prakriti Giri) - Single",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a7/b6/c9/a7b6c99d-d644-4b14-5b15-f786a152c321/8906221030357.jpg/512x512bb.jpg",
+      "provider": "apple_music",
+      "played_at": "2026-12-04T13:46:52.266Z"
+    },
     {
       "title": "Neeyum Naanum - Vocals Only",
       "artist": "Anirudh Ravichander, Vignesh Shivan & Ency Latra",
@@ -83,14 +91,6 @@
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/ad/8e/84/ad8e843a-b2a8-149e-658d-86d006b48fad/1200220493425.jpg/512x512bb.jpg",
       "provider": "apple_music",
       "played_at": "2026-12-04T13:24:03.231Z"
-    },
-    {
-      "title": "Tu Gailyan",
-      "artist": "Hellow Raja & MaxxTurnn",
-      "album": "Tu Gailyan - Single",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/8b/e3/f6/8be3f68e-fa00-5aa0-670b-9b18ea05b9b4/1200220531981.jpg/512x512bb.jpg",
-      "provider": "apple_music",
-      "played_at": "2026-12-04T13:19:20.328Z"
     }
   ]
 }
