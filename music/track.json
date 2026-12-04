@@ -1,15 +1,32 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-04T06:48:58.582Z",
+  "last_updated": "2026-12-04T07:39:26.312Z",
   "provider": "apple_music",
+  "currently_playing": {
+    "title": "Khudi",
+    "artist": "The Local Train",
+    "album": "Vaaqif",
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/6e/4c/59/6e4c59e9-342c-3da7-fc09-61959c95dcb5/197189936456.jpg/512x512bb.jpg",
+    "is_playing": true,
+    "started_at": "2026-12-04T07:39:19.907Z",
+    "duration_ms": 297000
+  },
   "recently_played": [
+    {
+      "title": "Khudi",
+      "artist": "The Local Train",
+      "album": "Vaaqif",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/6e/4c/59/6e4c59e9-342c-3da7-fc09-61959c95dcb5/197189936456.jpg/512x512bb.jpg",
+      "provider": "apple_music",
+      "played_at": "2026-12-04T07:39:19.907Z"
+    },
     {
       "title": "Die For You",
       "artist": "Joji",
       "album": "SMITHEREENS",
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/d0/2a/43/d02a433a-3ab8-9a94-b07d-1dc599b64966/93624864387.jpg/512x512bb.jpg",
       "provider": "apple_music",
-      "played_at": "2026-12-04T06:10:39.248Z"
+      "played_at": "2026-12-04T07:39:19.836Z"
     },
     {
       "title": "Nasha",
@@ -74,14 +91,6 @@
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/ce/19/f3/ce19f302-abe8-7b19-2053-635953a516e8/artwork.jpg/512x512bb.jpg",
       "provider": "apple_music",
       "played_at": "2026-12-03T14:55:27.901Z"
-    },
-    {
-      "title": "Such Keh Raha Hai",
-      "artist": "KK",
-      "album": "Rehnaa Hai Terre Dil Mein (Original Motion Picture Soundtrack)",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/0e/25/2b/0e252b14-76a3-1ef4-ab77-45f45637bbc5/196925034876.jpg/512x512bb.jpg",
-      "provider": "apple_music",
-      "played_at": "2026-12-03T14:50:02.082Z"
     }
   ]
 }
