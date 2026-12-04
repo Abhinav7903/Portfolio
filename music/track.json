@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-04T13:57:48.528Z",
+  "last_updated": "2026-12-04T13:58:12.736Z",
   "provider": "apple_music",
   "currently_playing": {
     "title": "Jhoom",
     "artist": "Ali Zafar",
     "album": "Jhoom",
     "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/8e/56/4c/8e564c25-0f3e-600f-8d57-21cf5cbda747/7316470424158.jpg/512x512bb.jpg",
-    "is_playing": true,
+    "is_playing": false,
     "started_at": "2026-12-04T13:52:54.320Z",
     "duration_ms": 389213
   },
