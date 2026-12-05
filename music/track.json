@@ -1,17 +1,33 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-05T08:19:12.313Z",
+  "last_updated": "2026-12-05T08:24:39.804Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "Hosh",
-    "artist": "Gajendra Verma & Showkidd",
+    "title": "Yeh Dil",
+    "artist": "Gajendra Verma, Showkidd & Diljan",
     "album": "In Between - EP",
     "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/c6/55/47/c655471f-861c-fde5-6b66-3b531a989e72/196875053002.jpg/512x512bb.jpg",
     "is_playing": true,
-    "started_at": "2026-12-05T08:19:12.053Z",
-    "duration_ms": 138726
+    "started_at": "2026-12-05T08:24:39.589Z",
+    "duration_ms": 191020
   },
   "recently_played": [
+    {
+      "title": "Yeh Dil",
+      "artist": "Gajendra Verma, Showkidd & Diljan",
+      "album": "In Between - EP",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/c6/55/47/c655471f-861c-fde5-6b66-3b531a989e72/196875053002.jpg/512x512bb.jpg",
+      "provider": "apple_music",
+      "played_at": "2026-12-05T08:24:39.589Z"
+    },
+    {
+      "title": "Sajaniya",
+      "artist": "Gajendra Verma",
+      "album": "In Between - EP",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/c6/55/47/c655471f-861c-fde5-6b66-3b531a989e72/196875053002.jpg/512x512bb.jpg",
+      "provider": "apple_music",
+      "played_at": "2026-12-05T08:21:52.578Z"
+    },
     {
       "title": "Hosh",
       "artist": "Gajendra Verma & Showkidd",
@@ -27,22 +43,6 @@
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/c6/55/47/c655471f-861c-fde5-6b66-3b531a989e72/196875053002.jpg/512x512bb.jpg",
       "provider": "apple_music",
       "played_at": "2026-12-05T08:16:13.202Z"
-    },
-    {
-      "title": "Yeh Dil",
-      "artist": "Gajendra Verma, Showkidd & Diljan",
-      "album": "In Between - EP",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/c6/55/47/c655471f-861c-fde5-6b66-3b531a989e72/196875053002.jpg/512x512bb.jpg",
-      "provider": "apple_music",
-      "played_at": "2026-12-05T08:13:07.494Z"
-    },
-    {
-      "title": "Sajaniya",
-      "artist": "Gajendra Verma",
-      "album": "In Between - EP",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/c6/55/47/c655471f-861c-fde5-6b66-3b531a989e72/196875053002.jpg/512x512bb.jpg",
-      "provider": "apple_music",
-      "played_at": "2026-12-05T08:10:20.537Z"
     },
     {
       "title": "Jhoom",
