@@ -1,17 +1,25 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-05T10:12:40.796Z",
+  "last_updated": "2026-12-05T10:13:25.232Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "Top Fella",
-    "artist": "Karan Aujla & MXRCI",
-    "album": "Top Fella - Single",
-    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/5e/a0/99/5ea09980-2f57-46e8-9c66-a4c6986615aa/5063960832499_cover.jpg/512x512bb.jpg",
+    "title": "IDK HOW",
+    "artist": "Karan Aujla",
+    "album": "Four Me (Apple Music Edition) - EP",
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/c2/ce/a0/c2cea088-dbde-43db-346f-e536058fdcfb/5063483978438_cover.jpg/512x512bb.jpg",
     "is_playing": true,
-    "started_at": "2026-12-05T10:12:30.315Z",
-    "duration_ms": 201125
+    "started_at": "2026-12-05T10:13:14.630Z",
+    "duration_ms": 175599
   },
   "recently_played": [
+    {
+      "title": "IDK HOW",
+      "artist": "Karan Aujla",
+      "album": "Four Me (Apple Music Edition) - EP",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/c2/ce/a0/c2cea088-dbde-43db-346f-e536058fdcfb/5063483978438_cover.jpg/512x512bb.jpg",
+      "provider": "apple_music",
+      "played_at": "2026-12-05T10:13:14.630Z"
+    },
     {
       "title": "Top Fella",
       "artist": "Karan Aujla & MXRCI",
@@ -83,14 +91,6 @@
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/4f/d6/06/4fd60662-385f-cfc4-e73c-2832ebd58d2d/5021732829061.jpg/512x512bb.jpg",
       "provider": "apple_music",
       "played_at": "2026-12-05T09:11:41.603Z"
-    },
-    {
-      "title": "Haan Haige Aa",
-      "artist": "Karan Aujla & Gurlej Akhtar",
-      "album": "Haan Haige Aa - Single",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/8f/a3/5f/8fa35f05-602c-0268-0cfe-c03b3c6842d0/8905285012873_cover.jpg/512x512bb.jpg",
-      "provider": "apple_music",
-      "played_at": "2026-12-05T09:08:16.143Z"
     }
   ]
 }
