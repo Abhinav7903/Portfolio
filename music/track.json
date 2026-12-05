@@ -1,24 +1,22 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-05T08:36:56.369Z",
+  "last_updated": "2026-12-05T08:37:19.959Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "Moves",
-    "artist": "Shubh",
-    "album": "Chapter IV - EP",
-    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/6f/c0/58/6fc0580d-5cfc-0358-87f7-d7fe6c4bd001/820200882387.jpg/512x512bb.jpg",
-    "is_playing": false,
-    "started_at": "2026-12-05T08:36:44.993Z",
-    "duration_ms": 160043
+    "title": "Ashke",
+    "artist": "Karan Aujla & MXRCI",
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/b0/f5/d9/b0f5d9e9-9726-a8c2-0383-b1b45eb16e7c/GXLEZ2658673.jpg/512x512mv.jpg",
+    "is_playing": true,
+    "started_at": "2026-12-05T08:37:14.985Z",
+    "duration_ms": 218000
   },
   "recently_played": [
     {
-      "title": "Moves",
-      "artist": "Shubh",
-      "album": "Chapter IV - EP",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/6f/c0/58/6fc0580d-5cfc-0358-87f7-d7fe6c4bd001/820200882387.jpg/512x512bb.jpg",
+      "title": "Ashke",
+      "artist": "Karan Aujla & MXRCI",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/b0/f5/d9/b0f5d9e9-9726-a8c2-0383-b1b45eb16e7c/GXLEZ2658673.jpg/512x512mv.jpg",
       "provider": "apple_music",
-      "played_at": "2026-12-05T08:36:44.993Z"
+      "played_at": "2026-12-05T08:37:14.985Z"
     },
     {
       "title": "Ashke",
@@ -26,7 +24,15 @@
       "album": "AUJLA SZN 1 - EP",
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f7/6d/78/f76d78c5-cc9c-f2d6-8603-ba690eaa5c7d/5064089826918_cover.jpg/512x512bb.jpg",
       "provider": "apple_music",
-      "played_at": "2026-12-05T08:36:32.022Z"
+      "played_at": "2026-12-05T08:37:08.616Z"
+    },
+    {
+      "title": "Moves",
+      "artist": "Shubh",
+      "album": "Chapter IV - EP",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/6f/c0/58/6fc0580d-5cfc-0358-87f7-d7fe6c4bd001/820200882387.jpg/512x512bb.jpg",
+      "provider": "apple_music",
+      "played_at": "2026-12-05T08:36:44.993Z"
     },
     {
       "title": "Sahra",
@@ -83,14 +89,6 @@
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/24/b7/c5/24b7c575-6e67-e5ea-2419-7d8aebb9c90f/8902894621069_cover.jpg/512x512bb.jpg",
       "provider": "apple_music",
       "played_at": "2026-12-04T14:14:52.646Z"
-    },
-    {
-      "title": "Banjaara Mai Tera",
-      "artist": "Banjaare & Roni",
-      "album": "Banjaara Mai Tera - Single",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/68/fd/a0/68fda0a5-c529-98d0-51ac-5c6f8336697b/196874991695.jpg/512x512bb.jpg",
-      "provider": "apple_music",
-      "played_at": "2026-12-04T13:51:00.604Z"
     }
   ]
 }
