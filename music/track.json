@@ -1,17 +1,25 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-05T10:02:05.689Z",
+  "last_updated": "2026-12-05T10:04:59.715Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "Low Fade",
-    "artist": "Karan Aujla & MXRCI",
-    "album": "Low Fade - Single",
-    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/57/c5/90/57c590ec-7991-aab9-f3a9-59ae74e8ed96/5064020420892_cover.jpg/512x512bb.jpg",
+    "title": "Jee Ni Lagda",
+    "artist": "Karan Aujla & Ikky",
+    "album": "Making Memories",
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/18/d2/f5/18d2f5df-7587-d690-8b55-10951cd45b8d/5054197755538_cover.jpg/512x512bb.jpg",
     "is_playing": true,
-    "started_at": "2026-12-05T10:02:05.280Z",
-    "duration_ms": 175816
+    "started_at": "2026-12-05T10:04:59.482Z",
+    "duration_ms": 139450
   },
   "recently_played": [
+    {
+      "title": "Jee Ni Lagda",
+      "artist": "Karan Aujla & Ikky",
+      "album": "Making Memories",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/18/d2/f5/18d2f5df-7587-d690-8b55-10951cd45b8d/5054197755538_cover.jpg/512x512bb.jpg",
+      "provider": "apple_music",
+      "played_at": "2026-12-05T10:04:59.482Z"
+    },
     {
       "title": "Low Fade",
       "artist": "Karan Aujla & MXRCI",
@@ -83,14 +91,6 @@
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/0b/c2/e6/0bc2e611-ef63-b23c-fbad-1d0523463da2/22UM1IM39836.rgb.jpg/512x512bb.jpg",
       "provider": "apple_music",
       "played_at": "2026-12-05T08:59:14.707Z"
-    },
-    {
-      "title": "5-7",
-      "artist": "Karan Aujla & MXRCI",
-      "album": "5-7 - Single",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/d0/8e/79/d08e797b-06b0-83bb-77a7-d836caf28d9f/5063904877791_cover.jpg/512x512bb.jpg",
-      "provider": "apple_music",
-      "played_at": "2026-12-05T08:56:43.810Z"
     }
   ]
 }
