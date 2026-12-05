@@ -1,17 +1,25 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-05T09:05:17.488Z",
+  "last_updated": "2026-12-05T09:08:26.509Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "I Really Do...",
-    "artist": "Karan Aujla & Ikky",
-    "album": "P-POP CULTURE",
-    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/06/bd/e1/06bde161-335b-87fa-650a-f0d04bd9f55d/5021732889621.jpg/512x512bb.jpg",
+    "title": "Haan Haige Aa",
+    "artist": "Karan Aujla & Gurlej Akhtar",
+    "album": "Haan Haige Aa - Single",
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/8f/a3/5f/8fa35f05-602c-0268-0cfe-c03b3c6842d0/8905285012873_cover.jpg/512x512bb.jpg",
     "is_playing": true,
-    "started_at": "2026-12-05T09:05:07.294Z",
-    "duration_ms": 193885
+    "started_at": "2026-12-05T09:08:16.143Z",
+    "duration_ms": 209916
   },
   "recently_played": [
+    {
+      "title": "Haan Haige Aa",
+      "artist": "Karan Aujla & Gurlej Akhtar",
+      "album": "Haan Haige Aa - Single",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/8f/a3/5f/8fa35f05-602c-0268-0cfe-c03b3c6842d0/8905285012873_cover.jpg/512x512bb.jpg",
+      "provider": "apple_music",
+      "played_at": "2026-12-05T09:08:16.143Z"
+    },
     {
       "title": "I Really Do...",
       "artist": "Karan Aujla & Ikky",
@@ -83,13 +91,6 @@
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/06/bd/e1/06bde161-335b-87fa-650a-f0d04bd9f55d/5021732889621.jpg/512x512bb.jpg",
       "provider": "apple_music",
       "played_at": "2026-12-05T08:37:44.586Z"
-    },
-    {
-      "title": "Ashke",
-      "artist": "Karan Aujla & MXRCI",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/b0/f5/d9/b0f5d9e9-9726-a8c2-0383-b1b45eb16e7c/GXLEZ2658673.jpg/512x512mv.jpg",
-      "provider": "apple_music",
-      "played_at": "2026-12-05T08:37:14.985Z"
     }
   ]
 }
