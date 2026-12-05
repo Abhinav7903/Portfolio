@@ -1,17 +1,25 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-05T07:48:14.099Z",
+  "last_updated": "2026-12-05T07:51:11.486Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "Sahra",
-    "artist": "Gajendra Verma & Jivitesh Kharbanda",
+    "title": "Hosh",
+    "artist": "Gajendra Verma & Showkidd",
     "album": "In Between - EP",
     "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/c6/55/47/c655471f-861c-fde5-6b66-3b531a989e72/196875053002.jpg/512x512bb.jpg",
     "is_playing": true,
-    "started_at": "2026-12-05T07:48:09.103Z",
-    "duration_ms": 178000
+    "started_at": "2026-12-05T07:51:11.365Z",
+    "duration_ms": 138770
   },
   "recently_played": [
+    {
+      "title": "Hosh",
+      "artist": "Gajendra Verma & Showkidd",
+      "album": "In Between - EP",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/c6/55/47/c655471f-861c-fde5-6b66-3b531a989e72/196875053002.jpg/512x512bb.jpg",
+      "provider": "apple_music",
+      "played_at": "2026-12-05T07:51:11.365Z"
+    },
     {
       "title": "Sahra",
       "artist": "Gajendra Verma & Jivitesh Kharbanda",
@@ -83,14 +91,6 @@
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f7/6d/78/f76d78c5-cc9c-f2d6-8603-ba690eaa5c7d/5064089826918_cover.jpg/512x512bb.jpg",
       "provider": "apple_music",
       "played_at": "2026-12-04T13:40:34.332Z"
-    },
-    {
-      "title": "Copy Ram Ki (feat. Kavita Joshi)",
-      "artist": "Ajay Hooda, Harjeet Deewana & Komal Chaudhary",
-      "album": "Copy Ram Ki (feat. Kavita Joshi) - Single",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ad/0b/0a/ad0b0afc-13ee-99b0-1879-996998131f0e/6161127406176.jpg/512x512bb.jpg",
-      "provider": "apple_music",
-      "played_at": "2026-12-04T13:37:44.475Z"
     }
   ]
 }
