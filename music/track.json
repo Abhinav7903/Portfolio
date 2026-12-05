@@ -1,17 +1,25 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-05T09:08:26.509Z",
+  "last_updated": "2026-12-05T09:11:51.941Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "Haan Haige Aa",
-    "artist": "Karan Aujla & Gurlej Akhtar",
-    "album": "Haan Haige Aa - Single",
-    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/8f/a3/5f/8fa35f05-602c-0268-0cfe-c03b3c6842d0/8905285012873_cover.jpg/512x512bb.jpg",
+    "title": "At Peace",
+    "artist": "Karan Aujla & Ikky",
+    "album": "At Peace - Single",
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/4f/d6/06/4fd60662-385f-cfc4-e73c-2832ebd58d2d/5021732829061.jpg/512x512bb.jpg",
     "is_playing": true,
-    "started_at": "2026-12-05T09:08:16.143Z",
-    "duration_ms": 209916
+    "started_at": "2026-12-05T09:11:41.603Z",
+    "duration_ms": 164086
   },
   "recently_played": [
+    {
+      "title": "At Peace",
+      "artist": "Karan Aujla & Ikky",
+      "album": "At Peace - Single",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/4f/d6/06/4fd60662-385f-cfc4-e73c-2832ebd58d2d/5021732829061.jpg/512x512bb.jpg",
+      "provider": "apple_music",
+      "played_at": "2026-12-05T09:11:41.603Z"
+    },
     {
       "title": "Haan Haige Aa",
       "artist": "Karan Aujla & Gurlej Akhtar",
@@ -83,14 +91,6 @@
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/cd/df/5a/cddf5a8c-464e-3958-cf4a-7fac9e490aa5/5063616597178_cover.jpg/512x512bb.jpg",
       "provider": "apple_music",
       "played_at": "2026-12-05T08:41:00.432Z"
-    },
-    {
-      "title": "I'ma Do My Thiiing",
-      "artist": "Karan Aujla & Ikky",
-      "album": "P-POP CULTURE",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/06/bd/e1/06bde161-335b-87fa-650a-f0d04bd9f55d/5021732889621.jpg/512x512bb.jpg",
-      "provider": "apple_music",
-      "played_at": "2026-12-05T08:37:44.586Z"
     }
   ]
 }
