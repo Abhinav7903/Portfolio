@@ -1,17 +1,25 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-05T10:46:24.525Z",
+  "last_updated": "2026-12-05T10:49:03.975Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "Судно (Борис Рыжий)",
-    "artist": "Molchat Doma",
-    "album": "Этажи",
-    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/70/46/b4/7046b4a9-14aa-af8f-e273-07b4d45a0c0a/cover.jpg/512x512bb.jpg",
+    "title": "Kosandra",
+    "artist": "Miyagi & Andy Panda",
+    "album": "Kosandra - Single",
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/1c/5e/53/1c5e53e5-24ed-2b7c-17ba-f946b7d0b324/cover.jpg/512x512bb.jpg",
     "is_playing": true,
-    "started_at": "2026-12-05T10:46:13.472Z",
-    "duration_ms": 141000
+    "started_at": "2026-12-05T10:48:53.590Z",
+    "duration_ms": 221000
   },
   "recently_played": [
+    {
+      "title": "Kosandra",
+      "artist": "Miyagi & Andy Panda",
+      "album": "Kosandra - Single",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/1c/5e/53/1c5e53e5-24ed-2b7c-17ba-f946b7d0b324/cover.jpg/512x512bb.jpg",
+      "provider": "apple_music",
+      "played_at": "2026-12-05T10:48:53.590Z"
+    },
     {
       "title": "Судно (Борис Рыжий)",
       "artist": "Molchat Doma",
@@ -83,14 +91,6 @@
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/18/d2/f5/18d2f5df-7587-d690-8b55-10951cd45b8d/5054197755538_cover.jpg/512x512bb.jpg",
       "provider": "apple_music",
       "played_at": "2026-12-05T10:04:59.482Z"
-    },
-    {
-      "title": "Low Fade",
-      "artist": "Karan Aujla & MXRCI",
-      "album": "Low Fade - Single",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/57/c5/90/57c590ec-7991-aab9-f3a9-59ae74e8ed96/5064020420892_cover.jpg/512x512bb.jpg",
-      "provider": "apple_music",
-      "played_at": "2026-12-05T10:02:05.280Z"
     }
   ]
 }
