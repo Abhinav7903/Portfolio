@@ -1,17 +1,25 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-05T08:53:53.624Z",
+  "last_updated": "2026-12-05T08:58:25.848Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "On Top",
-    "artist": "Karan Aujla",
-    "album": "On Top - Single",
-    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ca/87/d4/ca87d416-2021-0eb1-f36a-fe01998c738d/5059950896060_cover.jpg/512x512bb.jpg",
+    "title": "5-7",
+    "artist": "Karan Aujla & MXRCI",
+    "album": "5-7 - Single",
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/d0/8e/79/d08e797b-06b0-83bb-77a7-d836caf28d9f/5063904877791_cover.jpg/512x512bb.jpg",
     "is_playing": true,
-    "started_at": "2026-12-05T08:53:43.402Z",
-    "duration_ms": 183476
+    "started_at": "2026-12-05T08:56:43.810Z",
+    "duration_ms": 154149
   },
   "recently_played": [
+    {
+      "title": "5-7",
+      "artist": "Karan Aujla & MXRCI",
+      "album": "5-7 - Single",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/d0/8e/79/d08e797b-06b0-83bb-77a7-d836caf28d9f/5063904877791_cover.jpg/512x512bb.jpg",
+      "provider": "apple_music",
+      "played_at": "2026-12-05T08:56:43.810Z"
+    },
     {
       "title": "On Top",
       "artist": "Karan Aujla",
@@ -82,14 +90,6 @@
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/c6/55/47/c655471f-861c-fde5-6b66-3b531a989e72/196875053002.jpg/512x512bb.jpg",
       "provider": "apple_music",
       "played_at": "2026-12-05T08:27:45.452Z"
-    },
-    {
-      "title": "Yeh Dil",
-      "artist": "Gajendra Verma, Showkidd & Diljan",
-      "album": "In Between - EP",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/c6/55/47/c655471f-861c-fde5-6b66-3b531a989e72/196875053002.jpg/512x512bb.jpg",
-      "provider": "apple_music",
-      "played_at": "2026-12-05T08:24:39.589Z"
     }
   ]
 }
