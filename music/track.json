@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-05T08:03:31.114Z",
+  "last_updated": "2026-12-05T08:03:44.016Z",
   "provider": "apple_music",
   "currently_playing": {
     "title": "Hosh",
     "artist": "Gajendra Verma & Showkidd",
     "album": "In Between - EP",
     "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/c6/55/47/c655471f-861c-fde5-6b66-3b531a989e72/196875053002.jpg/512x512bb.jpg",
-    "is_playing": false,
+    "is_playing": true,
     "started_at": "2026-12-05T08:02:21.544Z",
     "duration_ms": 138726
   },
