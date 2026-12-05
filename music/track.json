@@ -1,16 +1,7 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-05T13:18:02.208Z",
+  "last_updated": "2026-12-05T13:28:07.276Z",
   "provider": "apple_music",
-  "currently_playing": {
-    "title": "Кобра",
-    "artist": "Ислам Итляшев",
-    "album": "Кобра - Single",
-    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/df/54/44/df5444bc-1b14-b0f8-1e2a-4d6887d841a0/cover.jpg/512x512bb.jpg",
-    "is_playing": false,
-    "started_at": "2026-12-05T13:17:51.903Z",
-    "duration_ms": 173076
-  },
   "recently_played": [
     {
       "title": "Кобра",
