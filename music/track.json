@@ -1,17 +1,25 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-05T08:37:56.050Z",
+  "last_updated": "2026-12-05T08:41:11.812Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "I'ma Do My Thiiing",
-    "artist": "Karan Aujla & Ikky",
-    "album": "P-POP CULTURE",
-    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/06/bd/e1/06bde161-335b-87fa-650a-f0d04bd9f55d/5021732889621.jpg/512x512bb.jpg",
+    "title": "Wavy",
+    "artist": "Karan Aujla & Jay Trak",
+    "album": "Wavy - Single",
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/cd/df/5a/cddf5a8c-464e-3958-cf4a-7fac9e490aa5/5063616597178_cover.jpg/512x512bb.jpg",
     "is_playing": true,
-    "started_at": "2026-12-05T08:37:44.586Z",
-    "duration_ms": 193000
+    "started_at": "2026-12-05T08:41:00.432Z",
+    "duration_ms": 161047
   },
   "recently_played": [
+    {
+      "title": "Wavy",
+      "artist": "Karan Aujla & Jay Trak",
+      "album": "Wavy - Single",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/cd/df/5a/cddf5a8c-464e-3958-cf4a-7fac9e490aa5/5063616597178_cover.jpg/512x512bb.jpg",
+      "provider": "apple_music",
+      "played_at": "2026-12-05T08:41:00.432Z"
+    },
     {
       "title": "I'ma Do My Thiiing",
       "artist": "Karan Aujla & Ikky",
@@ -82,14 +90,6 @@
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/8e/56/4c/8e564c25-0f3e-600f-8d57-21cf5cbda747/7316470424158.jpg/512x512bb.jpg",
       "provider": "apple_music",
       "played_at": "2026-12-05T07:48:09.052Z"
-    },
-    {
-      "title": "Bairan",
-      "artist": "Banjaare",
-      "album": "Bairan - Single",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/3c/bd/01/3cbd01ad-1bbd-14b5-fb72-1d61c101d49d/821530642238.jpg/512x512bb.jpg",
-      "provider": "apple_music",
-      "played_at": "2026-12-04T14:19:47.205Z"
     }
   ]
 }
