@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-05T09:14:34.456Z",
+  "last_updated": "2026-12-05T09:28:02.980Z",
   "provider": "apple_music",
   "currently_playing": {
     "title": "Rim vs Jhanjar",
     "artist": "Karan Aujla & Deep Jandu",
     "album": "Rim vs Jhanjar - Single",
     "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/cd/ba/73/cdba7389-6dc9-17e9-f119-3f77f38f41fa/cover.jpg/512x512bb.jpg",
-    "is_playing": true,
-    "started_at": "2026-12-05T09:14:24.181Z",
+    "is_playing": false,
+    "started_at": "2026-12-05T09:28:01.889Z",
     "duration_ms": 199730
   },
   "recently_played": [
