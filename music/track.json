@@ -1,32 +1,32 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-05T13:17:05.861Z",
+  "last_updated": "2026-12-05T13:18:02.208Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "Kosandra",
-    "artist": "Miyagi & Andy Panda",
-    "album": "Kosandra - Single",
-    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/1c/5e/53/1c5e53e5-24ed-2b7c-17ba-f946b7d0b324/cover.jpg/512x512bb.jpg",
-    "is_playing": true,
-    "started_at": "2026-12-05T13:16:55.306Z",
-    "duration_ms": 221378
+    "title": "Кобра",
+    "artist": "Ислам Итляшев",
+    "album": "Кобра - Single",
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/df/54/44/df5444bc-1b14-b0f8-1e2a-4d6887d841a0/cover.jpg/512x512bb.jpg",
+    "is_playing": false,
+    "started_at": "2026-12-05T13:17:51.903Z",
+    "duration_ms": 173076
   },
   "recently_played": [
-    {
-      "title": "Kosandra",
-      "artist": "Miyagi & Andy Panda",
-      "album": "Kosandra - Single",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/1c/5e/53/1c5e53e5-24ed-2b7c-17ba-f946b7d0b324/cover.jpg/512x512bb.jpg",
-      "provider": "apple_music",
-      "played_at": "2026-12-05T13:16:55.306Z"
-    },
     {
       "title": "Кобра",
       "artist": "Ислам Итляшев",
       "album": "Кобра - Single",
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/df/54/44/df5444bc-1b14-b0f8-1e2a-4d6887d841a0/cover.jpg/512x512bb.jpg",
       "provider": "apple_music",
-      "played_at": "2026-12-05T10:52:37.157Z"
+      "played_at": "2026-12-05T13:17:51.903Z"
+    },
+    {
+      "title": "Kosandra",
+      "artist": "Miyagi & Andy Panda",
+      "album": "Kosandra - Single",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/1c/5e/53/1c5e53e5-24ed-2b7c-17ba-f946b7d0b324/cover.jpg/512x512bb.jpg",
+      "provider": "apple_music",
+      "played_at": "2026-12-05T13:17:51.810Z"
     },
     {
       "title": "Судно (Борис Рыжий)",
