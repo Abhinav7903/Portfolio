@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-05T07:48:08.659Z",
+  "last_updated": "2026-12-05T07:48:14.099Z",
   "provider": "apple_music",
   "currently_playing": {
     "title": "Sahra",
@@ -8,7 +8,7 @@
     "album": "In Between - EP",
     "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/c6/55/47/c655471f-861c-fde5-6b66-3b531a989e72/196875053002.jpg/512x512bb.jpg",
     "is_playing": true,
-    "started_at": "2026-12-05T07:48:09.147Z",
+    "started_at": "2026-12-05T07:48:09.103Z",
     "duration_ms": 178000
   },
   "recently_played": [
@@ -18,7 +18,7 @@
       "album": "In Between - EP",
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/c6/55/47/c655471f-861c-fde5-6b66-3b531a989e72/196875053002.jpg/512x512bb.jpg",
       "provider": "apple_music",
-      "played_at": "2026-12-05T07:48:09.147Z"
+      "played_at": "2026-12-05T07:48:09.170Z"
     },
     {
       "title": "Jhoom",
@@ -26,7 +26,7 @@
       "album": "Jhoom",
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/8e/56/4c/8e564c25-0f3e-600f-8d57-21cf5cbda747/7316470424158.jpg/512x512bb.jpg",
       "provider": "apple_music",
-      "played_at": "2026-12-05T07:48:08.959Z"
+      "played_at": "2026-12-05T07:48:09.052Z"
     },
     {
       "title": "Bairan",
