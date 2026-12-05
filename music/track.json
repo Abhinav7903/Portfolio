@@ -1,17 +1,25 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-05T10:07:27.449Z",
+  "last_updated": "2026-12-05T10:11:30.827Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "52 Bars",
-    "artist": "Karan Aujla & Ikky",
-    "album": "Four You - EP",
-    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/fc/bc/64/fcbc6417-8a88-7b5e-4490-8f53e537ffb0/859770181552_cover.jpg/512x512bb.jpg",
+    "title": "Game Over",
+    "artist": "Karan Aujla",
+    "album": "Way Ahead - EP",
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/c3/8c/79/c38c794e-bc01-431d-90ba-022cc130a3c6/859761929279_cover.jpg/512x512bb.jpg",
     "is_playing": true,
-    "started_at": "2026-12-05T10:07:16.925Z",
-    "duration_ms": 214072
+    "started_at": "2026-12-05T10:10:49.705Z",
+    "duration_ms": 155007
   },
   "recently_played": [
+    {
+      "title": "Game Over",
+      "artist": "Karan Aujla",
+      "album": "Way Ahead - EP",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/c3/8c/79/c38c794e-bc01-431d-90ba-022cc130a3c6/859761929279_cover.jpg/512x512bb.jpg",
+      "provider": "apple_music",
+      "played_at": "2026-12-05T10:10:49.705Z"
+    },
     {
       "title": "52 Bars",
       "artist": "Karan Aujla & Ikky",
@@ -83,14 +91,6 @@
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/06/bd/e1/06bde161-335b-87fa-650a-f0d04bd9f55d/5021732889621.jpg/512x512bb.jpg",
       "provider": "apple_music",
       "played_at": "2026-12-05T09:05:07.294Z"
-    },
-    {
-      "title": "Sifar Safar",
-      "artist": "Karan Aujla",
-      "album": "Sifar Safar - Single",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/b5/a1/5f/b5a15f57-7184-47a6-564e-272d515b4810/5063616203642_cover.jpg/512x512bb.jpg",
-      "provider": "apple_music",
-      "played_at": "2026-12-05T09:02:09.616Z"
     }
   ]
 }
