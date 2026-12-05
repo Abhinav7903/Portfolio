@@ -1,24 +1,32 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-05T10:16:41.134Z",
+  "last_updated": "2026-12-05T10:20:27.265Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "WYTB",
-    "artist": "Karan Aujla",
-    "album": "WYTB - Single",
-    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/54/e6/18/54e6182f-3fa3-f76d-bd04-51cb3587e4fb/859767876478_cover.jpg/512x512bb.jpg",
+    "title": "Maruti",
+    "artist": "Dhanda Nyoliwala, Ron Likhari & Miki Malang",
+    "album": "Maruti - Single",
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/a3/62/53/a3625300-63d6-fb99-9ed4-e70258d08ac6/25UM1IM24416.rgb.jpg/512x512bb.jpg",
     "is_playing": true,
-    "started_at": "2026-12-05T10:15:40.722Z",
-    "duration_ms": 200860
+    "started_at": "2026-12-05T10:16:50.297Z",
+    "duration_ms": 213000
   },
   "recently_played": [
+    {
+      "title": "Maruti",
+      "artist": "Dhanda Nyoliwala, Ron Likhari & Miki Malang",
+      "album": "Maruti - Single",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/a3/62/53/a3625300-63d6-fb99-9ed4-e70258d08ac6/25UM1IM24416.rgb.jpg/512x512bb.jpg",
+      "provider": "apple_music",
+      "played_at": "2026-12-05T10:16:50.433Z"
+    },
     {
       "title": "WYTB",
       "artist": "Karan Aujla",
       "album": "WYTB - Single",
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/54/e6/18/54e6182f-3fa3-f76d-bd04-51cb3587e4fb/859767876478_cover.jpg/512x512bb.jpg",
       "provider": "apple_music",
-      "played_at": "2026-12-05T10:15:40.722Z"
+      "played_at": "2026-12-05T10:16:50.279Z"
     },
     {
       "title": "IDK HOW",
@@ -83,14 +91,6 @@
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/48/7c/36/487c3668-f7a4-4b1a-e09e-c74dae124dd9/5063483578089_cover.jpg/512x512bb.jpg",
       "provider": "apple_music",
       "played_at": "2026-12-05T09:55:29.427Z"
-    },
-    {
-      "title": "Rim vs Jhanjar",
-      "artist": "Karan Aujla & Deep Jandu",
-      "album": "Rim vs Jhanjar - Single",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/cd/ba/73/cdba7389-6dc9-17e9-f119-3f77f38f41fa/cover.jpg/512x512bb.jpg",
-      "provider": "apple_music",
-      "played_at": "2026-12-05T09:14:24.181Z"
     }
   ]
 }
