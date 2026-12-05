@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-05T10:49:03.975Z",
+  "last_updated": "2026-12-05T10:55:28.545Z",
   "provider": "apple_music",
   "currently_playing": {
     "title": "Kosandra",
@@ -8,8 +8,8 @@
     "album": "Kosandra - Single",
     "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/1c/5e/53/1c5e53e5-24ed-2b7c-17ba-f946b7d0b324/cover.jpg/512x512bb.jpg",
     "is_playing": true,
-    "started_at": "2026-12-05T10:48:53.590Z",
-    "duration_ms": 221000
+    "started_at": "2026-12-05T10:55:28.344Z",
+    "duration_ms": 221378
   },
   "recently_played": [
     {
@@ -18,7 +18,15 @@
       "album": "Kosandra - Single",
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/1c/5e/53/1c5e53e5-24ed-2b7c-17ba-f946b7d0b324/cover.jpg/512x512bb.jpg",
       "provider": "apple_music",
-      "played_at": "2026-12-05T10:48:53.590Z"
+      "played_at": "2026-12-05T10:55:28.344Z"
+    },
+    {
+      "title": "Кобра",
+      "artist": "Ислам Итляшев",
+      "album": "Кобра - Single",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/df/54/44/df5444bc-1b14-b0f8-1e2a-4d6887d841a0/cover.jpg/512x512bb.jpg",
+      "provider": "apple_music",
+      "played_at": "2026-12-05T10:52:37.157Z"
     },
     {
       "title": "Судно (Борис Рыжий)",
@@ -83,14 +91,6 @@
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/fc/bc/64/fcbc6417-8a88-7b5e-4490-8f53e537ffb0/859770181552_cover.jpg/512x512bb.jpg",
       "provider": "apple_music",
       "played_at": "2026-12-05T10:07:16.925Z"
-    },
-    {
-      "title": "Jee Ni Lagda",
-      "artist": "Karan Aujla & Ikky",
-      "album": "Making Memories",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/18/d2/f5/18d2f5df-7587-d690-8b55-10951cd45b8d/5054197755538_cover.jpg/512x512bb.jpg",
-      "provider": "apple_music",
-      "played_at": "2026-12-05T10:04:59.482Z"
     }
   ]
 }
