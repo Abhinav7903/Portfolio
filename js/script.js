@@ -1233,6 +1233,8 @@ if (terminalText && terminalHistory && terminalBody) {
 
   async function loadMusic() {
     const LOCAL_URL = 'music/track.json';
+    const RAW_URL =
+      'https://raw.githubusercontent.com/Abhinav7903/Portfolio/main/music/track.json';
     const API_URL =
       'https://api.github.com/repos/Abhinav7903/Portfolio/contents/music/track.json?ref=main';
 
@@ -1245,28 +1247,55 @@ if (terminalText && terminalHistory && terminalBody) {
       return JSON.parse(new TextDecoder().decode(bytes));
     };
 
+    const isValidData = (data) =>
+      Boolean(data) && typeof data === 'object' && !Array.isArray(data);
+
+    /* Live data straight from main — no rebuild needed. */
+    const loadFromRaw = async () => {
+      const res = await fetch(`${RAW_URL}?t=${Date.now()}`, { cache: 'no-store' });
+      if (!res.ok) throw new Error(`HTTP ${res.status}`);
+      const data = await res.json();
+      if (!isValidData(data)) throw new Error('Invalid music data');
+      return data;
+    };
+
+    /* Same live data via the GitHub contents API. */
+    const loadFromApi = async () => {
+      const res = await fetch(API_URL, {
+        cache: 'no-store',
+        headers: { Accept: 'application/vnd.github+json' },
+      });
+      if (!res.ok) throw new Error(`HTTP ${res.status}`);
+      const data = parseGithubFile(await res.json());
+      if (!isValidData(data)) throw new Error('Invalid music data');
+      return data;
+    };
+
+    /* Last resort: the copy bundled with the deployed site. */
+    const loadFromLocal = async () => {
+      const res = await fetch(LOCAL_URL, { cache: 'no-store' });
+      if (!res.ok) throw new Error(`HTTP ${res.status}`);
+      const data = await res.json();
+      if (!isValidData(data)) throw new Error('Invalid music data');
+      return data;
+    };
+
     const loadData = async () => {
-      try {
-        const res = await fetch(LOCAL_URL, { cache: 'no-store' });
-        if (!res.ok) throw new Error(`HTTP ${res.status}`);
-        const data = await res.json();
-        if (!data || typeof data !== 'object' || Array.isArray(data)) {
-          throw new Error('Invalid music data');
+      const sources = [
+        ['GitHub raw', loadFromRaw],
+        ['GitHub API', loadFromApi],
+        ['music/track.json', loadFromLocal],
+      ];
+
+      for (const [label, load] of sources) {
+        try {
+          return await load();
+        } catch (err) {
+          console.warn(`Music source "${label}" failed, trying next:`, err);
         }
-        return data;
-      } catch (localErr) {
-        console.warn('Local music data unavailable, trying GitHub API:', localErr);
-        const res = await fetch(API_URL, {
-          cache: 'no-store',
-          headers: { Accept: 'application/vnd.github+json' },
-        });
-        if (!res.ok) throw new Error(`HTTP ${res.status}`);
-        const data = parseGithubFile(await res.json());
-        if (!data || typeof data !== 'object' || Array.isArray(data)) {
-          throw new Error('Invalid music data');
-        }
-        return data;
       }
+
+      throw new Error('All music sources failed');
     };
 
     try {
