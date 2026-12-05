@@ -1,17 +1,25 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-05T10:04:59.715Z",
+  "last_updated": "2026-12-05T10:07:27.449Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "Jee Ni Lagda",
+    "title": "52 Bars",
     "artist": "Karan Aujla & Ikky",
-    "album": "Making Memories",
-    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/18/d2/f5/18d2f5df-7587-d690-8b55-10951cd45b8d/5054197755538_cover.jpg/512x512bb.jpg",
+    "album": "Four You - EP",
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/fc/bc/64/fcbc6417-8a88-7b5e-4490-8f53e537ffb0/859770181552_cover.jpg/512x512bb.jpg",
     "is_playing": true,
-    "started_at": "2026-12-05T10:04:59.482Z",
-    "duration_ms": 139450
+    "started_at": "2026-12-05T10:07:16.925Z",
+    "duration_ms": 214072
   },
   "recently_played": [
+    {
+      "title": "52 Bars",
+      "artist": "Karan Aujla & Ikky",
+      "album": "Four You - EP",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/fc/bc/64/fcbc6417-8a88-7b5e-4490-8f53e537ffb0/859770181552_cover.jpg/512x512bb.jpg",
+      "provider": "apple_music",
+      "played_at": "2026-12-05T10:07:16.925Z"
+    },
     {
       "title": "Jee Ni Lagda",
       "artist": "Karan Aujla & Ikky",
@@ -83,14 +91,6 @@
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/b5/a1/5f/b5a15f57-7184-47a6-564e-272d515b4810/5063616203642_cover.jpg/512x512bb.jpg",
       "provider": "apple_music",
       "played_at": "2026-12-05T09:02:09.616Z"
-    },
-    {
-      "title": "White Brown Black",
-      "artist": "Avvy Sra & Karan Aujla",
-      "album": "White Brown Black - Single",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/0b/c2/e6/0bc2e611-ef63-b23c-fbad-1d0523463da2/22UM1IM39836.rgb.jpg/512x512bb.jpg",
-      "provider": "apple_music",
-      "played_at": "2026-12-05T08:59:14.707Z"
     }
   ]
 }
