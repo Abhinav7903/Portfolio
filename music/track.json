@@ -1,17 +1,25 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-05T08:36:42.723Z",
+  "last_updated": "2026-12-05T08:36:56.369Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "Ashke",
-    "artist": "Karan Aujla & MXRCI",
-    "album": "AUJLA SZN 1 - EP",
-    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f7/6d/78/f76d78c5-cc9c-f2d6-8603-ba690eaa5c7d/5064089826918_cover.jpg/512x512bb.jpg",
-    "is_playing": true,
-    "started_at": "2026-12-05T08:36:32.022Z",
-    "duration_ms": 217669
+    "title": "Moves",
+    "artist": "Shubh",
+    "album": "Chapter IV - EP",
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/6f/c0/58/6fc0580d-5cfc-0358-87f7-d7fe6c4bd001/820200882387.jpg/512x512bb.jpg",
+    "is_playing": false,
+    "started_at": "2026-12-05T08:36:44.993Z",
+    "duration_ms": 160043
   },
   "recently_played": [
+    {
+      "title": "Moves",
+      "artist": "Shubh",
+      "album": "Chapter IV - EP",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/6f/c0/58/6fc0580d-5cfc-0358-87f7-d7fe6c4bd001/820200882387.jpg/512x512bb.jpg",
+      "provider": "apple_music",
+      "played_at": "2026-12-05T08:36:44.993Z"
+    },
     {
       "title": "Ashke",
       "artist": "Karan Aujla & MXRCI",
@@ -83,14 +91,6 @@
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/68/fd/a0/68fda0a5-c529-98d0-51ac-5c6f8336697b/196874991695.jpg/512x512bb.jpg",
       "provider": "apple_music",
       "played_at": "2026-12-04T13:51:00.604Z"
-    },
-    {
-      "title": "Pahadon Mein (feat. Prakriti Giri)",
-      "artist": "Shankar Mahadevan & Sameer Anjaan",
-      "album": "Pahadon Mein (feat. Prakriti Giri) - Single",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a7/b6/c9/a7b6c99d-d644-4b14-5b15-f786a152c321/8906221030357.jpg/512x512bb.jpg",
-      "provider": "apple_music",
-      "played_at": "2026-12-04T13:46:52.266Z"
     }
   ]
 }
