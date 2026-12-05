@@ -1,17 +1,25 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-05T10:11:30.827Z",
+  "last_updated": "2026-12-05T10:12:40.796Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "Game Over",
-    "artist": "Karan Aujla",
-    "album": "Way Ahead - EP",
-    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/c3/8c/79/c38c794e-bc01-431d-90ba-022cc130a3c6/859761929279_cover.jpg/512x512bb.jpg",
+    "title": "Top Fella",
+    "artist": "Karan Aujla & MXRCI",
+    "album": "Top Fella - Single",
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/5e/a0/99/5ea09980-2f57-46e8-9c66-a4c6986615aa/5063960832499_cover.jpg/512x512bb.jpg",
     "is_playing": true,
-    "started_at": "2026-12-05T10:10:49.705Z",
-    "duration_ms": 155007
+    "started_at": "2026-12-05T10:12:30.315Z",
+    "duration_ms": 201125
   },
   "recently_played": [
+    {
+      "title": "Top Fella",
+      "artist": "Karan Aujla & MXRCI",
+      "album": "Top Fella - Single",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/5e/a0/99/5ea09980-2f57-46e8-9c66-a4c6986615aa/5063960832499_cover.jpg/512x512bb.jpg",
+      "provider": "apple_music",
+      "played_at": "2026-12-05T10:12:30.315Z"
+    },
     {
       "title": "Game Over",
       "artist": "Karan Aujla",
@@ -83,14 +91,6 @@
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/8f/a3/5f/8fa35f05-602c-0268-0cfe-c03b3c6842d0/8905285012873_cover.jpg/512x512bb.jpg",
       "provider": "apple_music",
       "played_at": "2026-12-05T09:08:16.143Z"
-    },
-    {
-      "title": "I Really Do...",
-      "artist": "Karan Aujla & Ikky",
-      "album": "P-POP CULTURE",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/06/bd/e1/06bde161-335b-87fa-650a-f0d04bd9f55d/5021732889621.jpg/512x512bb.jpg",
-      "provider": "apple_music",
-      "played_at": "2026-12-05T09:05:07.294Z"
     }
   ]
 }
