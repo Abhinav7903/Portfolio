@@ -1,17 +1,33 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-05T08:58:25.848Z",
+  "last_updated": "2026-12-05T09:02:09.789Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "5-7",
-    "artist": "Karan Aujla & MXRCI",
-    "album": "5-7 - Single",
-    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/d0/8e/79/d08e797b-06b0-83bb-77a7-d836caf28d9f/5063904877791_cover.jpg/512x512bb.jpg",
+    "title": "Sifar Safar",
+    "artist": "Karan Aujla",
+    "album": "Sifar Safar - Single",
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/b5/a1/5f/b5a15f57-7184-47a6-564e-272d515b4810/5063616203642_cover.jpg/512x512bb.jpg",
     "is_playing": true,
-    "started_at": "2026-12-05T08:56:43.810Z",
-    "duration_ms": 154149
+    "started_at": "2026-12-05T09:02:09.616Z",
+    "duration_ms": 180392
   },
   "recently_played": [
+    {
+      "title": "Sifar Safar",
+      "artist": "Karan Aujla",
+      "album": "Sifar Safar - Single",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/b5/a1/5f/b5a15f57-7184-47a6-564e-272d515b4810/5063616203642_cover.jpg/512x512bb.jpg",
+      "provider": "apple_music",
+      "played_at": "2026-12-05T09:02:09.616Z"
+    },
+    {
+      "title": "White Brown Black",
+      "artist": "Avvy Sra & Karan Aujla",
+      "album": "White Brown Black - Single",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/0b/c2/e6/0bc2e611-ef63-b23c-fbad-1d0523463da2/22UM1IM39836.rgb.jpg/512x512bb.jpg",
+      "provider": "apple_music",
+      "played_at": "2026-12-05T08:59:14.707Z"
+    },
     {
       "title": "5-7",
       "artist": "Karan Aujla & MXRCI",
@@ -74,22 +90,6 @@
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f7/6d/78/f76d78c5-cc9c-f2d6-8603-ba690eaa5c7d/5064089826918_cover.jpg/512x512bb.jpg",
       "provider": "apple_music",
       "played_at": "2026-12-05T08:37:08.616Z"
-    },
-    {
-      "title": "Moves",
-      "artist": "Shubh",
-      "album": "Chapter IV - EP",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/6f/c0/58/6fc0580d-5cfc-0358-87f7-d7fe6c4bd001/820200882387.jpg/512x512bb.jpg",
-      "provider": "apple_music",
-      "played_at": "2026-12-05T08:36:44.993Z"
-    },
-    {
-      "title": "Sahra",
-      "artist": "Gajendra Verma & Jivitesh Kharbanda",
-      "album": "In Between - EP",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/c6/55/47/c655471f-861c-fde5-6b66-3b531a989e72/196875053002.jpg/512x512bb.jpg",
-      "provider": "apple_music",
-      "played_at": "2026-12-05T08:27:45.452Z"
     }
   ]
 }
