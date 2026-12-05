@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-05T10:56:45.999Z",
+  "last_updated": "2026-12-05T11:10:43.639Z",
   "provider": "apple_music",
   "currently_playing": {
     "title": "Kosandra",
@@ -8,7 +8,7 @@
     "album": "Kosandra - Single",
     "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/1c/5e/53/1c5e53e5-24ed-2b7c-17ba-f946b7d0b324/cover.jpg/512x512bb.jpg",
     "is_playing": false,
-    "started_at": "2026-12-05T10:55:28.344Z",
+    "started_at": "2026-12-05T11:10:33.008Z",
     "duration_ms": 221378
   },
   "recently_played": [
