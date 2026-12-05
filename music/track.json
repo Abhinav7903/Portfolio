@@ -1,17 +1,25 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-05T10:20:27.265Z",
+  "last_updated": "2026-12-05T10:21:40.496Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "Maruti",
-    "artist": "Dhanda Nyoliwala, Ron Likhari & Miki Malang",
-    "album": "Maruti - Single",
-    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/a3/62/53/a3625300-63d6-fb99-9ed4-e70258d08ac6/25UM1IM24416.rgb.jpg/512x512bb.jpg",
+    "title": "Russian Bandana",
+    "artist": "Dhanda Nyoliwala",
+    "album": "Russian Bandana - Single",
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/bf/0d/15/bf0d1594-b24c-73cb-d440-13d422c40b4b/24UMGIM96203.rgb.jpg/512x512bb.jpg",
     "is_playing": true,
-    "started_at": "2026-12-05T10:16:50.297Z",
-    "duration_ms": 213000
+    "started_at": "2026-12-05T10:21:37.237Z",
+    "duration_ms": 197000
   },
   "recently_played": [
+    {
+      "title": "Russian Bandana",
+      "artist": "Dhanda Nyoliwala",
+      "album": "Russian Bandana - Single",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/bf/0d/15/bf0d1594-b24c-73cb-d440-13d422c40b4b/24UMGIM96203.rgb.jpg/512x512bb.jpg",
+      "provider": "apple_music",
+      "played_at": "2026-12-05T10:21:37.237Z"
+    },
     {
       "title": "Maruti",
       "artist": "Dhanda Nyoliwala, Ron Likhari & Miki Malang",
@@ -83,14 +91,6 @@
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/06/bd/e1/06bde161-335b-87fa-650a-f0d04bd9f55d/5021732889621.jpg/512x512bb.jpg",
       "provider": "apple_music",
       "played_at": "2026-12-05T09:59:16.230Z"
-    },
-    {
-      "title": "Winning Speech",
-      "artist": "Karan Aujla & MXRCI",
-      "album": "Winning Speech - Single",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/48/7c/36/487c3668-f7a4-4b1a-e09e-c74dae124dd9/5063483578089_cover.jpg/512x512bb.jpg",
-      "provider": "apple_music",
-      "played_at": "2026-12-05T09:55:29.427Z"
     }
   ]
 }
