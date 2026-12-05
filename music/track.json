@@ -1,17 +1,25 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-05T08:41:11.812Z",
+  "last_updated": "2026-12-05T08:47:19.839Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "Wavy",
-    "artist": "Karan Aujla & Jay Trak",
-    "album": "Wavy - Single",
-    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/cd/df/5a/cddf5a8c-464e-3958-cf4a-7fac9e490aa5/5063616597178_cover.jpg/512x512bb.jpg",
+    "title": "HIM.",
+    "artist": "Karan Aujla & Ikky",
+    "album": "P-POP CULTURE",
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/06/bd/e1/06bde161-335b-87fa-650a-f0d04bd9f55d/5021732889621.jpg/512x512bb.jpg",
     "is_playing": true,
-    "started_at": "2026-12-05T08:41:00.432Z",
-    "duration_ms": 161047
+    "started_at": "2026-12-05T08:47:07.866Z",
+    "duration_ms": 191918
   },
   "recently_played": [
+    {
+      "title": "HIM.",
+      "artist": "Karan Aujla & Ikky",
+      "album": "P-POP CULTURE",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/06/bd/e1/06bde161-335b-87fa-650a-f0d04bd9f55d/5021732889621.jpg/512x512bb.jpg",
+      "provider": "apple_music",
+      "played_at": "2026-12-05T08:47:07.866Z"
+    },
     {
       "title": "Wavy",
       "artist": "Karan Aujla & Jay Trak",
@@ -82,14 +90,6 @@
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/c6/55/47/c655471f-861c-fde5-6b66-3b531a989e72/196875053002.jpg/512x512bb.jpg",
       "provider": "apple_music",
       "played_at": "2026-12-05T08:19:12.053Z"
-    },
-    {
-      "title": "Jhoom",
-      "artist": "Ali Zafar",
-      "album": "Jhoom",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/8e/56/4c/8e564c25-0f3e-600f-8d57-21cf5cbda747/7316470424158.jpg/512x512bb.jpg",
-      "provider": "apple_music",
-      "played_at": "2026-12-05T07:48:09.052Z"
     }
   ]
 }
