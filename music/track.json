@@ -1,17 +1,25 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-05T09:52:53.143Z",
+  "last_updated": "2026-12-05T09:55:40.950Z",
   "provider": "apple_music",
   "currently_playing": {
     "title": "Winning Speech",
     "artist": "Karan Aujla & MXRCI",
     "album": "Winning Speech - Single",
     "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/48/7c/36/487c3668-f7a4-4b1a-e09e-c74dae124dd9/5063483578089_cover.jpg/512x512bb.jpg",
-    "is_playing": false,
-    "started_at": "2026-12-05T09:52:42.285Z",
+    "is_playing": true,
+    "started_at": "2026-12-05T09:55:29.427Z",
     "duration_ms": 227000
   },
   "recently_played": [
+    {
+      "title": "Winning Speech",
+      "artist": "Karan Aujla & MXRCI",
+      "album": "Winning Speech - Single",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/48/7c/36/487c3668-f7a4-4b1a-e09e-c74dae124dd9/5063483578089_cover.jpg/512x512bb.jpg",
+      "provider": "apple_music",
+      "played_at": "2026-12-05T09:55:29.427Z"
+    },
     {
       "title": "Rim vs Jhanjar",
       "artist": "Karan Aujla & Deep Jandu",
@@ -83,14 +91,6 @@
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/18/d2/f5/18d2f5df-7587-d690-8b55-10951cd45b8d/5054197755538_cover.jpg/512x512bb.jpg",
       "provider": "apple_music",
       "played_at": "2026-12-05T08:50:19.825Z"
-    },
-    {
-      "title": "HIM.",
-      "artist": "Karan Aujla & Ikky",
-      "album": "P-POP CULTURE",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/06/bd/e1/06bde161-335b-87fa-650a-f0d04bd9f55d/5021732889621.jpg/512x512bb.jpg",
-      "provider": "apple_music",
-      "played_at": "2026-12-05T08:47:07.866Z"
     }
   ]
 }
