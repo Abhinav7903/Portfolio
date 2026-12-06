@@ -1,17 +1,25 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-06T12:01:54.493Z",
+  "last_updated": "2026-12-06T12:03:18.869Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "Sheesha (Aakhya Mai Aakh Ghali Jo Beran)",
-    "artist": "Mitta Ror & Swara Verma",
-    "album": "Sheesha (Aakhya Mai Aakh Ghali Jo Beran) - Single",
-    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/65/21/5b/65215b1d-1609-70ce-a01e-15bf41ef593b/859794030034.jpg/512x512bb.jpg",
-    "is_playing": false,
-    "started_at": "2026-12-06T11:59:20.017Z",
-    "duration_ms": 196253
+    "title": "Cigarette",
+    "artist": "Farhan Khan & Mr. Doss",
+    "album": "Alif Laila (Part 2)",
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/1b/b2/46/1bb24663-2450-94d1-1ed2-3c3b80c299f0/cover.jpg/512x512bb.jpg",
+    "is_playing": true,
+    "started_at": "2026-12-06T12:03:08.515Z",
+    "duration_ms": 215155
   },
   "recently_played": [
+    {
+      "title": "Cigarette",
+      "artist": "Farhan Khan & Mr. Doss",
+      "album": "Alif Laila (Part 2)",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/1b/b2/46/1bb24663-2450-94d1-1ed2-3c3b80c299f0/cover.jpg/512x512bb.jpg",
+      "provider": "apple_music",
+      "played_at": "2026-12-06T12:03:08.515Z"
+    },
     {
       "title": "Sheesha (Aakhya Mai Aakh Ghali Jo Beran)",
       "artist": "Mitta Ror & Swara Verma",
@@ -83,14 +91,6 @@
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/e9/a3/cf/e9a3cf5e-09c3-3d6b-3bf2-c609475b6543/888880551801.jpg/512x512bb.jpg",
       "provider": "apple_music",
       "played_at": "2026-12-06T10:18:25.112Z"
-    },
-    {
-      "title": "Kaash Kahin Aisa Hota",
-      "artist": "Kumar Sanu",
-      "album": "Mohra (Original Motion Picture Soundtrack)",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/6f/3c/65/6f3c65a3-dee7-9977-574f-8d5e604774aa/cover.jpg/512x512bb.jpg",
-      "provider": "apple_music",
-      "played_at": "2026-12-06T10:18:20.775Z"
     }
   ]
 }
