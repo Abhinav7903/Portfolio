@@ -1,17 +1,25 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-06T06:23:39.006Z",
+  "last_updated": "2026-12-06T06:28:16.361Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "Sheila Ki Jawani",
-    "artist": "Sunidhi Chauhan, Vishal Dadlani & Vishal & Shekhar",
-    "album": "Tees Maar Khan (Original Motion Picture Soundtrack)",
-    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/ee/d8/c8/eed8c8a1-b596-465b-281d-c436daaebf90/8902894690041_cover.jpg/512x512bb.jpg",
+    "title": "Ik Kahani",
+    "artist": "Gajendra Verma",
+    "album": "Ik Kahani - Single",
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/16/43/d9/1643d9f2-2705-39f6-c5c5-3e820297190d/8903431657848_cover.jpg/512x512bb.jpg",
     "is_playing": true,
-    "started_at": "2026-12-06T06:23:28.759Z",
-    "duration_ms": 281755
+    "started_at": "2026-12-06T06:28:06.121Z",
+    "duration_ms": 205955
   },
   "recently_played": [
+    {
+      "title": "Ik Kahani",
+      "artist": "Gajendra Verma",
+      "album": "Ik Kahani - Single",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/16/43/d9/1643d9f2-2705-39f6-c5c5-3e820297190d/8903431657848_cover.jpg/512x512bb.jpg",
+      "provider": "apple_music",
+      "played_at": "2026-12-06T06:28:06.121Z"
+    },
     {
       "title": "Sheila Ki Jawani",
       "artist": "Sunidhi Chauhan, Vishal Dadlani & Vishal & Shekhar",
@@ -83,14 +91,6 @@
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/4a/4f/df/4a4fdff1-d5a0-6c84-3cf4-e8533c601a3d/25UMGIM02177.rgb.jpg/512x512bb.jpg",
       "provider": "apple_music",
       "played_at": "2026-12-06T05:51:43.572Z"
-    },
-    {
-      "title": "Banjaara Mai Tera",
-      "artist": "Banjaare & Roni",
-      "album": "Banjaara Mai Tera - Single",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/68/fd/a0/68fda0a5-c529-98d0-51ac-5c6f8336697b/196874991695.jpg/512x512bb.jpg",
-      "provider": "apple_music",
-      "played_at": "2026-12-06T05:48:47.461Z"
     }
   ]
 }
