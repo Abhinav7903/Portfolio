@@ -1,17 +1,25 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-06T05:24:52.257Z",
+  "last_updated": "2026-12-06T05:27:35.744Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "Midnight Call",
-    "artist": "Harkirat Sangha & Starboy X",
-    "album": "INTERSTELLAR",
-    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/98/bf/68/98bf6819-572a-3459-ffff-f527c6d06b1f/8905285286625.jpg/512x512bb.jpg",
+    "title": "I'M Done",
+    "artist": "Maan Panu",
+    "album": "I-Popstar: Vol. 1 | Episodes 1–3",
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/80/34/04/8034043b-255d-fa71-3949-2467d54adbc2/5026854139166.jpg/512x512bb.jpg",
     "is_playing": true,
-    "started_at": "2026-12-06T05:24:43.847Z",
-    "duration_ms": 163000
+    "started_at": "2026-12-06T05:27:25.431Z",
+    "duration_ms": 159231
   },
   "recently_played": [
+    {
+      "title": "I'M Done",
+      "artist": "Maan Panu",
+      "album": "I-Popstar: Vol. 1 | Episodes 1–3",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/80/34/04/8034043b-255d-fa71-3949-2467d54adbc2/5026854139166.jpg/512x512bb.jpg",
+      "provider": "apple_music",
+      "played_at": "2026-12-06T05:27:25.431Z"
+    },
     {
       "title": "Midnight Call",
       "artist": "Harkirat Sangha & Starboy X",
@@ -83,14 +91,6 @@
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/e9/76/6f/e9766f7f-4686-1a45-c4c1-24f7e892d737/26UMGIM67599.rgb.jpg/512x512bb.jpg",
       "provider": "apple_music",
       "played_at": "2026-12-06T04:55:21.566Z"
-    },
-    {
-      "title": "Woh Lamhe Woh Baatein",
-      "artist": "Roop Kumar Rathod, Sayeed Quadri, Mithoon, Naresh Sharma & Atif Aslam",
-      "album": "Zeher (Original Motion Picture Soundtrack)",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/9d/4e/5a/9d4e5a11-1eb8-ae96-eb4b-cf01c89f583c/0602465590869.jpg/512x512bb.jpg",
-      "provider": "apple_music",
-      "played_at": "2026-12-06T04:50:09.012Z"
     }
   ]
 }
