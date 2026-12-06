@@ -1,17 +1,25 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-06T10:12:45.354Z",
+  "last_updated": "2026-12-06T10:13:58.084Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "Crazy Kiya Re",
-    "artist": "Sunidhi Chauhan",
-    "album": "Dhoom:2 (Original Motion Picture Soundtrack)",
-    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/62/a2/63/62a2636a-f3cf-21e8-fa7b-8a4ca1d0bd24/849486005877_cover.jpg/512x512bb.jpg",
+    "title": "Aap Ko Dekhkar Dekhta Rahgaya",
+    "artist": "Jagjit Singh",
+    "album": "The Real Story Jagjit Singh Compilation, Vol. 2 - Single",
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/5b/1b/16/5b1b1694-5a2f-c426-0723-23b57874ad8c/191773281656.jpg/512x512bb.jpg",
     "is_playing": true,
-    "started_at": "2026-12-06T10:12:31.581Z",
-    "duration_ms": 294552
+    "started_at": "2026-12-06T10:13:45.675Z",
+    "duration_ms": 124207
   },
   "recently_played": [
+    {
+      "title": "Aap Ko Dekhkar Dekhta Rahgaya",
+      "artist": "Jagjit Singh",
+      "album": "The Real Story Jagjit Singh Compilation, Vol. 2 - Single",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/5b/1b/16/5b1b1694-5a2f-c426-0723-23b57874ad8c/191773281656.jpg/512x512bb.jpg",
+      "provider": "apple_music",
+      "played_at": "2026-12-06T10:13:45.675Z"
+    },
     {
       "title": "Crazy Kiya Re",
       "artist": "Sunidhi Chauhan",
@@ -83,14 +91,6 @@
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/b4/ab/c3/b4abc3c3-bd25-b8cb-0011-4311e3f9497e/197189936111.jpg/512x512bb.jpg",
       "provider": "apple_music",
       "played_at": "2026-12-06T09:17:20.963Z"
-    },
-    {
-      "title": "Dooba Dooba",
-      "artist": "Silk Route",
-      "album": "Boondein",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/18/cd/e8/18cde8a6-4fd1-8862-1daa-6cc7ca531f43/886445838725.jpg/512x512bb.jpg",
-      "provider": "apple_music",
-      "played_at": "2026-12-06T07:41:21.968Z"
     }
   ]
 }
