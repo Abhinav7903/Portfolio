@@ -1,17 +1,25 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-06T04:26:37.936Z",
+  "last_updated": "2026-12-06T04:31:59.656Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "Ashke",
-    "artist": "Karan Aujla & MXRCI",
-    "album": "AUJLA SZN 1 - EP",
-    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f7/6d/78/f76d78c5-cc9c-f2d6-8603-ba690eaa5c7d/5064089826918_cover.jpg/512x512bb.jpg",
-    "is_playing": false,
-    "started_at": "2026-12-06T04:26:27.507Z",
-    "duration_ms": 217625
+    "title": "Russian Bandana",
+    "artist": "Dhanda Nyoliwala",
+    "album": "Russian Bandana - Single",
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/bf/0d/15/bf0d1594-b24c-73cb-d440-13d422c40b4b/24UMGIM96203.rgb.jpg/512x512bb.jpg",
+    "is_playing": true,
+    "started_at": "2026-12-06T04:31:49.276Z",
+    "duration_ms": 197190
   },
   "recently_played": [
+    {
+      "title": "Russian Bandana",
+      "artist": "Dhanda Nyoliwala",
+      "album": "Russian Bandana - Single",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/bf/0d/15/bf0d1594-b24c-73cb-d440-13d422c40b4b/24UMGIM96203.rgb.jpg/512x512bb.jpg",
+      "provider": "apple_music",
+      "played_at": "2026-12-06T04:31:49.276Z"
+    },
     {
       "title": "Ashke",
       "artist": "Karan Aujla & MXRCI",
@@ -34,14 +42,6 @@
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/a3/62/53/a3625300-63d6-fb99-9ed4-e70258d08ac6/25UM1IM24416.rgb.jpg/512x512bb.jpg",
       "provider": "apple_music",
       "played_at": "2026-12-06T04:20:06.633Z"
-    },
-    {
-      "title": "Russian Bandana",
-      "artist": "Dhanda Nyoliwala",
-      "album": "Russian Bandana - Single",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/bf/0d/15/bf0d1594-b24c-73cb-d440-13d422c40b4b/24UMGIM96203.rgb.jpg/512x512bb.jpg",
-      "provider": "apple_music",
-      "played_at": "2026-12-06T04:16:51.764Z"
     },
     {
       "title": "Humnava",
