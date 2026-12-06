@@ -1,24 +1,32 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-06T04:42:10.660Z",
+  "last_updated": "2026-12-06T04:46:57.620Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "Good Luck Charm",
-    "artist": "Aman Hayer, K.S. Makhan & Roach Killa",
-    "album": "The Biggest UK Bhangra Hits, Vol. 3",
-    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/4a/06/36/4a063636-016f-230e-65b7-5148a03d9a42/mzi.qkpygaqi.tif/512x512bb.jpg",
+    "title": "Wanna Know",
+    "artist": "KR$NA",
+    "album": "FAR FROM OVER - EP",
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/c6/f2/96/c6f29642-396f-7bdf-f16d-5fd17d3b13bd/3617226757273.jpg/512x512bb.jpg",
     "is_playing": true,
-    "started_at": "2026-12-06T04:42:00.338Z",
-    "duration_ms": 269630
+    "started_at": "2026-12-06T04:46:47.191Z",
+    "duration_ms": 205942
   },
   "recently_played": [
+    {
+      "title": "Wanna Know",
+      "artist": "KR$NA",
+      "album": "FAR FROM OVER - EP",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/c6/f2/96/c6f29642-396f-7bdf-f16d-5fd17d3b13bd/3617226757273.jpg/512x512bb.jpg",
+      "provider": "apple_music",
+      "played_at": "2026-12-06T04:46:47.191Z"
+    },
     {
       "title": "Good Luck Charm",
       "artist": "Aman Hayer, K.S. Makhan & Roach Killa",
       "album": "The Biggest UK Bhangra Hits, Vol. 3",
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/4a/06/36/4a063636-016f-230e-65b7-5148a03d9a42/mzi.qkpygaqi.tif/512x512bb.jpg",
       "provider": "apple_music",
-      "played_at": "2026-12-06T04:42:00.338Z"
+      "played_at": "2026-12-06T04:46:47.143Z"
     },
     {
       "title": "I'ma Do My Thiiing",
@@ -82,14 +90,6 @@
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/b4/ab/c3/b4abc3c3-bd25-b8cb-0011-4311e3f9497e/197189936111.jpg/512x512bb.jpg",
       "provider": "apple_music",
       "played_at": "2026-12-06T04:12:57.049Z"
-    },
-    {
-      "title": "Rakhlo Tum Chupaake",
-      "artist": "Arpit Bala & Adil",
-      "album": "Keychain Laalu",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/a8/a4/cf/a8a4cfa5-ac8b-922a-1f5e-7d10c7cedf49/8721465049237.jpg/512x512bb.jpg",
-      "provider": "apple_music",
-      "played_at": "2026-12-06T04:12:47.522Z"
     }
   ]
 }
