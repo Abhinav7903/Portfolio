@@ -1,17 +1,33 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-06T12:52:10.880Z",
+  "last_updated": "2026-12-06T13:03:35.897Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "Saajna Re",
-    "artist": "Gajendra Verma",
-    "album": "Saajna Re - Single",
-    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Features4/v4/1e/96/46/1e96463d-506c-dcfc-7d10-dc95d3a78a7e/dj.sqnctxra.jpg/512x512bb.jpg",
+    "title": "Dagabaaz Re",
+    "artist": "Rahat Fateh Ali Khan & Shreya Ghoshal",
+    "album": "Dabangg 2 (Original Motion Picture Soundtrack)",
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/d0/73/85/d0738530-32b0-eab9-9712-244412ca4695/8902894351652_cover.jpg/512x512bb.jpg",
     "is_playing": true,
-    "started_at": "2026-12-06T12:52:00.586Z",
-    "duration_ms": 237479
+    "started_at": "2026-12-06T13:02:15.175Z",
+    "duration_ms": 287204
   },
   "recently_played": [
+    {
+      "title": "Dagabaaz Re",
+      "artist": "Rahat Fateh Ali Khan & Shreya Ghoshal",
+      "album": "Dabangg 2 (Original Motion Picture Soundtrack)",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/d0/73/85/d0738530-32b0-eab9-9712-244412ca4695/8902894351652_cover.jpg/512x512bb.jpg",
+      "provider": "apple_music",
+      "played_at": "2026-12-06T13:02:15.175Z"
+    },
+    {
+      "title": "Tu Hi Meri Shab Hai",
+      "artist": "Pritam & KK",
+      "album": "Gangster (Original Motion Picture Soundtrack)",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/e3/42/b4/e342b46e-fd2c-8659-703c-ebc2af4df418/0602465585810.jpg/512x512bb.jpg",
+      "provider": "apple_music",
+      "played_at": "2026-12-06T12:55:54.142Z"
+    },
     {
       "title": "Saajna Re",
       "artist": "Gajendra Verma",
@@ -75,22 +91,6 @@
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/df/de/09/dfde09a8-f5ad-b56e-9bea-ce97076930df/5059741283376_cover.jpg/512x512bb.jpg",
       "provider": "apple_music",
       "played_at": "2026-12-06T12:24:13.336Z"
-    },
-    {
-      "title": "Tum Tak",
-      "artist": "A.R. Rahman, Javed Ali, Kirti Sagathia & Pooja AV",
-      "album": "Raanjhanaa (Original Motion Picture Soundtrack)",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/9e/72/a0/9e72a0e7-eb6f-e576-47b1-2ae26a007dac/886444018869.jpg/512x512bb.jpg",
-      "provider": "apple_music",
-      "played_at": "2026-12-06T12:19:12.580Z"
-    },
-    {
-      "title": "Woh Pehli Baar",
-      "artist": "Vishal Dadlani, Shiraz, Samrat & Shaan",
-      "album": "Pyaar Mein Kabhi Kabhi (Original Motion Picture Soundtrack)",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/e1/c4/c6/e1c4c657-3dc2-f92b-456f-0c750c3d2695/494056200000.jpg/512x512bb.jpg",
-      "provider": "apple_music",
-      "played_at": "2026-12-06T12:16:19.986Z"
     }
   ]
 }
