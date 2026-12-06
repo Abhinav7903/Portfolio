@@ -1,17 +1,25 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-06T11:57:09.745Z",
+  "last_updated": "2026-12-06T11:59:30.637Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "Jee Ni Lagda",
-    "artist": "Karan Aujla & Ikky",
-    "album": "Making Memories",
-    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/18/d2/f5/18d2f5df-7587-d690-8b55-10951cd45b8d/5054197755538_cover.jpg/512x512bb.jpg",
+    "title": "Sheesha (Aakhya Mai Aakh Ghali Jo Beran)",
+    "artist": "Mitta Ror & Swara Verma",
+    "album": "Sheesha (Aakhya Mai Aakh Ghali Jo Beran) - Single",
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/65/21/5b/65215b1d-1609-70ce-a01e-15bf41ef593b/859794030034.jpg/512x512bb.jpg",
     "is_playing": true,
-    "started_at": "2026-12-06T11:56:59.041Z",
-    "duration_ms": 139000
+    "started_at": "2026-12-06T11:59:20.017Z",
+    "duration_ms": 196253
   },
   "recently_played": [
+    {
+      "title": "Sheesha (Aakhya Mai Aakh Ghali Jo Beran)",
+      "artist": "Mitta Ror & Swara Verma",
+      "album": "Sheesha (Aakhya Mai Aakh Ghali Jo Beran) - Single",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/65/21/5b/65215b1d-1609-70ce-a01e-15bf41ef593b/859794030034.jpg/512x512bb.jpg",
+      "provider": "apple_music",
+      "played_at": "2026-12-06T11:59:20.017Z"
+    },
     {
       "title": "Jee Ni Lagda",
       "artist": "Karan Aujla & Ikky",
@@ -83,14 +91,6 @@
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/6f/3c/65/6f3c65a3-dee7-9977-574f-8d5e604774aa/cover.jpg/512x512bb.jpg",
       "provider": "apple_music",
       "played_at": "2026-12-06T10:18:20.775Z"
-    },
-    {
-      "title": "Hoth Rasiley",
-      "artist": "Anand Raj Anand, Shankar Mahadevan & Shreya Ghoshal",
-      "album": "Welcome (Original Motion Picture Soundtrack)",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/20/52/76/20527666-2c95-5eb6-48d3-a6483764533e/829410317481.jpg/512x512bb.jpg",
-      "provider": "apple_music",
-      "played_at": "2026-12-06T10:15:49.746Z"
     }
   ]
 }
