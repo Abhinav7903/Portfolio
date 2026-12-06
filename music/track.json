@@ -1,17 +1,25 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-06T10:18:31.870Z",
+  "last_updated": "2026-12-06T10:25:55.014Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "Teri Baaton",
-    "artist": "Raghav",
-    "album": "Storyteller",
-    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/10/1b/47/101b4722-7416-b71e-b13b-bf59b3408523/859717130339_cover.jpg/512x512bb.jpg",
+    "title": "Woh Ladki Jo",
+    "artist": "Abhijeet",
+    "album": "Baadshah (Original Motion Picture Soundtrack)",
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/c5/87/e0/c587e031-05f2-d707-906b-d8719e78d842/cover.jpg/512x512bb.jpg",
     "is_playing": true,
-    "started_at": "2026-12-06T10:18:27.959Z",
-    "duration_ms": 246114
+    "started_at": "2026-12-06T10:25:44.229Z",
+    "duration_ms": 424219
   },
   "recently_played": [
+    {
+      "title": "Woh Ladki Jo",
+      "artist": "Abhijeet",
+      "album": "Baadshah (Original Motion Picture Soundtrack)",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/c5/87/e0/c587e031-05f2-d707-906b-d8719e78d842/cover.jpg/512x512bb.jpg",
+      "provider": "apple_music",
+      "played_at": "2026-12-06T10:25:44.229Z"
+    },
     {
       "title": "Teri Baaton",
       "artist": "Raghav",
@@ -83,14 +91,6 @@
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e1/96/79/e19679bf-b0d1-c587-5d3a-3def15a3329b/8909024073699.png/512x512bb.jpg",
       "provider": "apple_music",
       "played_at": "2026-12-06T09:47:12.140Z"
-    },
-    {
-      "title": "Kinna Sona",
-      "artist": "Sunil Kamath",
-      "album": "Bhaag Johnny (Original Motion Picture Soundtrack)",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/8f/d1/19/8fd119bf-6414-cb06-d88c-b6363fc63f0e/8902894357319_cover.jpg/512x512bb.jpg",
-      "provider": "apple_music",
-      "played_at": "2026-12-06T09:37:48.674Z"
     }
   ]
 }
