@@ -1,17 +1,25 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-06T06:28:16.361Z",
+  "last_updated": "2026-12-06T06:31:36.479Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "Ik Kahani",
-    "artist": "Gajendra Verma",
-    "album": "Ik Kahani - Single",
-    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/16/43/d9/1643d9f2-2705-39f6-c5c5-3e820297190d/8903431657848_cover.jpg/512x512bb.jpg",
+    "title": "Yaad Kiya Dil Ne",
+    "artist": "Jagjit Singh",
+    "album": "Close to My Heart",
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/f9/9d/03/f99d0398-e817-617e-13cb-aadebc586ddd/191773272333.jpg/512x512bb.jpg",
     "is_playing": true,
-    "started_at": "2026-12-06T06:28:06.121Z",
-    "duration_ms": 205955
+    "started_at": "2026-12-06T06:31:26.239Z",
+    "duration_ms": 304428
   },
   "recently_played": [
+    {
+      "title": "Yaad Kiya Dil Ne",
+      "artist": "Jagjit Singh",
+      "album": "Close to My Heart",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/f9/9d/03/f99d0398-e817-617e-13cb-aadebc586ddd/191773272333.jpg/512x512bb.jpg",
+      "provider": "apple_music",
+      "played_at": "2026-12-06T06:31:26.239Z"
+    },
     {
       "title": "Ik Kahani",
       "artist": "Gajendra Verma",
@@ -83,14 +91,6 @@
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/a6/a7/7b/a6a77bd9-da82-8729-c06e-fccf117ade23/8902894222761_cover.jpg/512x512bb.jpg",
       "provider": "apple_music",
       "played_at": "2026-12-06T05:54:16.689Z"
-    },
-    {
-      "title": "Churake",
-      "artist": "Vilen & Kanika Kapoor",
-      "album": "Churake - Single",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/4a/4f/df/4a4fdff1-d5a0-6c84-3cf4-e8533c601a3d/25UMGIM02177.rgb.jpg/512x512bb.jpg",
-      "provider": "apple_music",
-      "played_at": "2026-12-06T05:51:43.572Z"
     }
   ]
 }
