@@ -1,17 +1,25 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-06T05:15:03.764Z",
+  "last_updated": "2026-12-06T05:20:04.945Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "Bol Na Halke Halke (From \"Jhoom Barabar Jhoom\")",
-    "artist": "Rahat Fateh Ali Khan & Mahalaxmi Iyer",
-    "album": "Terrace Playlist",
-    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/90/53/e8/9053e813-c200-aaf7-402a-e968d0982114/Terrace_Playlist.jpg/512x512bb.jpg",
+    "title": "Kitab",
+    "artist": "Mr Dutt & Vipin Foji",
+    "album": "Kitab - Single",
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/64/30/ba/6430ba26-29a2-85a6-0a54-cfb63f9b83eb/8721416627408.jpg/512x512bb.jpg",
     "is_playing": true,
-    "started_at": "2026-12-06T05:14:53.432Z",
-    "duration_ms": 306882
+    "started_at": "2026-12-06T05:19:54.651Z",
+    "duration_ms": 181762
   },
   "recently_played": [
+    {
+      "title": "Kitab",
+      "artist": "Mr Dutt & Vipin Foji",
+      "album": "Kitab - Single",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/64/30/ba/6430ba26-29a2-85a6-0a54-cfb63f9b83eb/8721416627408.jpg/512x512bb.jpg",
+      "provider": "apple_music",
+      "played_at": "2026-12-06T05:19:54.651Z"
+    },
     {
       "title": "Bol Na Halke Halke (From \"Jhoom Barabar Jhoom\")",
       "artist": "Rahat Fateh Ali Khan & Mahalaxmi Iyer",
@@ -83,14 +91,6 @@
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/c6/f2/96/c6f29642-396f-7bdf-f16d-5fd17d3b13bd/3617226757273.jpg/512x512bb.jpg",
       "provider": "apple_music",
       "played_at": "2026-12-06T04:46:47.191Z"
-    },
-    {
-      "title": "Good Luck Charm",
-      "artist": "Aman Hayer, K.S. Makhan & Roach Killa",
-      "album": "The Biggest UK Bhangra Hits, Vol. 3",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/4a/06/36/4a063636-016f-230e-65b7-5148a03d9a42/mzi.qkpygaqi.tif/512x512bb.jpg",
-      "provider": "apple_music",
-      "played_at": "2026-12-06T04:46:47.143Z"
     }
   ]
 }
