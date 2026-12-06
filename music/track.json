@@ -1,17 +1,25 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-06T09:52:58.855Z",
+  "last_updated": "2026-12-06T09:57:37.160Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "O'meri Laila",
-    "artist": "Atif Aslam & Jyotica Tangri",
-    "album": "Laila Majnu (Original Motion Picture Soundtrack)",
-    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/f7/40/79/f7407915-3efe-7888-8777-ab4ac8de9537/8718857671459.png/512x512bb.jpg",
+    "title": "Aankhein Khuli",
+    "artist": "Ishaan, Lata Mangeshkar, Manohar Shetty, Pritha Mazumdar, Shah Rukh Khan, Shweta Pandit, Sonali Bhatawdekar, Udbhav & Udit Narayan",
+    "album": "Mohabbatein (Original Motion Picture Soundtrack)",
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/4f/24/ae/4f24ae5f-928e-5f34-4c98-a4b6abfa26e2/849486008014_cover.jpg/512x512bb.jpg",
     "is_playing": true,
-    "started_at": "2026-12-06T09:52:58.737Z",
-    "duration_ms": 281903
+    "started_at": "2026-12-06T09:57:36.985Z",
+    "duration_ms": 410043
   },
   "recently_played": [
+    {
+      "title": "Aankhein Khuli",
+      "artist": "Ishaan, Lata Mangeshkar, Manohar Shetty, Pritha Mazumdar, Shah Rukh Khan, Shweta Pandit, Sonali Bhatawdekar, Udbhav & Udit Narayan",
+      "album": "Mohabbatein (Original Motion Picture Soundtrack)",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/4f/24/ae/4f24ae5f-928e-5f34-4c98-a4b6abfa26e2/849486008014_cover.jpg/512x512bb.jpg",
+      "provider": "apple_music",
+      "played_at": "2026-12-06T09:57:36.985Z"
+    },
     {
       "title": "O'meri Laila",
       "artist": "Atif Aslam & Jyotica Tangri",
@@ -83,14 +91,6 @@
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/94/14/b1/9414b17f-9311-fc57-a47f-e3b26eff3072/191773899035.jpg/512x512bb.jpg",
       "provider": "apple_music",
       "played_at": "2026-12-06T07:36:35.173Z"
-    },
-    {
-      "title": "Yaad Kiya Dil Ne",
-      "artist": "Jagjit Singh",
-      "album": "Close to My Heart",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/f9/9d/03/f99d0398-e817-617e-13cb-aadebc586ddd/191773272333.jpg/512x512bb.jpg",
-      "provider": "apple_music",
-      "played_at": "2026-12-06T07:35:31.980Z"
     }
   ]
 }
