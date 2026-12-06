@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-06T06:00:11.931Z",
+  "last_updated": "2026-12-06T06:00:53.539Z",
   "provider": "apple_music",
   "currently_playing": {
     "title": "Tinku Jiya",
@@ -8,8 +8,8 @@
     "album": "Yamla Pagla Deewana (Original Motion Picture Soundtrack)",
     "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/a0/88/de/a088de6e-012f-f820-b7c6-674dc70c398c/8902894690430_cover.jpg/512x512bb.jpg",
     "is_playing": true,
-    "started_at": "2026-12-06T06:00:01.084Z",
-    "duration_ms": 298258
+    "started_at": "2026-12-06T06:00:44.095Z",
+    "duration_ms": 298000
   },
   "recently_played": [
     {
@@ -18,7 +18,7 @@
       "album": "Yamla Pagla Deewana (Original Motion Picture Soundtrack)",
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/a0/88/de/a088de6e-012f-f820-b7c6-674dc70c398c/8902894690430_cover.jpg/512x512bb.jpg",
       "provider": "apple_music",
-      "played_at": "2026-12-06T06:00:01.084Z"
+      "played_at": "2026-12-06T06:00:45.259Z"
     },
     {
       "title": "O Balma Tune Rakhi Dhoke Me",
