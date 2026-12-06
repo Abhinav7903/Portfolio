@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-06T14:18:31.461Z",
+  "last_updated": "2026-12-06T14:21:54.486Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "Kailashpati",
-    "artist": "Raanjha, Smokey & Lucky",
-    "album": "Kailashpati - Single",
-    "is_playing": true,
-    "started_at": "2026-12-06T14:18:20.904Z",
-    "duration_ms": 202909
+    "title": "Shankar Teri Jata Me (Bhajan) [Live]",
+    "artist": "Pujya Rajan Ji Official",
+    "album": "Shankar Teri Jata Me (Bhajan) [Live] - Single",
+    "is_playing": false,
+    "started_at": "2026-12-06T14:21:44.302Z",
+    "duration_ms": 272000
   },
   "recently_played": [
     {
