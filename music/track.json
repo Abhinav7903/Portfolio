@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-06T02:52:42.948Z",
+  "last_updated": "2026-12-06T02:53:08.360Z",
   "provider": "apple_music",
   "currently_playing": {
     "title": "Jhoom",
@@ -8,7 +8,7 @@
     "album": "Jhoom",
     "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/8e/56/4c/8e564c25-0f3e-600f-8d57-21cf5cbda747/7316470424158.jpg/512x512bb.jpg",
     "is_playing": false,
-    "started_at": "2026-12-06T02:37:59.990Z",
+    "started_at": "2026-12-06T02:52:58.071Z",
     "duration_ms": 389213
   },
   "recently_played": [
