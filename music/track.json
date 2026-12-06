@@ -1,17 +1,25 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-06T05:38:56.296Z",
+  "last_updated": "2026-12-06T05:44:02.095Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "Bhojpuri Mashup 2024",
-    "artist": "DJ Bhojpuri",
-    "album": "Bhojpuri Mashup 2024 - Single",
-    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/6f/4b/ce/6f4bceb7-7c0a-09ce-783b-510ddf45f24a/5063549235857_cover.jpg/512x512bb.jpg",
+    "title": "Me & You",
+    "artist": "Jokhay, Talha Anjum & Talhah Yunus",
+    "album": "Therapy - EP",
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/eb/0d/df/eb0ddfee-b2af-b264-856f-65fc2f9be6e4/199538316674.jpg/512x512bb.jpg",
     "is_playing": true,
-    "started_at": "2026-12-06T05:38:45.956Z",
-    "duration_ms": 308060
+    "started_at": "2026-12-06T05:43:51.707Z",
+    "duration_ms": 297067
   },
   "recently_played": [
+    {
+      "title": "Me & You",
+      "artist": "Jokhay, Talha Anjum & Talhah Yunus",
+      "album": "Therapy - EP",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/eb/0d/df/eb0ddfee-b2af-b264-856f-65fc2f9be6e4/199538316674.jpg/512x512bb.jpg",
+      "provider": "apple_music",
+      "played_at": "2026-12-06T05:43:51.707Z"
+    },
     {
       "title": "Bhojpuri Mashup 2024",
       "artist": "DJ Bhojpuri",
@@ -83,14 +91,6 @@
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/64/30/ba/6430ba26-29a2-85a6-0a54-cfb63f9b83eb/8721416627408.jpg/512x512bb.jpg",
       "provider": "apple_music",
       "played_at": "2026-12-06T05:19:54.651Z"
-    },
-    {
-      "title": "Bol Na Halke Halke (From \"Jhoom Barabar Jhoom\")",
-      "artist": "Rahat Fateh Ali Khan & Mahalaxmi Iyer",
-      "album": "Terrace Playlist",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/90/53/e8/9053e813-c200-aaf7-402a-e968d0982114/Terrace_Playlist.jpg/512x512bb.jpg",
-      "provider": "apple_music",
-      "played_at": "2026-12-06T05:14:53.432Z"
     }
   ]
 }
