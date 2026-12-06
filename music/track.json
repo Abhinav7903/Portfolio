@@ -1,17 +1,25 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-06T06:12:03.385Z",
+  "last_updated": "2026-12-06T06:16:09.464Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "Sun Re Sajaniya",
-    "artist": "Ali Zafar",
-    "album": "Masty",
-    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/58/ab/ec/58abeca5-739e-fc2b-2e23-33b041e1ddf8/197188562618.jpg/512x512bb.jpg",
+    "title": "Afghan Jalebi (Film Version)",
+    "artist": "Pritam & Akhtar Channal",
+    "album": "Phantom (Original Motion Picture Soundtrack)",
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/37/25/cb/3725cb72-772e-a30b-129e-78248d277295/8902894357265_cover.jpg/512x512bb.jpg",
     "is_playing": true,
-    "started_at": "2026-12-06T06:11:53.124Z",
-    "duration_ms": 249154
+    "started_at": "2026-12-06T06:15:59.214Z",
+    "duration_ms": 224254
   },
   "recently_played": [
+    {
+      "title": "Afghan Jalebi (Film Version)",
+      "artist": "Pritam & Akhtar Channal",
+      "album": "Phantom (Original Motion Picture Soundtrack)",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/37/25/cb/3725cb72-772e-a30b-129e-78248d277295/8902894357265_cover.jpg/512x512bb.jpg",
+      "provider": "apple_music",
+      "played_at": "2026-12-06T06:15:59.214Z"
+    },
     {
       "title": "Sun Re Sajaniya",
       "artist": "Ali Zafar",
@@ -83,14 +91,6 @@
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/eb/0d/df/eb0ddfee-b2af-b264-856f-65fc2f9be6e4/199538316674.jpg/512x512bb.jpg",
       "provider": "apple_music",
       "played_at": "2026-12-06T05:43:51.707Z"
-    },
-    {
-      "title": "Bhojpuri Mashup 2024",
-      "artist": "DJ Bhojpuri",
-      "album": "Bhojpuri Mashup 2024 - Single",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/6f/4b/ce/6f4bceb7-7c0a-09ce-783b-510ddf45f24a/5063549235857_cover.jpg/512x512bb.jpg",
-      "provider": "apple_music",
-      "played_at": "2026-12-06T05:38:45.956Z"
     }
   ]
 }
