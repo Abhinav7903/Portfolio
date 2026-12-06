@@ -1,17 +1,25 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-06T13:17:44.250Z",
+  "last_updated": "2026-12-06T13:22:44.369Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "Tu Hi Haqeeqat (From \"Tum Mile\")",
-    "artist": "Pritam, Javed Ali, Irshan Ashraf & Shadab",
-    "album": "Pritam (All Time Hits)",
-    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/dc/f7/4a/dcf74a86-b106-6259-59df-f32ee64df126/196871180054.jpg/512x512bb.jpg",
+    "title": "52 Gaj Ka Daman",
+    "artist": "Renuka Panwar & MJ",
+    "album": "52 Gaj Ka Daman - Single",
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/03/ff/ba/03ffba8e-2876-4fa9-9fc4-152b0e684b50/52_Gaj_Ka_Daman.jpg/512x512bb.jpg",
     "is_playing": true,
-    "started_at": "2026-12-06T13:17:34.001Z",
-    "duration_ms": 302026
+    "started_at": "2026-12-06T13:22:34.153Z",
+    "duration_ms": 163120
   },
   "recently_played": [
+    {
+      "title": "52 Gaj Ka Daman",
+      "artist": "Renuka Panwar & MJ",
+      "album": "52 Gaj Ka Daman - Single",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/03/ff/ba/03ffba8e-2876-4fa9-9fc4-152b0e684b50/52_Gaj_Ka_Daman.jpg/512x512bb.jpg",
+      "provider": "apple_music",
+      "played_at": "2026-12-06T13:22:34.153Z"
+    },
     {
       "title": "Tu Hi Haqeeqat (From \"Tum Mile\")",
       "artist": "Pritam, Javed Ali, Irshan Ashraf & Shadab",
@@ -83,14 +91,6 @@
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/24/b7/c5/24b7c575-6e67-e5ea-2419-7d8aebb9c90f/8902894621069_cover.jpg/512x512bb.jpg",
       "provider": "apple_music",
       "played_at": "2026-12-06T12:38:32.309Z"
-    },
-    {
-      "title": "Jhoom",
-      "artist": "Ali Zafar",
-      "album": "Jhoom",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/8e/56/4c/8e564c25-0f3e-600f-8d57-21cf5cbda747/7316470424158.jpg/512x512bb.jpg",
-      "provider": "apple_music",
-      "played_at": "2026-12-06T12:32:07.353Z"
     }
   ]
 }
