@@ -1,17 +1,25 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-06T05:12:14.450Z",
+  "last_updated": "2026-12-06T05:15:03.764Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "Choli Ke Peeche (From \"Crew\")",
-    "artist": "Diljit Dosanjh, Alka Yagnik & Ila Arun",
-    "album": "Choli Ke Peeche (From \"Crew\") - Single",
-    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/e7/32/b0/e732b01e-f3bc-766a-f02f-d13dc79b0c26/8901854099481.jpg/512x512bb.jpg",
+    "title": "Bol Na Halke Halke (From \"Jhoom Barabar Jhoom\")",
+    "artist": "Rahat Fateh Ali Khan & Mahalaxmi Iyer",
+    "album": "Terrace Playlist",
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/90/53/e8/9053e813-c200-aaf7-402a-e968d0982114/Terrace_Playlist.jpg/512x512bb.jpg",
     "is_playing": true,
-    "started_at": "2026-12-06T05:12:04.108Z",
-    "duration_ms": 173443
+    "started_at": "2026-12-06T05:14:53.432Z",
+    "duration_ms": 306882
   },
   "recently_played": [
+    {
+      "title": "Bol Na Halke Halke (From \"Jhoom Barabar Jhoom\")",
+      "artist": "Rahat Fateh Ali Khan & Mahalaxmi Iyer",
+      "album": "Terrace Playlist",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/90/53/e8/9053e813-c200-aaf7-402a-e968d0982114/Terrace_Playlist.jpg/512x512bb.jpg",
+      "provider": "apple_music",
+      "played_at": "2026-12-06T05:14:53.432Z"
+    },
     {
       "title": "Choli Ke Peeche (From \"Crew\")",
       "artist": "Diljit Dosanjh, Alka Yagnik & Ila Arun",
@@ -83,14 +91,6 @@
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/4a/06/36/4a063636-016f-230e-65b7-5148a03d9a42/mzi.qkpygaqi.tif/512x512bb.jpg",
       "provider": "apple_music",
       "played_at": "2026-12-06T04:46:47.143Z"
-    },
-    {
-      "title": "I'ma Do My Thiiing",
-      "artist": "Karan Aujla & Ikky",
-      "album": "P-POP CULTURE",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/06/bd/e1/06bde161-335b-87fa-650a-f0d04bd9f55d/5021732889621.jpg/512x512bb.jpg",
-      "provider": "apple_music",
-      "played_at": "2026-12-06T04:39:53.756Z"
     }
   ]
 }
