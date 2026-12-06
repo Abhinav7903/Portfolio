@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-06T06:44:55.393Z",
+  "last_updated": "2026-12-06T06:50:42.712Z",
   "provider": "apple_music",
   "currently_playing": {
     "title": "Yaad Kiya Dil Ne",
@@ -8,7 +8,7 @@
     "album": "Close to My Heart",
     "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/f9/9d/03/f99d0398-e817-617e-13cb-aadebc586ddd/191773272333.jpg/512x512bb.jpg",
     "is_playing": false,
-    "started_at": "2026-12-06T06:31:26.239Z",
+    "started_at": "2026-12-06T06:50:31.041Z",
     "duration_ms": 304428
   },
   "recently_played": [
