@@ -1,7 +1,16 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-06T07:23:54.369Z",
+  "last_updated": "2026-12-06T07:35:42.104Z",
   "provider": "apple_music",
+  "currently_playing": {
+    "title": "Yaad Kiya Dil Ne",
+    "artist": "Jagjit Singh",
+    "album": "Close to My Heart",
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/f9/9d/03/f99d0398-e817-617e-13cb-aadebc586ddd/191773272333.jpg/512x512bb.jpg",
+    "is_playing": true,
+    "started_at": "2026-12-06T07:35:31.858Z",
+    "duration_ms": 304000
+  },
   "recently_played": [
     {
       "title": "Yaad Kiya Dil Ne",
@@ -9,7 +18,7 @@
       "album": "Close to My Heart",
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/f9/9d/03/f99d0398-e817-617e-13cb-aadebc586ddd/191773272333.jpg/512x512bb.jpg",
       "provider": "apple_music",
-      "played_at": "2026-12-06T06:31:26.239Z"
+      "played_at": "2026-12-06T07:35:31.980Z"
     },
     {
       "title": "Ik Kahani",
