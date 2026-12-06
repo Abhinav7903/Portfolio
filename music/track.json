@@ -1,17 +1,25 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-06T12:10:35.287Z",
+  "last_updated": "2026-12-06T12:12:57.183Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "Suits with me (feat. Bulbul)",
-    "artist": "Banjaare",
-    "album": "Suits with me (feat. Bulbul) - Single",
-    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/fd/c6/40/fdc640c5-ac5a-3587-d79a-258bca0228c8/artwork.jpg/512x512bb.jpg",
+    "title": "Kabhi Kabhi Aditi",
+    "artist": "Rashid Ali",
+    "album": "Jaane Tu... Ya Jaane Na (Original Motion Picture Soundtrack)",
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/69/9d/1e/699d1e5f-9fb9-a4a9-3fe0-6cae29b7dd49/8902894626033_cover.jpg/512x512bb.jpg",
     "is_playing": true,
-    "started_at": "2026-12-06T12:10:24.984Z",
-    "duration_ms": 145780
+    "started_at": "2026-12-06T12:12:46.730Z",
+    "duration_ms": 218884
   },
   "recently_played": [
+    {
+      "title": "Kabhi Kabhi Aditi",
+      "artist": "Rashid Ali",
+      "album": "Jaane Tu... Ya Jaane Na (Original Motion Picture Soundtrack)",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/69/9d/1e/699d1e5f-9fb9-a4a9-3fe0-6cae29b7dd49/8902894626033_cover.jpg/512x512bb.jpg",
+      "provider": "apple_music",
+      "played_at": "2026-12-06T12:12:46.730Z"
+    },
     {
       "title": "Suits with me (feat. Bulbul)",
       "artist": "Banjaare",
@@ -83,14 +91,6 @@
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music60/v4/3c/62/a6/3c62a6b8-208e-3c17-7d5e-54269fe68af6/8902894354219_cover.jpg/512x512bb.jpg",
       "provider": "apple_music",
       "played_at": "2026-12-06T10:26:15.730Z"
-    },
-    {
-      "title": "Woh Ladki Jo",
-      "artist": "Abhijeet",
-      "album": "Baadshah (Original Motion Picture Soundtrack)",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/c5/87/e0/c587e031-05f2-d707-906b-d8719e78d842/cover.jpg/512x512bb.jpg",
-      "provider": "apple_music",
-      "played_at": "2026-12-06T10:25:44.229Z"
     }
   ]
 }
