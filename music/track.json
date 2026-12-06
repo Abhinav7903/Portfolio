@@ -1,17 +1,25 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-06T14:47:16.940Z",
+  "last_updated": "2026-12-06T14:51:02.947Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "O Sanam",
-    "artist": "Lucky Ali",
-    "album": "Sunoh",
-    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/12/81/f2/1281f22f-db57-8519-a2b4-405df48217aa/886445838497.jpg/512x512bb.jpg",
+    "title": "Kharch Karod (Slow Version)",
+    "artist": "Vikas Kumar",
+    "album": "Laal Rang (Original Motion Picture Soundtrack)",
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music20/v4/91/c6/6c/91c66cc0-1cc6-0763-b0d4-f98c9ef6fab6/8902894357975_cover.jpg/512x512bb.jpg",
     "is_playing": true,
-    "started_at": "2026-12-06T14:47:14.051Z",
-    "duration_ms": 223091
+    "started_at": "2026-12-06T14:50:52.607Z",
+    "duration_ms": 145449
   },
   "recently_played": [
+    {
+      "title": "Kharch Karod (Slow Version)",
+      "artist": "Vikas Kumar",
+      "album": "Laal Rang (Original Motion Picture Soundtrack)",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music20/v4/91/c6/6c/91c66cc0-1cc6-0763-b0d4-f98c9ef6fab6/8902894357975_cover.jpg/512x512bb.jpg",
+      "provider": "apple_music",
+      "played_at": "2026-12-06T14:50:52.607Z"
+    },
     {
       "title": "O Sanam",
       "artist": "Lucky Ali",
@@ -81,14 +89,6 @@
       "album": "Kailashpati - Single",
       "provider": "apple_music",
       "played_at": "2026-12-06T14:18:20.904Z"
-    },
-    {
-      "title": "Aavagaman",
-      "artist": "Sadhu Tiwari",
-      "album": "Hanuman Ansh (Original Motion Picture Soundtrack)",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/47/20/98/472098ba-3557-4af7-42c2-55df4e874fe6/8902633457058.jpg/512x512bb.jpg",
-      "provider": "apple_music",
-      "played_at": "2026-12-06T14:14:34.842Z"
     }
   ]
 }
