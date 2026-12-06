@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-06T05:20:04.945Z",
+  "last_updated": "2026-12-06T05:22:57.074Z",
   "provider": "apple_music",
   "currently_playing": {
     "title": "Kitab",
     "artist": "Mr Dutt & Vipin Foji",
     "album": "Kitab - Single",
     "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/64/30/ba/6430ba26-29a2-85a6-0a54-cfb63f9b83eb/8721416627408.jpg/512x512bb.jpg",
-    "is_playing": true,
-    "started_at": "2026-12-06T05:19:54.651Z",
+    "is_playing": false,
+    "started_at": "2026-12-06T05:22:54.442Z",
     "duration_ms": 181762
   },
   "recently_played": [
