@@ -1,17 +1,25 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-06T13:12:45.584Z",
+  "last_updated": "2026-12-06T13:17:44.250Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "Zara Sa",
-    "artist": "KK & Pritam",
-    "album": "Jannat (Original Motion Picture Soundtrack)",
-    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/e9/a3/cf/e9a3cf5e-09c3-3d6b-3bf2-c609475b6543/888880551801.jpg/512x512bb.jpg",
+    "title": "Tu Hi Haqeeqat (From \"Tum Mile\")",
+    "artist": "Pritam, Javed Ali, Irshan Ashraf & Shadab",
+    "album": "Pritam (All Time Hits)",
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/dc/f7/4a/dcf74a86-b106-6259-59df-f32ee64df126/196871180054.jpg/512x512bb.jpg",
     "is_playing": true,
-    "started_at": "2026-12-06T13:12:35.358Z",
-    "duration_ms": 303679
+    "started_at": "2026-12-06T13:17:34.001Z",
+    "duration_ms": 302026
   },
   "recently_played": [
+    {
+      "title": "Tu Hi Haqeeqat (From \"Tum Mile\")",
+      "artist": "Pritam, Javed Ali, Irshan Ashraf & Shadab",
+      "album": "Pritam (All Time Hits)",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/dc/f7/4a/dcf74a86-b106-6259-59df-f32ee64df126/196871180054.jpg/512x512bb.jpg",
+      "provider": "apple_music",
+      "played_at": "2026-12-06T13:17:34.001Z"
+    },
     {
       "title": "Zara Sa",
       "artist": "KK & Pritam",
@@ -83,14 +91,6 @@
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/8e/56/4c/8e564c25-0f3e-600f-8d57-21cf5cbda747/7316470424158.jpg/512x512bb.jpg",
       "provider": "apple_music",
       "played_at": "2026-12-06T12:32:07.353Z"
-    },
-    {
-      "title": "Tu Na Samjhe",
-      "artist": "Hellow Raja & MaxxTurnn",
-      "album": "Tu Na Samjhe - Single",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/88/33/4a/88334a7b-676e-972b-a04b-b5baf95657a6/3618025994791.jpg/512x512bb.jpg",
-      "provider": "apple_music",
-      "played_at": "2026-12-06T12:31:40.540Z"
     }
   ]
 }
