@@ -1,17 +1,25 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-06T13:03:35.897Z",
+  "last_updated": "2026-12-06T13:07:10.463Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "Dagabaaz Re",
-    "artist": "Rahat Fateh Ali Khan & Shreya Ghoshal",
-    "album": "Dabangg 2 (Original Motion Picture Soundtrack)",
-    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/d0/73/85/d0738530-32b0-eab9-9712-244412ca4695/8902894351652_cover.jpg/512x512bb.jpg",
+    "title": "Us Mod Se Shuroo Karen",
+    "artist": "Jagjit Singh & Chitra Singh",
+    "album": "MasterWorks - Jagjit Singh",
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music20/v4/c9/5d/ca/c95dca2a-6bf3-2f73-5899-2f900ce081d2/886445994339.jpg/512x512bb.jpg",
     "is_playing": true,
-    "started_at": "2026-12-06T13:02:15.175Z",
-    "duration_ms": 287204
+    "started_at": "2026-12-06T13:07:00.160Z",
+    "duration_ms": 339132
   },
   "recently_played": [
+    {
+      "title": "Us Mod Se Shuroo Karen",
+      "artist": "Jagjit Singh & Chitra Singh",
+      "album": "MasterWorks - Jagjit Singh",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music20/v4/c9/5d/ca/c95dca2a-6bf3-2f73-5899-2f900ce081d2/886445994339.jpg/512x512bb.jpg",
+      "provider": "apple_music",
+      "played_at": "2026-12-06T13:07:00.160Z"
+    },
     {
       "title": "Dagabaaz Re",
       "artist": "Rahat Fateh Ali Khan & Shreya Ghoshal",
@@ -83,14 +91,6 @@
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/4e/0c/d2/4e0cd29d-f2c3-0d41-c33e-9ab5c9acf396/25UM1IM43859.rgb.jpg/512x512bb.jpg",
       "provider": "apple_music",
       "played_at": "2026-12-06T12:28:04.181Z"
-    },
-    {
-      "title": "Tarasti Hain Nigahain",
-      "artist": "Manjit Pandey",
-      "album": "Tarasti Hain Nigahain - Single",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/df/de/09/dfde09a8-f5ad-b56e-9bea-ce97076930df/5059741283376_cover.jpg/512x512bb.jpg",
-      "provider": "apple_music",
-      "played_at": "2026-12-06T12:24:13.336Z"
     }
   ]
 }
