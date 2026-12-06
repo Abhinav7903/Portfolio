@@ -1,17 +1,25 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-06T04:55:31.920Z",
+  "last_updated": "2026-12-06T04:58:32.769Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "Aarzu (with Asim Azhar)",
-    "artist": "Asim Azhar, Noor, Khan & Madhurxo",
-    "album": "Aarzu (with Asim Azhar) - Single",
-    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/e9/76/6f/e9766f7f-4686-1a45-c4c1-24f7e892d737/26UMGIM67599.rgb.jpg/512x512bb.jpg",
+    "title": "Your Eyes",
+    "artist": "Talwiinder & 30KEY!",
+    "album": "Your Eyes - Single",
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/08/50/1e/08501ea9-6600-2843-b716-77abeb1e3353/196698123357_cover.jpg/512x512bb.jpg",
     "is_playing": true,
-    "started_at": "2026-12-06T04:55:21.566Z",
-    "duration_ms": 185186
+    "started_at": "2026-12-06T04:58:22.257Z",
+    "duration_ms": 196656
   },
   "recently_played": [
+    {
+      "title": "Your Eyes",
+      "artist": "Talwiinder & 30KEY!",
+      "album": "Your Eyes - Single",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/08/50/1e/08501ea9-6600-2843-b716-77abeb1e3353/196698123357_cover.jpg/512x512bb.jpg",
+      "provider": "apple_music",
+      "played_at": "2026-12-06T04:58:22.257Z"
+    },
     {
       "title": "Aarzu (with Asim Azhar)",
       "artist": "Asim Azhar, Noor, Khan & Madhurxo",
@@ -83,13 +91,6 @@
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f7/6d/78/f76d78c5-cc9c-f2d6-8603-ba690eaa5c7d/5064089826918_cover.jpg/512x512bb.jpg",
       "provider": "apple_music",
       "played_at": "2026-12-06T04:26:27.507Z"
-    },
-    {
-      "title": "For A Reason",
-      "artist": "Karan Aujla & Ikky",
-      "album": "P-POP CULTURE",
-      "provider": "apple_music",
-      "played_at": "2026-12-06T04:23:38.306Z"
     }
   ]
 }
