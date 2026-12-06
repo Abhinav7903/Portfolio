@@ -1,17 +1,25 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-06T04:31:59.656Z",
+  "last_updated": "2026-12-06T04:35:16.387Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "Russian Bandana",
-    "artist": "Dhanda Nyoliwala",
-    "album": "Russian Bandana - Single",
-    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/bf/0d/15/bf0d1594-b24c-73cb-d440-13d422c40b4b/24UMGIM96203.rgb.jpg/512x512bb.jpg",
+    "title": "Maruti",
+    "artist": "Dhanda Nyoliwala, Ron Likhari & Miki Malang",
+    "album": "Maruti - Single",
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/a3/62/53/a3625300-63d6-fb99-9ed4-e70258d08ac6/25UM1IM24416.rgb.jpg/512x512bb.jpg",
     "is_playing": true,
-    "started_at": "2026-12-06T04:31:49.276Z",
-    "duration_ms": 197190
+    "started_at": "2026-12-06T04:35:04.888Z",
+    "duration_ms": 213899
   },
   "recently_played": [
+    {
+      "title": "Maruti",
+      "artist": "Dhanda Nyoliwala, Ron Likhari & Miki Malang",
+      "album": "Maruti - Single",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/a3/62/53/a3625300-63d6-fb99-9ed4-e70258d08ac6/25UM1IM24416.rgb.jpg/512x512bb.jpg",
+      "provider": "apple_music",
+      "played_at": "2026-12-06T04:35:04.888Z"
+    },
     {
       "title": "Russian Bandana",
       "artist": "Dhanda Nyoliwala",
@@ -34,14 +42,6 @@
       "album": "P-POP CULTURE",
       "provider": "apple_music",
       "played_at": "2026-12-06T04:23:38.306Z"
-    },
-    {
-      "title": "Maruti",
-      "artist": "Dhanda Nyoliwala, Ron Likhari & Miki Malang",
-      "album": "Maruti - Single",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/a3/62/53/a3625300-63d6-fb99-9ed4-e70258d08ac6/25UM1IM24416.rgb.jpg/512x512bb.jpg",
-      "provider": "apple_music",
-      "played_at": "2026-12-06T04:20:06.633Z"
     },
     {
       "title": "Humnava",
