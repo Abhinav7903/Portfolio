@@ -1,17 +1,25 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-06T04:40:04.147Z",
+  "last_updated": "2026-12-06T04:42:10.660Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "I'ma Do My Thiiing",
-    "artist": "Karan Aujla & Ikky",
-    "album": "P-POP CULTURE",
-    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/06/bd/e1/06bde161-335b-87fa-650a-f0d04bd9f55d/5021732889621.jpg/512x512bb.jpg",
+    "title": "Good Luck Charm",
+    "artist": "Aman Hayer, K.S. Makhan & Roach Killa",
+    "album": "The Biggest UK Bhangra Hits, Vol. 3",
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/4a/06/36/4a063636-016f-230e-65b7-5148a03d9a42/mzi.qkpygaqi.tif/512x512bb.jpg",
     "is_playing": true,
-    "started_at": "2026-12-06T04:39:53.756Z",
-    "duration_ms": 193307
+    "started_at": "2026-12-06T04:42:00.338Z",
+    "duration_ms": 269630
   },
   "recently_played": [
+    {
+      "title": "Good Luck Charm",
+      "artist": "Aman Hayer, K.S. Makhan & Roach Killa",
+      "album": "The Biggest UK Bhangra Hits, Vol. 3",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/4a/06/36/4a063636-016f-230e-65b7-5148a03d9a42/mzi.qkpygaqi.tif/512x512bb.jpg",
+      "provider": "apple_music",
+      "played_at": "2026-12-06T04:42:00.338Z"
+    },
     {
       "title": "I'ma Do My Thiiing",
       "artist": "Karan Aujla & Ikky",
@@ -82,14 +90,6 @@
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/a8/a4/cf/a8a4cfa5-ac8b-922a-1f5e-7d10c7cedf49/8721465049237.jpg/512x512bb.jpg",
       "provider": "apple_music",
       "played_at": "2026-12-06T04:12:47.522Z"
-    },
-    {
-      "title": "Mann Mera",
-      "artist": "Gajendra Verma",
-      "album": "Table No. 21 (Original Motion Picture Soundtrack) - EP",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/8b/f8/1f/8bf81ff0-3576-db66-1ad8-33e02dcd3c47/196871086196.jpg/512x512bb.jpg",
-      "provider": "apple_music",
-      "played_at": "2026-12-06T04:09:29.943Z"
     }
   ]
 }
