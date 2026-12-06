@@ -1,17 +1,33 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-06T04:09:40.376Z",
+  "last_updated": "2026-12-06T04:12:58.280Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "Mann Mera",
-    "artist": "Gajendra Verma",
-    "album": "Table No. 21 (Original Motion Picture Soundtrack) - EP",
-    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/8b/f8/1f/8bf81ff0-3576-db66-1ad8-33e02dcd3c47/196871086196.jpg/512x512bb.jpg",
+    "title": "Choo Lo",
+    "artist": "The Local Train",
+    "album": "Aalas Ka Pedh",
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/b4/ab/c3/b4abc3c3-bd25-b8cb-0011-4311e3f9497e/197189936111.jpg/512x512bb.jpg",
     "is_playing": true,
-    "started_at": "2026-12-06T04:09:29.943Z",
-    "duration_ms": 200119
+    "started_at": "2026-12-06T04:12:57.049Z",
+    "duration_ms": 233630
   },
   "recently_played": [
+    {
+      "title": "Choo Lo",
+      "artist": "The Local Train",
+      "album": "Aalas Ka Pedh",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/b4/ab/c3/b4abc3c3-bd25-b8cb-0011-4311e3f9497e/197189936111.jpg/512x512bb.jpg",
+      "provider": "apple_music",
+      "played_at": "2026-12-06T04:12:57.049Z"
+    },
+    {
+      "title": "Rakhlo Tum Chupaake",
+      "artist": "Arpit Bala & Adil",
+      "album": "Keychain Laalu",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/a8/a4/cf/a8a4cfa5-ac8b-922a-1f5e-7d10c7cedf49/8721465049237.jpg/512x512bb.jpg",
+      "provider": "apple_music",
+      "played_at": "2026-12-06T04:12:47.522Z"
+    },
     {
       "title": "Mann Mera",
       "artist": "Gajendra Verma",
@@ -75,22 +91,6 @@
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/df/54/44/df5444bc-1b14-b0f8-1e2a-4d6887d841a0/cover.jpg/512x512bb.jpg",
       "provider": "apple_music",
       "played_at": "2026-12-05T14:46:00.475Z"
-    },
-    {
-      "title": "Kosandra",
-      "artist": "Miyagi & Andy Panda",
-      "album": "Kosandra - Single",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/1c/5e/53/1c5e53e5-24ed-2b7c-17ba-f946b7d0b324/cover.jpg/512x512bb.jpg",
-      "provider": "apple_music",
-      "played_at": "2026-12-05T13:17:51.810Z"
-    },
-    {
-      "title": "Судно (Борис Рыжий)",
-      "artist": "Molchat Doma",
-      "album": "Этажи",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/70/46/b4/7046b4a9-14aa-af8f-e273-07b4d45a0c0a/cover.jpg/512x512bb.jpg",
-      "provider": "apple_music",
-      "played_at": "2026-12-05T10:46:13.472Z"
     }
   ]
 }
