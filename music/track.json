@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-06T06:16:09.464Z",
+  "last_updated": "2026-12-06T06:17:24.398Z",
   "provider": "apple_music",
   "currently_playing": {
     "title": "Afghan Jalebi (Film Version)",
     "artist": "Pritam & Akhtar Channal",
     "album": "Phantom (Original Motion Picture Soundtrack)",
     "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/37/25/cb/3725cb72-772e-a30b-129e-78248d277295/8902894357265_cover.jpg/512x512bb.jpg",
-    "is_playing": true,
-    "started_at": "2026-12-06T06:15:59.214Z",
+    "is_playing": false,
+    "started_at": "2026-12-06T06:17:14.029Z",
     "duration_ms": 224254
   },
   "recently_played": [
