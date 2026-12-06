@@ -1,7 +1,16 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-06T10:41:08.776Z",
+  "last_updated": "2026-12-06T11:57:09.745Z",
   "provider": "apple_music",
+  "currently_playing": {
+    "title": "Jee Ni Lagda",
+    "artist": "Karan Aujla & Ikky",
+    "album": "Making Memories",
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/18/d2/f5/18d2f5df-7587-d690-8b55-10951cd45b8d/5054197755538_cover.jpg/512x512bb.jpg",
+    "is_playing": true,
+    "started_at": "2026-12-06T11:56:59.041Z",
+    "duration_ms": 139000
+  },
   "recently_played": [
     {
       "title": "Jee Ni Lagda",
@@ -9,7 +18,7 @@
       "album": "Making Memories",
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/18/d2/f5/18d2f5df-7587-d690-8b55-10951cd45b8d/5054197755538_cover.jpg/512x512bb.jpg",
       "provider": "apple_music",
-      "played_at": "2026-12-06T10:39:45.261Z"
+      "played_at": "2026-12-06T11:56:59.319Z"
     },
     {
       "title": "Gumaan",
