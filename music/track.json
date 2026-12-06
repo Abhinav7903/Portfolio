@@ -1,17 +1,25 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-06T12:46:22.464Z",
+  "last_updated": "2026-12-06T12:52:10.880Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "The Winner Takes It All",
-    "artist": "ABBA",
-    "album": "ABBA Gold: Greatest Hits",
-    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/60/f8/a6/60f8a6bc-e875-238d-f2f8-f34a6034e6d2/14UMGIM07615.rgb.jpg/512x512bb.jpg",
+    "title": "Saajna Re",
+    "artist": "Gajendra Verma",
+    "album": "Saajna Re - Single",
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Features4/v4/1e/96/46/1e96463d-506c-dcfc-7d10-dc95d3a78a7e/dj.sqnctxra.jpg/512x512bb.jpg",
     "is_playing": true,
-    "started_at": "2026-12-06T12:46:05.405Z",
-    "duration_ms": 294806
+    "started_at": "2026-12-06T12:52:00.586Z",
+    "duration_ms": 237479
   },
   "recently_played": [
+    {
+      "title": "Saajna Re",
+      "artist": "Gajendra Verma",
+      "album": "Saajna Re - Single",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Features4/v4/1e/96/46/1e96463d-506c-dcfc-7d10-dc95d3a78a7e/dj.sqnctxra.jpg/512x512bb.jpg",
+      "provider": "apple_music",
+      "played_at": "2026-12-06T12:52:00.586Z"
+    },
     {
       "title": "The Winner Takes It All",
       "artist": "ABBA",
@@ -83,14 +91,6 @@
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/e1/c4/c6/e1c4c657-3dc2-f92b-456f-0c750c3d2695/494056200000.jpg/512x512bb.jpg",
       "provider": "apple_music",
       "played_at": "2026-12-06T12:16:19.986Z"
-    },
-    {
-      "title": "Kabhi Kabhi Aditi",
-      "artist": "Rashid Ali",
-      "album": "Jaane Tu... Ya Jaane Na (Original Motion Picture Soundtrack)",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/69/9d/1e/699d1e5f-9fb9-a4a9-3fe0-6cae29b7dd49/8902894626033_cover.jpg/512x512bb.jpg",
-      "provider": "apple_music",
-      "played_at": "2026-12-06T12:12:46.730Z"
     }
   ]
 }
