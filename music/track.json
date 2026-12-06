@@ -1,17 +1,25 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-06T04:58:32.769Z",
+  "last_updated": "2026-12-06T05:01:47.860Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "Your Eyes",
-    "artist": "Talwiinder & 30KEY!",
-    "album": "Your Eyes - Single",
-    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/08/50/1e/08501ea9-6600-2843-b716-77abeb1e3353/196698123357_cover.jpg/512x512bb.jpg",
+    "title": "Dekha Hai Aise Bhi",
+    "artist": "Lucky Ali",
+    "album": "Sifar",
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/52/9d/c6/529dc65d-efd9-a4b6-cdeb-07180d3575dd/mzi.sxybrmib.jpg/512x512bb.jpg",
     "is_playing": true,
-    "started_at": "2026-12-06T04:58:22.257Z",
-    "duration_ms": 196656
+    "started_at": "2026-12-06T05:01:37.403Z",
+    "duration_ms": 238114
   },
   "recently_played": [
+    {
+      "title": "Dekha Hai Aise Bhi",
+      "artist": "Lucky Ali",
+      "album": "Sifar",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/52/9d/c6/529dc65d-efd9-a4b6-cdeb-07180d3575dd/mzi.sxybrmib.jpg/512x512bb.jpg",
+      "provider": "apple_music",
+      "played_at": "2026-12-06T05:01:37.403Z"
+    },
     {
       "title": "Your Eyes",
       "artist": "Talwiinder & 30KEY!",
@@ -83,14 +91,6 @@
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/bf/0d/15/bf0d1594-b24c-73cb-d440-13d422c40b4b/24UMGIM96203.rgb.jpg/512x512bb.jpg",
       "provider": "apple_music",
       "played_at": "2026-12-06T04:31:49.276Z"
-    },
-    {
-      "title": "Ashke",
-      "artist": "Karan Aujla & MXRCI",
-      "album": "AUJLA SZN 1 - EP",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f7/6d/78/f76d78c5-cc9c-f2d6-8603-ba690eaa5c7d/5064089826918_cover.jpg/512x512bb.jpg",
-      "provider": "apple_music",
-      "played_at": "2026-12-06T04:26:27.507Z"
     }
   ]
 }
