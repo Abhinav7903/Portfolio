@@ -1,17 +1,25 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-06T07:41:32.241Z",
+  "last_updated": "2026-12-06T07:46:36.115Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "Dooba Dooba",
-    "artist": "Silk Route",
-    "album": "Boondein",
-    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/18/cd/e8/18cde8a6-4fd1-8862-1daa-6cc7ca531f43/886445838725.jpg/512x512bb.jpg",
+    "title": "Dil Mere",
+    "artist": "The Local Train",
+    "album": "Aalas Ka Pedh",
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/b4/ab/c3/b4abc3c3-bd25-b8cb-0011-4311e3f9497e/197189936111.jpg/512x512bb.jpg",
     "is_playing": true,
-    "started_at": "2026-12-06T07:41:21.968Z",
-    "duration_ms": 303068
+    "started_at": "2026-12-06T07:46:23.619Z",
+    "duration_ms": 211338
   },
   "recently_played": [
+    {
+      "title": "Dil Mere",
+      "artist": "The Local Train",
+      "album": "Aalas Ka Pedh",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/b4/ab/c3/b4abc3c3-bd25-b8cb-0011-4311e3f9497e/197189936111.jpg/512x512bb.jpg",
+      "provider": "apple_music",
+      "played_at": "2026-12-06T07:46:23.619Z"
+    },
     {
       "title": "Dooba Dooba",
       "artist": "Silk Route",
@@ -83,14 +91,6 @@
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/66/70/db/6670dbf6-9c2a-a1a6-87cb-253297a0dbd0/cover.jpg/512x512bb.jpg",
       "provider": "apple_music",
       "played_at": "2026-12-06T06:05:46.611Z"
-    },
-    {
-      "title": "Tinku Jiya",
-      "artist": "Mamta Sharma & Javed Ali",
-      "album": "Yamla Pagla Deewana (Original Motion Picture Soundtrack)",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/a0/88/de/a088de6e-012f-f820-b7c6-674dc70c398c/8902894690430_cover.jpg/512x512bb.jpg",
-      "provider": "apple_music",
-      "played_at": "2026-12-06T06:00:45.259Z"
     }
   ]
 }
