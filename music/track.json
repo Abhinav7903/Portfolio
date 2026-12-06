@@ -1,7 +1,16 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-06T03:07:46.515Z",
+  "last_updated": "2026-12-06T04:01:58.559Z",
   "provider": "apple_music",
+  "currently_playing": {
+    "title": "Jhoom",
+    "artist": "Ali Zafar",
+    "album": "Jhoom",
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/8e/56/4c/8e564c25-0f3e-600f-8d57-21cf5cbda747/7316470424158.jpg/512x512bb.jpg",
+    "is_playing": true,
+    "started_at": "2026-12-06T04:01:45.672Z",
+    "duration_ms": 389213
+  },
   "recently_played": [
     {
       "title": "Jhoom",
@@ -9,7 +18,7 @@
       "album": "Jhoom",
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/8e/56/4c/8e564c25-0f3e-600f-8d57-21cf5cbda747/7316470424158.jpg/512x512bb.jpg",
       "provider": "apple_music",
-      "played_at": "2026-12-06T02:37:59.990Z"
+      "played_at": "2026-12-06T04:01:45.672Z"
     },
     {
       "title": "Bairan",
