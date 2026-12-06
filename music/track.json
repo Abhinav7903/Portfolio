@@ -1,17 +1,25 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-06T10:25:55.014Z",
+  "last_updated": "2026-12-06T10:26:30.106Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "Woh Ladki Jo",
-    "artist": "Abhijeet",
-    "album": "Baadshah (Original Motion Picture Soundtrack)",
-    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/c5/87/e0/c587e031-05f2-d707-906b-d8719e78d842/cover.jpg/512x512bb.jpg",
+    "title": "Pinky",
+    "artist": "Mamta Sharma & Meet Bros Anjjan",
+    "album": "Zanjeer (Original Motion Picture Soundtrack)",
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music60/v4/3c/62/a6/3c62a6b8-208e-3c17-7d5e-54269fe68af6/8902894354219_cover.jpg/512x512bb.jpg",
     "is_playing": true,
-    "started_at": "2026-12-06T10:25:44.229Z",
-    "duration_ms": 424219
+    "started_at": "2026-12-06T10:26:15.730Z",
+    "duration_ms": 250989
   },
   "recently_played": [
+    {
+      "title": "Pinky",
+      "artist": "Mamta Sharma & Meet Bros Anjjan",
+      "album": "Zanjeer (Original Motion Picture Soundtrack)",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music60/v4/3c/62/a6/3c62a6b8-208e-3c17-7d5e-54269fe68af6/8902894354219_cover.jpg/512x512bb.jpg",
+      "provider": "apple_music",
+      "played_at": "2026-12-06T10:26:15.730Z"
+    },
     {
       "title": "Woh Ladki Jo",
       "artist": "Abhijeet",
@@ -83,14 +91,6 @@
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/f7/40/79/f7407915-3efe-7888-8777-ab4ac8de9537/8718857671459.png/512x512bb.jpg",
       "provider": "apple_music",
       "played_at": "2026-12-06T09:52:58.737Z"
-    },
-    {
-      "title": "Phir Bhi Tumko Chaahunga",
-      "artist": "Mithoon, Arijit Singh & Shashaa Tirupati",
-      "album": "Heartbreak Hits - Hindi Vol.2",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e1/96/79/e19679bf-b0d1-c587-5d3a-3def15a3329b/8909024073699.png/512x512bb.jpg",
-      "provider": "apple_music",
-      "played_at": "2026-12-06T09:47:12.140Z"
     }
   ]
 }
