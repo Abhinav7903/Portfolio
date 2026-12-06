@@ -1,17 +1,25 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-06T04:12:58.280Z",
+  "last_updated": "2026-12-06T04:13:09.946Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "Choo Lo",
-    "artist": "The Local Train",
-    "album": "Aalas Ka Pedh",
-    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/b4/ab/c3/b4abc3c3-bd25-b8cb-0011-4311e3f9497e/197189936111.jpg/512x512bb.jpg",
+    "title": "Humnava",
+    "artist": "Mithoon & Papon",
+    "album": "Hamari Adhuri Kahani (Original Motion Picture Soundtrack)",
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/28/94/26/28942687-425c-d8d0-4284-3a54e4d1170b/886445273656.jpg/512x512bb.jpg",
     "is_playing": true,
-    "started_at": "2026-12-06T04:12:57.049Z",
-    "duration_ms": 233630
+    "started_at": "2026-12-06T04:13:06.826Z",
+    "duration_ms": 328901
   },
   "recently_played": [
+    {
+      "title": "Humnava",
+      "artist": "Mithoon & Papon",
+      "album": "Hamari Adhuri Kahani (Original Motion Picture Soundtrack)",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/28/94/26/28942687-425c-d8d0-4284-3a54e4d1170b/886445273656.jpg/512x512bb.jpg",
+      "provider": "apple_music",
+      "played_at": "2026-12-06T04:13:06.826Z"
+    },
     {
       "title": "Choo Lo",
       "artist": "The Local Train",
@@ -83,14 +91,6 @@
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f7/6d/78/f76d78c5-cc9c-f2d6-8603-ba690eaa5c7d/5064089826918_cover.jpg/512x512bb.jpg",
       "provider": "apple_music",
       "played_at": "2026-12-05T14:46:00.651Z"
-    },
-    {
-      "title": "Кобра",
-      "artist": "Ислам Итляшев",
-      "album": "Кобра - Single",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/df/54/44/df5444bc-1b14-b0f8-1e2a-4d6887d841a0/cover.jpg/512x512bb.jpg",
-      "provider": "apple_music",
-      "played_at": "2026-12-05T14:46:00.475Z"
     }
   ]
 }
