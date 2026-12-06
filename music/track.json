@@ -1,17 +1,25 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-06T13:49:40.766Z",
+  "last_updated": "2026-12-06T13:55:15.527Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "Labon Ko",
-    "artist": "Pritam & KK",
-    "album": "Bhool Bhulaiyaa (Original Motion Picture Soundtrack)",
-    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/eb/1b/38/eb1b3835-41fd-de2e-2550-4e9780fa6443/8902894623056_cover.jpg/512x512bb.jpg",
-    "is_playing": true,
-    "started_at": "2026-12-06T13:49:30.513Z",
-    "duration_ms": 341027
+    "title": "Kal Chaudhvin Ki Raat Thi",
+    "artist": "Jagjit Singh",
+    "album": "Duniya Jise Kahte Hain",
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/57/a5/5b/57a55bf3-d9d9-1dd9-ecd9-6cc3b5669d2d/191773348571.jpg/512x512bb.jpg",
+    "is_playing": false,
+    "started_at": "2026-12-06T13:55:05.077Z",
+    "duration_ms": 371893
   },
   "recently_played": [
+    {
+      "title": "Kal Chaudhvin Ki Raat Thi",
+      "artist": "Jagjit Singh",
+      "album": "Duniya Jise Kahte Hain",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/57/a5/5b/57a55bf3-d9d9-1dd9-ecd9-6cc3b5669d2d/191773348571.jpg/512x512bb.jpg",
+      "provider": "apple_music",
+      "played_at": "2026-12-06T13:55:05.077Z"
+    },
     {
       "title": "Labon Ko",
       "artist": "Pritam & KK",
@@ -83,14 +91,6 @@
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/dc/f7/4a/dcf74a86-b106-6259-59df-f32ee64df126/196871180054.jpg/512x512bb.jpg",
       "provider": "apple_music",
       "played_at": "2026-12-06T13:17:34.001Z"
-    },
-    {
-      "title": "Zara Sa",
-      "artist": "KK & Pritam",
-      "album": "Jannat (Original Motion Picture Soundtrack)",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/e9/a3/cf/e9a3cf5e-09c3-3d6b-3bf2-c609475b6543/888880551801.jpg/512x512bb.jpg",
-      "provider": "apple_music",
-      "played_at": "2026-12-06T13:12:35.358Z"
     }
   ]
 }
