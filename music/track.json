@@ -1,17 +1,25 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-06T04:50:19.377Z",
+  "last_updated": "2026-12-06T04:55:31.920Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "Woh Lamhe Woh Baatein",
-    "artist": "Roop Kumar Rathod, Sayeed Quadri, Mithoon, Naresh Sharma & Atif Aslam",
-    "album": "Zeher (Original Motion Picture Soundtrack)",
-    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/9d/4e/5a/9d4e5a11-1eb8-ae96-eb4b-cf01c89f583c/0602465590869.jpg/512x512bb.jpg",
+    "title": "Aarzu (with Asim Azhar)",
+    "artist": "Asim Azhar, Noor, Khan & Madhurxo",
+    "album": "Aarzu (with Asim Azhar) - Single",
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/e9/76/6f/e9766f7f-4686-1a45-c4c1-24f7e892d737/26UMGIM67599.rgb.jpg/512x512bb.jpg",
     "is_playing": true,
-    "started_at": "2026-12-06T04:50:09.012Z",
-    "duration_ms": 320083
+    "started_at": "2026-12-06T04:55:21.566Z",
+    "duration_ms": 185186
   },
   "recently_played": [
+    {
+      "title": "Aarzu (with Asim Azhar)",
+      "artist": "Asim Azhar, Noor, Khan & Madhurxo",
+      "album": "Aarzu (with Asim Azhar) - Single",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/e9/76/6f/e9766f7f-4686-1a45-c4c1-24f7e892d737/26UMGIM67599.rgb.jpg/512x512bb.jpg",
+      "provider": "apple_music",
+      "played_at": "2026-12-06T04:55:21.566Z"
+    },
     {
       "title": "Woh Lamhe Woh Baatein",
       "artist": "Roop Kumar Rathod, Sayeed Quadri, Mithoon, Naresh Sharma & Atif Aslam",
@@ -82,14 +90,6 @@
       "album": "P-POP CULTURE",
       "provider": "apple_music",
       "played_at": "2026-12-06T04:23:38.306Z"
-    },
-    {
-      "title": "Humnava",
-      "artist": "Mithoon & Papon",
-      "album": "Hamari Adhuri Kahani (Original Motion Picture Soundtrack)",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/28/94/26/28942687-425c-d8d0-4284-3a54e4d1170b/886445273656.jpg/512x512bb.jpg",
-      "provider": "apple_music",
-      "played_at": "2026-12-06T04:13:06.826Z"
     }
   ]
 }
