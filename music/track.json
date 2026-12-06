@@ -1,17 +1,25 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-06T14:40:20.530Z",
+  "last_updated": "2026-12-06T14:45:28.563Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "Tujhe Sochta Hoon",
-    "artist": "KK & Pritam",
-    "album": "Jannat 2 (Original Motion Picture Soundtrack)",
-    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/d7/5c/d0/d75cd0e6-93c6-9219-cfcd-9436c6b85ba7/886443444584.jpg/512x512bb.jpg",
+    "title": "The Winner Takes It All",
+    "artist": "ABBA",
+    "album": "ABBA Gold: Greatest Hits",
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/60/f8/a6/60f8a6bc-e875-238d-f2f8-f34a6034e6d2/14UMGIM07615.rgb.jpg/512x512bb.jpg",
     "is_playing": true,
-    "started_at": "2026-12-06T14:40:10.149Z",
-    "duration_ms": 313933
+    "started_at": "2026-12-06T14:45:17.974Z",
+    "duration_ms": 294806
   },
   "recently_played": [
+    {
+      "title": "The Winner Takes It All",
+      "artist": "ABBA",
+      "album": "ABBA Gold: Greatest Hits",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/60/f8/a6/60f8a6bc-e875-238d-f2f8-f34a6034e6d2/14UMGIM07615.rgb.jpg/512x512bb.jpg",
+      "provider": "apple_music",
+      "played_at": "2026-12-06T14:45:17.974Z"
+    },
     {
       "title": "Tujhe Sochta Hoon",
       "artist": "KK & Pritam",
@@ -81,14 +89,6 @@
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/eb/1b/38/eb1b3835-41fd-de2e-2550-4e9780fa6443/8902894623056_cover.jpg/512x512bb.jpg",
       "provider": "apple_music",
       "played_at": "2026-12-06T13:49:30.513Z"
-    },
-    {
-      "title": "Tere Liye",
-      "artist": "Atif Aslam & Shreya Ghoshal",
-      "album": "Prince (Original Motion Picture Soundtrack)",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/88/92/1d/88921d57-d5b1-25f7-8897-3dbb3858e1d4/8901854003938.jpg/512x512bb.jpg",
-      "provider": "apple_music",
-      "played_at": "2026-12-06T13:39:07.413Z"
     }
   ]
 }
