@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-06T13:55:15.527Z",
+  "last_updated": "2026-12-06T14:02:12.418Z",
   "provider": "apple_music",
   "currently_playing": {
     "title": "Kal Chaudhvin Ki Raat Thi",
     "artist": "Jagjit Singh",
     "album": "Duniya Jise Kahte Hain",
     "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/57/a5/5b/57a55bf3-d9d9-1dd9-ecd9-6cc3b5669d2d/191773348571.jpg/512x512bb.jpg",
-    "is_playing": false,
+    "is_playing": true,
     "started_at": "2026-12-06T13:55:05.077Z",
     "duration_ms": 371893
   },
