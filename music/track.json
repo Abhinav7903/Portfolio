@@ -1,17 +1,25 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-06T07:35:42.104Z",
+  "last_updated": "2026-12-06T07:36:45.419Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "Yaad Kiya Dil Ne",
-    "artist": "Jagjit Singh",
-    "album": "Close to My Heart",
-    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/f9/9d/03/f99d0398-e817-617e-13cb-aadebc586ddd/191773272333.jpg/512x512bb.jpg",
+    "title": "O Mere Dil Ke Chain",
+    "artist": "Sanam",
+    "album": "O Mere Dil Ke Chain - Single",
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/94/14/b1/9414b17f-9311-fc57-a47f-e3b26eff3072/191773899035.jpg/512x512bb.jpg",
     "is_playing": true,
-    "started_at": "2026-12-06T07:35:31.858Z",
-    "duration_ms": 304000
+    "started_at": "2026-12-06T07:36:35.173Z",
+    "duration_ms": 202670
   },
   "recently_played": [
+    {
+      "title": "O Mere Dil Ke Chain",
+      "artist": "Sanam",
+      "album": "O Mere Dil Ke Chain - Single",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/94/14/b1/9414b17f-9311-fc57-a47f-e3b26eff3072/191773899035.jpg/512x512bb.jpg",
+      "provider": "apple_music",
+      "played_at": "2026-12-06T07:36:35.173Z"
+    },
     {
       "title": "Yaad Kiya Dil Ne",
       "artist": "Jagjit Singh",
@@ -83,14 +91,6 @@
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/93/59/f7/9359f744-c055-42b2-12a3-ca94856893ff/1947190475951.jpg/512x512bb.jpg",
       "provider": "apple_music",
       "played_at": "2026-12-06T05:59:32.959Z"
-    },
-    {
-      "title": "Rang Rara Riri Rara",
-      "artist": "Sarbjit Cheema",
-      "album": "Rang- Rara Riri Rara",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/a6/a7/7b/a6a77bd9-da82-8729-c06e-fccf117ade23/8902894222761_cover.jpg/512x512bb.jpg",
-      "provider": "apple_music",
-      "played_at": "2026-12-06T05:54:16.689Z"
     }
   ]
 }
