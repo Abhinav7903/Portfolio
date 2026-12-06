@@ -1,17 +1,25 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-06T14:11:25.531Z",
+  "last_updated": "2026-12-06T14:14:45.805Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "Saasa Haale",
-    "artist": "Sadhu Tiwari & Guru Goraksh Nath",
+    "title": "Aavagaman",
+    "artist": "Sadhu Tiwari",
     "album": "Hanuman Ansh (Original Motion Picture Soundtrack)",
     "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/47/20/98/472098ba-3557-4af7-42c2-55df4e874fe6/8902633457058.jpg/512x512bb.jpg",
     "is_playing": true,
-    "started_at": "2026-12-06T14:11:14.962Z",
-    "duration_ms": 197949
+    "started_at": "2026-12-06T14:14:34.842Z",
+    "duration_ms": 226972
   },
   "recently_played": [
+    {
+      "title": "Aavagaman",
+      "artist": "Sadhu Tiwari",
+      "album": "Hanuman Ansh (Original Motion Picture Soundtrack)",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/47/20/98/472098ba-3557-4af7-42c2-55df4e874fe6/8902633457058.jpg/512x512bb.jpg",
+      "provider": "apple_music",
+      "played_at": "2026-12-06T14:14:34.842Z"
+    },
     {
       "title": "Saasa Haale",
       "artist": "Sadhu Tiwari & Guru Goraksh Nath",
@@ -83,14 +91,6 @@
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/d0/2a/43/d02a433a-3ab8-9a94-b07d-1dc599b64966/93624864387.jpg/512x512bb.jpg",
       "provider": "apple_music",
       "played_at": "2026-12-06T13:28:19.133Z"
-    },
-    {
-      "title": "Nasha",
-      "artist": "Talwiinder & Vision",
-      "album": "Nasha - Single",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/00/88/7d/00887d06-08cb-917c-756b-369dd48b52e8/196777644223_cover.jpg/512x512bb.jpg",
-      "provider": "apple_music",
-      "played_at": "2026-12-06T13:25:13.874Z"
     }
   ]
 }
