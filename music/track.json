@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-06T14:58:43.118Z",
+  "last_updated": "2026-12-06T15:09:11.545Z",
   "provider": "apple_music",
   "currently_playing": {
     "title": "Ham Tere Pyar Mein",
@@ -8,7 +8,7 @@
     "album": "Dil Ek Mandir (Original Motion Picture Soundtrack)",
     "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/2b/db/a0/2bdba01f-7d80-8748-a9a6-1e4eca03941d/196626978615.jpg/512x512bb.jpg",
     "is_playing": false,
-    "started_at": "2026-12-06T14:58:32.643Z",
+    "started_at": "2026-12-06T15:09:00.979Z",
     "duration_ms": 286866
   },
   "recently_played": [
