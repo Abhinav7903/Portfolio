@@ -1,17 +1,33 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-06T10:26:30.106Z",
+  "last_updated": "2026-12-06T10:33:34.903Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "Pinky",
-    "artist": "Mamta Sharma & Meet Bros Anjjan",
-    "album": "Zanjeer (Original Motion Picture Soundtrack)",
-    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music60/v4/3c/62/a6/3c62a6b8-208e-3c17-7d5e-54269fe68af6/8902894354219_cover.jpg/512x512bb.jpg",
+    "title": "Mrignaini (feat. Nanku)",
+    "artist": "Karun",
+    "album": "Saugaat",
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/5a/64/84/5a6484f6-43ec-396a-f520-379500544544/cover.jpg/512x512bb.jpg",
     "is_playing": true,
-    "started_at": "2026-12-06T10:26:15.730Z",
-    "duration_ms": 250989
+    "started_at": "2026-12-06T10:33:34.542Z",
+    "duration_ms": 125988
   },
   "recently_played": [
+    {
+      "title": "Mrignaini (feat. Nanku)",
+      "artist": "Karun",
+      "album": "Saugaat",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/5a/64/84/5a6484f6-43ec-396a-f520-379500544544/cover.jpg/512x512bb.jpg",
+      "provider": "apple_music",
+      "played_at": "2026-12-06T10:33:34.542Z"
+    },
+    {
+      "title": "Baarish da Mausam",
+      "artist": "Talwiinder",
+      "album": "Baarish da Mausam - Single",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/c6/40/84/c640847d-27d1-fbbd-4e01-cfa6858c4963/195597747589_cover.jpg/512x512bb.jpg",
+      "provider": "apple_music",
+      "played_at": "2026-12-06T10:30:27.581Z"
+    },
     {
       "title": "Pinky",
       "artist": "Mamta Sharma & Meet Bros Anjjan",
@@ -75,22 +91,6 @@
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/62/a2/63/62a2636a-f3cf-21e8-fa7b-8a4ca1d0bd24/849486005877_cover.jpg/512x512bb.jpg",
       "provider": "apple_music",
       "played_at": "2026-12-06T10:12:31.581Z"
-    },
-    {
-      "title": "Aankhein Khuli",
-      "artist": "Ishaan, Lata Mangeshkar, Manohar Shetty, Pritha Mazumdar, Shah Rukh Khan, Shweta Pandit, Sonali Bhatawdekar, Udbhav & Udit Narayan",
-      "album": "Mohabbatein (Original Motion Picture Soundtrack)",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/4f/24/ae/4f24ae5f-928e-5f34-4c98-a4b6abfa26e2/849486008014_cover.jpg/512x512bb.jpg",
-      "provider": "apple_music",
-      "played_at": "2026-12-06T10:11:16.192Z"
-    },
-    {
-      "title": "O'meri Laila",
-      "artist": "Atif Aslam & Jyotica Tangri",
-      "album": "Laila Majnu (Original Motion Picture Soundtrack)",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/f7/40/79/f7407915-3efe-7888-8777-ab4ac8de9537/8718857671459.png/512x512bb.jpg",
-      "provider": "apple_music",
-      "played_at": "2026-12-06T09:52:58.737Z"
     }
   ]
 }
