@@ -1,17 +1,49 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-06T14:45:28.563Z",
+  "last_updated": "2026-12-06T14:47:16.940Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "The Winner Takes It All",
-    "artist": "ABBA",
-    "album": "ABBA Gold: Greatest Hits",
-    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/60/f8/a6/60f8a6bc-e875-238d-f2f8-f34a6034e6d2/14UMGIM07615.rgb.jpg/512x512bb.jpg",
+    "title": "O Sanam",
+    "artist": "Lucky Ali",
+    "album": "Sunoh",
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/12/81/f2/1281f22f-db57-8519-a2b4-405df48217aa/886445838497.jpg/512x512bb.jpg",
     "is_playing": true,
-    "started_at": "2026-12-06T14:45:17.974Z",
-    "duration_ms": 294806
+    "started_at": "2026-12-06T14:47:14.051Z",
+    "duration_ms": 223091
   },
   "recently_played": [
+    {
+      "title": "O Sanam",
+      "artist": "Lucky Ali",
+      "album": "Sunoh",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/12/81/f2/1281f22f-db57-8519-a2b4-405df48217aa/886445838497.jpg/512x512bb.jpg",
+      "provider": "apple_music",
+      "played_at": "2026-12-06T14:47:14.051Z"
+    },
+    {
+      "title": "Mann Mera (Original Version)",
+      "artist": "Gajendra Verma",
+      "album": "Mann Mera (Original Version) - Single",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/8d/56/16/8d561645-95ea-61d5-589e-e9baf25ac9a9/196873134451.jpg/512x512bb.jpg",
+      "provider": "apple_music",
+      "played_at": "2026-12-06T14:47:12.938Z"
+    },
+    {
+      "title": "Us Mod Se Shuroo Karen",
+      "artist": "Jagjit Singh & Chitra Singh",
+      "album": "MasterWorks - Jagjit Singh",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music20/v4/c9/5d/ca/c95dca2a-6bf3-2f73-5899-2f900ce081d2/886445994339.jpg/512x512bb.jpg",
+      "provider": "apple_music",
+      "played_at": "2026-12-06T14:47:10.259Z"
+    },
+    {
+      "title": "bargad",
+      "artist": "sufr, Arpit Bala & toorjo dey",
+      "album": "bargad - Single",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/7f/82/1e/7f821e9a-695f-45cf-ce8b-49e03c0d026e/8721416038204.jpg/512x512bb.jpg",
+      "provider": "apple_music",
+      "played_at": "2026-12-06T14:47:05.911Z"
+    },
     {
       "title": "The Winner Takes It All",
       "artist": "ABBA",
@@ -57,38 +89,6 @@
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/47/20/98/472098ba-3557-4af7-42c2-55df4e874fe6/8902633457058.jpg/512x512bb.jpg",
       "provider": "apple_music",
       "played_at": "2026-12-06T14:14:34.842Z"
-    },
-    {
-      "title": "Saasa Haale",
-      "artist": "Sadhu Tiwari & Guru Goraksh Nath",
-      "album": "Hanuman Ansh (Original Motion Picture Soundtrack)",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/47/20/98/472098ba-3557-4af7-42c2-55df4e874fe6/8902633457058.jpg/512x512bb.jpg",
-      "provider": "apple_music",
-      "played_at": "2026-12-06T14:11:14.962Z"
-    },
-    {
-      "title": "Parvati",
-      "artist": "Sadhu Tiwari",
-      "album": "Hanuman Ansh (Original Motion Picture Soundtrack)",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/47/20/98/472098ba-3557-4af7-42c2-55df4e874fe6/8902633457058.jpg/512x512bb.jpg",
-      "provider": "apple_music",
-      "played_at": "2026-12-06T14:06:30.149Z"
-    },
-    {
-      "title": "Kal Chaudhvin Ki Raat Thi",
-      "artist": "Jagjit Singh",
-      "album": "Duniya Jise Kahte Hain",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/57/a5/5b/57a55bf3-d9d9-1dd9-ecd9-6cc3b5669d2d/191773348571.jpg/512x512bb.jpg",
-      "provider": "apple_music",
-      "played_at": "2026-12-06T13:55:05.077Z"
-    },
-    {
-      "title": "Labon Ko",
-      "artist": "Pritam & KK",
-      "album": "Bhool Bhulaiyaa (Original Motion Picture Soundtrack)",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/eb/1b/38/eb1b3835-41fd-de2e-2550-4e9780fa6443/8902894623056_cover.jpg/512x512bb.jpg",
-      "provider": "apple_music",
-      "played_at": "2026-12-06T13:49:30.513Z"
     }
   ]
 }
