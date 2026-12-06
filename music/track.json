@@ -1,17 +1,25 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-06T09:38:00.200Z",
+  "last_updated": "2026-12-06T09:47:12.525Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "Kinna Sona",
-    "artist": "Sunil Kamath",
-    "album": "Bhaag Johnny (Original Motion Picture Soundtrack)",
-    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/8f/d1/19/8fd119bf-6414-cb06-d88c-b6363fc63f0e/8902894357319_cover.jpg/512x512bb.jpg",
+    "title": "Phir Bhi Tumko Chaahunga",
+    "artist": "Mithoon, Arijit Singh & Shashaa Tirupati",
+    "album": "Heartbreak Hits - Hindi Vol.2",
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e1/96/79/e19679bf-b0d1-c587-5d3a-3def15a3329b/8909024073699.png/512x512bb.jpg",
     "is_playing": true,
-    "started_at": "2026-12-06T09:37:48.674Z",
-    "duration_ms": 303803
+    "started_at": "2026-12-06T09:47:12.140Z",
+    "duration_ms": 351635
   },
   "recently_played": [
+    {
+      "title": "Phir Bhi Tumko Chaahunga",
+      "artist": "Mithoon, Arijit Singh & Shashaa Tirupati",
+      "album": "Heartbreak Hits - Hindi Vol.2",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e1/96/79/e19679bf-b0d1-c587-5d3a-3def15a3329b/8909024073699.png/512x512bb.jpg",
+      "provider": "apple_music",
+      "played_at": "2026-12-06T09:47:12.140Z"
+    },
     {
       "title": "Kinna Sona",
       "artist": "Sunil Kamath",
@@ -83,14 +91,6 @@
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/16/43/d9/1643d9f2-2705-39f6-c5c5-3e820297190d/8903431657848_cover.jpg/512x512bb.jpg",
       "provider": "apple_music",
       "played_at": "2026-12-06T06:28:06.121Z"
-    },
-    {
-      "title": "Sheila Ki Jawani",
-      "artist": "Sunidhi Chauhan, Vishal Dadlani & Vishal & Shekhar",
-      "album": "Tees Maar Khan (Original Motion Picture Soundtrack)",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/ee/d8/c8/eed8c8a1-b596-465b-281d-c436daaebf90/8902894690041_cover.jpg/512x512bb.jpg",
-      "provider": "apple_music",
-      "played_at": "2026-12-06T06:23:28.759Z"
     }
   ]
 }
