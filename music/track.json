@@ -1,17 +1,25 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-06T05:01:47.860Z",
+  "last_updated": "2026-12-06T05:05:41.633Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "Dekha Hai Aise Bhi",
-    "artist": "Lucky Ali",
-    "album": "Sifar",
-    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/52/9d/c6/529dc65d-efd9-a4b6-cdeb-07180d3575dd/mzi.sxybrmib.jpg/512x512bb.jpg",
+    "title": "Breathless",
+    "artist": "Shankar Mahadevan",
+    "album": "Breathless",
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/b1/f6/8b/b1f68bfa-dd23-d463-8482-83270c3bbe0d/191773324018.jpg/512x512bb.jpg",
     "is_playing": true,
-    "started_at": "2026-12-06T05:01:37.403Z",
-    "duration_ms": 238114
+    "started_at": "2026-12-06T05:05:30.886Z",
+    "duration_ms": 185767
   },
   "recently_played": [
+    {
+      "title": "Breathless",
+      "artist": "Shankar Mahadevan",
+      "album": "Breathless",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/b1/f6/8b/b1f68bfa-dd23-d463-8482-83270c3bbe0d/191773324018.jpg/512x512bb.jpg",
+      "provider": "apple_music",
+      "played_at": "2026-12-06T05:05:30.886Z"
+    },
     {
       "title": "Dekha Hai Aise Bhi",
       "artist": "Lucky Ali",
@@ -83,14 +91,6 @@
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/a3/62/53/a3625300-63d6-fb99-9ed4-e70258d08ac6/25UM1IM24416.rgb.jpg/512x512bb.jpg",
       "provider": "apple_music",
       "played_at": "2026-12-06T04:35:04.888Z"
-    },
-    {
-      "title": "Russian Bandana",
-      "artist": "Dhanda Nyoliwala",
-      "album": "Russian Bandana - Single",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/bf/0d/15/bf0d1594-b24c-73cb-d440-13d422c40b4b/24UMGIM96203.rgb.jpg/512x512bb.jpg",
-      "provider": "apple_music",
-      "played_at": "2026-12-06T04:31:49.276Z"
     }
   ]
 }
