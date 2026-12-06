@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-06T14:27:16.561Z",
+  "last_updated": "2026-12-06T14:28:13.239Z",
   "provider": "apple_music",
   "currently_playing": {
     "title": "Shankar Teri Jata Me (Bhajan) [Live]",
     "artist": "Pujya Rajan Ji Official",
     "album": "Shankar Teri Jata Me (Bhajan) [Live] - Single",
     "is_playing": false,
-    "started_at": "2026-12-06T14:27:14.227Z",
+    "started_at": "2026-12-06T14:27:55.309Z",
     "duration_ms": 272892
   },
   "recently_played": [
@@ -16,7 +16,7 @@
       "artist": "Pujya Rajan Ji Official",
       "album": "Shankar Teri Jata Me (Bhajan) [Live] - Single",
       "provider": "apple_music",
-      "played_at": "2026-12-06T14:26:32.462Z"
+      "played_at": "2026-12-06T14:27:22.777Z"
     },
     {
       "title": "Kailashpati",
