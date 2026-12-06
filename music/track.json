@@ -1,17 +1,25 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-06T12:12:57.183Z",
+  "last_updated": "2026-12-06T12:16:30.349Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "Kabhi Kabhi Aditi",
-    "artist": "Rashid Ali",
-    "album": "Jaane Tu... Ya Jaane Na (Original Motion Picture Soundtrack)",
-    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/69/9d/1e/699d1e5f-9fb9-a4a9-3fe0-6cae29b7dd49/8902894626033_cover.jpg/512x512bb.jpg",
+    "title": "Woh Pehli Baar",
+    "artist": "Vishal Dadlani, Shiraz, Samrat & Shaan",
+    "album": "Pyaar Mein Kabhi Kabhi (Original Motion Picture Soundtrack)",
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/e1/c4/c6/e1c4c657-3dc2-f92b-456f-0c750c3d2695/494056200000.jpg/512x512bb.jpg",
     "is_playing": true,
-    "started_at": "2026-12-06T12:12:46.730Z",
-    "duration_ms": 218884
+    "started_at": "2026-12-06T12:16:19.986Z",
+    "duration_ms": 272007
   },
   "recently_played": [
+    {
+      "title": "Woh Pehli Baar",
+      "artist": "Vishal Dadlani, Shiraz, Samrat & Shaan",
+      "album": "Pyaar Mein Kabhi Kabhi (Original Motion Picture Soundtrack)",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/e1/c4/c6/e1c4c657-3dc2-f92b-456f-0c750c3d2695/494056200000.jpg/512x512bb.jpg",
+      "provider": "apple_music",
+      "played_at": "2026-12-06T12:16:19.986Z"
+    },
     {
       "title": "Kabhi Kabhi Aditi",
       "artist": "Rashid Ali",
@@ -83,14 +91,6 @@
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/c6/40/84/c640847d-27d1-fbbd-4e01-cfa6858c4963/195597747589_cover.jpg/512x512bb.jpg",
       "provider": "apple_music",
       "played_at": "2026-12-06T10:30:27.581Z"
-    },
-    {
-      "title": "Pinky",
-      "artist": "Mamta Sharma & Meet Bros Anjjan",
-      "album": "Zanjeer (Original Motion Picture Soundtrack)",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music60/v4/3c/62/a6/3c62a6b8-208e-3c17-7d5e-54269fe68af6/8902894354219_cover.jpg/512x512bb.jpg",
-      "provider": "apple_music",
-      "played_at": "2026-12-06T10:26:15.730Z"
     }
   ]
 }
