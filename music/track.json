@@ -1,17 +1,25 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-06T12:24:23.978Z",
+  "last_updated": "2026-12-06T12:28:14.792Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "Tarasti Hain Nigahain",
-    "artist": "Manjit Pandey",
-    "album": "Tarasti Hain Nigahain - Single",
-    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/df/de/09/dfde09a8-f5ad-b56e-9bea-ce97076930df/5059741283376_cover.jpg/512x512bb.jpg",
+    "title": "Deewane (feat. BIR)",
+    "artist": "Navaan Sandhu",
+    "album": "House Navior",
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/4e/0c/d2/4e0cd29d-f2c3-0d41-c33e-9ab5c9acf396/25UM1IM43859.rgb.jpg/512x512bb.jpg",
     "is_playing": true,
-    "started_at": "2026-12-06T12:24:13.336Z",
-    "duration_ms": 240101
+    "started_at": "2026-12-06T12:28:04.181Z",
+    "duration_ms": 206556
   },
   "recently_played": [
+    {
+      "title": "Deewane (feat. BIR)",
+      "artist": "Navaan Sandhu",
+      "album": "House Navior",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/4e/0c/d2/4e0cd29d-f2c3-0d41-c33e-9ab5c9acf396/25UM1IM43859.rgb.jpg/512x512bb.jpg",
+      "provider": "apple_music",
+      "played_at": "2026-12-06T12:28:04.181Z"
+    },
     {
       "title": "Tarasti Hain Nigahain",
       "artist": "Manjit Pandey",
@@ -83,14 +91,6 @@
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/18/d2/f5/18d2f5df-7587-d690-8b55-10951cd45b8d/5054197755538_cover.jpg/512x512bb.jpg",
       "provider": "apple_music",
       "played_at": "2026-12-06T11:56:59.319Z"
-    },
-    {
-      "title": "Gumaan",
-      "artist": "Young Stunners, Talha Anjum & Talhah Yunus",
-      "album": "Gumaan - Single",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/99/55/d2/9955d20e-d884-362d-f5d6-aa27e3c0c5ca/199806117262.jpg/512x512bb.jpg",
-      "provider": "apple_music",
-      "played_at": "2026-12-06T10:35:38.390Z"
     }
   ]
 }
