@@ -1,7 +1,16 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-06T15:32:24.299Z",
+  "last_updated": "2026-12-06T15:42:23.930Z",
   "provider": "apple_music",
+  "currently_playing": {
+    "title": "Ham Tere Pyar Mein",
+    "artist": "Lata Mangeshkar",
+    "album": "Dil Ek Mandir (Original Motion Picture Soundtrack)",
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/2b/db/a0/2bdba01f-7d80-8748-a9a6-1e4eca03941d/196626978615.jpg/512x512bb.jpg",
+    "is_playing": false,
+    "started_at": "2026-12-06T15:42:12.046Z",
+    "duration_ms": 286866
+  },
   "recently_played": [
     {
       "title": "Ham Tere Pyar Mein",
