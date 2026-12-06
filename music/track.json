@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-06T12:46:15.706Z",
+  "last_updated": "2026-12-06T12:46:22.464Z",
   "provider": "apple_music",
   "currently_playing": {
     "title": "The Winner Takes It All",
     "artist": "ABBA",
     "album": "ABBA Gold: Greatest Hits",
     "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/60/f8/a6/60f8a6bc-e875-238d-f2f8-f34a6034e6d2/14UMGIM07615.rgb.jpg/512x512bb.jpg",
-    "is_playing": false,
+    "is_playing": true,
     "started_at": "2026-12-06T12:46:05.405Z",
     "duration_ms": 294806
   },
