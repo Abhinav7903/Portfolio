@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-06T11:59:30.637Z",
+  "last_updated": "2026-12-06T12:01:54.493Z",
   "provider": "apple_music",
   "currently_playing": {
     "title": "Sheesha (Aakhya Mai Aakh Ghali Jo Beran)",
     "artist": "Mitta Ror & Swara Verma",
     "album": "Sheesha (Aakhya Mai Aakh Ghali Jo Beran) - Single",
     "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/65/21/5b/65215b1d-1609-70ce-a01e-15bf41ef593b/859794030034.jpg/512x512bb.jpg",
-    "is_playing": true,
+    "is_playing": false,
     "started_at": "2026-12-06T11:59:20.017Z",
     "duration_ms": 196253
   },
