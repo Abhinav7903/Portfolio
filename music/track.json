@@ -1,17 +1,25 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-06T06:08:46.701Z",
+  "last_updated": "2026-12-06T06:12:03.385Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "Kailashpati",
-    "artist": "Raanjha, Smokey & Lucky",
-    "album": "Kailashpati - Single",
-    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/4d/a7/be/4da7bed4-3f34-d01b-85a7-e15117ac8a8e/5026854615172.jpg/512x512bb.jpg",
+    "title": "Sun Re Sajaniya",
+    "artist": "Ali Zafar",
+    "album": "Masty",
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/58/ab/ec/58abeca5-739e-fc2b-2e23-33b041e1ddf8/197188562618.jpg/512x512bb.jpg",
     "is_playing": true,
-    "started_at": "2026-12-06T06:08:36.083Z",
-    "duration_ms": 202956
+    "started_at": "2026-12-06T06:11:53.124Z",
+    "duration_ms": 249154
   },
   "recently_played": [
+    {
+      "title": "Sun Re Sajaniya",
+      "artist": "Ali Zafar",
+      "album": "Masty",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/58/ab/ec/58abeca5-739e-fc2b-2e23-33b041e1ddf8/197188562618.jpg/512x512bb.jpg",
+      "provider": "apple_music",
+      "played_at": "2026-12-06T06:11:53.124Z"
+    },
     {
       "title": "Kailashpati",
       "artist": "Raanjha, Smokey & Lucky",
@@ -83,14 +91,6 @@
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/6f/4b/ce/6f4bceb7-7c0a-09ce-783b-510ddf45f24a/5063549235857_cover.jpg/512x512bb.jpg",
       "provider": "apple_music",
       "played_at": "2026-12-06T05:38:45.956Z"
-    },
-    {
-      "title": "Chaand",
-      "artist": "Karun",
-      "album": "Chaand - Single",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/a5/87/41/a5874193-26a9-ebc6-5710-1ce694134a0d/196922302794_Cover.jpg/512x512bb.jpg",
-      "provider": "apple_music",
-      "played_at": "2026-12-06T05:35:15.420Z"
     }
   ]
 }
