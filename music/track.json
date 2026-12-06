@@ -1,17 +1,25 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-06T10:35:38.601Z",
+  "last_updated": "2026-12-06T10:39:45.490Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "Gumaan",
-    "artist": "Young Stunners, Talha Anjum & Talhah Yunus",
-    "album": "Gumaan - Single",
-    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/99/55/d2/9955d20e-d884-362d-f5d6-aa27e3c0c5ca/199806117262.jpg/512x512bb.jpg",
+    "title": "Jee Ni Lagda",
+    "artist": "Karan Aujla & Ikky",
+    "album": "Making Memories",
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/18/d2/f5/18d2f5df-7587-d690-8b55-10951cd45b8d/5054197755538_cover.jpg/512x512bb.jpg",
     "is_playing": true,
-    "started_at": "2026-12-06T10:35:38.390Z",
-    "duration_ms": 260213
+    "started_at": "2026-12-06T10:39:45.261Z",
+    "duration_ms": 139450
   },
   "recently_played": [
+    {
+      "title": "Jee Ni Lagda",
+      "artist": "Karan Aujla & Ikky",
+      "album": "Making Memories",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/18/d2/f5/18d2f5df-7587-d690-8b55-10951cd45b8d/5054197755538_cover.jpg/512x512bb.jpg",
+      "provider": "apple_music",
+      "played_at": "2026-12-06T10:39:45.261Z"
+    },
     {
       "title": "Gumaan",
       "artist": "Young Stunners, Talha Anjum & Talhah Yunus",
@@ -83,14 +91,6 @@
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/20/52/76/20527666-2c95-5eb6-48d3-a6483764533e/829410317481.jpg/512x512bb.jpg",
       "provider": "apple_music",
       "played_at": "2026-12-06T10:15:49.746Z"
-    },
-    {
-      "title": "Aap Ko Dekhkar Dekhta Rahgaya",
-      "artist": "Jagjit Singh",
-      "album": "The Real Story Jagjit Singh Compilation, Vol. 2 - Single",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/5b/1b/16/5b1b1694-5a2f-c426-0723-23b57874ad8c/191773281656.jpg/512x512bb.jpg",
-      "provider": "apple_music",
-      "played_at": "2026-12-06T10:13:45.675Z"
     }
   ]
 }
