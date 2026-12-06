@@ -1,17 +1,25 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-06T05:05:41.633Z",
+  "last_updated": "2026-12-06T05:08:42.282Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "Breathless",
-    "artist": "Shankar Mahadevan",
-    "album": "Breathless",
-    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/b1/f6/8b/b1f68bfa-dd23-d463-8482-83270c3bbe0d/191773324018.jpg/512x512bb.jpg",
+    "title": "Maruti",
+    "artist": "Dhanda Nyoliwala, Ron Likhari & Miki Malang",
+    "album": "Kohram",
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/45/cf/c1/45cfc1b8-2e5a-9252-0cc3-72ef80327c8d/26UMGIM46438.rgb.jpg/512x512bb.jpg",
     "is_playing": true,
-    "started_at": "2026-12-06T05:05:30.886Z",
-    "duration_ms": 185767
+    "started_at": "2026-12-06T05:08:31.954Z",
+    "duration_ms": 213899
   },
   "recently_played": [
+    {
+      "title": "Maruti",
+      "artist": "Dhanda Nyoliwala, Ron Likhari & Miki Malang",
+      "album": "Kohram",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/45/cf/c1/45cfc1b8-2e5a-9252-0cc3-72ef80327c8d/26UMGIM46438.rgb.jpg/512x512bb.jpg",
+      "provider": "apple_music",
+      "played_at": "2026-12-06T05:08:31.954Z"
+    },
     {
       "title": "Breathless",
       "artist": "Shankar Mahadevan",
@@ -83,14 +91,6 @@
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music60/v4/88/ad/ca/88adcaad-9211-babc-89e1-dc0ad1be2922/8902894626897_cover.jpg/512x512bb.jpg",
       "provider": "apple_music",
       "played_at": "2026-12-06T04:35:43.512Z"
-    },
-    {
-      "title": "Maruti",
-      "artist": "Dhanda Nyoliwala, Ron Likhari & Miki Malang",
-      "album": "Maruti - Single",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/a3/62/53/a3625300-63d6-fb99-9ed4-e70258d08ac6/25UM1IM24416.rgb.jpg/512x512bb.jpg",
-      "provider": "apple_music",
-      "played_at": "2026-12-06T04:35:04.888Z"
     }
   ]
 }
