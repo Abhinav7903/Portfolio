@@ -1,17 +1,25 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-06T05:59:43.518Z",
+  "last_updated": "2026-12-06T06:00:11.931Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "O Balma Tune Rakhi Dhoke Me",
-    "artist": "Gajender Phogat & Annu Kadyan",
-    "album": "O Balma Tune Rakhi Dhoke Me - Single",
-    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/93/59/f7/9359f744-c055-42b2-12a3-ca94856893ff/1947190475951.jpg/512x512bb.jpg",
+    "title": "Tinku Jiya",
+    "artist": "Mamta Sharma & Javed Ali",
+    "album": "Yamla Pagla Deewana (Original Motion Picture Soundtrack)",
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/a0/88/de/a088de6e-012f-f820-b7c6-674dc70c398c/8902894690430_cover.jpg/512x512bb.jpg",
     "is_playing": true,
-    "started_at": "2026-12-06T05:59:32.959Z",
-    "duration_ms": 260567
+    "started_at": "2026-12-06T06:00:01.084Z",
+    "duration_ms": 298258
   },
   "recently_played": [
+    {
+      "title": "Tinku Jiya",
+      "artist": "Mamta Sharma & Javed Ali",
+      "album": "Yamla Pagla Deewana (Original Motion Picture Soundtrack)",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/a0/88/de/a088de6e-012f-f820-b7c6-674dc70c398c/8902894690430_cover.jpg/512x512bb.jpg",
+      "provider": "apple_music",
+      "played_at": "2026-12-06T06:00:01.084Z"
+    },
     {
       "title": "O Balma Tune Rakhi Dhoke Me",
       "artist": "Gajender Phogat & Annu Kadyan",
@@ -83,14 +91,6 @@
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/b3/b5/d9/b3b5d986-7f6d-a860-b8aa-769e1eef1a92/8902894356299_cover.jpg/512x512bb.jpg",
       "provider": "apple_music",
       "played_at": "2026-12-06T05:30:23.754Z"
-    },
-    {
-      "title": "Nawraj",
-      "artist": "Lil Jhola",
-      "album": "Nawraj - Single",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/64/ce/4c/64ce4cff-9871-c981-776b-3160536c3915/artwork.jpg/512x512bb.jpg",
-      "provider": "apple_music",
-      "played_at": "2026-12-06T05:30:21.480Z"
     }
   ]
 }
