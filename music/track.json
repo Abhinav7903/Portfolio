@@ -1,17 +1,25 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-06T10:11:27.688Z",
+  "last_updated": "2026-12-06T10:12:45.354Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "Aankhein Khuli",
-    "artist": "Ishaan, Lata Mangeshkar, Manohar Shetty, Pritha Mazumdar, Shah Rukh Khan, Shweta Pandit, Sonali Bhatawdekar, Udbhav & Udit Narayan",
-    "album": "Mohabbatein (Original Motion Picture Soundtrack)",
-    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/4f/24/ae/4f24ae5f-928e-5f34-4c98-a4b6abfa26e2/849486008014_cover.jpg/512x512bb.jpg",
+    "title": "Crazy Kiya Re",
+    "artist": "Sunidhi Chauhan",
+    "album": "Dhoom:2 (Original Motion Picture Soundtrack)",
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/62/a2/63/62a2636a-f3cf-21e8-fa7b-8a4ca1d0bd24/849486005877_cover.jpg/512x512bb.jpg",
     "is_playing": true,
-    "started_at": "2026-12-06T10:11:16.192Z",
-    "duration_ms": 422000
+    "started_at": "2026-12-06T10:12:31.581Z",
+    "duration_ms": 294552
   },
   "recently_played": [
+    {
+      "title": "Crazy Kiya Re",
+      "artist": "Sunidhi Chauhan",
+      "album": "Dhoom:2 (Original Motion Picture Soundtrack)",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/62/a2/63/62a2636a-f3cf-21e8-fa7b-8a4ca1d0bd24/849486005877_cover.jpg/512x512bb.jpg",
+      "provider": "apple_music",
+      "played_at": "2026-12-06T10:12:31.581Z"
+    },
     {
       "title": "Aankhein Khuli",
       "artist": "Ishaan, Lata Mangeshkar, Manohar Shetty, Pritha Mazumdar, Shah Rukh Khan, Shweta Pandit, Sonali Bhatawdekar, Udbhav & Udit Narayan",
@@ -83,14 +91,6 @@
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/18/cd/e8/18cde8a6-4fd1-8862-1daa-6cc7ca531f43/886445838725.jpg/512x512bb.jpg",
       "provider": "apple_music",
       "played_at": "2026-12-06T07:41:21.968Z"
-    },
-    {
-      "title": "O Mere Dil Ke Chain",
-      "artist": "Sanam",
-      "album": "O Mere Dil Ke Chain - Single",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/94/14/b1/9414b17f-9311-fc57-a47f-e3b26eff3072/191773899035.jpg/512x512bb.jpg",
-      "provider": "apple_music",
-      "played_at": "2026-12-06T07:36:35.173Z"
     }
   ]
 }
