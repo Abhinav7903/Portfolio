@@ -1,17 +1,25 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-06T14:02:12.418Z",
+  "last_updated": "2026-12-06T14:06:40.483Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "Kal Chaudhvin Ki Raat Thi",
-    "artist": "Jagjit Singh",
-    "album": "Duniya Jise Kahte Hain",
-    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/57/a5/5b/57a55bf3-d9d9-1dd9-ecd9-6cc3b5669d2d/191773348571.jpg/512x512bb.jpg",
+    "title": "Parvati",
+    "artist": "Sadhu Tiwari",
+    "album": "Hanuman Ansh (Original Motion Picture Soundtrack)",
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/47/20/98/472098ba-3557-4af7-42c2-55df4e874fe6/8902633457058.jpg/512x512bb.jpg",
     "is_playing": true,
-    "started_at": "2026-12-06T13:55:05.077Z",
-    "duration_ms": 371893
+    "started_at": "2026-12-06T14:06:30.149Z",
+    "duration_ms": 284886
   },
   "recently_played": [
+    {
+      "title": "Parvati",
+      "artist": "Sadhu Tiwari",
+      "album": "Hanuman Ansh (Original Motion Picture Soundtrack)",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/47/20/98/472098ba-3557-4af7-42c2-55df4e874fe6/8902633457058.jpg/512x512bb.jpg",
+      "provider": "apple_music",
+      "played_at": "2026-12-06T14:06:30.149Z"
+    },
     {
       "title": "Kal Chaudhvin Ki Raat Thi",
       "artist": "Jagjit Singh",
@@ -83,14 +91,6 @@
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/03/ff/ba/03ffba8e-2876-4fa9-9fc4-152b0e684b50/52_Gaj_Ka_Daman.jpg/512x512bb.jpg",
       "provider": "apple_music",
       "played_at": "2026-12-06T13:22:34.153Z"
-    },
-    {
-      "title": "Tu Hi Haqeeqat (From \"Tum Mile\")",
-      "artist": "Pritam, Javed Ali, Irshan Ashraf & Shadab",
-      "album": "Pritam (All Time Hits)",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/dc/f7/4a/dcf74a86-b106-6259-59df-f32ee64df126/196871180054.jpg/512x512bb.jpg",
-      "provider": "apple_music",
-      "played_at": "2026-12-06T13:17:34.001Z"
     }
   ]
 }
