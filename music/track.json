@@ -1,17 +1,25 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-06T10:13:58.084Z",
+  "last_updated": "2026-12-06T10:16:10.225Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "Aap Ko Dekhkar Dekhta Rahgaya",
-    "artist": "Jagjit Singh",
-    "album": "The Real Story Jagjit Singh Compilation, Vol. 2 - Single",
-    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/5b/1b/16/5b1b1694-5a2f-c426-0723-23b57874ad8c/191773281656.jpg/512x512bb.jpg",
+    "title": "Hoth Rasiley",
+    "artist": "Anand Raj Anand, Shankar Mahadevan & Shreya Ghoshal",
+    "album": "Welcome (Original Motion Picture Soundtrack)",
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/20/52/76/20527666-2c95-5eb6-48d3-a6483764533e/829410317481.jpg/512x512bb.jpg",
     "is_playing": true,
-    "started_at": "2026-12-06T10:13:45.675Z",
-    "duration_ms": 124207
+    "started_at": "2026-12-06T10:15:49.746Z",
+    "duration_ms": 278606
   },
   "recently_played": [
+    {
+      "title": "Hoth Rasiley",
+      "artist": "Anand Raj Anand, Shankar Mahadevan & Shreya Ghoshal",
+      "album": "Welcome (Original Motion Picture Soundtrack)",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/20/52/76/20527666-2c95-5eb6-48d3-a6483764533e/829410317481.jpg/512x512bb.jpg",
+      "provider": "apple_music",
+      "played_at": "2026-12-06T10:15:49.746Z"
+    },
     {
       "title": "Aap Ko Dekhkar Dekhta Rahgaya",
       "artist": "Jagjit Singh",
@@ -83,14 +91,6 @@
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/8d/8c/69/8d8c697e-f108-9e69-0cb1-475b45ab26a8/886970389020.jpg/512x512bb.jpg",
       "provider": "apple_music",
       "played_at": "2026-12-06T09:20:52.371Z"
-    },
-    {
-      "title": "Dil Mere",
-      "artist": "The Local Train",
-      "album": "Aalas Ka Pedh",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/b4/ab/c3/b4abc3c3-bd25-b8cb-0011-4311e3f9497e/197189936111.jpg/512x512bb.jpg",
-      "provider": "apple_music",
-      "played_at": "2026-12-06T09:17:20.963Z"
     }
   ]
 }
