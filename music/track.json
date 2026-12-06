@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-06T09:57:37.160Z",
+  "last_updated": "2026-12-06T09:58:37.238Z",
   "provider": "apple_music",
   "currently_playing": {
     "title": "Aankhein Khuli",
     "artist": "Ishaan, Lata Mangeshkar, Manohar Shetty, Pritha Mazumdar, Shah Rukh Khan, Shweta Pandit, Sonali Bhatawdekar, Udbhav & Udit Narayan",
     "album": "Mohabbatein (Original Motion Picture Soundtrack)",
     "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/4f/24/ae/4f24ae5f-928e-5f34-4c98-a4b6abfa26e2/849486008014_cover.jpg/512x512bb.jpg",
-    "is_playing": true,
+    "is_playing": false,
     "started_at": "2026-12-06T09:57:36.985Z",
     "duration_ms": 410043
   },
