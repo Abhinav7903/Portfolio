@@ -1,17 +1,25 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-07T15:24:35.624Z",
+  "last_updated": "2026-12-07T15:27:50.042Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "Na Ja",
-    "artist": "Pav Dharia",
-    "album": "Na Ja - Single",
-    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/05/4d/de/054dde87-5b2a-56c9-072a-ee681af601c8/cover.jpg/512x512bb.jpg",
+    "title": "Good Luck Charm",
+    "artist": "Aman Hayer, K.S. Makhan & Roach Killa",
+    "album": "The Biggest UK Bhangra Hits, Vol. 3",
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/4a/06/36/4a063636-016f-230e-65b7-5148a03d9a42/mzi.qkpygaqi.tif/512x512bb.jpg",
     "is_playing": true,
-    "started_at": "2026-12-07T15:24:24.510Z",
-    "duration_ms": 208043
+    "started_at": "2026-12-07T15:27:49.618Z",
+    "duration_ms": 269630
   },
   "recently_played": [
+    {
+      "title": "Good Luck Charm",
+      "artist": "Aman Hayer, K.S. Makhan & Roach Killa",
+      "album": "The Biggest UK Bhangra Hits, Vol. 3",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/4a/06/36/4a063636-016f-230e-65b7-5148a03d9a42/mzi.qkpygaqi.tif/512x512bb.jpg",
+      "provider": "apple_music",
+      "played_at": "2026-12-07T15:27:49.618Z"
+    },
     {
       "title": "Na Ja",
       "artist": "Pav Dharia",
@@ -83,14 +91,6 @@
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/90/32/9a/90329ab5-5d8f-428b-a083-2473a79e9086/0849486013261.png/512x512bb.jpg",
       "provider": "apple_music",
       "played_at": "2026-12-07T14:37:42.578Z"
-    },
-    {
-      "title": "Andaaz e Karam",
-      "artist": "Madhur Sharma, Moin & ER",
-      "album": "Andaaz e Karam - Single",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/6b/5c/ce/6b5ccebc-c05f-7473-5853-d42597754c51/25UM1IM60450.rgb.jpg/512x512bb.jpg",
-      "provider": "apple_music",
-      "played_at": "2026-12-07T14:25:01.033Z"
     }
   ]
 }
