@@ -1,17 +1,25 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-07T06:24:19.864Z",
+  "last_updated": "2026-12-07T06:31:09.454Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "Unnai Neeye (From\"Arivu\")",
-    "artist": "D. Imman, Karthik Netha, Vaaheesan Rasaiya & MC Rude",
-    "album": "Unnai Neeye (From\"Arivu\") - Single",
-    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/4f/b0/fc/4fb0fc49-c350-1734-e10e-258f4729d855/845151004732.jpg/512x512bb.jpg",
+    "title": "Sangeeth Song (From \"Reality\")",
+    "artist": "Srikrishna, Sahithi Chaganti, Raghu Kunche, Vedavathi Bhagavatharini, Rohini Soratt, Nalgonda Gaddar Narsanna & Bheems Ceciroleo",
+    "album": "Sangeeth Song (From \"Reality\") - Single",
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/d4/3a/e9/d43ae991-3330-6ebf-bae5-5a0e65446593/711641439745.jpg/512x512bb.jpg",
     "is_playing": true,
-    "started_at": "2026-12-07T06:24:09.145Z",
-    "duration_ms": 250000
+    "started_at": "2026-12-07T06:28:21.323Z",
+    "duration_ms": 307333
   },
   "recently_played": [
+    {
+      "title": "Sangeeth Song (From \"Reality\")",
+      "artist": "Srikrishna, Sahithi Chaganti, Raghu Kunche, Vedavathi Bhagavatharini, Rohini Soratt, Nalgonda Gaddar Narsanna & Bheems Ceciroleo",
+      "album": "Sangeeth Song (From \"Reality\") - Single",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/d4/3a/e9/d43ae991-3330-6ebf-bae5-5a0e65446593/711641439745.jpg/512x512bb.jpg",
+      "provider": "apple_music",
+      "played_at": "2026-12-07T06:28:21.323Z"
+    },
     {
       "title": "Unnai Neeye (From\"Arivu\")",
       "artist": "D. Imman, Karthik Netha, Vaaheesan Rasaiya & MC Rude",
@@ -82,14 +90,6 @@
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/7f/82/1e/7f821e9a-695f-45cf-ce8b-49e03c0d026e/8721416038204.jpg/512x512bb.jpg",
       "provider": "apple_music",
       "played_at": "2026-12-06T14:47:05.911Z"
-    },
-    {
-      "title": "The Winner Takes It All",
-      "artist": "ABBA",
-      "album": "ABBA Gold: Greatest Hits",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/60/f8/a6/60f8a6bc-e875-238d-f2f8-f34a6034e6d2/14UMGIM07615.rgb.jpg/512x512bb.jpg",
-      "provider": "apple_music",
-      "played_at": "2026-12-06T14:45:17.974Z"
     }
   ]
 }
