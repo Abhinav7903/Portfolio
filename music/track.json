@@ -1,17 +1,25 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-07T14:25:11.275Z",
+  "last_updated": "2026-12-07T14:40:07.323Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "Andaaz e Karam",
-    "artist": "Madhur Sharma, Moin & ER",
-    "album": "Andaaz e Karam - Single",
-    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/6b/5c/ce/6b5ccebc-c05f-7473-5853-d42597754c51/25UM1IM60450.rgb.jpg/512x512bb.jpg",
+    "title": "Saajna Re",
+    "artist": "Gajendra Verma",
+    "album": "Saajna Re - Single",
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/90/32/9a/90329ab5-5d8f-428b-a083-2473a79e9086/0849486013261.png/512x512bb.jpg",
     "is_playing": true,
-    "started_at": "2026-12-07T14:25:01.033Z",
-    "duration_ms": 437723
+    "started_at": "2026-12-07T14:37:42.578Z",
+    "duration_ms": 231606
   },
   "recently_played": [
+    {
+      "title": "Saajna Re",
+      "artist": "Gajendra Verma",
+      "album": "Saajna Re - Single",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/90/32/9a/90329ab5-5d8f-428b-a083-2473a79e9086/0849486013261.png/512x512bb.jpg",
+      "provider": "apple_music",
+      "played_at": "2026-12-07T14:37:42.578Z"
+    },
     {
       "title": "Andaaz e Karam",
       "artist": "Madhur Sharma, Moin & ER",
@@ -83,14 +91,6 @@
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/7c/7c/69/7c7c69c5-53af-f768-4124-c3c76a5aa806/8903431663443_cover.jpg/512x512bb.jpg",
       "provider": "apple_music",
       "played_at": "2026-12-07T13:24:36.620Z"
-    },
-    {
-      "title": "One Sun One Moon",
-      "artist": "Anirudh Ravichander, Super Subu, M.S Krsna & HEISENBERG",
-      "album": "Jailer 2 (Original Motion Picture Soundtrack)",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/47/61/88/476188e2-5cd5-2320-8f0b-f9cd978560fd/885288695823.jpg/512x512bb.jpg",
-      "provider": "apple_music",
-      "played_at": "2026-12-07T13:24:36.580Z"
     }
   ]
 }
