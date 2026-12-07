@@ -1,17 +1,33 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-07T15:01:18.842Z",
+  "last_updated": "2026-12-07T15:16:54.849Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "Tere Bin",
-    "artist": "Rabbi Shergill",
-    "album": "Rabbi",
-    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/fb/ac/89/fbac89bc-53e3-8339-2d61-88c262ba491c/8905574269964.jpg/512x512bb.jpg",
+    "title": "Tu Pyar Hai Kisi Aur Ka",
+    "artist": "Anuradha Paudwal & Kumar Sanu",
+    "album": "Dil Hai Ke Manta Nahin (Original Motion Picture Soundtrack)",
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/6d/9f/97/6d9f97f2-d285-93d8-6f47-8edd0b17b173/8902894105880_cover.jpg/512x512bb.jpg",
     "is_playing": true,
-    "started_at": "2026-12-07T15:01:04.605Z",
-    "duration_ms": 322749
+    "started_at": "2026-12-07T15:10:23.206Z",
+    "duration_ms": 408685
   },
   "recently_played": [
+    {
+      "title": "Tu Pyar Hai Kisi Aur Ka",
+      "artist": "Anuradha Paudwal & Kumar Sanu",
+      "album": "Dil Hai Ke Manta Nahin (Original Motion Picture Soundtrack)",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/6d/9f/97/6d9f97f2-d285-93d8-6f47-8edd0b17b173/8902894105880_cover.jpg/512x512bb.jpg",
+      "provider": "apple_music",
+      "played_at": "2026-12-07T15:10:23.206Z"
+    },
+    {
+      "title": "Safarnama",
+      "artist": "Lucky Ali",
+      "album": "Tamasha (Original Motion Picture Soundtrack)",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/cb/ac/67/cbac673a-9213-7118-bb4e-2440273afb03/8902894357470_cover.jpg/512x512bb.jpg",
+      "provider": "apple_music",
+      "played_at": "2026-12-07T15:06:22.789Z"
+    },
     {
       "title": "Tere Bin",
       "artist": "Rabbi Shergill",
@@ -75,22 +91,6 @@
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/5b/7a/54/5b7a54cb-e127-f771-470e-f186486a5ae4/8902894361095_cover.jpg/512x512bb.jpg",
       "provider": "apple_music",
       "played_at": "2026-12-07T14:13:49.171Z"
-    },
-    {
-      "title": "Isq Risk (From \"Mere Brother Ki Dulhan\")",
-      "artist": "Rahat Fateh Ali Khan",
-      "album": "The Delulu Playlist",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/e7/f2/22/e7f222b3-c99b-fded-47f0-06763f2471f9/The_Delulu_Playlist.jpg/512x512bb.jpg",
-      "provider": "apple_music",
-      "played_at": "2026-12-07T14:07:47.028Z"
-    },
-    {
-      "title": "Lost In Love (feat. Shahid Hussain)",
-      "artist": "Humnava, Zain Zohaib & Damsaaz",
-      "album": "Humnava  Season 1 | Hunza",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/09/a7/9d/09a79dc7-0a13-104c-1ae9-02ae14802be1/1200214669966.jpg/512x512bb.jpg",
-      "provider": "apple_music",
-      "played_at": "2026-12-07T13:59:30.600Z"
     }
   ]
 }
