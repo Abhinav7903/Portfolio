@@ -1,17 +1,25 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-07T14:55:08.367Z",
+  "last_updated": "2026-12-07T15:01:18.842Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "Us Mod Se Shuroo Karen",
-    "artist": "Jagjit Singh & Chitra Singh",
-    "album": "Forever Jagjit",
-    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music62/v4/63/90/61/63906128-ccae-6878-1928-05e58a769109/886446127552.jpg/512x512bb.jpg",
-    "is_playing": false,
-    "started_at": "2026-12-07T14:45:41.387Z",
-    "duration_ms": 339197
+    "title": "Tere Bin",
+    "artist": "Rabbi Shergill",
+    "album": "Rabbi",
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/fb/ac/89/fbac89bc-53e3-8339-2d61-88c262ba491c/8905574269964.jpg/512x512bb.jpg",
+    "is_playing": true,
+    "started_at": "2026-12-07T15:01:04.605Z",
+    "duration_ms": 322749
   },
   "recently_played": [
+    {
+      "title": "Tere Bin",
+      "artist": "Rabbi Shergill",
+      "album": "Rabbi",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/fb/ac/89/fbac89bc-53e3-8339-2d61-88c262ba491c/8905574269964.jpg/512x512bb.jpg",
+      "provider": "apple_music",
+      "played_at": "2026-12-07T15:01:04.605Z"
+    },
     {
       "title": "Us Mod Se Shuroo Karen",
       "artist": "Jagjit Singh & Chitra Singh",
@@ -83,14 +91,6 @@
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/09/a7/9d/09a79dc7-0a13-104c-1ae9-02ae14802be1/1200214669966.jpg/512x512bb.jpg",
       "provider": "apple_music",
       "played_at": "2026-12-07T13:59:30.600Z"
-    },
-    {
-      "title": "Hai Mera Dil",
-      "artist": "Alfaaz",
-      "album": "Alfaaz",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/4d/30/6e/4d306ecf-39d2-f00e-93fb-e69468f80aa2/8902633266735.jpg/512x512bb.jpg",
-      "provider": "apple_music",
-      "played_at": "2026-12-07T13:49:58.032Z"
     }
   ]
 }
