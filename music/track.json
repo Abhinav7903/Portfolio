@@ -1,17 +1,25 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-07T14:40:07.323Z",
+  "last_updated": "2026-12-07T14:41:34.717Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "Saajna Re",
-    "artist": "Gajendra Verma",
-    "album": "Saajna Re - Single",
-    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/90/32/9a/90329ab5-5d8f-428b-a083-2473a79e9086/0849486013261.png/512x512bb.jpg",
+    "title": "Abhi Na Jao Chhod Kar",
+    "artist": "Asha Bhosle & Mohd. Rafi",
+    "album": "Hum Dono (Original Motion Picture Soundtrack)",
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/44/b3/f8/44b3f846-6e2f-100b-653e-93883e188ccc/191773209018.jpg/512x512bb.jpg",
     "is_playing": true,
-    "started_at": "2026-12-07T14:37:42.578Z",
-    "duration_ms": 231606
+    "started_at": "2026-12-07T14:41:24.435Z",
+    "duration_ms": 258434
   },
   "recently_played": [
+    {
+      "title": "Abhi Na Jao Chhod Kar",
+      "artist": "Asha Bhosle & Mohd. Rafi",
+      "album": "Hum Dono (Original Motion Picture Soundtrack)",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/44/b3/f8/44b3f846-6e2f-100b-653e-93883e188ccc/191773209018.jpg/512x512bb.jpg",
+      "provider": "apple_music",
+      "played_at": "2026-12-07T14:41:24.435Z"
+    },
     {
       "title": "Saajna Re",
       "artist": "Gajendra Verma",
@@ -83,14 +91,6 @@
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/37/7b/ab/377bab5f-00f9-02bc-0c0c-f7b3b1936c07/8902633270060.jpg/512x512bb.jpg",
       "provider": "apple_music",
       "played_at": "2026-12-07T13:49:57.936Z"
-    },
-    {
-      "title": "Suit Suit (feat. Arjun) [from \"Hindi Medium\"]",
-      "artist": "Guru Randhawa",
-      "album": "Break Out Artist 2017 - Guru Randhawa",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/7c/7c/69/7c7c69c5-53af-f768-4124-c3c76a5aa806/8903431663443_cover.jpg/512x512bb.jpg",
-      "provider": "apple_music",
-      "played_at": "2026-12-07T13:24:36.620Z"
     }
   ]
 }
