@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-07T15:38:41.678Z",
+  "last_updated": "2026-12-07T15:50:53.381Z",
   "provider": "apple_music",
   "currently_playing": {
     "title": "Gulabi Aankhen",
@@ -8,7 +8,7 @@
     "album": "Universally SANAM - EP",
     "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/91/88/67/918867a7-4707-a6b6-4c22-af1a643c876e/19UMGIM66180.rgb.jpg/512x512bb.jpg",
     "is_playing": false,
-    "started_at": "2026-12-07T15:38:20.938Z",
+    "started_at": "2026-12-07T15:50:42.452Z",
     "duration_ms": 197810
   },
   "recently_played": [
