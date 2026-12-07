@@ -1,24 +1,32 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-07T13:48:35.367Z",
+  "last_updated": "2026-12-07T13:50:09.078Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "Ki Samjiye",
-    "artist": "Amrinder Gill",
-    "album": "Judda",
-    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/37/7b/ab/377bab5f-00f9-02bc-0c0c-f7b3b1936c07/8902633270060.jpg/512x512bb.jpg",
-    "is_playing": false,
-    "started_at": "2026-12-07T13:47:00.206Z",
-    "duration_ms": 284860
+    "title": "Hai Mera Dil",
+    "artist": "Alfaaz",
+    "album": "Alfaaz",
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/4d/30/6e/4d306ecf-39d2-f00e-93fb-e69468f80aa2/8902633266735.jpg/512x512bb.jpg",
+    "is_playing": true,
+    "started_at": "2026-12-07T13:49:58.032Z",
+    "duration_ms": 209000
   },
   "recently_played": [
+    {
+      "title": "Hai Mera Dil",
+      "artist": "Alfaaz",
+      "album": "Alfaaz",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/4d/30/6e/4d306ecf-39d2-f00e-93fb-e69468f80aa2/8902633266735.jpg/512x512bb.jpg",
+      "provider": "apple_music",
+      "played_at": "2026-12-07T13:49:58.032Z"
+    },
     {
       "title": "Ki Samjiye",
       "artist": "Amrinder Gill",
       "album": "Judda",
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/37/7b/ab/377bab5f-00f9-02bc-0c0c-f7b3b1936c07/8902633270060.jpg/512x512bb.jpg",
       "provider": "apple_music",
-      "played_at": "2026-12-07T13:24:40.077Z"
+      "played_at": "2026-12-07T13:49:57.936Z"
     },
     {
       "title": "Suit Suit (feat. Arjun) [from \"Hindi Medium\"]",
@@ -82,14 +90,6 @@
       "album": "Shankar Teri Jata Me (Bhajan) [Live] - Single",
       "provider": "apple_music",
       "played_at": "2026-12-07T06:24:09.132Z"
-    },
-    {
-      "title": "Ham Tere Pyar Mein",
-      "artist": "Lata Mangeshkar",
-      "album": "Dil Ek Mandir (Original Motion Picture Soundtrack)",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/2b/db/a0/2bdba01f-7d80-8748-a9a6-1e4eca03941d/196626978615.jpg/512x512bb.jpg",
-      "provider": "apple_music",
-      "played_at": "2026-12-06T14:58:32.643Z"
     }
   ]
 }
