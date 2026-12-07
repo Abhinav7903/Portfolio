@@ -1,17 +1,25 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-07T13:59:37.226Z",
+  "last_updated": "2026-12-07T14:12:36.666Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "Lost In Love (feat. Shahid Hussain)",
-    "artist": "Humnava, Zain Zohaib & Damsaaz",
-    "album": "Humnava  Season 1 | Hunza",
-    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/09/a7/9d/09a79dc7-0a13-104c-1ae9-02ae14802be1/1200214669966.jpg/512x512bb.jpg",
-    "is_playing": true,
-    "started_at": "2026-12-07T13:59:30.600Z",
-    "duration_ms": 499767
+    "title": "Isq Risk (From \"Mere Brother Ki Dulhan\")",
+    "artist": "Rahat Fateh Ali Khan",
+    "album": "The Delulu Playlist",
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/e7/f2/22/e7f222b3-c99b-fded-47f0-06763f2471f9/The_Delulu_Playlist.jpg/512x512bb.jpg",
+    "is_playing": false,
+    "started_at": "2026-12-07T14:07:47.028Z",
+    "duration_ms": 295126
   },
   "recently_played": [
+    {
+      "title": "Isq Risk (From \"Mere Brother Ki Dulhan\")",
+      "artist": "Rahat Fateh Ali Khan",
+      "album": "The Delulu Playlist",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/e7/f2/22/e7f222b3-c99b-fded-47f0-06763f2471f9/The_Delulu_Playlist.jpg/512x512bb.jpg",
+      "provider": "apple_music",
+      "played_at": "2026-12-07T14:07:47.028Z"
+    },
     {
       "title": "Lost In Love (feat. Shahid Hussain)",
       "artist": "Humnava, Zain Zohaib & Damsaaz",
@@ -83,14 +91,6 @@
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/d4/3a/e9/d43ae991-3330-6ebf-bae5-5a0e65446593/711641439745.jpg/512x512bb.jpg",
       "provider": "apple_music",
       "played_at": "2026-12-07T07:35:39.311Z"
-    },
-    {
-      "title": "Unnai Neeye (From\"Arivu\")",
-      "artist": "D. Imman, Karthik Netha, Vaaheesan Rasaiya & MC Rude",
-      "album": "Unnai Neeye (From\"Arivu\") - Single",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/4f/b0/fc/4fb0fc49-c350-1734-e10e-258f4729d855/845151004732.jpg/512x512bb.jpg",
-      "provider": "apple_music",
-      "played_at": "2026-12-07T06:24:09.152Z"
     }
   ]
 }
