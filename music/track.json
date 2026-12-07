@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-07T13:36:57.297Z",
+  "last_updated": "2026-12-07T13:48:35.367Z",
   "provider": "apple_music",
   "currently_playing": {
     "title": "Ki Samjiye",
@@ -8,7 +8,7 @@
     "album": "Judda",
     "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/37/7b/ab/377bab5f-00f9-02bc-0c0c-f7b3b1936c07/8902633270060.jpg/512x512bb.jpg",
     "is_playing": false,
-    "started_at": "2026-12-07T13:35:51.939Z",
+    "started_at": "2026-12-07T13:47:00.206Z",
     "duration_ms": 284860
   },
   "recently_played": [
