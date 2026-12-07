@@ -1,24 +1,40 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-07T09:30:06.896Z",
+  "last_updated": "2026-12-07T13:24:47.307Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "One Sun One Moon",
-    "artist": "Anirudh Ravichander, Super Subu, M.S Krsna & HEISENBERG",
-    "album": "Jailer 2 (Original Motion Picture Soundtrack)",
-    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/47/61/88/476188e2-5cd5-2320-8f0b-f9cd978560fd/885288695823.jpg/512x512bb.jpg",
-    "is_playing": false,
-    "started_at": "2026-12-07T09:29:56.305Z",
-    "duration_ms": 217168
+    "title": "Ki Samjiye",
+    "artist": "Amrinder Gill",
+    "album": "Judda",
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/37/7b/ab/377bab5f-00f9-02bc-0c0c-f7b3b1936c07/8902633270060.jpg/512x512bb.jpg",
+    "is_playing": true,
+    "started_at": "2026-12-07T13:24:40.077Z",
+    "duration_ms": 284000
   },
   "recently_played": [
+    {
+      "title": "Ki Samjiye",
+      "artist": "Amrinder Gill",
+      "album": "Judda",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/37/7b/ab/377bab5f-00f9-02bc-0c0c-f7b3b1936c07/8902633270060.jpg/512x512bb.jpg",
+      "provider": "apple_music",
+      "played_at": "2026-12-07T13:24:40.077Z"
+    },
+    {
+      "title": "Suit Suit (feat. Arjun) [from \"Hindi Medium\"]",
+      "artist": "Guru Randhawa",
+      "album": "Break Out Artist 2017 - Guru Randhawa",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/7c/7c/69/7c7c69c5-53af-f768-4124-c3c76a5aa806/8903431663443_cover.jpg/512x512bb.jpg",
+      "provider": "apple_music",
+      "played_at": "2026-12-07T13:24:36.620Z"
+    },
     {
       "title": "One Sun One Moon",
       "artist": "Anirudh Ravichander, Super Subu, M.S Krsna & HEISENBERG",
       "album": "Jailer 2 (Original Motion Picture Soundtrack)",
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/47/61/88/476188e2-5cd5-2320-8f0b-f9cd978560fd/885288695823.jpg/512x512bb.jpg",
       "provider": "apple_music",
-      "played_at": "2026-12-07T07:42:07.516Z"
+      "played_at": "2026-12-07T13:24:36.580Z"
     },
     {
       "title": "Ala Bolelo",
@@ -74,22 +90,6 @@
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/2b/db/a0/2bdba01f-7d80-8748-a9a6-1e4eca03941d/196626978615.jpg/512x512bb.jpg",
       "provider": "apple_music",
       "played_at": "2026-12-06T14:58:32.643Z"
-    },
-    {
-      "title": "Phir Se Mausam Bahaaron",
-      "artist": "Jagjit Singh",
-      "album": "Visions, Vol. 2",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/6a/e6/bf/6ae6bfcf-844b-6d6a-b42d-eaeb4b97a98f/8901854008490.jpg/512x512bb.jpg",
-      "provider": "apple_music",
-      "played_at": "2026-12-06T14:53:13.859Z"
-    },
-    {
-      "title": "Kharch Karod (Slow Version)",
-      "artist": "Vikas Kumar",
-      "album": "Laal Rang (Original Motion Picture Soundtrack)",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music20/v4/91/c6/6c/91c66cc0-1cc6-0763-b0d4-f98c9ef6fab6/8902894357975_cover.jpg/512x512bb.jpg",
-      "provider": "apple_music",
-      "played_at": "2026-12-06T14:50:52.607Z"
     }
   ]
 }
