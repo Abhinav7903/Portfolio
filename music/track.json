@@ -1,17 +1,25 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-07T14:23:39.858Z",
+  "last_updated": "2026-12-07T14:24:02.867Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "Gurthukostunnayi (From \"Naa Autograph\")",
-    "artist": "KK",
-    "album": "M. M. Keeravani - All Time Hits",
-    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music5/v4/d5/2d/f6/d52df641-3524-a75a-3cf8-f74300d94d5f/cover.jpg/512x512bb.jpg",
+    "title": "Vaaroon (feat. Romy & Ginny Diwan)",
+    "artist": "Anand Bhaskar",
+    "album": "Mirzapur",
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/0c/3f/97/0c3f97c0-66ae-a9d5-dde4-303fc4abac8f/840780190627.png/512x512bb.jpg",
     "is_playing": true,
-    "started_at": "2026-12-07T14:19:10.686Z",
-    "duration_ms": 283477
+    "started_at": "2026-12-07T14:23:52.555Z",
+    "duration_ms": 350786
   },
   "recently_played": [
+    {
+      "title": "Vaaroon (feat. Romy & Ginny Diwan)",
+      "artist": "Anand Bhaskar",
+      "album": "Mirzapur",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/0c/3f/97/0c3f97c0-66ae-a9d5-dde4-303fc4abac8f/840780190627.png/512x512bb.jpg",
+      "provider": "apple_music",
+      "played_at": "2026-12-07T14:23:52.555Z"
+    },
     {
       "title": "Gurthukostunnayi (From \"Naa Autograph\")",
       "artist": "KK",
@@ -83,14 +91,6 @@
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/47/61/88/476188e2-5cd5-2320-8f0b-f9cd978560fd/885288695823.jpg/512x512bb.jpg",
       "provider": "apple_music",
       "played_at": "2026-12-07T07:38:05.619Z"
-    },
-    {
-      "title": "Dileep Theme (Instrumental)",
-      "artist": "Anirudh Ravichander",
-      "album": "Jailer 2 (Original Motion Picture Soundtrack)",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/47/61/88/476188e2-5cd5-2320-8f0b-f9cd978560fd/885288695823.jpg/512x512bb.jpg",
-      "provider": "apple_music",
-      "played_at": "2026-12-07T07:37:59.439Z"
     }
   ]
 }
