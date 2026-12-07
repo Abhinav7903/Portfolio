@@ -1,16 +1,7 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-07T06:35:13.259Z",
+  "last_updated": "2026-12-07T06:52:31.831Z",
   "provider": "apple_music",
-  "currently_playing": {
-    "title": "Sangeeth Song (From \"Reality\")",
-    "artist": "Srikrishna, Sahithi Chaganti, Raghu Kunche, Vedavathi Bhagavatharini, Rohini Soratt, Nalgonda Gaddar Narsanna & Bheems Ceciroleo",
-    "album": "Sangeeth Song (From \"Reality\") - Single",
-    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/d4/3a/e9/d43ae991-3330-6ebf-bae5-5a0e65446593/711641439745.jpg/512x512bb.jpg",
-    "is_playing": false,
-    "started_at": "2026-12-07T06:31:19.621Z",
-    "duration_ms": 307333
-  },
   "recently_played": [
     {
       "title": "Sangeeth Song (From \"Reality\")",
