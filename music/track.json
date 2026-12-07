@@ -1,22 +1,31 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-07T06:24:01.347Z",
+  "last_updated": "2026-12-07T06:24:19.864Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "Shankar Teri Jata Me (Bhajan) [Live]",
-    "artist": "Pujya Rajan Ji Official",
-    "album": "Shankar Teri Jata Me (Bhajan) [Live] - Single",
-    "is_playing": false,
-    "started_at": "2026-12-07T06:23:50.878Z",
-    "duration_ms": 272844
+    "title": "Unnai Neeye (From\"Arivu\")",
+    "artist": "D. Imman, Karthik Netha, Vaaheesan Rasaiya & MC Rude",
+    "album": "Unnai Neeye (From\"Arivu\") - Single",
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/4f/b0/fc/4fb0fc49-c350-1734-e10e-258f4729d855/845151004732.jpg/512x512bb.jpg",
+    "is_playing": true,
+    "started_at": "2026-12-07T06:24:09.145Z",
+    "duration_ms": 250000
   },
   "recently_played": [
+    {
+      "title": "Unnai Neeye (From\"Arivu\")",
+      "artist": "D. Imman, Karthik Netha, Vaaheesan Rasaiya & MC Rude",
+      "album": "Unnai Neeye (From\"Arivu\") - Single",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/4f/b0/fc/4fb0fc49-c350-1734-e10e-258f4729d855/845151004732.jpg/512x512bb.jpg",
+      "provider": "apple_music",
+      "played_at": "2026-12-07T06:24:09.152Z"
+    },
     {
       "title": "Shankar Teri Jata Me (Bhajan) [Live]",
       "artist": "Pujya Rajan Ji Official",
       "album": "Shankar Teri Jata Me (Bhajan) [Live] - Single",
       "provider": "apple_music",
-      "played_at": "2026-12-07T04:20:32.332Z"
+      "played_at": "2026-12-07T06:24:09.132Z"
     },
     {
       "title": "Ham Tere Pyar Mein",
@@ -81,14 +90,6 @@
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/60/f8/a6/60f8a6bc-e875-238d-f2f8-f34a6034e6d2/14UMGIM07615.rgb.jpg/512x512bb.jpg",
       "provider": "apple_music",
       "played_at": "2026-12-06T14:45:17.974Z"
-    },
-    {
-      "title": "Tujhe Sochta Hoon",
-      "artist": "KK & Pritam",
-      "album": "Jannat 2 (Original Motion Picture Soundtrack)",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/d7/5c/d0/d75cd0e6-93c6-9219-cfcd-9436c6b85ba7/886443444584.jpg/512x512bb.jpg",
-      "provider": "apple_music",
-      "played_at": "2026-12-06T14:40:10.149Z"
     }
   ]
 }
