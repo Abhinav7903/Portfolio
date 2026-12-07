@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-07T14:45:52.103Z",
+  "last_updated": "2026-12-07T14:55:08.367Z",
   "provider": "apple_music",
   "currently_playing": {
     "title": "Us Mod Se Shuroo Karen",
     "artist": "Jagjit Singh & Chitra Singh",
     "album": "Forever Jagjit",
     "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music62/v4/63/90/61/63906128-ccae-6878-1928-05e58a769109/886446127552.jpg/512x512bb.jpg",
-    "is_playing": true,
+    "is_playing": false,
     "started_at": "2026-12-07T14:45:41.387Z",
     "duration_ms": 339197
   },
