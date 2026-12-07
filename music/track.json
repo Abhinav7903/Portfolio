@@ -1,16 +1,7 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-07T08:02:17.523Z",
+  "last_updated": "2026-12-07T08:19:56.779Z",
   "provider": "apple_music",
-  "currently_playing": {
-    "title": "One Sun One Moon",
-    "artist": "Anirudh Ravichander, Super Subu, M.S Krsna & HEISENBERG",
-    "album": "Jailer 2 (Original Motion Picture Soundtrack)",
-    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/47/61/88/476188e2-5cd5-2320-8f0b-f9cd978560fd/885288695823.jpg/512x512bb.jpg",
-    "is_playing": false,
-    "started_at": "2026-12-07T08:02:17.033Z",
-    "duration_ms": 217168
-  },
   "recently_played": [
     {
       "title": "One Sun One Moon",
