@@ -1,8 +1,23 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-07T03:57:56.670Z",
+  "last_updated": "2026-12-07T04:03:06.136Z",
   "provider": "apple_music",
+  "currently_playing": {
+    "title": "Shankar Teri Jata Me (Bhajan) [Live]",
+    "artist": "Pujya Rajan Ji Official",
+    "album": "Shankar Teri Jata Me (Bhajan) [Live] - Single",
+    "is_playing": false,
+    "started_at": "2026-12-07T03:58:03.397Z",
+    "duration_ms": 272844
+  },
   "recently_played": [
+    {
+      "title": "Shankar Teri Jata Me (Bhajan) [Live]",
+      "artist": "Pujya Rajan Ji Official",
+      "album": "Shankar Teri Jata Me (Bhajan) [Live] - Single",
+      "provider": "apple_music",
+      "played_at": "2026-12-07T03:58:03.397Z"
+    },
     {
       "title": "Ham Tere Pyar Mein",
       "artist": "Lata Mangeshkar",
@@ -74,14 +89,6 @@
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/d7/5c/d0/d75cd0e6-93c6-9219-cfcd-9436c6b85ba7/886443444584.jpg/512x512bb.jpg",
       "provider": "apple_music",
       "played_at": "2026-12-06T14:40:10.149Z"
-    },
-    {
-      "title": "Sheesha (Aakhya Mai Aakh Ghali Jo Beran)",
-      "artist": "Mitta Ror & Swara Verma",
-      "album": "Sheesha (Aakhya Mai Aakh Ghali Jo Beran) - Single",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/65/21/5b/65215b1d-1609-70ce-a01e-15bf41ef593b/859794030034.jpg/512x512bb.jpg",
-      "provider": "apple_music",
-      "played_at": "2026-12-06T14:36:54.804Z"
     }
   ]
 }
