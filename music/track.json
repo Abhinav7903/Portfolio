@@ -1,15 +1,32 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-07T07:08:12.215Z",
+  "last_updated": "2026-12-07T07:35:50.167Z",
   "provider": "apple_music",
+  "currently_playing": {
+    "title": "Jailer 2 Theme",
+    "artist": "Anirudh Ravichander, M.S Krsna & Super Subu",
+    "album": "Jailer 2 (Original Motion Picture Soundtrack)",
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/47/61/88/476188e2-5cd5-2320-8f0b-f9cd978560fd/885288695823.jpg/512x512bb.jpg",
+    "is_playing": true,
+    "started_at": "2026-12-07T07:35:39.415Z",
+    "duration_ms": 107000
+  },
   "recently_played": [
+    {
+      "title": "Jailer 2 Theme",
+      "artist": "Anirudh Ravichander, M.S Krsna & Super Subu",
+      "album": "Jailer 2 (Original Motion Picture Soundtrack)",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/47/61/88/476188e2-5cd5-2320-8f0b-f9cd978560fd/885288695823.jpg/512x512bb.jpg",
+      "provider": "apple_music",
+      "played_at": "2026-12-07T07:35:39.415Z"
+    },
     {
       "title": "Sangeeth Song (From \"Reality\")",
       "artist": "Srikrishna, Sahithi Chaganti, Raghu Kunche, Vedavathi Bhagavatharini, Rohini Soratt, Nalgonda Gaddar Narsanna & Bheems Ceciroleo",
       "album": "Sangeeth Song (From \"Reality\") - Single",
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/d4/3a/e9/d43ae991-3330-6ebf-bae5-5a0e65446593/711641439745.jpg/512x512bb.jpg",
       "provider": "apple_music",
-      "played_at": "2026-12-07T06:28:21.323Z"
+      "played_at": "2026-12-07T07:35:39.311Z"
     },
     {
       "title": "Unnai Neeye (From\"Arivu\")",
@@ -73,14 +90,6 @@
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music20/v4/c9/5d/ca/c95dca2a-6bf3-2f73-5899-2f900ce081d2/886445994339.jpg/512x512bb.jpg",
       "provider": "apple_music",
       "played_at": "2026-12-06T14:47:10.259Z"
-    },
-    {
-      "title": "bargad",
-      "artist": "sufr, Arpit Bala & toorjo dey",
-      "album": "bargad - Single",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/7f/82/1e/7f821e9a-695f-45cf-ce8b-49e03c0d026e/8721416038204.jpg/512x512bb.jpg",
-      "provider": "apple_music",
-      "played_at": "2026-12-06T14:47:05.911Z"
     }
   ]
 }
