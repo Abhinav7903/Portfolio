@@ -1,17 +1,25 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-07T15:16:54.849Z",
+  "last_updated": "2026-12-07T15:17:09.675Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "Tu Pyar Hai Kisi Aur Ka",
-    "artist": "Anuradha Paudwal & Kumar Sanu",
-    "album": "Dil Hai Ke Manta Nahin (Original Motion Picture Soundtrack)",
-    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/6d/9f/97/6d9f97f2-d285-93d8-6f47-8edd0b17b173/8902894105880_cover.jpg/512x512bb.jpg",
+    "title": "Hey Ya !",
+    "artist": "Clinton Cerejo, Shankar Mahadevan & Loy Mendonsa",
+    "album": "Karthik Calling Karthik (Original Motion Picture Soundtrack)",
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/73/c4/08/73c40844-c5c7-91ca-9cd4-da846d0b5b36/8902894685917_cover.jpg/512x512bb.jpg",
     "is_playing": true,
-    "started_at": "2026-12-07T15:10:23.206Z",
-    "duration_ms": 408685
+    "started_at": "2026-12-07T15:17:09.515Z",
+    "duration_ms": 255037
   },
   "recently_played": [
+    {
+      "title": "Hey Ya !",
+      "artist": "Clinton Cerejo, Shankar Mahadevan & Loy Mendonsa",
+      "album": "Karthik Calling Karthik (Original Motion Picture Soundtrack)",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/73/c4/08/73c40844-c5c7-91ca-9cd4-da846d0b5b36/8902894685917_cover.jpg/512x512bb.jpg",
+      "provider": "apple_music",
+      "played_at": "2026-12-07T15:17:09.515Z"
+    },
     {
       "title": "Tu Pyar Hai Kisi Aur Ka",
       "artist": "Anuradha Paudwal & Kumar Sanu",
@@ -83,14 +91,6 @@
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music5/v4/d5/2d/f6/d52df641-3524-a75a-3cf8-f74300d94d5f/cover.jpg/512x512bb.jpg",
       "provider": "apple_music",
       "played_at": "2026-12-07T14:19:10.686Z"
-    },
-    {
-      "title": "Chal Ghar Chalen (feat. Arijit Singh)",
-      "artist": "Mithoon",
-      "album": "Malang - Unleash the Madness (Original Motion Picture Soundtrack)",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/5b/7a/54/5b7a54cb-e127-f771-470e-f186486a5ae4/8902894361095_cover.jpg/512x512bb.jpg",
-      "provider": "apple_music",
-      "played_at": "2026-12-07T14:13:49.171Z"
     }
   ]
 }
