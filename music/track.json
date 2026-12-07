@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-07T13:56:39.965Z",
+  "last_updated": "2026-12-07T13:59:37.226Z",
   "provider": "apple_music",
   "currently_playing": {
     "title": "Lost In Love (feat. Shahid Hussain)",
@@ -8,7 +8,7 @@
     "album": "Humnava  Season 1 | Hunza",
     "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/09/a7/9d/09a79dc7-0a13-104c-1ae9-02ae14802be1/1200214669966.jpg/512x512bb.jpg",
     "is_playing": true,
-    "started_at": "2026-12-07T13:56:39.632Z",
+    "started_at": "2026-12-07T13:59:30.600Z",
     "duration_ms": 499767
   },
   "recently_played": [
@@ -18,7 +18,7 @@
       "album": "Humnava  Season 1 | Hunza",
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/09/a7/9d/09a79dc7-0a13-104c-1ae9-02ae14802be1/1200214669966.jpg/512x512bb.jpg",
       "provider": "apple_music",
-      "played_at": "2026-12-07T13:56:39.632Z"
+      "played_at": "2026-12-07T13:59:30.600Z"
     },
     {
       "title": "Hai Mera Dil",
