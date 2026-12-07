@@ -1,17 +1,25 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-07T14:24:02.867Z",
+  "last_updated": "2026-12-07T14:25:11.275Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "Vaaroon (feat. Romy & Ginny Diwan)",
-    "artist": "Anand Bhaskar",
-    "album": "Mirzapur",
-    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/0c/3f/97/0c3f97c0-66ae-a9d5-dde4-303fc4abac8f/840780190627.png/512x512bb.jpg",
+    "title": "Andaaz e Karam",
+    "artist": "Madhur Sharma, Moin & ER",
+    "album": "Andaaz e Karam - Single",
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/6b/5c/ce/6b5ccebc-c05f-7473-5853-d42597754c51/25UM1IM60450.rgb.jpg/512x512bb.jpg",
     "is_playing": true,
-    "started_at": "2026-12-07T14:23:52.555Z",
-    "duration_ms": 350786
+    "started_at": "2026-12-07T14:25:01.033Z",
+    "duration_ms": 437723
   },
   "recently_played": [
+    {
+      "title": "Andaaz e Karam",
+      "artist": "Madhur Sharma, Moin & ER",
+      "album": "Andaaz e Karam - Single",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/6b/5c/ce/6b5ccebc-c05f-7473-5853-d42597754c51/25UM1IM60450.rgb.jpg/512x512bb.jpg",
+      "provider": "apple_music",
+      "played_at": "2026-12-07T14:25:01.033Z"
+    },
     {
       "title": "Vaaroon (feat. Romy & Ginny Diwan)",
       "artist": "Anand Bhaskar",
@@ -83,14 +91,6 @@
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/47/61/88/476188e2-5cd5-2320-8f0b-f9cd978560fd/885288695823.jpg/512x512bb.jpg",
       "provider": "apple_music",
       "played_at": "2026-12-07T13:24:36.580Z"
-    },
-    {
-      "title": "Ala Bolelo",
-      "artist": "Anirudh Ravichander & Arunraja Kamaraj",
-      "album": "Jailer 2 (Original Motion Picture Soundtrack)",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/47/61/88/476188e2-5cd5-2320-8f0b-f9cd978560fd/885288695823.jpg/512x512bb.jpg",
-      "provider": "apple_music",
-      "played_at": "2026-12-07T07:38:05.619Z"
     }
   ]
 }
