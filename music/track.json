@@ -1,17 +1,41 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-07T15:27:50.042Z",
+  "last_updated": "2026-12-07T15:38:41.678Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "Good Luck Charm",
-    "artist": "Aman Hayer, K.S. Makhan & Roach Killa",
-    "album": "The Biggest UK Bhangra Hits, Vol. 3",
-    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/4a/06/36/4a063636-016f-230e-65b7-5148a03d9a42/mzi.qkpygaqi.tif/512x512bb.jpg",
-    "is_playing": true,
-    "started_at": "2026-12-07T15:27:49.618Z",
-    "duration_ms": 269630
+    "title": "Gulabi Aankhen",
+    "artist": "Sanam",
+    "album": "Universally SANAM - EP",
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/91/88/67/918867a7-4707-a6b6-4c22-af1a643c876e/19UMGIM66180.rgb.jpg/512x512bb.jpg",
+    "is_playing": false,
+    "started_at": "2026-12-07T15:38:20.938Z",
+    "duration_ms": 197810
   },
   "recently_played": [
+    {
+      "title": "Gulabi Aankhen",
+      "artist": "Sanam",
+      "album": "Universally SANAM - EP",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/91/88/67/918867a7-4707-a6b6-4c22-af1a643c876e/19UMGIM66180.rgb.jpg/512x512bb.jpg",
+      "provider": "apple_music",
+      "played_at": "2026-12-07T15:38:20.938Z"
+    },
+    {
+      "title": "Departure Lane",
+      "artist": "Talha Anjum & Umair",
+      "album": "My Terrible Mind",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/02/f7/d5/02f7d5f4-4c57-6776-b903-39b6780f1616/656465403278_cover.jpg/512x512bb.jpg",
+      "provider": "apple_music",
+      "played_at": "2026-12-07T15:35:34.248Z"
+    },
+    {
+      "title": "Prarthana",
+      "artist": "KR$NA",
+      "album": "FAR FROM OVER - EP",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/c6/f2/96/c6f29642-396f-7bdf-f16d-5fd17d3b13bd/3617226757273.jpg/512x512bb.jpg",
+      "provider": "apple_music",
+      "played_at": "2026-12-07T15:32:16.165Z"
+    },
     {
       "title": "Good Luck Charm",
       "artist": "Aman Hayer, K.S. Makhan & Roach Killa",
@@ -67,30 +91,6 @@
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/fb/ac/89/fbac89bc-53e3-8339-2d61-88c262ba491c/8905574269964.jpg/512x512bb.jpg",
       "provider": "apple_music",
       "played_at": "2026-12-07T15:01:04.605Z"
-    },
-    {
-      "title": "Us Mod Se Shuroo Karen",
-      "artist": "Jagjit Singh & Chitra Singh",
-      "album": "Forever Jagjit",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music62/v4/63/90/61/63906128-ccae-6878-1928-05e58a769109/886446127552.jpg/512x512bb.jpg",
-      "provider": "apple_music",
-      "played_at": "2026-12-07T14:45:41.387Z"
-    },
-    {
-      "title": "Abhi Na Jao Chhod Kar",
-      "artist": "Asha Bhosle & Mohd. Rafi",
-      "album": "Hum Dono (Original Motion Picture Soundtrack)",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/44/b3/f8/44b3f846-6e2f-100b-653e-93883e188ccc/191773209018.jpg/512x512bb.jpg",
-      "provider": "apple_music",
-      "played_at": "2026-12-07T14:41:24.435Z"
-    },
-    {
-      "title": "Saajna Re",
-      "artist": "Gajendra Verma",
-      "album": "Saajna Re - Single",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/90/32/9a/90329ab5-5d8f-428b-a083-2473a79e9086/0849486013261.png/512x512bb.jpg",
-      "provider": "apple_music",
-      "played_at": "2026-12-07T14:37:42.578Z"
     }
   ]
 }
