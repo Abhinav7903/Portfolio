@@ -1,17 +1,25 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-08T10:06:43.849Z",
+  "last_updated": "2026-12-08T10:09:37.874Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "Not Guilty",
-    "artist": "Dhanda Nyoliwala",
-    "album": "Not Guilty - Single",
-    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/9c/76/a6/9c76a6bf-abad-1533-861d-dadeee062600/26UMGIM00128.rgb.jpg/512x512bb.jpg",
+    "title": "Gulabi Aankhen",
+    "artist": "Sanam",
+    "album": "Universally SANAM - EP",
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/91/88/67/918867a7-4707-a6b6-4c22-af1a643c876e/19UMGIM66180.rgb.jpg/512x512bb.jpg",
     "is_playing": true,
-    "started_at": "2026-12-08T10:06:33.358Z",
-    "duration_ms": 175813
+    "started_at": "2026-12-08T10:09:27.260Z",
+    "duration_ms": 197759
   },
   "recently_played": [
+    {
+      "title": "Gulabi Aankhen",
+      "artist": "Sanam",
+      "album": "Universally SANAM - EP",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/91/88/67/918867a7-4707-a6b6-4c22-af1a643c876e/19UMGIM66180.rgb.jpg/512x512bb.jpg",
+      "provider": "apple_music",
+      "played_at": "2026-12-08T10:09:27.260Z"
+    },
     {
       "title": "Not Guilty",
       "artist": "Dhanda Nyoliwala",
@@ -19,14 +27,6 @@
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/9c/76/a6/9c76a6bf-abad-1533-861d-dadeee062600/26UMGIM00128.rgb.jpg/512x512bb.jpg",
       "provider": "apple_music",
       "played_at": "2026-12-08T10:06:33.388Z"
-    },
-    {
-      "title": "Gulabi Aankhen",
-      "artist": "Sanam",
-      "album": "Universally SANAM - EP",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/91/88/67/918867a7-4707-a6b6-4c22-af1a643c876e/19UMGIM66180.rgb.jpg/512x512bb.jpg",
-      "provider": "apple_music",
-      "played_at": "2026-12-08T10:06:33.354Z"
     },
     {
       "title": "Shankar Teri Jata Me (Bhajan) [Live]",
