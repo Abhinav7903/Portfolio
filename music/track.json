@@ -1,17 +1,25 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-08T13:28:15.086Z",
+  "last_updated": "2026-12-08T13:33:32.779Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "Aye Khuda",
-    "artist": "Salim Merchant",
-    "album": "Paathshaala (Original Motion Picture Soundtrack)",
-    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music60/v4/05/75/9d/05759d51-facb-2e55-4a86-84adcf9c34b7/8902894686877_cover.jpg/1400x1400bb.jpg",
+    "title": "Hai Mera Dil",
+    "artist": "Alfaaz",
+    "album": "Alfaaz",
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/4d/30/6e/4d306ecf-39d2-f00e-93fb-e69468f80aa2/8902633266735.jpg/512x512bb.jpg",
     "is_playing": true,
-    "started_at": "2026-12-08T13:28:14.909Z",
-    "duration_ms": 280544
+    "started_at": "2026-12-08T13:32:41.837Z",
+    "duration_ms": 209893
   },
   "recently_played": [
+    {
+      "title": "Hai Mera Dil",
+      "artist": "Alfaaz",
+      "album": "Alfaaz",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/4d/30/6e/4d306ecf-39d2-f00e-93fb-e69468f80aa2/8902633266735.jpg/512x512bb.jpg",
+      "provider": "apple_music",
+      "played_at": "2026-12-08T13:32:41.837Z"
+    },
     {
       "title": "Aye Khuda",
       "artist": "Salim Merchant",
@@ -34,14 +42,6 @@
       "album": "Jannat (Original Motion Picture Soundtrack)",
       "provider": "apple_music",
       "played_at": "2026-12-08T13:19:08.238Z"
-    },
-    {
-      "title": "Hai Mera Dil",
-      "artist": "Alfaaz",
-      "album": "Alfaaz",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/4d/30/6e/4d306ecf-39d2-f00e-93fb-e69468f80aa2/8902633266735.jpg/512x512bb.jpg",
-      "provider": "apple_music",
-      "played_at": "2026-12-08T13:15:45.841Z"
     },
     {
       "title": "Aao Chalein",
