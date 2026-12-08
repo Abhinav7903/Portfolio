@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-08T14:28:51.924Z",
+  "last_updated": "2026-12-08T14:29:30.432Z",
   "provider": "apple_music",
   "currently_playing": {
     "title": "Hothon Se Chhu Lo Tum",
     "artist": "Jagjit Singh",
     "album": "Prem Geet (Original Soundtrack)",
     "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/af/38/5e/af385e05-5f7b-553c-ebd4-2dbfd2205aae/00602498246627.rgb.jpg/512x512bb.jpg",
-    "is_playing": false,
-    "started_at": "2026-12-08T14:28:41.591Z",
+    "is_playing": true,
+    "started_at": "2026-12-08T14:29:19.721Z",
     "duration_ms": 294114
   },
   "recently_played": [
@@ -18,7 +18,7 @@
       "album": "Prem Geet (Original Soundtrack)",
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/af/38/5e/af385e05-5f7b-553c-ebd4-2dbfd2205aae/00602498246627.rgb.jpg/512x512bb.jpg",
       "provider": "apple_music",
-      "played_at": "2026-12-08T14:24:27.228Z"
+      "played_at": "2026-12-08T14:29:19.721Z"
     },
     {
       "title": "Not Guilty",
