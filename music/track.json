@@ -1,24 +1,32 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-08T14:59:48.058Z",
+  "last_updated": "2026-12-08T15:00:00.548Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "Kali Kali Zulfon Ke Phande Nah Dalo",
-    "artist": "Nusrat Fateh Ali Khan",
-    "album": "Shahen-Shah (Real World Gold)",
-    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/20/0d/65/200d657f-a60f-1dd8-3429-9f03008a6458/5037005000907_cover.jpg/512x512bb.jpg",
-    "is_playing": false,
-    "started_at": "2026-12-08T14:59:47.194Z",
-    "duration_ms": 706914
+    "title": "Hai Mera Dil",
+    "artist": "Alfaaz",
+    "album": "Alfaaz",
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/4d/30/6e/4d306ecf-39d2-f00e-93fb-e69468f80aa2/8902633266735.jpg/512x512bb.jpg",
+    "is_playing": true,
+    "started_at": "2026-12-08T15:00:00.755Z",
+    "duration_ms": 209000
   },
   "recently_played": [
+    {
+      "title": "Hai Mera Dil",
+      "artist": "Alfaaz",
+      "album": "Alfaaz",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/4d/30/6e/4d306ecf-39d2-f00e-93fb-e69468f80aa2/8902633266735.jpg/512x512bb.jpg",
+      "provider": "apple_music",
+      "played_at": "2026-12-08T15:00:00.755Z"
+    },
     {
       "title": "Kali Kali Zulfon Ke Phande Nah Dalo",
       "artist": "Nusrat Fateh Ali Khan",
       "album": "Shahen-Shah (Real World Gold)",
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/20/0d/65/200d657f-a60f-1dd8-3429-9f03008a6458/5037005000907_cover.jpg/512x512bb.jpg",
       "provider": "apple_music",
-      "played_at": "2026-12-08T14:45:12.578Z"
+      "played_at": "2026-12-08T14:59:57.357Z"
     },
     {
       "title": "Hoshwalon Ko Khabar Kya",
@@ -58,14 +66,6 @@
       "album": "Jannat (Original Motion Picture Soundtrack)",
       "provider": "apple_music",
       "played_at": "2026-12-08T14:12:55.030Z"
-    },
-    {
-      "title": "Hai Mera Dil",
-      "artist": "Alfaaz",
-      "album": "Alfaaz",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/4d/30/6e/4d306ecf-39d2-f00e-93fb-e69468f80aa2/8902633266735.jpg/512x512bb.jpg",
-      "provider": "apple_music",
-      "played_at": "2026-12-08T14:09:27.683Z"
     },
     {
       "title": "Aao Chalein",
