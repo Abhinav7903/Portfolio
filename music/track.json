@@ -1,15 +1,14 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-08T05:44:28.783Z",
+  "last_updated": "2026-12-08T06:01:19.387Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "Not Guilty",
-    "artist": "Dhanda Nyoliwala",
-    "album": "Not Guilty - Single",
-    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/9c/76/a6/9c76a6bf-abad-1533-861d-dadeee062600/26UMGIM00128.rgb.jpg/512x512bb.jpg",
-    "is_playing": true,
-    "started_at": "2026-12-08T05:20:45.480Z",
-    "duration_ms": 175813
+    "title": "Haaye Re",
+    "artist": "Banjaare, Swati Shukla & MaxxTurnn",
+    "album": "Haaye Re - Single",
+    "is_playing": false,
+    "started_at": "2026-12-08T06:01:09.108Z",
+    "duration_ms": 156000
   },
   "recently_played": [
     {
