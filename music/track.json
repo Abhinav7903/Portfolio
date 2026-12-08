@@ -1,15 +1,32 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-08T10:10:04.204Z",
+  "last_updated": "2026-12-08T10:46:48.879Z",
   "provider": "apple_music",
+  "currently_playing": {
+    "title": "Hai Mera Dil",
+    "artist": "Alfaaz",
+    "album": "Alfaaz",
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/4d/30/6e/4d306ecf-39d2-f00e-93fb-e69468f80aa2/8902633266735.jpg/512x512bb.jpg",
+    "is_playing": true,
+    "started_at": "2026-12-08T10:46:43.117Z",
+    "duration_ms": 209000
+  },
   "recently_played": [
+    {
+      "title": "Hai Mera Dil",
+      "artist": "Alfaaz",
+      "album": "Alfaaz",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/4d/30/6e/4d306ecf-39d2-f00e-93fb-e69468f80aa2/8902633266735.jpg/512x512bb.jpg",
+      "provider": "apple_music",
+      "played_at": "2026-12-08T10:46:43.117Z"
+    },
     {
       "title": "Gulabi Aankhen",
       "artist": "Sanam",
       "album": "Universally SANAM - EP",
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/91/88/67/918867a7-4707-a6b6-4c22-af1a643c876e/19UMGIM66180.rgb.jpg/512x512bb.jpg",
       "provider": "apple_music",
-      "played_at": "2026-12-08T10:09:27.260Z"
+      "played_at": "2026-12-08T10:46:43.069Z"
     },
     {
       "title": "Not Guilty",
@@ -72,14 +89,6 @@
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/05/4d/de/054dde87-5b2a-56c9-072a-ee681af601c8/cover.jpg/512x512bb.jpg",
       "provider": "apple_music",
       "played_at": "2026-12-07T15:24:24.510Z"
-    },
-    {
-      "title": "Dhundhala",
-      "artist": "Yashraj, Dropped Out & Talwiinder",
-      "album": "Dhundhala - Single",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/30/63/c3/3063c36c-8537-ce66-4451-e9de6c2a13dc/23UM1IM04836.rgb.jpg/512x512bb.jpg",
-      "provider": "apple_music",
-      "played_at": "2026-12-07T15:21:23.017Z"
     }
   ]
 }
