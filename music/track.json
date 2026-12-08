@@ -1,17 +1,25 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-08T15:00:00.548Z",
+  "last_updated": "2026-12-08T15:00:05.326Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "Hai Mera Dil",
-    "artist": "Alfaaz",
-    "album": "Alfaaz",
-    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/4d/30/6e/4d306ecf-39d2-f00e-93fb-e69468f80aa2/8902633266735.jpg/512x512bb.jpg",
+    "title": "Tum Ko Dekha To Yeh Khayal Aaya",
+    "artist": "Jagjit Singh, Chitra Singh & Javed Akhtar",
+    "album": "Saath Saath (Original Motion Picture Soundtrack)",
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/86/a0/27/86a027c3-c15e-ff38-52ce-6d04f2bcdc70/191773219369.jpg/512x512bb.jpg",
     "is_playing": true,
-    "started_at": "2026-12-08T15:00:00.755Z",
-    "duration_ms": 209000
+    "started_at": "2026-12-08T15:00:02.213Z",
+    "duration_ms": 291114
   },
   "recently_played": [
+    {
+      "title": "Tum Ko Dekha To Yeh Khayal Aaya",
+      "artist": "Jagjit Singh, Chitra Singh & Javed Akhtar",
+      "album": "Saath Saath (Original Motion Picture Soundtrack)",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/86/a0/27/86a027c3-c15e-ff38-52ce-6d04f2bcdc70/191773219369.jpg/512x512bb.jpg",
+      "provider": "apple_music",
+      "played_at": "2026-12-08T15:00:02.213Z"
+    },
     {
       "title": "Hai Mera Dil",
       "artist": "Alfaaz",
@@ -82,14 +90,6 @@
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e2/5b/44/e25b44c4-58d9-f3e5-aa30-b5e6488296a0/3617053566888_cover.jpg/1200x1200bb.jpg",
       "provider": "apple_music",
       "played_at": "2026-12-08T13:52:45.902Z"
-    },
-    {
-      "title": "Tum Tak",
-      "artist": "A.R. Rahman, Javed Ali, Kirti Sagathia & Pooja AV",
-      "album": "Raanjhanaa (Original Motion Picture Soundtrack)",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/9e/72/a0/9e72a0e7-eb6f-e576-47b1-2ae26a007dac/886444018869.jpg/3000x3000bb.jpg",
-      "provider": "apple_music",
-      "played_at": "2026-12-08T13:47:06.689Z"
     }
   ]
 }
