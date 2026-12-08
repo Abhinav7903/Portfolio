@@ -1,0 +1,74 @@
+/* NIGHT WATCH theme. Active only when <html data-night="on">.
+   To remove: delete this file, js/night.js and their two tags. */
+
+html[data-night="on"] {
+  --bg-primary: #05070b;
+  --bg-secondary: #0b0f16;
+  --bg-tertiary: #131925;
+  --bg-card: rgba(150, 175, 215, 0.05);
+  --bg-card-hover: rgba(150, 175, 215, 0.09);
+  --bg-glass: rgba(8, 11, 17, 0.85);
+  --border-glass: rgba(160, 185, 225, 0.12);
+  --border-subtle: rgba(160, 185, 225, 0.08);
+  --text-primary: #e8ecf3;
+  --text-secondary: #98a3b8;
+  --text-tertiary: #626d82;
+  --accent: #f5c518;
+  --accent-2: #ffdc5e;
+  --accent-3: #2b4a7a;
+  --gradient: linear-gradient(135deg, #f5c518 0%, #ffe27a 100%);
+  --gradient-hover: linear-gradient(135deg, #ffd23a 0%, #fff0b0 100%);
+  --glow: rgba(245, 197, 24, 0.16);
+  --shadow-glow: 0 0 40px rgba(245, 197, 24, 0.18);
+}
+
+/* Dark text on yellow surfaces */
+html[data-night="on"] :is(.btn-primary, .f-btn.active, .scroll-top, .send-btn, .sm-close,
+  .music-toggle, .music-toggle:hover, .pg-btn:hover:not(:disabled), .ci-link:hover .ci-link-icon:not([style])) {
+  color: #0a0c10;
+}
+html[data-night="on"] .ci-link:hover .ci-link-icon:not([style]) { background: var(--accent); }
+html[data-night="on"] :is(.btn-primary, .send-btn, .scroll-top, .f-btn.active) {
+  box-shadow: 0 4px 22px rgba(245, 197, 24, 0.28);
+}
+html[data-night="on"] .orb-1 { background: #2b4a7a; }
+html[data-night="on"] .orb-2 { background: #1c2f52; opacity: 0.4; }
+html[data-night="on"] .orb-3 { opacity: 0.12; }
+html[data-night="on"] .sphere-glow { background: radial-gradient(circle, rgba(245, 197, 24, 0.14), transparent 70%); }
+html[data-night="on"] .contact-bg-grid {
+  background-image:
+    linear-gradient(rgba(245, 197, 24, 0.05) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(245, 197, 24, 0.05) 1px, transparent 1px);
+}
+
+/* Scene: searchlights, rain, skyline */
+.night-scene { position: fixed; inset: 0; z-index: -1; overflow: hidden; pointer-events: none; display: none; }
+html[data-night="on"] .night-scene { display: block; }
+.night-scene canvas { position: absolute; inset: 0; width: 100%; height: 100%; }
+
+.night-beam {
+  position: absolute;
+  bottom: 0;
+  width: 220px;
+  height: 120vh;
+  transform-origin: 50% 100%;
+  background: linear-gradient(to top, rgba(200, 220, 255, 0.16), transparent 85%);
+  clip-path: polygon(47% 100%, 53% 100%, 100% 0, 0 0);
+  filter: blur(6px);
+  animation: nightSweep 14s ease-in-out infinite alternate;
+}
+.night-beam.one { left: 8%; }
+.night-beam.two { right: 6%; animation-duration: 19s; animation-direction: alternate-reverse; }
+@keyframes nightSweep { from { transform: rotate(-28deg); } to { transform: rotate(28deg); } }
+
+/* Toggle button (matches .theme-btn) */
+.night-btn {
+  width: 38px; height: 38px; border-radius: var(--r-full);
+  display: flex; align-items: center; justify-content: center;
+  font-size: 1.05rem;
+  border: 1px solid var(--border-subtle); background: var(--bg-card); color: var(--text-secondary);
+  transition: all var(--t-fast);
+}
+.night-btn:hover, .night-btn[aria-pressed="true"] { color: #f5c518; border-color: #f5c518; }
+
+@media (prefers-reduced-motion: reduce) { .night-beam { animation: none; } }

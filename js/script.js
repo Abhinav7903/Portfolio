@@ -679,8 +679,11 @@ if (terminalText && terminalHistory && terminalBody) {
     github:     'github.com/Abhinav7903 (Witness precision)',
     linkedin:   'linkedin.com/in/abhinav-ashish-8328bb1b5',
     mail:       'abhinavashish4@gmail.com',
-    help:       'Commands: whoami  experience  stack  projects  github  linkedin  mail  clear',
+    help:       "Commands: whoami  experience  stack  projects  github  linkedin  mail  clear  ·  one command isn't listed",
+    tatakae:    'TATAKAE. The walls are listening… ODM gear engaged.',
+    sasageyo:   'Shinzou wo Sasageyo. Heart dedicated. Now ship it.',
   };
+  const SECRETS = new Set(['tatakae', 'sasageyo']);
 
   /* ── Shared: render current command & scroll ── */
   const render = () => {
@@ -690,17 +693,18 @@ if (terminalText && terminalHistory && terminalBody) {
 
   /* ── Shared: execute command (Enter) ── */
   const execCmd = () => {
+    const entered = currentCmd.trim().toLowerCase();
     const cmdLine = document.createElement('div');
     cmdLine.className = 'terminal-line';
     cmdLine.innerHTML = `<span class="prompt">master@backend:~$</span> ${currentCmd}`;
     terminalHistory.appendChild(cmdLine);
 
-    if (currentCmd === 'clear') {
+    if (entered === 'clear') {
       terminalHistory.innerHTML = '';
     } else {
       const out = document.createElement('div');
       out.className = 'terminal-output';
-      out.textContent = responses[currentCmd] || "command not found — try 'help'";
+      out.textContent = responses[entered] || "command not found — try 'help'";
       terminalHistory.appendChild(out);
     }
     currentCmd = '';
@@ -708,7 +712,21 @@ if (terminalText && terminalHistory && terminalBody) {
 
     // Hide the tap hint after first successful command
     if (tapHint) tapHint.style.display = 'none';
+
+    if (SECRETS.has(entered)) window.fireEasterEgg?.(`terminal: ${entered}`);
   };
+
+  /* Replay a command programmatically (used by the magic-layer chips). */
+  window.runTerminalCommand = (cmd) => {
+    currentCmd = String(cmd);
+    execCmd();
+  };
+
+  /* The Konami code types "ba" into the terminal before firing; clear it. */
+  document.addEventListener('egg:clear-terminal', () => {
+    currentCmd = '';
+    render();
+  });
 
   /* ─────────────────────────────────────
      MOBILE: tap terminal → focus hidden
