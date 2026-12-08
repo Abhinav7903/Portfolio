@@ -1,22 +1,31 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-08T07:12:33.224Z",
+  "last_updated": "2026-12-08T07:31:09.823Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "Shankar Teri Jata Me (Bhajan) [Live]",
-    "artist": "Pujya Rajan Ji Official",
-    "album": "Shankar Teri Jata Me (Bhajan) [Live] - Single",
-    "is_playing": false,
-    "started_at": "2026-12-08T07:12:22.671Z",
-    "duration_ms": 272844
+    "title": "Not Guilty",
+    "artist": "Dhanda Nyoliwala",
+    "album": "Not Guilty - Single",
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/9c/76/a6/9c76a6bf-abad-1533-861d-dadeee062600/26UMGIM00128.rgb.jpg/512x512bb.jpg",
+    "is_playing": true,
+    "started_at": "2026-12-08T07:30:59.126Z",
+    "duration_ms": 175813
   },
   "recently_played": [
+    {
+      "title": "Not Guilty",
+      "artist": "Dhanda Nyoliwala",
+      "album": "Not Guilty - Single",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/9c/76/a6/9c76a6bf-abad-1533-861d-dadeee062600/26UMGIM00128.rgb.jpg/512x512bb.jpg",
+      "provider": "apple_music",
+      "played_at": "2026-12-08T07:30:59.173Z"
+    },
     {
       "title": "Shankar Teri Jata Me (Bhajan) [Live]",
       "artist": "Pujya Rajan Ji Official",
       "album": "Shankar Teri Jata Me (Bhajan) [Live] - Single",
       "provider": "apple_music",
-      "played_at": "2026-12-08T06:53:50.963Z"
+      "played_at": "2026-12-08T07:30:59.071Z"
     },
     {
       "title": "Haaye Re",
@@ -24,14 +33,6 @@
       "album": "Haaye Re - Single",
       "provider": "apple_music",
       "played_at": "2026-12-08T06:52:07.862Z"
-    },
-    {
-      "title": "Not Guilty",
-      "artist": "Dhanda Nyoliwala",
-      "album": "Not Guilty - Single",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/9c/76/a6/9c76a6bf-abad-1533-861d-dadeee062600/26UMGIM00128.rgb.jpg/512x512bb.jpg",
-      "provider": "apple_music",
-      "played_at": "2026-12-08T06:49:16.325Z"
     },
     {
       "title": "Ashke",
