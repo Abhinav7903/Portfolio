@@ -1,17 +1,25 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-08T13:55:44.014Z",
+  "last_updated": "2026-12-08T14:06:31.119Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "Jaat Gelya Yaari",
-    "artist": "Naveen Punia",
-    "album": "Jaat Gelya Yaari - Single",
-    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e2/5b/44/e25b44c4-58d9-f3e5-aa30-b5e6488296a0/3617053566888_cover.jpg/1200x1200bb.jpg",
+    "title": "Aao Chalein",
+    "artist": "Taba Chake",
+    "album": "Bombay Dreams",
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/dd/35/64/dd356494-7567-5210-ff3e-a90fd5c142e8/cover.jpg/1440x1440bb.jpg",
     "is_playing": true,
-    "started_at": "2026-12-08T13:52:45.902Z",
-    "duration_ms": 276574
+    "started_at": "2026-12-08T14:06:30.937Z",
+    "duration_ms": 185305
   },
   "recently_played": [
+    {
+      "title": "Aao Chalein",
+      "artist": "Taba Chake",
+      "album": "Bombay Dreams",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/dd/35/64/dd356494-7567-5210-ff3e-a90fd5c142e8/cover.jpg/1440x1440bb.jpg",
+      "provider": "apple_music",
+      "played_at": "2026-12-08T14:06:30.937Z"
+    },
     {
       "title": "Jaat Gelya Yaari",
       "artist": "Naveen Punia",
@@ -74,14 +82,6 @@
       "album": "Jannat (Original Motion Picture Soundtrack)",
       "provider": "apple_music",
       "played_at": "2026-12-08T13:19:08.238Z"
-    },
-    {
-      "title": "Aao Chalein",
-      "artist": "Taba Chake",
-      "album": "Bombay Dreams",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/dd/35/64/dd356494-7567-5210-ff3e-a90fd5c142e8/cover.jpg/1440x1440bb.jpg",
-      "provider": "apple_music",
-      "played_at": "2026-12-08T13:12:39.671Z"
     },
     {
       "title": "Gulabi Aankhen",
