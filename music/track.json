@@ -1,16 +1,7 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-08T15:19:27.070Z",
+  "last_updated": "2026-12-08T15:29:41.619Z",
   "provider": "apple_music",
-  "currently_playing": {
-    "title": "Hothon Se Chhu Lo Tum",
-    "artist": "Jagjit Singh",
-    "album": "Prem Geet (Original Soundtrack)",
-    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/af/38/5e/af385e05-5f7b-553c-ebd4-2dbfd2205aae/00602498246627.rgb.jpg/512x512bb.jpg",
-    "is_playing": false,
-    "started_at": "2026-12-08T15:19:16.702Z",
-    "duration_ms": 294066
-  },
   "recently_played": [
     {
       "title": "Hothon Se Chhu Lo Tum",
