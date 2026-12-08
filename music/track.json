@@ -1,24 +1,32 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-08T03:03:30.256Z",
+  "last_updated": "2026-12-08T05:20:47.699Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "Gulabi Aankhen",
-    "artist": "Sanam",
-    "album": "Universally SANAM - EP",
-    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/91/88/67/918867a7-4707-a6b6-4c22-af1a643c876e/19UMGIM66180.rgb.jpg/512x512bb.jpg",
+    "title": "Not Guilty",
+    "artist": "Dhanda Nyoliwala",
+    "album": "Not Guilty - Single",
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/9c/76/a6/9c76a6bf-abad-1533-861d-dadeee062600/26UMGIM00128.rgb.jpg/512x512bb.jpg",
     "is_playing": false,
-    "started_at": "2026-12-08T03:03:19.712Z",
-    "duration_ms": 197810
+    "started_at": "2026-12-08T05:20:45.480Z",
+    "duration_ms": 175000
   },
   "recently_played": [
+    {
+      "title": "Not Guilty",
+      "artist": "Dhanda Nyoliwala",
+      "album": "Not Guilty - Single",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/9c/76/a6/9c76a6bf-abad-1533-861d-dadeee062600/26UMGIM00128.rgb.jpg/512x512bb.jpg",
+      "provider": "apple_music",
+      "played_at": "2026-12-08T05:20:45.480Z"
+    },
     {
       "title": "Gulabi Aankhen",
       "artist": "Sanam",
       "album": "Universally SANAM - EP",
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/91/88/67/918867a7-4707-a6b6-4c22-af1a643c876e/19UMGIM66180.rgb.jpg/512x512bb.jpg",
       "provider": "apple_music",
-      "played_at": "2026-12-07T15:38:20.938Z"
+      "played_at": "2026-12-08T05:20:45.302Z"
     },
     {
       "title": "Departure Lane",
@@ -83,14 +91,6 @@
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/cb/ac/67/cbac673a-9213-7118-bb4e-2440273afb03/8902894357470_cover.jpg/512x512bb.jpg",
       "provider": "apple_music",
       "played_at": "2026-12-07T15:06:22.789Z"
-    },
-    {
-      "title": "Tere Bin",
-      "artist": "Rabbi Shergill",
-      "album": "Rabbi",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/fb/ac/89/fbac89bc-53e3-8339-2d61-88c262ba491c/8905574269964.jpg/512x512bb.jpg",
-      "provider": "apple_music",
-      "played_at": "2026-12-07T15:01:04.605Z"
     }
   ]
 }
