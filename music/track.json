@@ -1,24 +1,40 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-08T13:05:20.270Z",
+  "last_updated": "2026-12-08T13:05:26.143Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "Nain Katari",
-    "artist": "A Band Of Boys",
-    "album": "Gaane Bhi Do Yaaro",
-    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/88/44/b7/8844b7ca-6d1c-8bd6-a6fa-50189da94547/00602498321805.rgb.jpg/1417x1417bb.jpg",
+    "title": "Hai Mera Dil",
+    "artist": "Alfaaz",
+    "album": "Alfaaz",
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/4d/30/6e/4d306ecf-39d2-f00e-93fb-e69468f80aa2/8902633266735.jpg/512x512bb.jpg",
     "is_playing": true,
-    "started_at": "2026-12-08T13:05:18.192Z",
-    "duration_ms": 251000
+    "started_at": "2026-12-08T13:05:19.262Z",
+    "duration_ms": 209000
   },
   "recently_played": [
+    {
+      "title": "Hai Mera Dil",
+      "artist": "Alfaaz",
+      "album": "Alfaaz",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/4d/30/6e/4d306ecf-39d2-f00e-93fb-e69468f80aa2/8902633266735.jpg/512x512bb.jpg",
+      "provider": "apple_music",
+      "played_at": "2026-12-08T13:05:19.262Z"
+    },
+    {
+      "title": "Aye Khuda",
+      "artist": "Salim Merchant",
+      "album": "Paathshaala (Original Motion Picture Soundtrack)",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music60/v4/05/75/9d/05759d51-facb-2e55-4a86-84adcf9c34b7/8902894686877_cover.jpg/1400x1400bb.jpg",
+      "provider": "apple_music",
+      "played_at": "2026-12-08T13:05:19.012Z"
+    },
     {
       "title": "Nain Katari",
       "artist": "A Band Of Boys",
       "album": "Gaane Bhi Do Yaaro",
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/88/44/b7/8844b7ca-6d1c-8bd6-a6fa-50189da94547/00602498321805.rgb.jpg/1417x1417bb.jpg",
       "provider": "apple_music",
-      "played_at": "2026-12-08T13:05:18.192Z"
+      "played_at": "2026-12-08T13:05:18.717Z"
     },
     {
       "title": "Judai",
@@ -26,14 +42,6 @@
       "album": "Jannat (Original Motion Picture Soundtrack)",
       "provider": "apple_music",
       "played_at": "2026-12-08T13:05:17.632Z"
-    },
-    {
-      "title": "Hai Mera Dil",
-      "artist": "Alfaaz",
-      "album": "Alfaaz",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/4d/30/6e/4d306ecf-39d2-f00e-93fb-e69468f80aa2/8902633266735.jpg/512x512bb.jpg",
-      "provider": "apple_music",
-      "played_at": "2026-12-08T13:05:09.705Z"
     },
     {
       "title": "Gulabi Aankhen",
@@ -80,14 +88,6 @@
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/02/f7/d5/02f7d5f4-4c57-6776-b903-39b6780f1616/656465403278_cover.jpg/512x512bb.jpg",
       "provider": "apple_music",
       "played_at": "2026-12-07T15:35:34.248Z"
-    },
-    {
-      "title": "Prarthana",
-      "artist": "KR$NA",
-      "album": "FAR FROM OVER - EP",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/c6/f2/96/c6f29642-396f-7bdf-f16d-5fd17d3b13bd/3617226757273.jpg/512x512bb.jpg",
-      "provider": "apple_music",
-      "played_at": "2026-12-07T15:32:16.165Z"
     }
   ]
 }
