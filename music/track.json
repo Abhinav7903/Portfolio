@@ -1,14 +1,15 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-08T06:01:19.387Z",
+  "last_updated": "2026-12-08T06:05:12.190Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "Haaye Re",
-    "artist": "Banjaare, Swati Shukla & MaxxTurnn",
-    "album": "Haaye Re - Single",
-    "is_playing": false,
-    "started_at": "2026-12-08T06:01:09.108Z",
-    "duration_ms": 156000
+    "title": "Not Guilty",
+    "artist": "Dhanda Nyoliwala",
+    "album": "Not Guilty - Single",
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/9c/76/a6/9c76a6bf-abad-1533-861d-dadeee062600/26UMGIM00128.rgb.jpg/512x512bb.jpg",
+    "is_playing": true,
+    "started_at": "2026-12-08T06:04:39.667Z",
+    "duration_ms": 175813
   },
   "recently_played": [
     {
@@ -17,7 +18,14 @@
       "album": "Not Guilty - Single",
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/9c/76/a6/9c76a6bf-abad-1533-861d-dadeee062600/26UMGIM00128.rgb.jpg/512x512bb.jpg",
       "provider": "apple_music",
-      "played_at": "2026-12-08T05:20:45.480Z"
+      "played_at": "2026-12-08T06:04:39.667Z"
+    },
+    {
+      "title": "Haaye Re",
+      "artist": "Banjaare, Swati Shukla & MaxxTurnn",
+      "album": "Haaye Re - Single",
+      "provider": "apple_music",
+      "played_at": "2026-12-08T06:02:03.644Z"
     },
     {
       "title": "Gulabi Aankhen",
@@ -82,14 +90,6 @@
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/6d/9f/97/6d9f97f2-d285-93d8-6f47-8edd0b17b173/8902894105880_cover.jpg/512x512bb.jpg",
       "provider": "apple_music",
       "played_at": "2026-12-07T15:10:23.206Z"
-    },
-    {
-      "title": "Safarnama",
-      "artist": "Lucky Ali",
-      "album": "Tamasha (Original Motion Picture Soundtrack)",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/cb/ac/67/cbac673a-9213-7118-bb4e-2440273afb03/8902894357470_cover.jpg/512x512bb.jpg",
-      "provider": "apple_music",
-      "played_at": "2026-12-07T15:06:22.789Z"
     }
   ]
 }
