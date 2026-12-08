@@ -1,17 +1,25 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-08T15:00:05.326Z",
+  "last_updated": "2026-12-08T15:04:51.634Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "Tum Ko Dekha To Yeh Khayal Aaya",
-    "artist": "Jagjit Singh, Chitra Singh & Javed Akhtar",
-    "album": "Saath Saath (Original Motion Picture Soundtrack)",
-    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/86/a0/27/86a027c3-c15e-ff38-52ce-6d04f2bcdc70/191773219369.jpg/512x512bb.jpg",
+    "title": "Not Guilty",
+    "artist": "Dhanda Nyoliwala",
+    "album": "Not Guilty - Single",
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/9c/76/a6/9c76a6bf-abad-1533-861d-dadeee062600/26UMGIM00128.rgb.jpg/512x512bb.jpg",
     "is_playing": true,
-    "started_at": "2026-12-08T15:00:02.213Z",
-    "duration_ms": 291114
+    "started_at": "2026-12-08T15:04:51.505Z",
+    "duration_ms": 175813
   },
   "recently_played": [
+    {
+      "title": "Not Guilty",
+      "artist": "Dhanda Nyoliwala",
+      "album": "Not Guilty - Single",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/9c/76/a6/9c76a6bf-abad-1533-861d-dadeee062600/26UMGIM00128.rgb.jpg/512x512bb.jpg",
+      "provider": "apple_music",
+      "played_at": "2026-12-08T15:04:51.505Z"
+    },
     {
       "title": "Tum Ko Dekha To Yeh Khayal Aaya",
       "artist": "Jagjit Singh, Chitra Singh & Javed Akhtar",
@@ -59,14 +67,6 @@
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/af/38/5e/af385e05-5f7b-553c-ebd4-2dbfd2205aae/00602498246627.rgb.jpg/512x512bb.jpg",
       "provider": "apple_music",
       "played_at": "2026-12-08T14:29:19.721Z"
-    },
-    {
-      "title": "Not Guilty",
-      "artist": "Dhanda Nyoliwala",
-      "album": "Not Guilty - Single",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/9c/76/a6/9c76a6bf-abad-1533-861d-dadeee062600/26UMGIM00128.rgb.jpg/512x512bb.jpg",
-      "provider": "apple_music",
-      "played_at": "2026-12-08T14:15:46.282Z"
     },
     {
       "title": "Judai",
