@@ -1,17 +1,25 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-08T15:04:51.634Z",
+  "last_updated": "2026-12-08T15:09:29.153Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "Not Guilty",
-    "artist": "Dhanda Nyoliwala",
-    "album": "Not Guilty - Single",
-    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/9c/76/a6/9c76a6bf-abad-1533-861d-dadeee062600/26UMGIM00128.rgb.jpg/512x512bb.jpg",
-    "is_playing": true,
-    "started_at": "2026-12-08T15:04:51.505Z",
-    "duration_ms": 175813
+    "title": "Hothon Se Chhu Lo Tum",
+    "artist": "Jagjit Singh",
+    "album": "Prem Geet (Original Soundtrack)",
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/af/38/5e/af385e05-5f7b-553c-ebd4-2dbfd2205aae/00602498246627.rgb.jpg/512x512bb.jpg",
+    "is_playing": false,
+    "started_at": "2026-12-08T15:07:43.078Z",
+    "duration_ms": 294066
   },
   "recently_played": [
+    {
+      "title": "Hothon Se Chhu Lo Tum",
+      "artist": "Jagjit Singh",
+      "album": "Prem Geet (Original Soundtrack)",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/af/38/5e/af385e05-5f7b-553c-ebd4-2dbfd2205aae/00602498246627.rgb.jpg/512x512bb.jpg",
+      "provider": "apple_music",
+      "played_at": "2026-12-08T15:07:43.078Z"
+    },
     {
       "title": "Not Guilty",
       "artist": "Dhanda Nyoliwala",
@@ -59,14 +67,6 @@
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/57/a5/5b/57a55bf3-d9d9-1dd9-ecd9-6cc3b5669d2d/191773348571.jpg/512x512bb.jpg",
       "provider": "apple_music",
       "played_at": "2026-12-08T14:34:08.596Z"
-    },
-    {
-      "title": "Hothon Se Chhu Lo Tum",
-      "artist": "Jagjit Singh",
-      "album": "Prem Geet (Original Soundtrack)",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/af/38/5e/af385e05-5f7b-553c-ebd4-2dbfd2205aae/00602498246627.rgb.jpg/512x512bb.jpg",
-      "provider": "apple_music",
-      "played_at": "2026-12-08T14:29:19.721Z"
     },
     {
       "title": "Judai",
