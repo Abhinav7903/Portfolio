@@ -1,16 +1,25 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-08T06:45:36.244Z",
+  "last_updated": "2026-12-08T06:45:50.536Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "Haaye Re",
-    "artist": "Banjaare, Swati Shukla & MaxxTurnn",
-    "album": "Haaye Re - Single",
+    "title": "Ashke",
+    "artist": "Karan Aujla & MXRCI",
+    "album": "AUJLA SZN 1 - EP",
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f7/6d/78/f76d78c5-cc9c-f2d6-8603-ba690eaa5c7d/5064089826918_cover.jpg/512x512bb.jpg",
     "is_playing": true,
-    "started_at": "2026-12-08T06:45:26.016Z",
-    "duration_ms": 156444
+    "started_at": "2026-12-08T06:45:39.768Z",
+    "duration_ms": 217669
   },
   "recently_played": [
+    {
+      "title": "Ashke",
+      "artist": "Karan Aujla & MXRCI",
+      "album": "AUJLA SZN 1 - EP",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f7/6d/78/f76d78c5-cc9c-f2d6-8603-ba690eaa5c7d/5064089826918_cover.jpg/512x512bb.jpg",
+      "provider": "apple_music",
+      "played_at": "2026-12-08T06:45:39.768Z"
+    },
     {
       "title": "Haaye Re",
       "artist": "Banjaare, Swati Shukla & MaxxTurnn",
@@ -81,14 +90,6 @@
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/73/c4/08/73c40844-c5c7-91ca-9cd4-da846d0b5b36/8902894685917_cover.jpg/512x512bb.jpg",
       "provider": "apple_music",
       "played_at": "2026-12-07T15:17:09.515Z"
-    },
-    {
-      "title": "Tu Pyar Hai Kisi Aur Ka",
-      "artist": "Anuradha Paudwal & Kumar Sanu",
-      "album": "Dil Hai Ke Manta Nahin (Original Motion Picture Soundtrack)",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/6d/9f/97/6d9f97f2-d285-93d8-6f47-8edd0b17b173/8902894105880_cover.jpg/512x512bb.jpg",
-      "provider": "apple_music",
-      "played_at": "2026-12-07T15:10:23.206Z"
     }
   ]
 }
