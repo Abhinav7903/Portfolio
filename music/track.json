@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-08T05:20:47.699Z",
+  "last_updated": "2026-12-08T05:20:52.317Z",
   "provider": "apple_music",
   "currently_playing": {
     "title": "Not Guilty",
     "artist": "Dhanda Nyoliwala",
     "album": "Not Guilty - Single",
     "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/9c/76/a6/9c76a6bf-abad-1533-861d-dadeee062600/26UMGIM00128.rgb.jpg/512x512bb.jpg",
-    "is_playing": false,
+    "is_playing": true,
     "started_at": "2026-12-08T05:20:45.480Z",
     "duration_ms": 175000
   },
