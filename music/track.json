@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-08T07:04:19.670Z",
+  "last_updated": "2026-12-08T07:12:33.224Z",
   "provider": "apple_music",
   "currently_playing": {
     "title": "Shankar Teri Jata Me (Bhajan) [Live]",
     "artist": "Pujya Rajan Ji Official",
     "album": "Shankar Teri Jata Me (Bhajan) [Live] - Single",
     "is_playing": false,
-    "started_at": "2026-12-08T06:53:50.963Z",
+    "started_at": "2026-12-08T07:12:22.671Z",
     "duration_ms": 272844
   },
   "recently_played": [
