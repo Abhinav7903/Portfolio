@@ -1,17 +1,25 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-08T14:34:18.856Z",
+  "last_updated": "2026-12-08T14:40:26.778Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "Kal Chaudhvin Ki Raat Thi",
+    "title": "Hoshwalon Ko Khabar Kya",
     "artist": "Jagjit Singh",
-    "album": "Duniya Jise Kahte Hain",
-    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/57/a5/5b/57a55bf3-d9d9-1dd9-ecd9-6cc3b5669d2d/191773348571.jpg/512x512bb.jpg",
+    "album": "Sarfarosh (Original Motion Picture Soundtrack)",
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/02/79/bf/0279bf29-5473-7874-cfc8-f5441dd6b79a/8901854011223.jpg/512x512bb.jpg",
     "is_playing": true,
-    "started_at": "2026-12-08T14:34:08.596Z",
-    "duration_ms": 371893
+    "started_at": "2026-12-08T14:40:12.325Z",
+    "duration_ms": 307043
   },
   "recently_played": [
+    {
+      "title": "Hoshwalon Ko Khabar Kya",
+      "artist": "Jagjit Singh",
+      "album": "Sarfarosh (Original Motion Picture Soundtrack)",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/02/79/bf/0279bf29-5473-7874-cfc8-f5441dd6b79a/8901854011223.jpg/512x512bb.jpg",
+      "provider": "apple_music",
+      "played_at": "2026-12-08T14:40:12.325Z"
+    },
     {
       "title": "Kal Chaudhvin Ki Raat Thi",
       "artist": "Jagjit Singh",
@@ -82,14 +90,6 @@
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/69/1a/1e/691a1ec2-cae5-4923-4a43-72b1155c004f/8902633269552.jpg/512x512bb.jpg",
       "provider": "apple_music",
       "played_at": "2026-12-08T13:44:01.154Z"
-    },
-    {
-      "title": "Kya Soorat Hai",
-      "artist": "Bombay Vikings",
-      "album": "Kya Surat Hai",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Features124/v4/a8/65/bc/a865bcc7-da10-ee93-8ac3-55e1215de629/dj.txqmnhjh.jpg/1474x1500bb.jpg",
-      "provider": "apple_music",
-      "played_at": "2026-12-08T13:40:17.087Z"
     }
   ]
 }
