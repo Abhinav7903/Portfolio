@@ -1,17 +1,25 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-08T14:06:31.119Z",
+  "last_updated": "2026-12-08T14:11:04.140Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "Aao Chalein",
-    "artist": "Taba Chake",
-    "album": "Bombay Dreams",
-    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/dd/35/64/dd356494-7567-5210-ff3e-a90fd5c142e8/cover.jpg/1440x1440bb.jpg",
+    "title": "Hai Mera Dil",
+    "artist": "Alfaaz",
+    "album": "Alfaaz",
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/4d/30/6e/4d306ecf-39d2-f00e-93fb-e69468f80aa2/8902633266735.jpg/512x512bb.jpg",
     "is_playing": true,
-    "started_at": "2026-12-08T14:06:30.937Z",
-    "duration_ms": 185305
+    "started_at": "2026-12-08T14:09:27.683Z",
+    "duration_ms": 209893
   },
   "recently_played": [
+    {
+      "title": "Hai Mera Dil",
+      "artist": "Alfaaz",
+      "album": "Alfaaz",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/4d/30/6e/4d306ecf-39d2-f00e-93fb-e69468f80aa2/8902633266735.jpg/512x512bb.jpg",
+      "provider": "apple_music",
+      "played_at": "2026-12-08T14:09:27.683Z"
+    },
     {
       "title": "Aao Chalein",
       "artist": "Taba Chake",
@@ -51,14 +59,6 @@
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Features124/v4/a8/65/bc/a865bcc7-da10-ee93-8ac3-55e1215de629/dj.txqmnhjh.jpg/1474x1500bb.jpg",
       "provider": "apple_music",
       "played_at": "2026-12-08T13:40:17.087Z"
-    },
-    {
-      "title": "Hai Mera Dil",
-      "artist": "Alfaaz",
-      "album": "Alfaaz",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/4d/30/6e/4d306ecf-39d2-f00e-93fb-e69468f80aa2/8902633266735.jpg/512x512bb.jpg",
-      "provider": "apple_music",
-      "played_at": "2026-12-08T13:32:41.837Z"
     },
     {
       "title": "Aye Khuda",
