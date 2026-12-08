@@ -1,30 +1,31 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-08T06:32:59.785Z",
+  "last_updated": "2026-12-08T06:38:09.208Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "Haaye Re",
-    "artist": "Banjaare, Swati Shukla & MaxxTurnn",
-    "album": "Haaye Re - Single",
+    "title": "Not Guilty",
+    "artist": "Dhanda Nyoliwala",
+    "album": "Not Guilty - Single",
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/9c/76/a6/9c76a6bf-abad-1533-861d-dadeee062600/26UMGIM00128.rgb.jpg/512x512bb.jpg",
     "is_playing": true,
-    "started_at": "2026-12-08T06:32:59.446Z",
-    "duration_ms": 156444
+    "started_at": "2026-12-08T06:35:34.342Z",
+    "duration_ms": 175813
   },
   "recently_played": [
-    {
-      "title": "Haaye Re",
-      "artist": "Banjaare, Swati Shukla & MaxxTurnn",
-      "album": "Haaye Re - Single",
-      "provider": "apple_music",
-      "played_at": "2026-12-08T06:32:59.446Z"
-    },
     {
       "title": "Not Guilty",
       "artist": "Dhanda Nyoliwala",
       "album": "Not Guilty - Single",
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/9c/76/a6/9c76a6bf-abad-1533-861d-dadeee062600/26UMGIM00128.rgb.jpg/512x512bb.jpg",
       "provider": "apple_music",
-      "played_at": "2026-12-08T06:30:07.182Z"
+      "played_at": "2026-12-08T06:35:34.342Z"
+    },
+    {
+      "title": "Haaye Re",
+      "artist": "Banjaare, Swati Shukla & MaxxTurnn",
+      "album": "Haaye Re - Single",
+      "provider": "apple_music",
+      "played_at": "2026-12-08T06:32:59.446Z"
     },
     {
       "title": "Gulabi Aankhen",
