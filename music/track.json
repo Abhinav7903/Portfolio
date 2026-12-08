@@ -1,17 +1,32 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-08T13:05:15.818Z",
+  "last_updated": "2026-12-08T13:05:20.270Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "Hai Mera Dil",
-    "artist": "Alfaaz",
-    "album": "Alfaaz",
-    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/4d/30/6e/4d306ecf-39d2-f00e-93fb-e69468f80aa2/8902633266735.jpg/512x512bb.jpg",
+    "title": "Nain Katari",
+    "artist": "A Band Of Boys",
+    "album": "Gaane Bhi Do Yaaro",
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/88/44/b7/8844b7ca-6d1c-8bd6-a6fa-50189da94547/00602498321805.rgb.jpg/1417x1417bb.jpg",
     "is_playing": true,
-    "started_at": "2026-12-08T13:05:05.634Z",
-    "duration_ms": 209000
+    "started_at": "2026-12-08T13:05:18.192Z",
+    "duration_ms": 251000
   },
   "recently_played": [
+    {
+      "title": "Nain Katari",
+      "artist": "A Band Of Boys",
+      "album": "Gaane Bhi Do Yaaro",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/88/44/b7/8844b7ca-6d1c-8bd6-a6fa-50189da94547/00602498321805.rgb.jpg/1417x1417bb.jpg",
+      "provider": "apple_music",
+      "played_at": "2026-12-08T13:05:18.192Z"
+    },
+    {
+      "title": "Judai",
+      "artist": "Kamran Ahmed & Pritam",
+      "album": "Jannat (Original Motion Picture Soundtrack)",
+      "provider": "apple_music",
+      "played_at": "2026-12-08T13:05:17.632Z"
+    },
     {
       "title": "Hai Mera Dil",
       "artist": "Alfaaz",
@@ -73,22 +88,6 @@
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/c6/f2/96/c6f29642-396f-7bdf-f16d-5fd17d3b13bd/3617226757273.jpg/512x512bb.jpg",
       "provider": "apple_music",
       "played_at": "2026-12-07T15:32:16.165Z"
-    },
-    {
-      "title": "Good Luck Charm",
-      "artist": "Aman Hayer, K.S. Makhan & Roach Killa",
-      "album": "The Biggest UK Bhangra Hits, Vol. 3",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/4a/06/36/4a063636-016f-230e-65b7-5148a03d9a42/mzi.qkpygaqi.tif/512x512bb.jpg",
-      "provider": "apple_music",
-      "played_at": "2026-12-07T15:27:49.618Z"
-    },
-    {
-      "title": "Na Ja",
-      "artist": "Pav Dharia",
-      "album": "Na Ja - Single",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/05/4d/de/054dde87-5b2a-56c9-072a-ee681af601c8/cover.jpg/512x512bb.jpg",
-      "provider": "apple_music",
-      "played_at": "2026-12-07T15:24:24.510Z"
     }
   ]
 }
