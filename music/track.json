@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-08T11:30:56.593Z",
+  "last_updated": "2026-12-08T12:22:06.663Z",
   "provider": "apple_music",
   "currently_playing": {
     "title": "Hai Mera Dil",
     "artist": "Alfaaz",
     "album": "Alfaaz",
     "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/4d/30/6e/4d306ecf-39d2-f00e-93fb-e69468f80aa2/8902633266735.jpg/512x512bb.jpg",
-    "is_playing": true,
-    "started_at": "2026-12-08T10:46:43.117Z",
+    "is_playing": false,
+    "started_at": "2026-12-08T12:21:56.311Z",
     "duration_ms": 209893
   },
   "recently_played": [
