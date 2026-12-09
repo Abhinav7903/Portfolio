@@ -1,7 +1,16 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-09T06:31:32.276Z",
+  "last_updated": "2026-12-09T13:14:53.468Z",
   "provider": "apple_music",
+  "currently_playing": {
+    "title": "Bairan",
+    "artist": "Banjaare",
+    "album": "Bairan - Single",
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/3c/bd/01/3cbd01ad-1bbd-14b5-fb72-1d61c101d49d/821530642238.jpg/512x512bb.jpg",
+    "is_playing": true,
+    "started_at": "2026-12-09T13:14:51.020Z",
+    "duration_ms": 150921
+  },
   "recently_played": [
     {
       "title": "Bairan",
@@ -9,7 +18,15 @@
       "album": "Bairan - Single",
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/3c/bd/01/3cbd01ad-1bbd-14b5-fb72-1d61c101d49d/821530642238.jpg/512x512bb.jpg",
       "provider": "apple_music",
-      "played_at": "2026-12-09T05:52:09.360Z"
+      "played_at": "2026-12-09T13:14:51.020Z"
+    },
+    {
+      "title": "Jhoom",
+      "artist": "Ali Zafar",
+      "album": "Jhoom",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/8e/56/4c/8e564c25-0f3e-600f-8d57-21cf5cbda747/7316470424158.jpg/512x512bb.jpg",
+      "provider": "apple_music",
+      "played_at": "2026-12-09T13:14:46.869Z"
     },
     {
       "title": "Hothon Se Chhu Lo Tum",
@@ -73,14 +90,6 @@
       "album": "Jannat (Original Motion Picture Soundtrack)",
       "provider": "apple_music",
       "played_at": "2026-12-08T14:12:55.030Z"
-    },
-    {
-      "title": "Aao Chalein",
-      "artist": "Taba Chake",
-      "album": "Bombay Dreams",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/dd/35/64/dd356494-7567-5210-ff3e-a90fd5c142e8/cover.jpg/1440x1440bb.jpg",
-      "provider": "apple_music",
-      "played_at": "2026-12-08T14:06:30.937Z"
     }
   ]
 }
