@@ -1,16 +1,7 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-09T06:07:01.244Z",
+  "last_updated": "2026-12-09T06:31:32.276Z",
   "provider": "apple_music",
-  "currently_playing": {
-    "title": "Bairan",
-    "artist": "Banjaare",
-    "album": "Bairan - Single",
-    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/3c/bd/01/3cbd01ad-1bbd-14b5-fb72-1d61c101d49d/821530642238.jpg/512x512bb.jpg",
-    "is_playing": false,
-    "started_at": "2026-12-09T06:06:50.325Z",
-    "duration_ms": 150000
-  },
   "recently_played": [
     {
       "title": "Bairan",
