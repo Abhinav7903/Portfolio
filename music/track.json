@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-09T14:21:14.501Z",
+  "last_updated": "2026-12-09T14:38:13.314Z",
   "provider": "apple_music",
   "currently_playing": {
     "title": "Good Luck Charm",
@@ -8,7 +8,7 @@
     "album": "Good Luck Charm",
     "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/a1/b1/48/a1b148fa-eb4f-9400-c37a-df08524d9273/mzi.nrmdfxvt.tif/512x512bb.jpg",
     "is_playing": false,
-    "started_at": "2026-12-09T14:05:32.662Z",
+    "started_at": "2026-12-09T14:38:11.744Z",
     "duration_ms": 272919
   },
   "recently_played": [
