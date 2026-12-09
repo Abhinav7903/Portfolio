@@ -1,24 +1,40 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-09T13:37:25.665Z",
+  "last_updated": "2026-12-09T13:38:07.399Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "Rakhlo Tum Chupaake",
-    "artist": "Arpit Bala & Adil",
-    "album": "Keychain Laalu",
-    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/a8/a4/cf/a8a4cfa5-ac8b-922a-1f5e-7d10c7cedf49/8721465049237.jpg/512x512bb.jpg",
-    "is_playing": false,
-    "started_at": "2026-12-09T13:33:59.131Z",
-    "duration_ms": 205800
+    "title": "Good Luck Charm",
+    "artist": "Gulab Sidhu & Jasmeen Akhtar",
+    "album": "Good Luck Charm - Single",
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/b5/2d/e3/b52de3b2-87df-5075-7dbb-c5e10c09cd3c/cover.jpg/512x512bb.jpg",
+    "is_playing": true,
+    "started_at": "2026-12-09T13:38:06.899Z",
+    "duration_ms": 231000
   },
   "recently_played": [
+    {
+      "title": "Good Luck Charm",
+      "artist": "Gulab Sidhu & Jasmeen Akhtar",
+      "album": "Good Luck Charm - Single",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/b5/2d/e3/b52de3b2-87df-5075-7dbb-c5e10c09cd3c/cover.jpg/512x512bb.jpg",
+      "provider": "apple_music",
+      "played_at": "2026-12-09T13:38:06.899Z"
+    },
+    {
+      "title": "Good Luck Charm",
+      "artist": "KS Makhan",
+      "album": "Good Luck Charm",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/a1/b1/48/a1b148fa-eb4f-9400-c37a-df08524d9273/mzi.nrmdfxvt.tif/512x512bb.jpg",
+      "provider": "apple_music",
+      "played_at": "2026-12-09T13:37:56.502Z"
+    },
     {
       "title": "Rakhlo Tum Chupaake",
       "artist": "Arpit Bala & Adil",
       "album": "Keychain Laalu",
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/a8/a4/cf/a8a4cfa5-ac8b-922a-1f5e-7d10c7cedf49/8721465049237.jpg/512x512bb.jpg",
       "provider": "apple_music",
-      "played_at": "2026-12-09T13:33:59.131Z"
+      "played_at": "2026-12-09T13:37:56.451Z"
     },
     {
       "title": "Mann Mera",
@@ -75,22 +91,6 @@
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/9c/76/a6/9c76a6bf-abad-1533-861d-dadeee062600/26UMGIM00128.rgb.jpg/512x512bb.jpg",
       "provider": "apple_music",
       "played_at": "2026-12-08T15:04:51.505Z"
-    },
-    {
-      "title": "Tum Ko Dekha To Yeh Khayal Aaya",
-      "artist": "Jagjit Singh, Chitra Singh & Javed Akhtar",
-      "album": "Saath Saath (Original Motion Picture Soundtrack)",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/86/a0/27/86a027c3-c15e-ff38-52ce-6d04f2bcdc70/191773219369.jpg/512x512bb.jpg",
-      "provider": "apple_music",
-      "played_at": "2026-12-08T15:00:02.213Z"
-    },
-    {
-      "title": "Hai Mera Dil",
-      "artist": "Alfaaz",
-      "album": "Alfaaz",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/4d/30/6e/4d306ecf-39d2-f00e-93fb-e69468f80aa2/8902633266735.jpg/512x512bb.jpg",
-      "provider": "apple_music",
-      "played_at": "2026-12-08T15:00:00.755Z"
     }
   ]
 }
