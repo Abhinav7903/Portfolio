@@ -1,17 +1,25 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-09T13:38:07.399Z",
+  "last_updated": "2026-12-09T13:38:19.945Z",
   "provider": "apple_music",
   "currently_playing": {
     "title": "Good Luck Charm",
-    "artist": "Gulab Sidhu & Jasmeen Akhtar",
-    "album": "Good Luck Charm - Single",
-    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/b5/2d/e3/b52de3b2-87df-5075-7dbb-c5e10c09cd3c/cover.jpg/512x512bb.jpg",
+    "artist": "KS Makhan",
+    "album": "Good Luck Charm",
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/a1/b1/48/a1b148fa-eb4f-9400-c37a-df08524d9273/mzi.nrmdfxvt.tif/512x512bb.jpg",
     "is_playing": true,
-    "started_at": "2026-12-09T13:38:06.899Z",
-    "duration_ms": 231000
+    "started_at": "2026-12-09T13:38:12.148Z",
+    "duration_ms": 272967
   },
   "recently_played": [
+    {
+      "title": "Good Luck Charm",
+      "artist": "KS Makhan",
+      "album": "Good Luck Charm",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/a1/b1/48/a1b148fa-eb4f-9400-c37a-df08524d9273/mzi.nrmdfxvt.tif/512x512bb.jpg",
+      "provider": "apple_music",
+      "played_at": "2026-12-09T13:38:12.148Z"
+    },
     {
       "title": "Good Luck Charm",
       "artist": "Gulab Sidhu & Jasmeen Akhtar",
@@ -19,14 +27,6 @@
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/b5/2d/e3/b52de3b2-87df-5075-7dbb-c5e10c09cd3c/cover.jpg/512x512bb.jpg",
       "provider": "apple_music",
       "played_at": "2026-12-09T13:38:06.899Z"
-    },
-    {
-      "title": "Good Luck Charm",
-      "artist": "KS Makhan",
-      "album": "Good Luck Charm",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/a1/b1/48/a1b148fa-eb4f-9400-c37a-df08524d9273/mzi.nrmdfxvt.tif/512x512bb.jpg",
-      "provider": "apple_music",
-      "played_at": "2026-12-09T13:37:56.502Z"
     },
     {
       "title": "Rakhlo Tum Chupaake",
