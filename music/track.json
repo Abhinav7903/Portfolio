@@ -1,7 +1,16 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-09T15:08:43.182Z",
+  "last_updated": "2026-12-09T15:10:16.630Z",
   "provider": "apple_music",
+  "currently_playing": {
+    "title": "Good Luck Charm",
+    "artist": "KS Makhan",
+    "album": "Good Luck Charm",
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/a1/b1/48/a1b148fa-eb4f-9400-c37a-df08524d9273/mzi.nrmdfxvt.tif/512x512bb.jpg",
+    "is_playing": true,
+    "started_at": "2026-12-09T15:10:05.711Z",
+    "duration_ms": 272919
+  },
   "recently_played": [
     {
       "title": "Good Luck Charm",
@@ -9,7 +18,7 @@
       "album": "Good Luck Charm",
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/a1/b1/48/a1b148fa-eb4f-9400-c37a-df08524d9273/mzi.nrmdfxvt.tif/512x512bb.jpg",
       "provider": "apple_music",
-      "played_at": "2026-12-09T14:38:18.626Z"
+      "played_at": "2026-12-09T15:10:07.172Z"
     },
     {
       "title": "Good Luck Charm",
