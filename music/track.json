@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-09T13:33:59.402Z",
+  "last_updated": "2026-12-09T13:37:25.665Z",
   "provider": "apple_music",
   "currently_playing": {
     "title": "Rakhlo Tum Chupaake",
     "artist": "Arpit Bala & Adil",
     "album": "Keychain Laalu",
     "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/a8/a4/cf/a8a4cfa5-ac8b-922a-1f5e-7d10c7cedf49/8721465049237.jpg/512x512bb.jpg",
-    "is_playing": true,
+    "is_playing": false,
     "started_at": "2026-12-09T13:33:59.131Z",
     "duration_ms": 205800
   },
