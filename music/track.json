@@ -1,15 +1,32 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-09T19:19:28.422Z",
+  "last_updated": "2026-12-10T04:40:07.751Z",
   "provider": "apple_music",
+  "currently_playing": {
+    "title": "Winning Speech",
+    "artist": "Karan Aujla & MXRCI",
+    "album": "Winning Speech - Single",
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/48/7c/36/487c3668-f7a4-4b1a-e09e-c74dae124dd9/5063483578089_cover.jpg/512x512bb.jpg",
+    "is_playing": true,
+    "started_at": "2026-12-10T04:40:01.453Z",
+    "duration_ms": 227000
+  },
   "recently_played": [
+    {
+      "title": "Winning Speech",
+      "artist": "Karan Aujla & MXRCI",
+      "album": "Winning Speech - Single",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/48/7c/36/487c3668-f7a4-4b1a-e09e-c74dae124dd9/5063483578089_cover.jpg/512x512bb.jpg",
+      "provider": "apple_music",
+      "played_at": "2026-12-10T04:40:01.453Z"
+    },
     {
       "title": "Good Luck Charm",
       "artist": "KS Makhan",
       "album": "Good Luck Charm",
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/a1/b1/48/a1b148fa-eb4f-9400-c37a-df08524d9273/mzi.nrmdfxvt.tif/512x512bb.jpg",
       "provider": "apple_music",
-      "played_at": "2026-12-09T17:11:02.765Z"
+      "played_at": "2026-12-10T04:39:59.877Z"
     },
     {
       "title": "Good Luck Charm",
@@ -74,14 +91,6 @@
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/af/38/5e/af385e05-5f7b-553c-ebd4-2dbfd2205aae/00602498246627.rgb.jpg/512x512bb.jpg",
       "provider": "apple_music",
       "played_at": "2026-12-08T16:31:46.959Z"
-    },
-    {
-      "title": "Not Guilty",
-      "artist": "Dhanda Nyoliwala",
-      "album": "Not Guilty - Single",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/9c/76/a6/9c76a6bf-abad-1533-861d-dadeee062600/26UMGIM00128.rgb.jpg/512x512bb.jpg",
-      "provider": "apple_music",
-      "played_at": "2026-12-08T15:04:51.505Z"
     }
   ]
 }
