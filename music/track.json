@@ -1,17 +1,33 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-10T13:36:06.953Z",
+  "last_updated": "2026-12-10T13:56:35.776Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "Chahun Main Ya Naa",
-    "artist": "Palak Muchhal & Arijit Singh",
-    "album": "Aashiqui 2 (Original Motion Picture Soundtrack)",
-    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/bb/23/ee/bb23eeed-0c35-4f1d-2b11-485622777ae4/8902894353007_cover.jpg/512x512bb.jpg",
+    "title": "Tere Mast Mast Do Nain",
+    "artist": "Rahat Fateh Ali Khan",
+    "album": "Dabangg (Original Motion Picture Soundtrack)",
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/d7/1f/56/d71f5669-03dc-e787-7999-6be9112c8601/8902894688765_cover.jpg/512x512bb.jpg",
     "is_playing": true,
-    "started_at": "2026-12-10T13:35:56.192Z",
-    "duration_ms": 304947
+    "started_at": "2026-12-10T13:56:35.507Z",
+    "duration_ms": 358029
   },
   "recently_played": [
+    {
+      "title": "Tere Mast Mast Do Nain",
+      "artist": "Rahat Fateh Ali Khan",
+      "album": "Dabangg (Original Motion Picture Soundtrack)",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/d7/1f/56/d71f5669-03dc-e787-7999-6be9112c8601/8902894688765_cover.jpg/512x512bb.jpg",
+      "provider": "apple_music",
+      "played_at": "2026-12-10T13:56:35.507Z"
+    },
+    {
+      "title": "Aaoge Jab Tum",
+      "artist": "Rashid Khan",
+      "album": "Jab We Met (Original Motion Picture Soundtrack)",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/3d/c7/43/3dc74387-e7f4-2342-397c-4cf2037c69a5/8902894623223_cover.jpg/512x512bb.jpg",
+      "provider": "apple_music",
+      "played_at": "2026-12-10T13:50:42.393Z"
+    },
     {
       "title": "Chahun Main Ya Naa",
       "artist": "Palak Muchhal & Arijit Singh",
@@ -75,22 +91,6 @@
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music4/v4/fa/54/a1/fa54a18c-cb2d-f547-e9e3-d63ffd860f7a/Tujse_Door_Jo_Hota_Hun.jpg/512x512bb.jpg",
       "provider": "apple_music",
       "played_at": "2026-12-10T13:03:49.379Z"
-    },
-    {
-      "title": "Balma",
-      "artist": "Shriram & Shreya Ghoshal",
-      "album": "Khiladi 786 (Original Motion Picture Soundtrack)",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/eb/3c/67/eb3c6723-4210-3c5e-5f47-6fc2de47892a/8902894351485_cover.jpg/512x512bb.jpg",
-      "provider": "apple_music",
-      "played_at": "2026-12-10T13:00:03.989Z"
-    },
-    {
-      "title": "I Met Her Again",
-      "artist": "Maan Panu & Tav",
-      "album": "I Met Her Again - Single",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/81/70/7f/81707f27-30df-74b9-4153-1f373e3bdffc/196874794470.jpg/512x512bb.jpg",
-      "provider": "apple_music",
-      "played_at": "2026-12-10T12:56:28.967Z"
     }
   ]
 }
