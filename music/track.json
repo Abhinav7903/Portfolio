@@ -1,17 +1,25 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-10T13:32:34.001Z",
+  "last_updated": "2026-12-10T13:36:06.953Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "Dilko Tumse Pyar Hua",
-    "artist": "Roop Kumar Rathod",
-    "album": "Rehnaa Hai Terre Dil Mein (Original Motion Picture Soundtrack)",
-    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/0e/25/2b/0e252b14-76a3-1ef4-ab77-45f45637bbc5/196925034876.jpg/512x512bb.jpg",
+    "title": "Chahun Main Ya Naa",
+    "artist": "Palak Muchhal & Arijit Singh",
+    "album": "Aashiqui 2 (Original Motion Picture Soundtrack)",
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/bb/23/ee/bb23eeed-0c35-4f1d-2b11-485622777ae4/8902894353007_cover.jpg/512x512bb.jpg",
     "is_playing": true,
-    "started_at": "2026-12-10T13:32:23.411Z",
-    "duration_ms": 331515
+    "started_at": "2026-12-10T13:35:56.192Z",
+    "duration_ms": 304947
   },
   "recently_played": [
+    {
+      "title": "Chahun Main Ya Naa",
+      "artist": "Palak Muchhal & Arijit Singh",
+      "album": "Aashiqui 2 (Original Motion Picture Soundtrack)",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/bb/23/ee/bb23eeed-0c35-4f1d-2b11-485622777ae4/8902894353007_cover.jpg/512x512bb.jpg",
+      "provider": "apple_music",
+      "played_at": "2026-12-10T13:35:56.192Z"
+    },
     {
       "title": "Dilko Tumse Pyar Hua",
       "artist": "Roop Kumar Rathod",
@@ -83,14 +91,6 @@
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/81/70/7f/81707f27-30df-74b9-4153-1f373e3bdffc/196874794470.jpg/512x512bb.jpg",
       "provider": "apple_music",
       "played_at": "2026-12-10T12:56:28.967Z"
-    },
-    {
-      "title": "Allah Hafiz",
-      "artist": "Pritam & KK",
-      "album": "Bhool Bhulaiyaa (Original Motion Picture Soundtrack)",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/eb/1b/38/eb1b3835-41fd-de2e-2550-4e9780fa6443/8902894623056_cover.jpg/512x512bb.jpg",
-      "provider": "apple_music",
-      "played_at": "2026-12-10T12:46:19.095Z"
     }
   ]
 }
