@@ -1,17 +1,25 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-10T12:06:11.097Z",
+  "last_updated": "2026-12-10T12:08:02.857Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "Khatta Flow",
-    "artist": "Seedhe Maut & KR$NA",
-    "album": "Lunch Break",
-    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/97/00/d4/9700d4a5-393c-2441-60af-ba2d923a38e3/8445162961745.jpg/512x512bb.jpg",
+    "title": "Maruti",
+    "artist": "Dhanda Nyoliwala, Ron Likhari & Miki Malang",
+    "album": "Kohram",
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/45/cf/c1/45cfc1b8-2e5a-9252-0cc3-72ef80327c8d/26UMGIM46438.rgb.jpg/512x512bb.jpg",
     "is_playing": true,
-    "started_at": "2026-12-10T12:05:25.058Z",
-    "duration_ms": 152463
+    "started_at": "2026-12-10T12:07:52.620Z",
+    "duration_ms": 213899
   },
   "recently_played": [
+    {
+      "title": "Maruti",
+      "artist": "Dhanda Nyoliwala, Ron Likhari & Miki Malang",
+      "album": "Kohram",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/45/cf/c1/45cfc1b8-2e5a-9252-0cc3-72ef80327c8d/26UMGIM46438.rgb.jpg/512x512bb.jpg",
+      "provider": "apple_music",
+      "played_at": "2026-12-10T12:07:52.620Z"
+    },
     {
       "title": "Khatta Flow",
       "artist": "Seedhe Maut & KR$NA",
@@ -83,14 +91,6 @@
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/4c/8e/f2/4c8ef2a7-b93d-776d-6a22-d7a1fa44c925/8902894350402_cover.jpg/512x512bb.jpg",
       "provider": "apple_music",
       "played_at": "2026-12-10T09:42:58.428Z"
-    },
-    {
-      "title": "My Dil Goes Mmmm",
-      "artist": "Vishal & Shekhar, Gayatri Iyer & Shaan",
-      "album": "Salaam Namaste (Original Motion Picture Soundtrack)",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/f5/11/1d/f5111d96-0ade-8d52-85da-82cabfe91ca3/849486008090_cover.jpg/512x512bb.jpg",
-      "provider": "apple_music",
-      "played_at": "2026-12-10T08:43:19.522Z"
     }
   ]
 }
