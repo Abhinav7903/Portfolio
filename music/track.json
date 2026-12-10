@@ -1,17 +1,25 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-10T15:07:08.818Z",
+  "last_updated": "2026-12-10T15:10:42.295Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "Kabhi Kabhi Aditi",
-    "artist": "Rashid Ali",
-    "album": "Jaane Tu... Ya Jaane Na (Original Motion Picture Soundtrack)",
-    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/69/9d/1e/699d1e5f-9fb9-a4a9-3fe0-6cae29b7dd49/8902894626033_cover.jpg/512x512bb.jpg",
+    "title": "Kya Mujhe Pyaar Hai",
+    "artist": "Pritam & KK",
+    "album": "Woh Lamhe (Original Motion Picture Soundtrack)",
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/23/f2/02/23f2021c-ae86-a637-ee5a-6e9e9b1bcc26/8902894601832_cover.jpg/512x512bb.jpg",
     "is_playing": true,
-    "started_at": "2026-12-10T15:06:58.463Z",
-    "duration_ms": 218884
+    "started_at": "2026-12-10T15:10:31.662Z",
+    "duration_ms": 266701
   },
   "recently_played": [
+    {
+      "title": "Kya Mujhe Pyaar Hai",
+      "artist": "Pritam & KK",
+      "album": "Woh Lamhe (Original Motion Picture Soundtrack)",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/23/f2/02/23f2021c-ae86-a637-ee5a-6e9e9b1bcc26/8902894601832_cover.jpg/512x512bb.jpg",
+      "provider": "apple_music",
+      "played_at": "2026-12-10T15:10:31.662Z"
+    },
     {
       "title": "Kabhi Kabhi Aditi",
       "artist": "Rashid Ali",
@@ -83,14 +91,6 @@
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/f6/70/84/f6708434-0123-ff36-0ac3-7401e8cf0f94/8902894360807_cover.jpg/512x512bb.jpg",
       "provider": "apple_music",
       "played_at": "2026-12-10T14:29:37.707Z"
-    },
-    {
-      "title": "Tum Ho",
-      "artist": "Mohit Chauhan & Suzanne D'Mello",
-      "album": "Rockstar (Original Motion Picture Soundtrack)",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/56/ac/41/56ac41f7-99f3-3eae-3b07-443167292c4e/8902894697408_cover.jpg/512x512bb.jpg",
-      "provider": "apple_music",
-      "played_at": "2026-12-10T14:24:22.941Z"
     }
   ]
 }
