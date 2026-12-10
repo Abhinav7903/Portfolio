@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-10T13:56:35.776Z",
+  "last_updated": "2026-12-10T14:00:52.168Z",
   "provider": "apple_music",
   "currently_playing": {
     "title": "Tere Mast Mast Do Nain",
@@ -8,7 +8,7 @@
     "album": "Dabangg (Original Motion Picture Soundtrack)",
     "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/d7/1f/56/d71f5669-03dc-e787-7999-6be9112c8601/8902894688765_cover.jpg/512x512bb.jpg",
     "is_playing": true,
-    "started_at": "2026-12-10T13:56:35.507Z",
+    "started_at": "2026-12-10T14:00:47.331Z",
     "duration_ms": 358029
   },
   "recently_played": [
@@ -18,7 +18,7 @@
       "album": "Dabangg (Original Motion Picture Soundtrack)",
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/d7/1f/56/d71f5669-03dc-e787-7999-6be9112c8601/8902894688765_cover.jpg/512x512bb.jpg",
       "provider": "apple_music",
-      "played_at": "2026-12-10T13:56:35.507Z"
+      "played_at": "2026-12-10T14:00:47.378Z"
     },
     {
       "title": "Aaoge Jab Tum",
