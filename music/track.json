@@ -1,17 +1,25 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-10T12:46:29.668Z",
+  "last_updated": "2026-12-10T12:56:53.768Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "Allah Hafiz",
-    "artist": "Pritam & KK",
-    "album": "Bhool Bhulaiyaa (Original Motion Picture Soundtrack)",
-    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/eb/1b/38/eb1b3835-41fd-de2e-2550-4e9780fa6443/8902894623056_cover.jpg/512x512bb.jpg",
+    "title": "I Met Her Again",
+    "artist": "Maan Panu & Tav",
+    "album": "I Met Her Again - Single",
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/81/70/7f/81707f27-30df-74b9-4153-1f373e3bdffc/196874794470.jpg/512x512bb.jpg",
     "is_playing": true,
-    "started_at": "2026-12-10T12:46:19.095Z",
-    "duration_ms": 270513
+    "started_at": "2026-12-10T12:56:28.967Z",
+    "duration_ms": 216219
   },
   "recently_played": [
+    {
+      "title": "I Met Her Again",
+      "artist": "Maan Panu & Tav",
+      "album": "I Met Her Again - Single",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/81/70/7f/81707f27-30df-74b9-4153-1f373e3bdffc/196874794470.jpg/512x512bb.jpg",
+      "provider": "apple_music",
+      "played_at": "2026-12-10T12:56:28.967Z"
+    },
     {
       "title": "Allah Hafiz",
       "artist": "Pritam & KK",
@@ -83,14 +91,6 @@
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/9b/75/2e/9b752ed0-810c-e0f2-c317-ce5c3654455a/cover.jpg/512x512bb.jpg",
       "provider": "apple_music",
       "played_at": "2026-12-10T12:01:53.756Z"
-    },
-    {
-      "title": "Jaguar (feat. Bohemia)",
-      "artist": "Sukh-E Muzical Doctorz",
-      "album": "Jaguar - Single (feat. Bohemia) - Single",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/2e/74/91/2e749100-e4ad-57d5-bec7-dc5dd26210bc/8902633269729.jpg/512x512bb.jpg",
-      "provider": "apple_music",
-      "played_at": "2026-12-10T11:59:06.617Z"
     }
   ]
 }
