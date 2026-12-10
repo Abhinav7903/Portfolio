@@ -1,17 +1,25 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-10T04:40:07.751Z",
+  "last_updated": "2026-12-10T04:43:59.838Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "Winning Speech",
-    "artist": "Karan Aujla & MXRCI",
-    "album": "Winning Speech - Single",
-    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/48/7c/36/487c3668-f7a4-4b1a-e09e-c74dae124dd9/5063483578089_cover.jpg/512x512bb.jpg",
+    "title": "Obsessed",
+    "artist": "Riar Saab & Abhijay Sharma",
+    "album": "How I Love - EP",
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/5c/d6/b5/5cd6b584-174b-d084-2a21-a26b87266716/197190316131.jpg/512x512bb.jpg",
     "is_playing": true,
-    "started_at": "2026-12-10T04:40:01.453Z",
-    "duration_ms": 227000
+    "started_at": "2026-12-10T04:43:49.427Z",
+    "duration_ms": 190492
   },
   "recently_played": [
+    {
+      "title": "Obsessed",
+      "artist": "Riar Saab & Abhijay Sharma",
+      "album": "How I Love - EP",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/5c/d6/b5/5cd6b584-174b-d084-2a21-a26b87266716/197190316131.jpg/512x512bb.jpg",
+      "provider": "apple_music",
+      "played_at": "2026-12-10T04:43:49.427Z"
+    },
     {
       "title": "Winning Speech",
       "artist": "Karan Aujla & MXRCI",
@@ -83,14 +91,6 @@
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/3c/bd/01/3cbd01ad-1bbd-14b5-fb72-1d61c101d49d/821530642238.jpg/512x512bb.jpg",
       "provider": "apple_music",
       "played_at": "2026-12-09T13:14:51.020Z"
-    },
-    {
-      "title": "Hothon Se Chhu Lo Tum",
-      "artist": "Jagjit Singh",
-      "album": "Prem Geet (Original Soundtrack)",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/af/38/5e/af385e05-5f7b-553c-ebd4-2dbfd2205aae/00602498246627.rgb.jpg/512x512bb.jpg",
-      "provider": "apple_music",
-      "played_at": "2026-12-08T16:31:46.959Z"
     }
   ]
 }
