@@ -1,17 +1,25 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-10T07:39:02.689Z",
+  "last_updated": "2026-12-10T07:45:51.546Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "Bad, Bad, Bad",
-    "artist": "Raghav",
-    "album": "Storyteller",
-    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/10/1b/47/101b4722-7416-b71e-b13b-bf59b3408523/859717130339_cover.jpg/512x512bb.jpg",
+    "title": "Ja Ja Ja",
+    "artist": "Gajendra Verma",
+    "album": "Flip - EP",
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/fa/6d/3c/fa6d3c60-594b-3897-673d-f656a7d44759/8721093812425.png/512x512bb.jpg",
     "is_playing": true,
-    "started_at": "2026-12-10T07:38:52.255Z",
-    "duration_ms": 233541
+    "started_at": "2026-12-10T07:43:30.438Z",
+    "duration_ms": 198696
   },
   "recently_played": [
+    {
+      "title": "Ja Ja Ja",
+      "artist": "Gajendra Verma",
+      "album": "Flip - EP",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/fa/6d/3c/fa6d3c60-594b-3897-673d-f656a7d44759/8721093812425.png/512x512bb.jpg",
+      "provider": "apple_music",
+      "played_at": "2026-12-10T07:43:30.438Z"
+    },
     {
       "title": "Bad, Bad, Bad",
       "artist": "Raghav",
@@ -83,14 +91,6 @@
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/3d/45/11/3d451107-117e-c7b1-340a-bb730846c3d3/23UMGIM07285.rgb.jpg/512x512bb.jpg",
       "provider": "apple_music",
       "played_at": "2026-12-10T07:09:28.030Z"
-    },
-    {
-      "title": "Phir Se Ud Chala",
-      "artist": "Mohit Chauhan",
-      "album": "Rockstar (Original Motion Picture Soundtrack)",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/56/ac/41/56ac41f7-99f3-3eae-3b07-443167292c4e/8902894697408_cover.jpg/512x512bb.jpg",
-      "provider": "apple_music",
-      "played_at": "2026-12-10T07:09:24.559Z"
     }
   ]
 }
