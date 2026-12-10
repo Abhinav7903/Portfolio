@@ -1,24 +1,40 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-10T06:56:59.250Z",
+  "last_updated": "2026-12-10T07:09:30.370Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "Teri Deewani",
-    "artist": "Kailash Kher, Naresh Kamath & Paresh Kamath",
-    "album": "Kailasa",
-    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/b7/ed/e0/b7ede001-64fa-ce23-a9c6-c36f0a8c5684/888880944832.jpg/512x512bb.jpg",
-    "is_playing": false,
-    "started_at": "2026-12-10T06:56:48.812Z",
-    "duration_ms": 323567
+    "title": "Teri Yaad",
+    "artist": "Aditya Rikhari",
+    "album": "Teri Yaad - Single",
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/3d/45/11/3d451107-117e-c7b1-340a-bb730846c3d3/23UMGIM07285.rgb.jpg/512x512bb.jpg",
+    "is_playing": true,
+    "started_at": "2026-12-10T07:09:28.030Z",
+    "duration_ms": 230697
   },
   "recently_played": [
+    {
+      "title": "Teri Yaad",
+      "artist": "Aditya Rikhari",
+      "album": "Teri Yaad - Single",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/3d/45/11/3d451107-117e-c7b1-340a-bb730846c3d3/23UMGIM07285.rgb.jpg/512x512bb.jpg",
+      "provider": "apple_music",
+      "played_at": "2026-12-10T07:09:28.030Z"
+    },
+    {
+      "title": "Phir Se Ud Chala",
+      "artist": "Mohit Chauhan",
+      "album": "Rockstar (Original Motion Picture Soundtrack)",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/56/ac/41/56ac41f7-99f3-3eae-3b07-443167292c4e/8902894697408_cover.jpg/512x512bb.jpg",
+      "provider": "apple_music",
+      "played_at": "2026-12-10T07:09:24.559Z"
+    },
     {
       "title": "Teri Deewani",
       "artist": "Kailash Kher, Naresh Kamath & Paresh Kamath",
       "album": "Kailasa",
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/b7/ed/e0/b7ede001-64fa-ce23-a9c6-c36f0a8c5684/888880944832.jpg/512x512bb.jpg",
       "provider": "apple_music",
-      "played_at": "2026-12-10T06:42:23.701Z"
+      "played_at": "2026-12-10T07:09:19.737Z"
     },
     {
       "title": "Aadat",
@@ -75,22 +91,6 @@
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/b4/ab/c3/b4abc3c3-bd25-b8cb-0011-4311e3f9497e/197189936111.jpg/512x512bb.jpg",
       "provider": "apple_music",
       "played_at": "2026-12-10T05:51:17.114Z"
-    },
-    {
-      "title": "Rao Sahab Retro",
-      "artist": "Vikram Sarkar & Daulatpuria",
-      "album": "Rao Sahab Retro - Single",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/d2/e8/da/d2e8da1b-3b7c-cd3c-03d0-a52b0478daff/085365510074_Cover.jpg/512x512bb.jpg",
-      "provider": "apple_music",
-      "played_at": "2026-12-10T05:48:10.320Z"
-    },
-    {
-      "title": "Tujhe Aksa Beach Ghuma Doon",
-      "artist": "Wajid & Amrita Kak",
-      "album": "God Tussi Great Ho (Original Motion Picture Soundtrack)",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music60/v4/88/ad/ca/88adcaad-9211-babc-89e1-dc0ad1be2922/8902894626897_cover.jpg/512x512bb.jpg",
-      "provider": "apple_music",
-      "played_at": "2026-12-10T05:30:24.256Z"
     }
   ]
 }
