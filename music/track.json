@@ -1,17 +1,25 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-10T07:49:30.008Z",
+  "last_updated": "2026-12-10T07:56:11.375Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "Mohabbat Zindagi (feat. Mikey McCleary)",
-    "artist": "Lucky Ali",
-    "album": "Subah Ke Taare (feat. Mikey McCleary)",
-    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/67/d5/e9/67d5e94e-a5f2-c0be-ce43-2d3c5855617f/cover.jpg/512x512bb.jpg",
-    "is_playing": false,
-    "started_at": "2026-12-10T07:49:19.789Z",
-    "duration_ms": 227037
+    "title": "Kangna",
+    "artist": "Dr Zeus, Master Rakesh, Shortie & Deepti",
+    "album": "Unda Da Influence",
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/41/1c/4f/411c4fdb-37e7-c994-fcf2-3d4d816c3eb7/cover.jpg/512x512bb.jpg",
+    "is_playing": true,
+    "started_at": "2026-12-10T07:56:00.934Z",
+    "duration_ms": 210727
   },
   "recently_played": [
+    {
+      "title": "Kangna",
+      "artist": "Dr Zeus, Master Rakesh, Shortie & Deepti",
+      "album": "Unda Da Influence",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/41/1c/4f/411c4fdb-37e7-c994-fcf2-3d4d816c3eb7/cover.jpg/512x512bb.jpg",
+      "provider": "apple_music",
+      "played_at": "2026-12-10T07:56:00.934Z"
+    },
     {
       "title": "Mohabbat Zindagi (feat. Mikey McCleary)",
       "artist": "Lucky Ali",
@@ -83,14 +91,6 @@
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/86/bb/c7/86bbc7e7-3b55-14e1-d2ba-33442196a8bf/8903431631640_cover.jpg/512x512bb.jpg",
       "provider": "apple_music",
       "played_at": "2026-12-10T07:14:03.016Z"
-    },
-    {
-      "title": "Teri Yaadon Se",
-      "artist": "Mustafa Zahid & Pranay M. Rijia",
-      "album": "Blood Money (Original Motion Picture Soundtrack)",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/14/56/17/14561711-0ea4-2fcb-6696-2b3f00795ead/886443353886.jpg/512x512bb.jpg",
-      "provider": "apple_music",
-      "played_at": "2026-12-10T07:09:30.998Z"
     }
   ]
 }
