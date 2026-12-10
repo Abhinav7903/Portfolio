@@ -1,17 +1,25 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-10T14:29:37.975Z",
+  "last_updated": "2026-12-10T14:33:59.055Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "Pehla Pyaar",
-    "artist": "Vishal Mishra & Armaan Malik",
-    "album": "Kabir Singh (Original Motion Picture Soundtrack)",
-    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/f6/70/84/f6708434-0123-ff36-0ac3-7401e8cf0f94/8902894360807_cover.jpg/512x512bb.jpg",
+    "title": "Mere Nishan",
+    "artist": "Mohammed",
+    "album": "Mere Nishan - Single",
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/cf/6f/92/cf6f927e-cca1-b86a-b8ff-c2227cf05cd1/8445888034181.png/512x512bb.jpg",
     "is_playing": true,
-    "started_at": "2026-12-10T14:29:37.707Z",
-    "duration_ms": 278187
+    "started_at": "2026-12-10T14:33:58.885Z",
+    "duration_ms": 250574
   },
   "recently_played": [
+    {
+      "title": "Mere Nishan",
+      "artist": "Mohammed",
+      "album": "Mere Nishan - Single",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/cf/6f/92/cf6f927e-cca1-b86a-b8ff-c2227cf05cd1/8445888034181.png/512x512bb.jpg",
+      "provider": "apple_music",
+      "played_at": "2026-12-10T14:33:58.885Z"
+    },
     {
       "title": "Pehla Pyaar",
       "artist": "Vishal Mishra & Armaan Malik",
@@ -83,14 +91,6 @@
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/0e/25/2b/0e252b14-76a3-1ef4-ab77-45f45637bbc5/196925034876.jpg/512x512bb.jpg",
       "provider": "apple_music",
       "played_at": "2026-12-10T13:32:23.411Z"
-    },
-    {
-      "title": "Choliya Ke Hook",
-      "artist": "Arvind Akela Kallu",
-      "album": "Choliya Ke Hook - Single",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/ca/42/cf/ca42cfb0-5d57-14db-8b61-884c5a0dc079/6161125467438.jpg/512x512bb.jpg",
-      "provider": "apple_music",
-      "played_at": "2026-12-10T13:24:29.702Z"
     }
   ]
 }
