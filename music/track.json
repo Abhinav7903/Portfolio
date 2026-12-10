@@ -1,17 +1,25 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-10T14:40:00.582Z",
+  "last_updated": "2026-12-10T14:40:14.214Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "Ja Ja Ja",
-    "artist": "Gajendra Verma",
-    "album": "Flip - EP",
-    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/fa/6d/3c/fa6d3c60-594b-3897-673d-f656a7d44759/8721093812425.png/512x512bb.jpg",
+    "title": "Pher Mila De Ram",
+    "artist": "Vikas Kumar",
+    "album": "Pher Mila De Ram - Single",
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/8c/6b/a5/8c6ba505-ac1d-d8d4-575b-a2b6c9ec58b3/8905992032348.jpg/512x512bb.jpg",
     "is_playing": true,
-    "started_at": "2026-12-10T14:38:03.103Z",
-    "duration_ms": 198696
+    "started_at": "2026-12-10T14:40:11.631Z",
+    "duration_ms": 378589
   },
   "recently_played": [
+    {
+      "title": "Pher Mila De Ram",
+      "artist": "Vikas Kumar",
+      "album": "Pher Mila De Ram - Single",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/8c/6b/a5/8c6ba505-ac1d-d8d4-575b-a2b6c9ec58b3/8905992032348.jpg/512x512bb.jpg",
+      "provider": "apple_music",
+      "played_at": "2026-12-10T14:40:11.631Z"
+    },
     {
       "title": "Ja Ja Ja",
       "artist": "Gajendra Verma",
@@ -83,14 +91,6 @@
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/3d/c7/43/3dc74387-e7f4-2342-397c-4cf2037c69a5/8902894623223_cover.jpg/512x512bb.jpg",
       "provider": "apple_music",
       "played_at": "2026-12-10T13:50:42.393Z"
-    },
-    {
-      "title": "Chahun Main Ya Naa",
-      "artist": "Palak Muchhal & Arijit Singh",
-      "album": "Aashiqui 2 (Original Motion Picture Soundtrack)",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/bb/23/ee/bb23eeed-0c35-4f1d-2b11-485622777ae4/8902894353007_cover.jpg/512x512bb.jpg",
-      "provider": "apple_music",
-      "played_at": "2026-12-10T13:35:56.192Z"
     }
   ]
 }
