@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-10T12:34:20.356Z",
+  "last_updated": "2026-12-10T12:36:16.896Z",
   "provider": "apple_music",
   "currently_playing": {
     "title": "Tu Jo Hans Hans Ke (From \"Raja Bhaiya\")",
     "artist": "Udit Narayan & Kavita Krishnamurthy",
     "album": "Best Of Kavita Krishnamurthy",
     "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a7/f7/3c/a7f73ca1-5ad5-fd60-6217-02398d4e7682/26UMGIM04980.rgb.jpg/512x512bb.jpg",
-    "is_playing": true,
+    "is_playing": false,
     "started_at": "2026-12-10T12:33:52.886Z",
     "duration_ms": 302481
   },
