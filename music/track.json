@@ -1,7 +1,16 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-10T09:08:29.047Z",
+  "last_updated": "2026-12-10T09:08:45.671Z",
   "provider": "apple_music",
+  "currently_playing": {
+    "title": "My Dil Goes Mmmm",
+    "artist": "Vishal & Shekhar, Gayatri Iyer & Shaan",
+    "album": "Salaam Namaste (Original Motion Picture Soundtrack)",
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/f5/11/1d/f5111d96-0ade-8d52-85da-82cabfe91ca3/849486008090_cover.jpg/512x512bb.jpg",
+    "is_playing": false,
+    "started_at": "2026-12-10T09:08:33.101Z",
+    "duration_ms": 454048
+  },
   "recently_played": [
     {
       "title": "My Dil Goes Mmmm",
