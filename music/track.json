@@ -1,17 +1,25 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-10T05:02:35.791Z",
+  "last_updated": "2026-12-10T05:09:15.201Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "Maharani (feat. Arpit Bala & ReVo LEKHAK)",
-    "artist": "Karun & Lambo Drive",
-    "album": "Qabool Hai (Deluxe)",
-    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/79/49/2c/79492c7e-4145-a96f-ffd1-9220e2ea5666/cover.jpg/512x512bb.jpg",
+    "title": "Bol Na Halke Halke (From \"Jhoom Barabar Jhoom\")",
+    "artist": "Rahat Fateh Ali Khan & Mahalaxmi Iyer",
+    "album": "Terrace Playlist",
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/90/53/e8/9053e813-c200-aaf7-402a-e968d0982114/Terrace_Playlist.jpg/512x512bb.jpg",
     "is_playing": true,
-    "started_at": "2026-12-10T05:02:25.522Z",
-    "duration_ms": 389624
+    "started_at": "2026-12-10T05:09:04.884Z",
+    "duration_ms": 306882
   },
   "recently_played": [
+    {
+      "title": "Bol Na Halke Halke (From \"Jhoom Barabar Jhoom\")",
+      "artist": "Rahat Fateh Ali Khan & Mahalaxmi Iyer",
+      "album": "Terrace Playlist",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/90/53/e8/9053e813-c200-aaf7-402a-e968d0982114/Terrace_Playlist.jpg/512x512bb.jpg",
+      "provider": "apple_music",
+      "played_at": "2026-12-10T05:09:04.884Z"
+    },
     {
       "title": "Maharani (feat. Arpit Bala & ReVo LEKHAK)",
       "artist": "Karun & Lambo Drive",
@@ -83,14 +91,6 @@
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/b5/2d/e3/b52de3b2-87df-5075-7dbb-c5e10c09cd3c/cover.jpg/512x512bb.jpg",
       "provider": "apple_music",
       "played_at": "2026-12-09T13:38:06.899Z"
-    },
-    {
-      "title": "Rakhlo Tum Chupaake",
-      "artist": "Arpit Bala & Adil",
-      "album": "Keychain Laalu",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/a8/a4/cf/a8a4cfa5-ac8b-922a-1f5e-7d10c7cedf49/8721465049237.jpg/512x512bb.jpg",
-      "provider": "apple_music",
-      "played_at": "2026-12-09T13:37:56.451Z"
     }
   ]
 }
