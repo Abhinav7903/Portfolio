@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-10T05:44:38.461Z",
+  "last_updated": "2026-12-10T05:46:28.454Z",
   "provider": "apple_music",
   "currently_playing": {
     "title": "Tujhe Aksa Beach Ghuma Doon",
@@ -8,7 +8,7 @@
     "album": "God Tussi Great Ho (Original Motion Picture Soundtrack)",
     "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music60/v4/88/ad/ca/88adcaad-9211-babc-89e1-dc0ad1be2922/8902894626897_cover.jpg/512x512bb.jpg",
     "is_playing": false,
-    "started_at": "2026-12-10T05:44:28.132Z",
+    "started_at": "2026-12-10T05:46:18.014Z",
     "duration_ms": 249116
   },
   "recently_played": [
