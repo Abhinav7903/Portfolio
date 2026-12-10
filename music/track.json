@@ -1,17 +1,25 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-10T06:30:50.322Z",
+  "last_updated": "2026-12-10T06:31:14.036Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "Shikayat",
-    "artist": "AUR",
-    "album": "Shikayat - Single",
-    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/08/28/88/0828884c-cb69-2309-c6f5-888707979772/196871699433.jpg/512x512bb.jpg",
+    "title": "Hale Dil",
+    "artist": "Harshit Saxena",
+    "album": "Murder 2 (Original Motion Picture Soundtrack)",
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/bb/cc/4b/bbcc4bd9-b705-8cff-d637-6379ac87b9a6/8902894695916_cover.jpg/512x512bb.jpg",
     "is_playing": true,
-    "started_at": "2026-12-10T06:30:40.116Z",
-    "duration_ms": 270047
+    "started_at": "2026-12-10T06:31:04.170Z",
+    "duration_ms": 346675
   },
   "recently_played": [
+    {
+      "title": "Hale Dil",
+      "artist": "Harshit Saxena",
+      "album": "Murder 2 (Original Motion Picture Soundtrack)",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/bb/cc/4b/bbcc4bd9-b705-8cff-d637-6379ac87b9a6/8902894695916_cover.jpg/512x512bb.jpg",
+      "provider": "apple_music",
+      "played_at": "2026-12-10T06:31:04.170Z"
+    },
     {
       "title": "Shikayat",
       "artist": "AUR",
@@ -83,14 +91,6 @@
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/6e/99/7c/6e997cb1-1d80-3dc1-121d-53919ccace52/840214403941.png/512x512bb.jpg",
       "provider": "apple_music",
       "played_at": "2026-12-10T05:22:52.542Z"
-    },
-    {
-      "title": "Aapke Pyaar Mein Hum",
-      "artist": "Alka Yagnik",
-      "album": "Raaz (Original Motion Picture Soundtrack)",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/48/12/23/4812232c-4293-01ec-dde7-b656f0c58d48/8901854010998.jpg/512x512bb.jpg",
-      "provider": "apple_music",
-      "played_at": "2026-12-10T05:22:42.745Z"
     }
   ]
 }
