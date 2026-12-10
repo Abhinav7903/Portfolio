@@ -1,17 +1,25 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-10T07:09:35.207Z",
+  "last_updated": "2026-12-10T07:14:03.281Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "Teri Yaadon Se",
-    "artist": "Mustafa Zahid & Pranay M. Rijia",
-    "album": "Blood Money (Original Motion Picture Soundtrack)",
-    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/14/56/17/14561711-0ea4-2fcb-6696-2b3f00795ead/886443353886.jpg/512x512bb.jpg",
+    "title": "Jahaan Tum Ho",
+    "artist": "Shrey Singhal",
+    "album": "Jahaan Tum Ho - Single",
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/86/bb/c7/86bbc7e7-3b55-14e1-d2ba-33442196a8bf/8903431631640_cover.jpg/512x512bb.jpg",
     "is_playing": true,
-    "started_at": "2026-12-10T07:09:30.998Z",
-    "duration_ms": 276000
+    "started_at": "2026-12-10T07:14:03.016Z",
+    "duration_ms": 217322
   },
   "recently_played": [
+    {
+      "title": "Jahaan Tum Ho",
+      "artist": "Shrey Singhal",
+      "album": "Jahaan Tum Ho - Single",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/86/bb/c7/86bbc7e7-3b55-14e1-d2ba-33442196a8bf/8903431631640_cover.jpg/512x512bb.jpg",
+      "provider": "apple_music",
+      "played_at": "2026-12-10T07:14:03.016Z"
+    },
     {
       "title": "Teri Yaadon Se",
       "artist": "Mustafa Zahid & Pranay M. Rijia",
@@ -83,14 +91,6 @@
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/bb/40/d2/bb40d238-b162-d0e1-37ea-ce48f6475cd8/artwork.jpg/512x512bb.jpg",
       "provider": "apple_music",
       "played_at": "2026-12-10T06:06:51.034Z"
-    },
-    {
-      "title": "Ik Kahani",
-      "artist": "Gajendra Verma",
-      "album": "Ik Kahani - Single",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/16/43/d9/1643d9f2-2705-39f6-c5c5-3e820297190d/8903431657848_cover.jpg/512x512bb.jpg",
-      "provider": "apple_music",
-      "played_at": "2026-12-10T06:03:30.261Z"
     }
   ]
 }
