@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-10T11:42:22.056Z",
+  "last_updated": "2026-12-10T11:51:12.553Z",
   "provider": "apple_music",
   "currently_playing": {
     "title": "Nakhre",
     "artist": "Zack Knight",
     "album": "Nakhre - Single",
     "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/3a/51/d4/3a51d4da-149a-7f87-4069-3ceb88f6f2a7/8903431607560_cover.jpg/512x512bb.jpg",
-    "is_playing": true,
+    "is_playing": false,
     "started_at": "2026-12-10T11:42:21.856Z",
     "duration_ms": 194723
   },
