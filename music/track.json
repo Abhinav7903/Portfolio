@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-10T07:45:51.546Z",
+  "last_updated": "2026-12-10T07:47:11.764Z",
   "provider": "apple_music",
   "currently_playing": {
     "title": "Ja Ja Ja",
     "artist": "Gajendra Verma",
     "album": "Flip - EP",
     "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/fa/6d/3c/fa6d3c60-594b-3897-673d-f656a7d44759/8721093812425.png/512x512bb.jpg",
-    "is_playing": true,
+    "is_playing": false,
     "started_at": "2026-12-10T07:43:30.438Z",
     "duration_ms": 198696
   },
