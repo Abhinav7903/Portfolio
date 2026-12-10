@@ -1,17 +1,25 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-10T06:37:03.944Z",
+  "last_updated": "2026-12-10T06:42:34.247Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "Aadat",
-    "artist": "Jal, Mithoon & Atif Aslam",
-    "album": "Kalyug (Original Motion Picture Soundtrack)",
-    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/27/41/48/27414810-2929-aa34-e145-000948a5c8b7/0602465586596.jpg/512x512bb.jpg",
+    "title": "Teri Deewani",
+    "artist": "Kailash Kher, Naresh Kamath & Paresh Kamath",
+    "album": "Kailasa",
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/b7/ed/e0/b7ede001-64fa-ce23-a9c6-c36f0a8c5684/888880944832.jpg/512x512bb.jpg",
     "is_playing": true,
-    "started_at": "2026-12-10T06:36:53.702Z",
-    "duration_ms": 333784
+    "started_at": "2026-12-10T06:42:23.701Z",
+    "duration_ms": 323567
   },
   "recently_played": [
+    {
+      "title": "Teri Deewani",
+      "artist": "Kailash Kher, Naresh Kamath & Paresh Kamath",
+      "album": "Kailasa",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/b7/ed/e0/b7ede001-64fa-ce23-a9c6-c36f0a8c5684/888880944832.jpg/512x512bb.jpg",
+      "provider": "apple_music",
+      "played_at": "2026-12-10T06:42:23.701Z"
+    },
     {
       "title": "Aadat",
       "artist": "Jal, Mithoon & Atif Aslam",
@@ -83,14 +91,6 @@
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music60/v4/88/ad/ca/88adcaad-9211-babc-89e1-dc0ad1be2922/8902894626897_cover.jpg/512x512bb.jpg",
       "provider": "apple_music",
       "played_at": "2026-12-10T05:30:24.256Z"
-    },
-    {
-      "title": "Daaru Party",
-      "artist": "Millind Gaba",
-      "album": "Daaru Party - Single",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/ca/fc/25/cafc257e-7cd9-88c6-b73e-b36ac0959b78/8902633267893.jpg/512x512bb.jpg",
-      "provider": "apple_music",
-      "played_at": "2026-12-10T05:26:58.231Z"
     }
   ]
 }
