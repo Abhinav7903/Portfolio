@@ -1,17 +1,25 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-10T15:24:19.493Z",
+  "last_updated": "2026-12-10T15:28:58.119Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "Hoth Rasiley",
-    "artist": "Anand Raj Anand, Shankar Mahadevan & Shreya Ghoshal",
-    "album": "Welcome (Original Motion Picture Soundtrack)",
-    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/20/52/76/20527666-2c95-5eb6-48d3-a6483764533e/829410317481.jpg/512x512bb.jpg",
+    "title": "Aye Khuda",
+    "artist": "Salim Merchant",
+    "album": "Paathshaala (Original Motion Picture Soundtrack)",
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music60/v4/05/75/9d/05759d51-facb-2e55-4a86-84adcf9c34b7/8902894686877_cover.jpg/512x512bb.jpg",
     "is_playing": true,
-    "started_at": "2026-12-10T15:24:09.007Z",
-    "duration_ms": 278606
+    "started_at": "2026-12-10T15:28:46.708Z",
+    "duration_ms": 280544
   },
   "recently_played": [
+    {
+      "title": "Aye Khuda",
+      "artist": "Salim Merchant",
+      "album": "Paathshaala (Original Motion Picture Soundtrack)",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music60/v4/05/75/9d/05759d51-facb-2e55-4a86-84adcf9c34b7/8902894686877_cover.jpg/512x512bb.jpg",
+      "provider": "apple_music",
+      "played_at": "2026-12-10T15:28:46.708Z"
+    },
     {
       "title": "Hoth Rasiley",
       "artist": "Anand Raj Anand, Shankar Mahadevan & Shreya Ghoshal",
@@ -83,14 +91,6 @@
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/a6/a7/7b/a6a77bd9-da82-8729-c06e-fccf117ade23/8902894222761_cover.jpg/512x512bb.jpg",
       "provider": "apple_music",
       "played_at": "2026-12-10T14:46:30.248Z"
-    },
-    {
-      "title": "Pher Mila De Ram",
-      "artist": "Vikas Kumar",
-      "album": "Pher Mila De Ram - Single",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/8c/6b/a5/8c6ba505-ac1d-d8d4-575b-a2b6c9ec58b3/8905992032348.jpg/512x512bb.jpg",
-      "provider": "apple_music",
-      "played_at": "2026-12-10T14:40:11.631Z"
     }
   ]
 }
