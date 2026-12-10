@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-10T06:42:34.247Z",
+  "last_updated": "2026-12-10T06:56:59.250Z",
   "provider": "apple_music",
   "currently_playing": {
     "title": "Teri Deewani",
     "artist": "Kailash Kher, Naresh Kamath & Paresh Kamath",
     "album": "Kailasa",
     "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/b7/ed/e0/b7ede001-64fa-ce23-a9c6-c36f0a8c5684/888880944832.jpg/512x512bb.jpg",
-    "is_playing": true,
-    "started_at": "2026-12-10T06:42:23.701Z",
+    "is_playing": false,
+    "started_at": "2026-12-10T06:56:48.812Z",
     "duration_ms": 323567
   },
   "recently_played": [
