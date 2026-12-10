@@ -1,17 +1,25 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-10T14:51:47.051Z",
+  "last_updated": "2026-12-10T14:58:35.905Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "Fortuner",
-    "artist": "Raj Mawar & Ruchika Jangid",
-    "album": "Fortuner - Single",
-    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/33/37/bf/3337bf4c-0133-efe0-bf2f-15f31b004bc1/8905410866203.jpg/512x512bb.jpg",
-    "is_playing": true,
-    "started_at": "2026-12-10T14:51:46.713Z",
-    "duration_ms": 168407
+    "title": "Chammak Challo",
+    "artist": "Akon & Hamsika Iyer",
+    "album": "Ra-One (Original Motion Picture Soundtrack)",
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/0c/f0/42/0cf042ce-94bf-0e40-1691-2aef999a5dbc/8902894697309_cover.jpg/512x512bb.jpg",
+    "is_playing": false,
+    "started_at": "2026-12-10T14:58:25.412Z",
+    "duration_ms": 227139
   },
   "recently_played": [
+    {
+      "title": "Chammak Challo",
+      "artist": "Akon & Hamsika Iyer",
+      "album": "Ra-One (Original Motion Picture Soundtrack)",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/0c/f0/42/0cf042ce-94bf-0e40-1691-2aef999a5dbc/8902894697309_cover.jpg/512x512bb.jpg",
+      "provider": "apple_music",
+      "played_at": "2026-12-10T14:58:25.412Z"
+    },
     {
       "title": "Fortuner",
       "artist": "Raj Mawar & Ruchika Jangid",
@@ -83,14 +91,6 @@
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/e5/11/75/e5117540-dc69-56c9-b227-c50639770f59/886443824157.jpg/512x512bb.jpg",
       "provider": "apple_music",
       "played_at": "2026-12-10T14:12:08.136Z"
-    },
-    {
-      "title": "Yaad Kiya Dil Ne",
-      "artist": "Jagjit Singh",
-      "album": "Close to My Heart",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/f9/9d/03/f99d0398-e817-617e-13cb-aadebc586ddd/191773272333.jpg/512x512bb.jpg",
-      "provider": "apple_music",
-      "played_at": "2026-12-10T14:06:44.359Z"
     }
   ]
 }
