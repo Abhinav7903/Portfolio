@@ -1,17 +1,33 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-10T15:28:58.119Z",
+  "last_updated": "2026-12-10T15:37:31.698Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "Aye Khuda",
-    "artist": "Salim Merchant",
-    "album": "Paathshaala (Original Motion Picture Soundtrack)",
-    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music60/v4/05/75/9d/05759d51-facb-2e55-4a86-84adcf9c34b7/8902894686877_cover.jpg/512x512bb.jpg",
+    "title": "Tere Bina",
+    "artist": "A.R. Rahman, Chinmayi Sripada, Murtuza Khan & Qadir Khan",
+    "album": "Guru (Original Motion Picture Soundtrack)",
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/8d/8c/69/8d8c697e-f108-9e69-0cb1-475b45ab26a8/886970389020.jpg/512x512bb.jpg",
     "is_playing": true,
-    "started_at": "2026-12-10T15:28:46.708Z",
-    "duration_ms": 280544
+    "started_at": "2026-12-10T15:37:31.511Z",
+    "duration_ms": 309687
   },
   "recently_played": [
+    {
+      "title": "Tere Bina",
+      "artist": "A.R. Rahman, Chinmayi Sripada, Murtuza Khan & Qadir Khan",
+      "album": "Guru (Original Motion Picture Soundtrack)",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/8d/8c/69/8d8c697e-f108-9e69-0cb1-475b45ab26a8/886970389020.jpg/512x512bb.jpg",
+      "provider": "apple_music",
+      "played_at": "2026-12-10T15:37:31.511Z"
+    },
+    {
+      "title": "Mushk",
+      "artist": "Ali Zafar",
+      "album": "Mushk - Single",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/fc/92/c1/fc92c1de-176a-6180-0d18-73d68784f3db/cover.jpg/512x512bb.jpg",
+      "provider": "apple_music",
+      "played_at": "2026-12-10T15:33:16.995Z"
+    },
     {
       "title": "Aye Khuda",
       "artist": "Salim Merchant",
@@ -75,22 +91,6 @@
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/0c/f0/42/0cf042ce-94bf-0e40-1691-2aef999a5dbc/8902894697309_cover.jpg/512x512bb.jpg",
       "provider": "apple_music",
       "played_at": "2026-12-10T14:58:25.412Z"
-    },
-    {
-      "title": "Fortuner",
-      "artist": "Raj Mawar & Ruchika Jangid",
-      "album": "Fortuner - Single",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/33/37/bf/3337bf4c-0133-efe0-bf2f-15f31b004bc1/8905410866203.jpg/512x512bb.jpg",
-      "provider": "apple_music",
-      "played_at": "2026-12-10T14:51:46.713Z"
-    },
-    {
-      "title": "Rang Rara Riri Rara",
-      "artist": "Sarbjit Cheema",
-      "album": "Rang- Rara Riri Rara",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/a6/a7/7b/a6a77bd9-da82-8729-c06e-fccf117ade23/8902894222761_cover.jpg/512x512bb.jpg",
-      "provider": "apple_music",
-      "played_at": "2026-12-10T14:46:30.248Z"
     }
   ]
 }
