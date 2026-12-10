@@ -1,17 +1,25 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-10T06:31:14.036Z",
+  "last_updated": "2026-12-10T06:37:03.944Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "Hale Dil",
-    "artist": "Harshit Saxena",
-    "album": "Murder 2 (Original Motion Picture Soundtrack)",
-    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/bb/cc/4b/bbcc4bd9-b705-8cff-d637-6379ac87b9a6/8902894695916_cover.jpg/512x512bb.jpg",
+    "title": "Aadat",
+    "artist": "Jal, Mithoon & Atif Aslam",
+    "album": "Kalyug (Original Motion Picture Soundtrack)",
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/27/41/48/27414810-2929-aa34-e145-000948a5c8b7/0602465586596.jpg/512x512bb.jpg",
     "is_playing": true,
-    "started_at": "2026-12-10T06:31:04.170Z",
-    "duration_ms": 346675
+    "started_at": "2026-12-10T06:36:53.702Z",
+    "duration_ms": 333784
   },
   "recently_played": [
+    {
+      "title": "Aadat",
+      "artist": "Jal, Mithoon & Atif Aslam",
+      "album": "Kalyug (Original Motion Picture Soundtrack)",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/27/41/48/27414810-2929-aa34-e145-000948a5c8b7/0602465586596.jpg/512x512bb.jpg",
+      "provider": "apple_music",
+      "played_at": "2026-12-10T06:36:53.702Z"
+    },
     {
       "title": "Hale Dil",
       "artist": "Harshit Saxena",
@@ -83,14 +91,6 @@
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/ca/fc/25/cafc257e-7cd9-88c6-b73e-b36ac0959b78/8902633267893.jpg/512x512bb.jpg",
       "provider": "apple_music",
       "played_at": "2026-12-10T05:26:58.231Z"
-    },
-    {
-      "title": "Zoobi Doobi",
-      "artist": "Sonu Nigam & Shreya Ghoshal",
-      "album": "3 Idiots (Original Motion Picture Soundtrack)",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/6e/99/7c/6e997cb1-1d80-3dc1-121d-53919ccace52/840214403941.png/512x512bb.jpg",
-      "provider": "apple_music",
-      "played_at": "2026-12-10T05:22:52.542Z"
     }
   ]
 }
