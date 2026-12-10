@@ -1,17 +1,25 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-10T12:08:02.857Z",
+  "last_updated": "2026-12-10T12:11:35.219Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "Maruti",
-    "artist": "Dhanda Nyoliwala, Ron Likhari & Miki Malang",
-    "album": "Kohram",
-    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/45/cf/c1/45cfc1b8-2e5a-9252-0cc3-72ef80327c8d/26UMGIM46438.rgb.jpg/512x512bb.jpg",
+    "title": "Save Me",
+    "artist": "Talwiinder",
+    "album": "Save Me - Single",
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/00/f5/73/00f573f1-127e-941c-92b2-2afd7906c8d7/195335739593_cover.jpg/512x512bb.jpg",
     "is_playing": true,
-    "started_at": "2026-12-10T12:07:52.620Z",
-    "duration_ms": 213899
+    "started_at": "2026-12-10T12:11:24.981Z",
+    "duration_ms": 152394
   },
   "recently_played": [
+    {
+      "title": "Save Me",
+      "artist": "Talwiinder",
+      "album": "Save Me - Single",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/00/f5/73/00f573f1-127e-941c-92b2-2afd7906c8d7/195335739593_cover.jpg/512x512bb.jpg",
+      "provider": "apple_music",
+      "played_at": "2026-12-10T12:11:24.981Z"
+    },
     {
       "title": "Maruti",
       "artist": "Dhanda Nyoliwala, Ron Likhari & Miki Malang",
@@ -83,14 +91,6 @@
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/73/44/5e/73445e2c-10bc-0022-e326-84b796d874e0/5063549921583.jpg/512x512bb.jpg",
       "provider": "apple_music",
       "played_at": "2026-12-10T09:53:53.923Z"
-    },
-    {
-      "title": "Deewana Kar Raha Hai",
-      "artist": "Javed Ali",
-      "album": "Raaz 3 (Original Motion Picture Soundtrack)",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/4c/8e/f2/4c8ef2a7-b93d-776d-6a22-d7a1fa44c925/8902894350402_cover.jpg/512x512bb.jpg",
-      "provider": "apple_music",
-      "played_at": "2026-12-10T09:42:58.428Z"
     }
   ]
 }
