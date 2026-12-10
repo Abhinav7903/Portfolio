@@ -1,17 +1,33 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-10T05:18:51.076Z",
+  "last_updated": "2026-12-10T05:22:53.432Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "Sun Re Sajaniya",
-    "artist": "Ali Zafar",
-    "album": "Masty",
-    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/58/ab/ec/58abeca5-739e-fc2b-2e23-33b041e1ddf8/197188562618.jpg/512x512bb.jpg",
+    "title": "Zoobi Doobi",
+    "artist": "Sonu Nigam & Shreya Ghoshal",
+    "album": "3 Idiots (Original Motion Picture Soundtrack)",
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/6e/99/7c/6e997cb1-1d80-3dc1-121d-53919ccace52/840214403941.png/512x512bb.jpg",
     "is_playing": true,
-    "started_at": "2026-12-10T05:18:37.545Z",
-    "duration_ms": 249154
+    "started_at": "2026-12-10T05:22:52.542Z",
+    "duration_ms": 246000
   },
   "recently_played": [
+    {
+      "title": "Zoobi Doobi",
+      "artist": "Sonu Nigam & Shreya Ghoshal",
+      "album": "3 Idiots (Original Motion Picture Soundtrack)",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/6e/99/7c/6e997cb1-1d80-3dc1-121d-53919ccace52/840214403941.png/512x512bb.jpg",
+      "provider": "apple_music",
+      "played_at": "2026-12-10T05:22:52.542Z"
+    },
+    {
+      "title": "Aapke Pyaar Mein Hum",
+      "artist": "Alka Yagnik",
+      "album": "Raaz (Original Motion Picture Soundtrack)",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/48/12/23/4812232c-4293-01ec-dde7-b656f0c58d48/8901854010998.jpg/512x512bb.jpg",
+      "provider": "apple_music",
+      "played_at": "2026-12-10T05:22:42.745Z"
+    },
     {
       "title": "Sun Re Sajaniya",
       "artist": "Ali Zafar",
@@ -75,22 +91,6 @@
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/9d/e5/30/9de5309c-695d-860b-86aa-98d79800d6bb/5054197132803.jpg/512x512bb.jpg",
       "provider": "apple_music",
       "played_at": "2026-12-10T04:46:47.127Z"
-    },
-    {
-      "title": "Obsessed",
-      "artist": "Riar Saab & Abhijay Sharma",
-      "album": "How I Love - EP",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/5c/d6/b5/5cd6b584-174b-d084-2a21-a26b87266716/197190316131.jpg/512x512bb.jpg",
-      "provider": "apple_music",
-      "played_at": "2026-12-10T04:43:49.427Z"
-    },
-    {
-      "title": "Winning Speech",
-      "artist": "Karan Aujla & MXRCI",
-      "album": "Winning Speech - Single",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/48/7c/36/487c3668-f7a4-4b1a-e09e-c74dae124dd9/5063483578089_cover.jpg/512x512bb.jpg",
-      "provider": "apple_music",
-      "played_at": "2026-12-10T04:40:01.453Z"
     }
   ]
 }
