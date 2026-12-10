@@ -1,17 +1,25 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-10T14:59:54.491Z",
+  "last_updated": "2026-12-10T15:03:21.748Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "Chammak Challo",
-    "artist": "Akon & Hamsika Iyer",
-    "album": "Ra-One (Original Motion Picture Soundtrack)",
-    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/0c/f0/42/0cf042ce-94bf-0e40-1691-2aef999a5dbc/8902894697309_cover.jpg/512x512bb.jpg",
+    "title": "Tauba Tauba",
+    "artist": "Kailash Kher, Naresh Kamath & Paresh Kamath",
+    "album": "Kailasa",
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/b7/ed/e0/b7ede001-64fa-ce23-a9c6-c36f0a8c5684/888880944832.jpg/512x512bb.jpg",
     "is_playing": true,
-    "started_at": "2026-12-10T14:58:25.412Z",
-    "duration_ms": 227139
+    "started_at": "2026-12-10T15:03:11.083Z",
+    "duration_ms": 232061
   },
   "recently_played": [
+    {
+      "title": "Tauba Tauba",
+      "artist": "Kailash Kher, Naresh Kamath & Paresh Kamath",
+      "album": "Kailasa",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/b7/ed/e0/b7ede001-64fa-ce23-a9c6-c36f0a8c5684/888880944832.jpg/512x512bb.jpg",
+      "provider": "apple_music",
+      "played_at": "2026-12-10T15:03:11.083Z"
+    },
     {
       "title": "Chammak Challo",
       "artist": "Akon & Hamsika Iyer",
@@ -83,14 +91,6 @@
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/6b/5c/ce/6b5ccebc-c05f-7473-5853-d42597754c51/25UM1IM60450.rgb.jpg/512x512bb.jpg",
       "provider": "apple_music",
       "played_at": "2026-12-10T14:16:42.150Z"
-    },
-    {
-      "title": "Hum Jee Lenge",
-      "artist": "Roxen Band & Mustafa Zahid",
-      "album": "Murder 3 (Original Motion Picture Soundtrack)",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/e5/11/75/e5117540-dc69-56c9-b227-c50639770f59/886443824157.jpg/512x512bb.jpg",
-      "provider": "apple_music",
-      "played_at": "2026-12-10T14:12:08.136Z"
     }
   ]
 }
