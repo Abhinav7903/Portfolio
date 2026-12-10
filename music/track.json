@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-10T16:21:26.635Z",
+  "last_updated": "2026-12-10T18:19:39.719Z",
   "provider": "apple_music",
   "currently_playing": {
     "title": "Pal Pal Dil Ke Paas (From \"Blackmail\")",
     "artist": "Kishore Kumar",
     "album": "Blackmail (Original Motion Picture Soundtrack / 2026 Remastered)",
     "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/d5/09/a5/d509a562-b3f0-5f90-5c30-c7f9117077b1/26UM1IM21087.rgb.jpg/512x512bb.jpg",
-    "is_playing": false,
-    "started_at": "2026-12-10T16:21:15.770Z",
+    "is_playing": true,
+    "started_at": "2026-12-10T18:19:29.028Z",
     "duration_ms": 325551
   },
   "recently_played": [
@@ -18,7 +18,7 @@
       "album": "Blackmail (Original Motion Picture Soundtrack / 2026 Remastered)",
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/d5/09/a5/d509a562-b3f0-5f90-5c30-c7f9117077b1/26UM1IM21087.rgb.jpg/512x512bb.jpg",
       "provider": "apple_music",
-      "played_at": "2026-12-10T15:50:51.234Z"
+      "played_at": "2026-12-10T18:19:29.028Z"
     },
     {
       "title": "Tujhe Dekha To",
