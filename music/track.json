@@ -1,17 +1,25 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-10T09:53:54.171Z",
+  "last_updated": "2026-12-10T09:58:13.636Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "Since Tum",
-    "artist": "JANI, Talha Anjum & superdupersultan",
-    "album": "Since Tum - Single",
-    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/73/44/5e/73445e2c-10bc-0022-e326-84b796d874e0/5063549921583.jpg/512x512bb.jpg",
+    "title": "Pehli Si Muhabbat (Original Motion Picture Soundtrack)",
+    "artist": "Ali Zafar",
+    "album": "Pehli Si Muhabbat (Original Motion Picture Soundtrack) - Single",
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/86/8e/fa/868efa79-8c91-0756-89d1-2d308b1b6370/859745236430_cover.jpg/512x512bb.jpg",
     "is_playing": true,
-    "started_at": "2026-12-10T09:53:53.923Z",
-    "duration_ms": 263225
+    "started_at": "2026-12-10T09:58:13.373Z",
+    "duration_ms": 260425
   },
   "recently_played": [
+    {
+      "title": "Pehli Si Muhabbat (Original Motion Picture Soundtrack)",
+      "artist": "Ali Zafar",
+      "album": "Pehli Si Muhabbat (Original Motion Picture Soundtrack) - Single",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/86/8e/fa/868efa79-8c91-0756-89d1-2d308b1b6370/859745236430_cover.jpg/512x512bb.jpg",
+      "provider": "apple_music",
+      "played_at": "2026-12-10T09:58:13.373Z"
+    },
     {
       "title": "Since Tum",
       "artist": "JANI, Talha Anjum & superdupersultan",
@@ -83,14 +91,6 @@
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/10/1b/47/101b4722-7416-b71e-b13b-bf59b3408523/859717130339_cover.jpg/512x512bb.jpg",
       "provider": "apple_music",
       "played_at": "2026-12-10T07:38:52.255Z"
-    },
-    {
-      "title": "Barsaat",
-      "artist": "Banjaare & Roni",
-      "album": "Barsaat - Single",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/b1/2f/fe/b12ffe7a-1bc8-cf4c-ea05-69f4bb3b3f66/196874562376.jpg/512x512bb.jpg",
-      "provider": "apple_music",
-      "played_at": "2026-12-10T07:35:47.831Z"
     }
   ]
 }
