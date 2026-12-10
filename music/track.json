@@ -1,7 +1,16 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-10T10:31:49.740Z",
+  "last_updated": "2026-12-10T11:19:06.093Z",
   "provider": "apple_music",
+  "currently_playing": {
+    "title": "Pehli Si Muhabbat (Original Motion Picture Soundtrack)",
+    "artist": "Ali Zafar",
+    "album": "Pehli Si Muhabbat (Original Motion Picture Soundtrack) - Single",
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/86/8e/fa/868efa79-8c91-0756-89d1-2d308b1b6370/859745236430_cover.jpg/512x512bb.jpg",
+    "is_playing": false,
+    "started_at": "2026-12-10T11:18:55.285Z",
+    "duration_ms": 260425
+  },
   "recently_played": [
     {
       "title": "Pehli Si Muhabbat (Original Motion Picture Soundtrack)",
