@@ -1,17 +1,25 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-10T13:24:40.614Z",
+  "last_updated": "2026-12-10T13:32:34.001Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "Choliya Ke Hook",
-    "artist": "Arvind Akela Kallu",
-    "album": "Choliya Ke Hook - Single",
-    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/ca/42/cf/ca42cfb0-5d57-14db-8b61-884c5a0dc079/6161125467438.jpg/512x512bb.jpg",
+    "title": "Dilko Tumse Pyar Hua",
+    "artist": "Roop Kumar Rathod",
+    "album": "Rehnaa Hai Terre Dil Mein (Original Motion Picture Soundtrack)",
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/0e/25/2b/0e252b14-76a3-1ef4-ab77-45f45637bbc5/196925034876.jpg/512x512bb.jpg",
     "is_playing": true,
-    "started_at": "2026-12-10T13:24:29.702Z",
-    "duration_ms": 401910
+    "started_at": "2026-12-10T13:32:23.411Z",
+    "duration_ms": 331515
   },
   "recently_played": [
+    {
+      "title": "Dilko Tumse Pyar Hua",
+      "artist": "Roop Kumar Rathod",
+      "album": "Rehnaa Hai Terre Dil Mein (Original Motion Picture Soundtrack)",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/0e/25/2b/0e252b14-76a3-1ef4-ab77-45f45637bbc5/196925034876.jpg/512x512bb.jpg",
+      "provider": "apple_music",
+      "played_at": "2026-12-10T13:32:23.411Z"
+    },
     {
       "title": "Choliya Ke Hook",
       "artist": "Arvind Akela Kallu",
@@ -83,14 +91,6 @@
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/eb/1b/38/eb1b3835-41fd-de2e-2550-4e9780fa6443/8902894623056_cover.jpg/512x512bb.jpg",
       "provider": "apple_music",
       "played_at": "2026-12-10T12:46:19.095Z"
-    },
-    {
-      "title": "Tu Jo Hans Hans Ke (From \"Raja Bhaiya\")",
-      "artist": "Udit Narayan & Kavita Krishnamurthy",
-      "album": "Best Of Kavita Krishnamurthy",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a7/f7/3c/a7f73ca1-5ad5-fd60-6217-02398d4e7682/26UMGIM04980.rgb.jpg/512x512bb.jpg",
-      "provider": "apple_music",
-      "played_at": "2026-12-10T12:43:50.372Z"
     }
   ]
 }
