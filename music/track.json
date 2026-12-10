@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-10T06:09:29.082Z",
+  "last_updated": "2026-12-10T06:15:28.885Z",
   "provider": "apple_music",
   "currently_playing": {
     "title": "Madira",
     "artist": "Seedhe Maut, Hurricane & DL91 Era",
     "album": "DL91 FM",
     "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/fe/14/c3/fe14c33d-0a5d-fe17-6a20-c4ff16df98fa/199350493379.jpg/512x512bb.jpg",
-    "is_playing": true,
+    "is_playing": false,
     "started_at": "2026-12-10T06:09:28.894Z",
     "duration_ms": 169890
   },
