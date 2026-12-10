@@ -1,17 +1,33 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-10T13:00:27.930Z",
+  "last_updated": "2026-12-10T13:06:43.048Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "Balma",
-    "artist": "Shriram & Shreya Ghoshal",
-    "album": "Khiladi 786 (Original Motion Picture Soundtrack)",
-    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/eb/3c/67/eb3c6723-4210-3c5e-5f47-6fc2de47892a/8902894351485_cover.jpg/512x512bb.jpg",
+    "title": "Hai Mera Dil",
+    "artist": "Alfaaz",
+    "album": "Alfaaz",
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/4d/30/6e/4d306ecf-39d2-f00e-93fb-e69468f80aa2/8902633266735.jpg/512x512bb.jpg",
     "is_playing": true,
-    "started_at": "2026-12-10T13:00:03.989Z",
-    "duration_ms": 227625
+    "started_at": "2026-12-10T13:06:42.788Z",
+    "duration_ms": 209941
   },
   "recently_played": [
+    {
+      "title": "Hai Mera Dil",
+      "artist": "Alfaaz",
+      "album": "Alfaaz",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/4d/30/6e/4d306ecf-39d2-f00e-93fb-e69468f80aa2/8902633266735.jpg/512x512bb.jpg",
+      "provider": "apple_music",
+      "played_at": "2026-12-10T13:06:42.788Z"
+    },
+    {
+      "title": "Tujse Door Jo Hota Hun",
+      "artist": "Gajendra Verma",
+      "album": "Tujse Door Jo Hota Hun - Single",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music4/v4/fa/54/a1/fa54a18c-cb2d-f547-e9e3-d63ffd860f7a/Tujse_Door_Jo_Hota_Hun.jpg/512x512bb.jpg",
+      "provider": "apple_music",
+      "played_at": "2026-12-10T13:03:49.379Z"
+    },
     {
       "title": "Balma",
       "artist": "Shriram & Shreya Ghoshal",
@@ -75,22 +91,6 @@
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/45/cf/c1/45cfc1b8-2e5a-9252-0cc3-72ef80327c8d/26UMGIM46438.rgb.jpg/512x512bb.jpg",
       "provider": "apple_music",
       "played_at": "2026-12-10T12:07:52.620Z"
-    },
-    {
-      "title": "Khatta Flow",
-      "artist": "Seedhe Maut & KR$NA",
-      "album": "Lunch Break",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/97/00/d4/9700d4a5-393c-2441-60af-ba2d923a38e3/8445162961745.jpg/512x512bb.jpg",
-      "provider": "apple_music",
-      "played_at": "2026-12-10T12:05:25.058Z"
-    },
-    {
-      "title": "faaslein",
-      "artist": "HighOnWater & sufr",
-      "album": "2 antra - Single",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/02/53/ff/0253ff59-8339-08d7-04f3-12d0c32a471b/8720765356083.jpg/512x512bb.jpg",
-      "provider": "apple_music",
-      "played_at": "2026-12-10T12:02:22.155Z"
     }
   ]
 }
