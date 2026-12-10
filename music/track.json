@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-10T08:23:16.804Z",
+  "last_updated": "2026-12-10T08:32:51.209Z",
   "provider": "apple_music",
   "currently_playing": {
     "title": "My Dil Goes Mmmm",
@@ -8,7 +8,7 @@
     "album": "Salaam Namaste (Original Motion Picture Soundtrack)",
     "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/f5/11/1d/f5111d96-0ade-8d52-85da-82cabfe91ca3/849486008090_cover.jpg/512x512bb.jpg",
     "is_playing": false,
-    "started_at": "2026-12-10T08:23:14.729Z",
+    "started_at": "2026-12-10T08:32:40.959Z",
     "duration_ms": 454043
   },
   "recently_played": [
