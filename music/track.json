@@ -1,17 +1,25 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-10T07:14:03.281Z",
+  "last_updated": "2026-12-10T07:17:41.083Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "Jahaan Tum Ho",
-    "artist": "Shrey Singhal",
-    "album": "Jahaan Tum Ho - Single",
-    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/86/bb/c7/86bbc7e7-3b55-14e1-d2ba-33442196a8bf/8903431631640_cover.jpg/512x512bb.jpg",
+    "title": "Teri Yaadein Mulakatein",
+    "artist": "Parwan Khan",
+    "album": "Teri Yaadein Mulakatein - Single",
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/eb/7d/b0/eb7db002-068e-b040-ea90-e5fd44d1dda8/8189.jpg/512x512bb.jpg",
     "is_playing": true,
-    "started_at": "2026-12-10T07:14:03.016Z",
-    "duration_ms": 217322
+    "started_at": "2026-12-10T07:17:30.585Z",
+    "duration_ms": 274600
   },
   "recently_played": [
+    {
+      "title": "Teri Yaadein Mulakatein",
+      "artist": "Parwan Khan",
+      "album": "Teri Yaadein Mulakatein - Single",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/eb/7d/b0/eb7db002-068e-b040-ea90-e5fd44d1dda8/8189.jpg/512x512bb.jpg",
+      "provider": "apple_music",
+      "played_at": "2026-12-10T07:17:30.585Z"
+    },
     {
       "title": "Jahaan Tum Ho",
       "artist": "Shrey Singhal",
@@ -83,14 +91,6 @@
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/fe/14/c3/fe14c33d-0a5d-fe17-6a20-c4ff16df98fa/199350493379.jpg/512x512bb.jpg",
       "provider": "apple_music",
       "played_at": "2026-12-10T06:30:40.061Z"
-    },
-    {
-      "title": "Kya",
-      "artist": "Chaar Diwaari & Arpit Bala",
-      "album": "Teri Maiyat Ke Gaane - EP",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/bb/40/d2/bb40d238-b162-d0e1-37ea-ce48f6475cd8/artwork.jpg/512x512bb.jpg",
-      "provider": "apple_music",
-      "played_at": "2026-12-10T06:06:51.034Z"
     }
   ]
 }
