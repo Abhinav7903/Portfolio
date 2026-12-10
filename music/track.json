@@ -1,17 +1,25 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-10T07:35:56.115Z",
+  "last_updated": "2026-12-10T07:39:02.689Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "Barsaat",
-    "artist": "Banjaare & Roni",
-    "album": "Barsaat - Single",
-    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/b1/2f/fe/b12ffe7a-1bc8-cf4c-ea05-69f4bb3b3f66/196874562376.jpg/512x512bb.jpg",
+    "title": "Bad, Bad, Bad",
+    "artist": "Raghav",
+    "album": "Storyteller",
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/10/1b/47/101b4722-7416-b71e-b13b-bf59b3408523/859717130339_cover.jpg/512x512bb.jpg",
     "is_playing": true,
-    "started_at": "2026-12-10T07:35:45.974Z",
-    "duration_ms": 185338
+    "started_at": "2026-12-10T07:38:52.255Z",
+    "duration_ms": 233541
   },
   "recently_played": [
+    {
+      "title": "Bad, Bad, Bad",
+      "artist": "Raghav",
+      "album": "Storyteller",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/10/1b/47/101b4722-7416-b71e-b13b-bf59b3408523/859717130339_cover.jpg/512x512bb.jpg",
+      "provider": "apple_music",
+      "played_at": "2026-12-10T07:38:52.255Z"
+    },
     {
       "title": "Barsaat",
       "artist": "Banjaare & Roni",
@@ -83,14 +91,6 @@
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/56/ac/41/56ac41f7-99f3-3eae-3b07-443167292c4e/8902894697408_cover.jpg/512x512bb.jpg",
       "provider": "apple_music",
       "played_at": "2026-12-10T07:09:24.559Z"
-    },
-    {
-      "title": "Teri Deewani",
-      "artist": "Kailash Kher, Naresh Kamath & Paresh Kamath",
-      "album": "Kailasa",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/b7/ed/e0/b7ede001-64fa-ce23-a9c6-c36f0a8c5684/888880944832.jpg/512x512bb.jpg",
-      "provider": "apple_music",
-      "played_at": "2026-12-10T07:09:19.737Z"
     }
   ]
 }
