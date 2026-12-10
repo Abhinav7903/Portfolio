@@ -1,17 +1,25 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-10T07:34:38.666Z",
+  "last_updated": "2026-12-10T07:35:56.115Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "Don't Even Text",
-    "artist": "Tsumyoki & gini",
-    "album": "Don't Even Text - Single",
-    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/95/95/c0/9595c097-fade-9f54-90d6-fcd43b6624c5/25UM1IM23959.rgb.jpg/512x512bb.jpg",
+    "title": "Barsaat",
+    "artist": "Banjaare & Roni",
+    "album": "Barsaat - Single",
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/b1/2f/fe/b12ffe7a-1bc8-cf4c-ea05-69f4bb3b3f66/196874562376.jpg/512x512bb.jpg",
     "is_playing": true,
-    "started_at": "2026-12-10T07:34:28.115Z",
-    "duration_ms": 179687
+    "started_at": "2026-12-10T07:35:45.974Z",
+    "duration_ms": 185338
   },
   "recently_played": [
+    {
+      "title": "Barsaat",
+      "artist": "Banjaare & Roni",
+      "album": "Barsaat - Single",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/b1/2f/fe/b12ffe7a-1bc8-cf4c-ea05-69f4bb3b3f66/196874562376.jpg/512x512bb.jpg",
+      "provider": "apple_music",
+      "played_at": "2026-12-10T07:35:47.831Z"
+    },
     {
       "title": "Don't Even Text",
       "artist": "Tsumyoki & gini",
@@ -83,14 +91,6 @@
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/b7/ed/e0/b7ede001-64fa-ce23-a9c6-c36f0a8c5684/888880944832.jpg/512x512bb.jpg",
       "provider": "apple_music",
       "played_at": "2026-12-10T07:09:19.737Z"
-    },
-    {
-      "title": "Aadat",
-      "artist": "Jal, Mithoon & Atif Aslam",
-      "album": "Kalyug (Original Motion Picture Soundtrack)",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/27/41/48/27414810-2929-aa34-e145-000948a5c8b7/0602465586596.jpg/512x512bb.jpg",
-      "provider": "apple_music",
-      "played_at": "2026-12-10T06:36:53.702Z"
     }
   ]
 }
