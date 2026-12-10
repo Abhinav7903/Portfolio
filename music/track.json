@@ -1,17 +1,25 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-10T05:09:15.201Z",
+  "last_updated": "2026-12-10T05:15:21.008Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "Bol Na Halke Halke (From \"Jhoom Barabar Jhoom\")",
-    "artist": "Rahat Fateh Ali Khan & Mahalaxmi Iyer",
-    "album": "Terrace Playlist",
-    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/90/53/e8/9053e813-c200-aaf7-402a-e968d0982114/Terrace_Playlist.jpg/512x512bb.jpg",
+    "title": "Nawraj",
+    "artist": "Lil Jhola",
+    "album": "Nawraj - Single",
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/64/ce/4c/64ce4cff-9871-c981-776b-3160536c3915/artwork.jpg/512x512bb.jpg",
     "is_playing": true,
-    "started_at": "2026-12-10T05:09:04.884Z",
-    "duration_ms": 306882
+    "started_at": "2026-12-10T05:15:10.732Z",
+    "duration_ms": 210047
   },
   "recently_played": [
+    {
+      "title": "Nawraj",
+      "artist": "Lil Jhola",
+      "album": "Nawraj - Single",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/64/ce/4c/64ce4cff-9871-c981-776b-3160536c3915/artwork.jpg/512x512bb.jpg",
+      "provider": "apple_music",
+      "played_at": "2026-12-10T05:15:10.732Z"
+    },
     {
       "title": "Bol Na Halke Halke (From \"Jhoom Barabar Jhoom\")",
       "artist": "Rahat Fateh Ali Khan & Mahalaxmi Iyer",
@@ -83,14 +91,6 @@
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/a1/b1/48/a1b148fa-eb4f-9400-c37a-df08524d9273/mzi.nrmdfxvt.tif/512x512bb.jpg",
       "provider": "apple_music",
       "played_at": "2026-12-10T04:39:59.877Z"
-    },
-    {
-      "title": "Good Luck Charm",
-      "artist": "Gulab Sidhu & Jasmeen Akhtar",
-      "album": "Good Luck Charm - Single",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/b5/2d/e3/b52de3b2-87df-5075-7dbb-c5e10c09cd3c/cover.jpg/512x512bb.jpg",
-      "provider": "apple_music",
-      "played_at": "2026-12-09T13:38:06.899Z"
     }
   ]
 }
