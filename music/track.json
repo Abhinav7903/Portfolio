@@ -1,17 +1,25 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-10T07:56:11.375Z",
+  "last_updated": "2026-12-10T07:59:33.481Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "Kangna",
-    "artist": "Dr Zeus, Master Rakesh, Shortie & Deepti",
-    "album": "Unda Da Influence",
-    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/41/1c/4f/411c4fdb-37e7-c994-fcf2-3d4d816c3eb7/cover.jpg/512x512bb.jpg",
+    "title": "Raste",
+    "artist": "The Realfreedom",
+    "album": "Raste - Single",
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/f7/03/a8/f703a8eb-ce3a-47e9-4845-c11509ca9cfe/8909483472088.jpg/512x512bb.jpg",
     "is_playing": true,
-    "started_at": "2026-12-10T07:56:00.934Z",
-    "duration_ms": 210727
+    "started_at": "2026-12-10T07:59:23.254Z",
+    "duration_ms": 140531
   },
   "recently_played": [
+    {
+      "title": "Raste",
+      "artist": "The Realfreedom",
+      "album": "Raste - Single",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/f7/03/a8/f703a8eb-ce3a-47e9-4845-c11509ca9cfe/8909483472088.jpg/512x512bb.jpg",
+      "provider": "apple_music",
+      "played_at": "2026-12-10T07:59:23.254Z"
+    },
     {
       "title": "Kangna",
       "artist": "Dr Zeus, Master Rakesh, Shortie & Deepti",
@@ -83,14 +91,6 @@
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/eb/7d/b0/eb7db002-068e-b040-ea90-e5fd44d1dda8/8189.jpg/512x512bb.jpg",
       "provider": "apple_music",
       "played_at": "2026-12-10T07:17:30.585Z"
-    },
-    {
-      "title": "Jahaan Tum Ho",
-      "artist": "Shrey Singhal",
-      "album": "Jahaan Tum Ho - Single",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/86/bb/c7/86bbc7e7-3b55-14e1-d2ba-33442196a8bf/8903431631640_cover.jpg/512x512bb.jpg",
-      "provider": "apple_music",
-      "played_at": "2026-12-10T07:14:03.016Z"
     }
   ]
 }
