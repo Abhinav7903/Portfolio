@@ -1,17 +1,25 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-10T12:56:53.768Z",
+  "last_updated": "2026-12-10T13:00:27.930Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "I Met Her Again",
-    "artist": "Maan Panu & Tav",
-    "album": "I Met Her Again - Single",
-    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/81/70/7f/81707f27-30df-74b9-4153-1f373e3bdffc/196874794470.jpg/512x512bb.jpg",
+    "title": "Balma",
+    "artist": "Shriram & Shreya Ghoshal",
+    "album": "Khiladi 786 (Original Motion Picture Soundtrack)",
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/eb/3c/67/eb3c6723-4210-3c5e-5f47-6fc2de47892a/8902894351485_cover.jpg/512x512bb.jpg",
     "is_playing": true,
-    "started_at": "2026-12-10T12:56:28.967Z",
-    "duration_ms": 216219
+    "started_at": "2026-12-10T13:00:03.989Z",
+    "duration_ms": 227625
   },
   "recently_played": [
+    {
+      "title": "Balma",
+      "artist": "Shriram & Shreya Ghoshal",
+      "album": "Khiladi 786 (Original Motion Picture Soundtrack)",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/eb/3c/67/eb3c6723-4210-3c5e-5f47-6fc2de47892a/8902894351485_cover.jpg/512x512bb.jpg",
+      "provider": "apple_music",
+      "played_at": "2026-12-10T13:00:03.989Z"
+    },
     {
       "title": "I Met Her Again",
       "artist": "Maan Panu & Tav",
@@ -83,14 +91,6 @@
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/02/53/ff/0253ff59-8339-08d7-04f3-12d0c32a471b/8720765356083.jpg/512x512bb.jpg",
       "provider": "apple_music",
       "played_at": "2026-12-10T12:02:22.155Z"
-    },
-    {
-      "title": "We Big",
-      "artist": "Reemboo & Sono Lem",
-      "album": "We Big - EP",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/9b/75/2e/9b752ed0-810c-e0f2-c317-ce5c3654455a/cover.jpg/512x512bb.jpg",
-      "provider": "apple_music",
-      "played_at": "2026-12-10T12:01:53.756Z"
     }
   ]
 }
