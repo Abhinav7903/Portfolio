@@ -1,17 +1,25 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-10T07:17:41.083Z",
+  "last_updated": "2026-12-10T07:24:52.003Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "Teri Yaadein Mulakatein",
-    "artist": "Parwan Khan",
-    "album": "Teri Yaadein Mulakatein - Single",
-    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/eb/7d/b0/eb7db002-068e-b040-ea90-e5fd44d1dda8/8189.jpg/512x512bb.jpg",
+    "title": "Ehsaas",
+    "artist": "Faheem Abdullah, Duha Shah, Vaibhav Pani & Hyder Dar",
+    "album": "Ehsaas - Single",
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/3c/6a/11/3c6a112b-a40f-b542-b87d-80c1148d8be5/25UMGIM49650.rgb.jpg/512x512bb.jpg",
     "is_playing": true,
-    "started_at": "2026-12-10T07:17:30.585Z",
-    "duration_ms": 274600
+    "started_at": "2026-12-10T07:23:26.648Z",
+    "duration_ms": 233043
   },
   "recently_played": [
+    {
+      "title": "Ehsaas",
+      "artist": "Faheem Abdullah, Duha Shah, Vaibhav Pani & Hyder Dar",
+      "album": "Ehsaas - Single",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/3c/6a/11/3c6a112b-a40f-b542-b87d-80c1148d8be5/25UMGIM49650.rgb.jpg/512x512bb.jpg",
+      "provider": "apple_music",
+      "played_at": "2026-12-10T07:23:26.648Z"
+    },
     {
       "title": "Teri Yaadein Mulakatein",
       "artist": "Parwan Khan",
@@ -83,14 +91,6 @@
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/08/28/88/0828884c-cb69-2309-c6f5-888707979772/196871699433.jpg/512x512bb.jpg",
       "provider": "apple_music",
       "played_at": "2026-12-10T06:30:40.116Z"
-    },
-    {
-      "title": "Madira",
-      "artist": "Seedhe Maut, Hurricane & DL91 Era",
-      "album": "DL91 FM",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/fe/14/c3/fe14c33d-0a5d-fe17-6a20-c4ff16df98fa/199350493379.jpg/512x512bb.jpg",
-      "provider": "apple_music",
-      "played_at": "2026-12-10T06:30:40.061Z"
     }
   ]
 }
