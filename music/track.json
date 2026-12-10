@@ -1,17 +1,33 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-10T04:48:15.002Z",
+  "last_updated": "2026-12-10T04:55:27.653Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "Tera Mera Rishta",
-    "artist": "Pritam & Mustafa Zahid",
-    "album": "Awarapan (Original Motion Picture Soundtrack)",
-    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/9d/e5/30/9de5309c-695d-860b-86aa-98d79800d6bb/5054197132803.jpg/512x512bb.jpg",
+    "title": "Ain't Nobody",
+    "artist": "Raghav",
+    "album": "Storyteller",
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/10/1b/47/101b4722-7416-b71e-b13b-bf59b3408523/859717130339_cover.jpg/512x512bb.jpg",
     "is_playing": true,
-    "started_at": "2026-12-10T04:46:47.127Z",
-    "duration_ms": 347087
+    "started_at": "2026-12-10T04:55:27.260Z",
+    "duration_ms": 244461
   },
   "recently_played": [
+    {
+      "title": "Ain't Nobody",
+      "artist": "Raghav",
+      "album": "Storyteller",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/10/1b/47/101b4722-7416-b71e-b13b-bf59b3408523/859717130339_cover.jpg/512x512bb.jpg",
+      "provider": "apple_music",
+      "played_at": "2026-12-10T04:55:27.260Z"
+    },
+    {
+      "title": "System Pe System",
+      "artist": "R Maan, Billa Sonipat Ala & Vikram Sarkar",
+      "album": "System Pe System - Single",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/3e/a2/9f/3ea29fe3-f7a4-4f06-e293-952bfb47f5bf/887209161547_Cover.jpg/512x512bb.jpg",
+      "provider": "apple_music",
+      "played_at": "2026-12-10T04:52:25.801Z"
+    },
     {
       "title": "Tera Mera Rishta",
       "artist": "Pritam & Mustafa Zahid",
@@ -75,22 +91,6 @@
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/83/c0/e6/83c0e64e-8502-cd9d-262b-a85a5ac704be/196874116234.jpg/512x512bb.jpg",
       "provider": "apple_music",
       "played_at": "2026-12-09T13:27:59.485Z"
-    },
-    {
-      "title": "Kya Mujhe Pyaar Hai",
-      "artist": "Pritam & KK",
-      "album": "Woh Lamhe (Original Motion Picture Soundtrack)",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/23/f2/02/23f2021c-ae86-a637-ee5a-6e9e9b1bcc26/8902894601832_cover.jpg/512x512bb.jpg",
-      "provider": "apple_music",
-      "played_at": "2026-12-09T13:23:40.095Z"
-    },
-    {
-      "title": "Jhoom",
-      "artist": "Ali Zafar",
-      "album": "Jhoom",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/8e/56/4c/8e564c25-0f3e-600f-8d57-21cf5cbda747/7316470424158.jpg/512x512bb.jpg",
-      "provider": "apple_music",
-      "played_at": "2026-12-09T13:17:20.508Z"
     }
   ]
 }
