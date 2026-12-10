@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-10T07:28:49.276Z",
+  "last_updated": "2026-12-10T07:32:08.710Z",
   "provider": "apple_music",
   "currently_playing": {
     "title": "Kya Mujhe Pyaar Hai",
     "artist": "Pritam & KK",
     "album": "Woh Lamhe (Original Motion Picture Soundtrack)",
     "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/23/f2/02/23f2021c-ae86-a637-ee5a-6e9e9b1bcc26/8902894601832_cover.jpg/512x512bb.jpg",
-    "is_playing": true,
+    "is_playing": false,
     "started_at": "2026-12-10T07:28:36.397Z",
     "duration_ms": 266701
   },
