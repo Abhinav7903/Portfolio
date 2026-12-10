@@ -1,17 +1,33 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-10T05:22:53.432Z",
+  "last_updated": "2026-12-10T05:30:24.475Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "Zoobi Doobi",
-    "artist": "Sonu Nigam & Shreya Ghoshal",
-    "album": "3 Idiots (Original Motion Picture Soundtrack)",
-    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/6e/99/7c/6e997cb1-1d80-3dc1-121d-53919ccace52/840214403941.png/512x512bb.jpg",
+    "title": "Tujhe Aksa Beach Ghuma Doon",
+    "artist": "Wajid & Amrita Kak",
+    "album": "God Tussi Great Ho (Original Motion Picture Soundtrack)",
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music60/v4/88/ad/ca/88adcaad-9211-babc-89e1-dc0ad1be2922/8902894626897_cover.jpg/512x512bb.jpg",
     "is_playing": true,
-    "started_at": "2026-12-10T05:22:52.542Z",
-    "duration_ms": 246000
+    "started_at": "2026-12-10T05:30:24.256Z",
+    "duration_ms": 249116
   },
   "recently_played": [
+    {
+      "title": "Tujhe Aksa Beach Ghuma Doon",
+      "artist": "Wajid & Amrita Kak",
+      "album": "God Tussi Great Ho (Original Motion Picture Soundtrack)",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music60/v4/88/ad/ca/88adcaad-9211-babc-89e1-dc0ad1be2922/8902894626897_cover.jpg/512x512bb.jpg",
+      "provider": "apple_music",
+      "played_at": "2026-12-10T05:30:24.256Z"
+    },
+    {
+      "title": "Daaru Party",
+      "artist": "Millind Gaba",
+      "album": "Daaru Party - Single",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/ca/fc/25/cafc257e-7cd9-88c6-b73e-b36ac0959b78/8902633267893.jpg/512x512bb.jpg",
+      "provider": "apple_music",
+      "played_at": "2026-12-10T05:26:58.231Z"
+    },
     {
       "title": "Zoobi Doobi",
       "artist": "Sonu Nigam & Shreya Ghoshal",
@@ -75,22 +91,6 @@
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/10/1b/47/101b4722-7416-b71e-b13b-bf59b3408523/859717130339_cover.jpg/512x512bb.jpg",
       "provider": "apple_music",
       "played_at": "2026-12-10T04:55:27.260Z"
-    },
-    {
-      "title": "System Pe System",
-      "artist": "R Maan, Billa Sonipat Ala & Vikram Sarkar",
-      "album": "System Pe System - Single",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/3e/a2/9f/3ea29fe3-f7a4-4f06-e293-952bfb47f5bf/887209161547_Cover.jpg/512x512bb.jpg",
-      "provider": "apple_music",
-      "played_at": "2026-12-10T04:52:25.801Z"
-    },
-    {
-      "title": "Tera Mera Rishta",
-      "artist": "Pritam & Mustafa Zahid",
-      "album": "Awarapan (Original Motion Picture Soundtrack)",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/9d/e5/30/9de5309c-695d-860b-86aa-98d79800d6bb/5054197132803.jpg/512x512bb.jpg",
-      "provider": "apple_music",
-      "played_at": "2026-12-10T04:46:47.127Z"
     }
   ]
 }
