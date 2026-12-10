@@ -1,17 +1,25 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-10T13:15:59.960Z",
+  "last_updated": "2026-12-10T13:23:47.333Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "Raanjhanaa",
-    "artist": "A.R. Rahman, Jaswinder Singh & Shiraz Uppal",
-    "album": "Raanjhanaa (Original Motion Picture Soundtrack)",
-    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/9e/72/a0/9e72a0e7-eb6f-e576-47b1-2ae26a007dac/886444018869.jpg/512x512bb.jpg",
+    "title": "Doorie",
+    "artist": "Atif Aslam",
+    "album": "Doorie",
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/b3/ee/06/b3ee06b8-b90f-af94-543f-cf5df81a1142/8901854004799.jpg/512x512bb.jpg",
     "is_playing": true,
-    "started_at": "2026-12-10T13:15:34.078Z",
-    "duration_ms": 254148
+    "started_at": "2026-12-10T13:19:43.572Z",
+    "duration_ms": 290043
   },
   "recently_played": [
+    {
+      "title": "Doorie",
+      "artist": "Atif Aslam",
+      "album": "Doorie",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/b3/ee/06/b3ee06b8-b90f-af94-543f-cf5df81a1142/8901854004799.jpg/512x512bb.jpg",
+      "provider": "apple_music",
+      "played_at": "2026-12-10T13:19:43.572Z"
+    },
     {
       "title": "Raanjhanaa",
       "artist": "A.R. Rahman, Jaswinder Singh & Shiraz Uppal",
@@ -83,14 +91,6 @@
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/fc/f6/06/fcf60697-2297-6378-c114-867e945dd0b7/732138694065_cover.jpg/512x512bb.jpg",
       "provider": "apple_music",
       "played_at": "2026-12-10T12:16:56.313Z"
-    },
-    {
-      "title": "Breathless",
-      "artist": "Shankar Mahadevan",
-      "album": "Breathless",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/b1/f6/8b/b1f68bfa-dd23-d463-8482-83270c3bbe0d/191773324018.jpg/512x512bb.jpg",
-      "provider": "apple_music",
-      "played_at": "2026-12-10T12:13:54.856Z"
     }
   ]
 }
