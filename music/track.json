@@ -1,17 +1,25 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-10T14:12:18.414Z",
+  "last_updated": "2026-12-10T14:18:30.972Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "Hum Jee Lenge",
-    "artist": "Roxen Band & Mustafa Zahid",
-    "album": "Murder 3 (Original Motion Picture Soundtrack)",
-    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/e5/11/75/e5117540-dc69-56c9-b227-c50639770f59/886443824157.jpg/512x512bb.jpg",
-    "is_playing": true,
-    "started_at": "2026-12-10T14:12:08.136Z",
-    "duration_ms": 275967
+    "title": "Andaaz e Karam",
+    "artist": "Madhur Sharma, Moin & ER",
+    "album": "Andaaz e Karam - Single",
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/6b/5c/ce/6b5ccebc-c05f-7473-5853-d42597754c51/25UM1IM60450.rgb.jpg/512x512bb.jpg",
+    "is_playing": false,
+    "started_at": "2026-12-10T14:16:42.150Z",
+    "duration_ms": 437723
   },
   "recently_played": [
+    {
+      "title": "Andaaz e Karam",
+      "artist": "Madhur Sharma, Moin & ER",
+      "album": "Andaaz e Karam - Single",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/6b/5c/ce/6b5ccebc-c05f-7473-5853-d42597754c51/25UM1IM60450.rgb.jpg/512x512bb.jpg",
+      "provider": "apple_music",
+      "played_at": "2026-12-10T14:16:42.150Z"
+    },
     {
       "title": "Hum Jee Lenge",
       "artist": "Roxen Band & Mustafa Zahid",
@@ -83,14 +91,6 @@
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/9e/72/a0/9e72a0e7-eb6f-e576-47b1-2ae26a007dac/886444018869.jpg/512x512bb.jpg",
       "provider": "apple_music",
       "played_at": "2026-12-10T13:15:34.078Z"
-    },
-    {
-      "title": "Aap Ki Kashish",
-      "artist": "Himesh Reshammiya, Krishna & Ahir",
-      "album": "Aashiq Banaya Aapne (Original Motion Picture Soundtrack)",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/85/7b/90/857b9025-8a2b-8d2f-17d0-25d38b6ed39a/8902894120081_cover.jpg/512x512bb.jpg",
-      "provider": "apple_music",
-      "played_at": "2026-12-10T13:10:08.193Z"
     }
   ]
 }
