@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-10T14:58:35.905Z",
+  "last_updated": "2026-12-10T14:59:54.491Z",
   "provider": "apple_music",
   "currently_playing": {
     "title": "Chammak Challo",
     "artist": "Akon & Hamsika Iyer",
     "album": "Ra-One (Original Motion Picture Soundtrack)",
     "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/0c/f0/42/0cf042ce-94bf-0e40-1691-2aef999a5dbc/8902894697309_cover.jpg/512x512bb.jpg",
-    "is_playing": false,
+    "is_playing": true,
     "started_at": "2026-12-10T14:58:25.412Z",
     "duration_ms": 227139
   },
