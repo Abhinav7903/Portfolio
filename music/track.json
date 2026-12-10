@@ -1,17 +1,25 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-10T05:15:21.008Z",
+  "last_updated": "2026-12-10T05:18:51.076Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "Nawraj",
-    "artist": "Lil Jhola",
-    "album": "Nawraj - Single",
-    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/64/ce/4c/64ce4cff-9871-c981-776b-3160536c3915/artwork.jpg/512x512bb.jpg",
+    "title": "Sun Re Sajaniya",
+    "artist": "Ali Zafar",
+    "album": "Masty",
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/58/ab/ec/58abeca5-739e-fc2b-2e23-33b041e1ddf8/197188562618.jpg/512x512bb.jpg",
     "is_playing": true,
-    "started_at": "2026-12-10T05:15:10.732Z",
-    "duration_ms": 210047
+    "started_at": "2026-12-10T05:18:37.545Z",
+    "duration_ms": 249154
   },
   "recently_played": [
+    {
+      "title": "Sun Re Sajaniya",
+      "artist": "Ali Zafar",
+      "album": "Masty",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/58/ab/ec/58abeca5-739e-fc2b-2e23-33b041e1ddf8/197188562618.jpg/512x512bb.jpg",
+      "provider": "apple_music",
+      "played_at": "2026-12-10T05:18:37.545Z"
+    },
     {
       "title": "Nawraj",
       "artist": "Lil Jhola",
@@ -83,14 +91,6 @@
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/48/7c/36/487c3668-f7a4-4b1a-e09e-c74dae124dd9/5063483578089_cover.jpg/512x512bb.jpg",
       "provider": "apple_music",
       "played_at": "2026-12-10T04:40:01.453Z"
-    },
-    {
-      "title": "Good Luck Charm",
-      "artist": "KS Makhan",
-      "album": "Good Luck Charm",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/a1/b1/48/a1b148fa-eb4f-9400-c37a-df08524d9273/mzi.nrmdfxvt.tif/512x512bb.jpg",
-      "provider": "apple_music",
-      "played_at": "2026-12-10T04:39:59.877Z"
     }
   ]
 }
