@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-11T12:46:51.235Z",
+  "last_updated": "2026-12-11T12:47:40.919Z",
   "provider": "apple_music",
   "currently_playing": {
     "title": "Tujhe Aksa Beach Ghuma Doon",
     "artist": "Wajid & Amrita Kak",
     "album": "God Tussi Great Ho (Original Motion Picture Soundtrack)",
     "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music60/v4/88/ad/ca/88adcaad-9211-babc-89e1-dc0ad1be2922/8902894626897_cover.jpg/512x512bb.jpg",
-    "is_playing": false,
-    "started_at": "2026-12-11T12:46:39.794Z",
+    "is_playing": true,
+    "started_at": "2026-12-11T12:47:30.330Z",
     "duration_ms": 249116
   },
   "recently_played": [
@@ -18,7 +18,7 @@
       "album": "God Tussi Great Ho (Original Motion Picture Soundtrack)",
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music60/v4/88/ad/ca/88adcaad-9211-babc-89e1-dc0ad1be2922/8902894626897_cover.jpg/512x512bb.jpg",
       "provider": "apple_music",
-      "played_at": "2026-12-11T12:44:58.540Z"
+      "played_at": "2026-12-11T12:47:30.330Z"
     },
     {
       "title": "Tera Mera Rishta",
