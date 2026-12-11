@@ -1,17 +1,25 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-11T13:06:36.447Z",
+  "last_updated": "2026-12-11T13:18:14.118Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "Chaiyya Chaiyya (From \"Dil Se\")",
-    "artist": "Sukhwinder Singh & Sapna Awasthi",
-    "album": "Bollywood Ishq & Dance",
-    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/33/5f/cb/335fcb77-9b2c-65cb-444c-fca3436a356b/cover.jpg/512x512bb.jpg",
+    "title": "Mera Jahan",
+    "artist": "Gajendra Verma & Kunaal Vermaa",
+    "album": "Mera Jahan - Single",
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/a9/70/da/a970dac3-4a13-f33e-ed16-ef02977ed07a/8903431643988_cover.jpg/512x512bb.jpg",
     "is_playing": true,
-    "started_at": "2026-12-11T13:06:36.234Z",
-    "duration_ms": 406896
+    "started_at": "2026-12-11T13:13:38.843Z",
+    "duration_ms": 284042
   },
   "recently_played": [
+    {
+      "title": "Mera Jahan",
+      "artist": "Gajendra Verma & Kunaal Vermaa",
+      "album": "Mera Jahan - Single",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/a9/70/da/a970dac3-4a13-f33e-ed16-ef02977ed07a/8903431643988_cover.jpg/512x512bb.jpg",
+      "provider": "apple_music",
+      "played_at": "2026-12-11T13:13:38.843Z"
+    },
     {
       "title": "Chaiyya Chaiyya (From \"Dil Se\")",
       "artist": "Sukhwinder Singh & Sapna Awasthi",
@@ -83,14 +91,6 @@
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/d5/09/a5/d509a562-b3f0-5f90-5c30-c7f9117077b1/26UM1IM21087.rgb.jpg/512x512bb.jpg",
       "provider": "apple_music",
       "played_at": "2026-12-10T18:19:29.028Z"
-    },
-    {
-      "title": "Tujhe Dekha To",
-      "artist": "Lata Mangeshkar & Kumar Sanu",
-      "album": "Dilwale Dulhania Le Jayenge (Original Motion Picture Soundtrack) [Dialogues Version]",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music62/v4/46/58/97/465897ed-fe10-e218-4cac-02c69ca36ad0/191773207717.jpg/512x512bb.jpg",
-      "provider": "apple_music",
-      "played_at": "2026-12-10T15:45:25.098Z"
     }
   ]
 }
