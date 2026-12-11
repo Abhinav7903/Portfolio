@@ -16,8 +16,11 @@ content="Abhinav Ashish, Tech Lead, Go Developer, Golang Backend, Distributed Sy
 <meta name="author" content="Abhinav Ashish">
 <meta name="robots" content="index, follow">
 <meta name="theme-color" content="#0a0a0f">
+<meta name="color-scheme" content="dark light">
 
-<link rel="canonical" href="https://abhinav7903.github.io/Portfolio/">
+<link rel="canonical" href="https://abhinavashish.in/">
+<link rel="alternate" hreflang="en" href="https://abhinavashish.in/">
+<link rel="alternate" hreflang="x-default" href="https://abhinavashish.in/">
 
 <!-- Open Graph (LinkedIn / Facebook / Discord) -->
 <meta property="og:type" content="website">
@@ -25,9 +28,9 @@ content="Abhinav Ashish, Tech Lead, Go Developer, Golang Backend, Distributed Sy
 <meta property="og:title" content="Abhinav Ashish | Tech Lead & Go Backend Developer">
 <meta property="og:description"
 content="Tech Lead and Go Backend Developer building scalable systems and distributed architectures.">
-<meta property="og:url" content="https://abhinav7903.github.io/Portfolio/">
-<meta property="og:image" content="https://abhinav7903.github.io/Portfolio/asset/og-preview.png">
-<meta property="og:image:secure_url" content="https://abhinav7903.github.io/Portfolio/asset/og-preview.png">
+<meta property="og:url" content="https://abhinavashish.in/">
+<meta property="og:image" content="https://abhinavashish.in/asset/og-preview.png">
+<meta property="og:image:secure_url" content="https://abhinavashish.in/asset/og-preview.png">
 <meta property="og:image:type" content="image/png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -40,20 +43,20 @@ content="Tech Lead and Go Backend Developer building scalable systems and distri
 <meta name="twitter:title" content="Abhinav Ashish | Tech Lead & Go Backend Developer">
 <meta name="twitter:description"
 content="Tech Lead and Go Backend Developer building scalable distributed systems.">
-<meta name="twitter:image" content="https://abhinav7903.github.io/Portfolio/asset/og-preview.png">
+<meta name="twitter:image" content="https://abhinavashish.in/asset/og-preview.png">
 <meta name="twitter:image:alt" content="Abhinav Ashish — Tech Lead & Go Backend Developer">
 <meta name="twitter:site" content="@Abhinavashish14">
 <meta name="twitter:creator" content="@Abhinavashish14">
 
 <!-- Favicon & Icons -->
-<link rel="icon" type="image/x-icon" href="asset/logo.svg">
-<link rel="apple-touch-icon" href="asset/logo.svg">
+<link rel="icon" type="image/svg+xml" href="asset/logo.svg">
+<link rel="apple-touch-icon" href="asset/apple-touch-icon.png">
+<link rel="manifest" href="manifest.webmanifest">
 
 <!-- Google Fonts & CDN Preconnect -->
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800;900&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
 
 <!-- Structured Data (JSON-LD Graph) -->
 <script type="application/ld+json">
@@ -62,40 +65,46 @@ content="Tech Lead and Go Backend Developer building scalable distributed system
   "@graph": [
     {
       "@type": "WebSite",
-      "@id": "https://abhinav7903.github.io/Portfolio/#website",
-      "url": "https://abhinav7903.github.io/Portfolio/",
+      "@id": "https://abhinavashish.in/#website",
+      "url": "https://abhinavashish.in/",
       "name": "Abhinav Ashish | Tech Lead & Go Backend Developer",
       "description": "Portfolio of Abhinav Ashish — Tech Lead specializing in Go, distributed systems, and scalable backend architecture.",
       "inLanguage": "en",
       "publisher": {
-        "@id": "https://abhinav7903.github.io/Portfolio/#person"
+        "@id": "https://abhinavashish.in/#person"
+      },
+      "potentialAction": {
+        "@type": "SearchAction",
+        "target": {
+          "@type": "EntryPoint",
+          "urlTemplate": "https://abhinavashish.in/#projects?q={search_term_string}"
+        },
+        "query-input": "required name=search_term_string"
       }
     },
     {
       "@type": "ProfilePage",
-      "@id": "https://abhinav7903.github.io/Portfolio/#profilepage",
-      "url": "https://abhinav7903.github.io/Portfolio/",
+      "@id": "https://abhinavashish.in/#profilepage",
+      "url": "https://abhinavashish.in/",
       "name": "Abhinav Ashish Portfolio",
       "isPartOf": {
-        "@id": "https://abhinav7903.github.io/Portfolio/#website"
+        "@id": "https://abhinavashish.in/#website"
       },
       "mainEntity": {
-        "@id": "https://abhinav7903.github.io/Portfolio/#person"
+        "@id": "https://abhinavashish.in/#person"
       }
     },
     {
       "@type": "Person",
-      "@id": "https://abhinav7903.github.io/Portfolio/#person",
+      "@id": "https://abhinavashish.in/#person",
       "name": "Abhinav Ashish",
       "alternateName": "Abhinav7903",
-      "url": "https://abhinav7903.github.io/Portfolio/",
-      "image": "https://abhinav7903.github.io/Portfolio/asset/og-preview.png",
+      "url": "https://abhinavashish.in/",
+      "image": "https://abhinavashish.in/asset/og-preview.png",
       "jobTitle": "Tech Lead",
       "description": "Tech Lead and Go Backend Developer building scalable systems and distributed architectures.",
       "worksFor": {
-        "@type": "Organization",
-        "name": "Hornet Decentratech Pvt Ltd",
-        "url": "https://hornettechnology.in/"
+        "@id": "https://abhinavashish.in/#organization"
       },
       "sameAs": [
         "https://github.com/Abhinav7903",
@@ -114,21 +123,55 @@ content="Tech Lead and Go Backend Developer building scalable distributed system
         "WebSockets",
         "System Design"
       ]
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://abhinavashish.in/#organization",
+      "name": "Hornet Decentratech Pvt Ltd",
+      "url": "https://hornettechnology.in/",
+      "logo": "https://abhinavashish.in/asset/logo.svg",
+      "sameAs": [
+        "https://github.com/HornetDecentratech",
+        "https://www.linkedin.com/company/hornet-decentratech"
+      ]
+    },
+    {
+      "@type": "WebApplication",
+      "@id": "https://app.abhinavashish.in/#webapp",
+      "name": "Abhinav Ashish — Cool Portfolio Mode",
+      "description": "Interactive terminal-style portfolio with animated visualizations and easter eggs.",
+      "url": "https://app.abhinavashish.in/",
+      "applicationCategory": "DeveloperApplication",
+      "operatingSystem": "Web",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "author": {
+        "@id": "https://abhinavashish.in/#person"
+      },
+      "isPartOf": {
+        "@id": "https://abhinavashish.in/#website"
+      }
     }
   ]
 }
 </script>
 
-  <!-- Icons -->
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <!-- Icons (self-hosted subset, ~11 KB instead of a 300 KB font + CSS) -->
+  <link rel="stylesheet" href="css/fontawesome-subset.css">
 
   <link rel="stylesheet" href="css/style.css">
   <link rel="stylesheet" href="css/magic.css">
   <link rel="stylesheet" href="css/night.css">
   <link rel="stylesheet" href="css/easter-egg.css">
+  <link rel="stylesheet" href="css/extras.css">
 
 </head>
 <body>
+
+  <a class="skip-link" href="#main-content">Skip to content</a>
 
   <!-- Ambient Background -->
   <div class="ambient-bg">
@@ -157,7 +200,7 @@ content="Tech Lead and Go Backend Developer building scalable distributed system
       </ul>
 
       <div class="nav-actions">
-        <a href="https://app.abhinavashish4.workers.dev" class="mode-toggle" id="mode-toggle" title="Switch to Cool Portfolio">
+        <a href="https://app.abhinavashish.in/" class="mode-toggle" id="mode-toggle" title="Switch to Cool Portfolio">
           <span class="mode-label mode-label-classic">Classic</span>
           <div class="mode-switch">
             <div class="mode-switch-knob"></div>
@@ -177,7 +220,7 @@ content="Tech Lead and Go Backend Developer building scalable distributed system
   <!-- Mobile nav -->
   <div class="nav-overlay" id="nav-overlay"></div>
   <div class="nav-menu" id="nav-menu">
-    <button class="close-btn" id="close-btn"><i class="fas fa-times"></i></button>
+    <button class="close-btn" id="close-btn" aria-label="Close menu"><i class="fas fa-times" aria-hidden="true"></i></button>
     <ul class="nav-list">
       <li><a href="#hero"       class="nav-link nav-link-m" data-section="hero">Home</a></li>
       <li><a href="#about"      class="nav-link nav-link-m" data-section="about">About</a></li>
@@ -204,7 +247,7 @@ content="Tech Lead and Go Backend Developer building scalable distributed system
     </div>
   </div>
 
-  <main>
+  <main id="main-content" tabindex="-1">
 
 <!-- ═══════════════ HERO ═══════════════ -->
 <section class="hero section" id="hero">
@@ -264,12 +307,12 @@ content="Tech Lead and Go Backend Developer building scalable distributed system
           </div>
 
           <div class="hero-stat">
-            <span class="hs-num">1+</span>
+            <span class="hs-num" id="stat-years">2+</span>
             <span class="hs-label">Years Experience</span>
           </div>
 
           <div class="hero-stat">
-            <span class="hs-num">10+</span>
+            <span class="hs-num" id="stat-tech">10+</span>
             <span class="hs-label">Technologies</span>
           </div>
         </div>
@@ -706,6 +749,34 @@ content="Tech Lead and Go Backend Developer building scalable distributed system
       </div>
     </section>
 
+    <!-- ═══════════════ NOW ═══════════════ -->
+    <section class="section now-section" id="now" aria-label="Current status">
+      <div class="container">
+        <div class="now-strip" data-reveal>
+          <div class="now-cell">
+            <div class="now-k"><i class="fas fa-circle-nodes"></i> Currently</div>
+            <div class="now-v">Tech Lead @ Hornet Decentratech
+              <small>architecture, blockchain infra, OSINT tooling</small>
+            </div>
+          </div>
+          <div class="now-cell">
+            <div class="now-k"><i class="fas fa-clock"></i> Local time</div>
+            <div class="now-v now-live" id="now-clock">—</div>
+            <small class="now-monogram">Kolkata, India · UTC+5:30</small>
+          </div>
+          <div class="now-cell">
+            <div class="now-k"><i class="fas fa-bolt"></i> Availability</div>
+            <div class="now-v">Open to hard problems
+              <small>backend · distributed systems · consulting</small>
+            </div>
+          </div>
+        </div>
+        <div class="gh-strip" id="gh-activity" aria-live="polite">
+          <span><span class="gh-dot"></span>Checking GitHub…</span>
+        </div>
+      </div>
+    </section>
+
     <!-- ═══════════════ CONTACT ═══════════════ -->
     <section class="section contact-section" id="contact">
       <div class="contact-bg-grid"></div>
@@ -896,11 +967,16 @@ content="Tech Lead and Go Backend Developer building scalable distributed system
       <!-- ── Row 2: Bottom bar ── -->
       <div class="fv2-bottom">
         <p class="fv2-copy">
-          © 2026 Abhinav Ashish.
+          © <span id="copy-year">2026</span> Abhinav Ashish.
         </p>
-        <a href="asset/Abhinav.pdf" target="_blank" rel="noopener noreferrer" class="fv2-resume-btn">
-          <i class="fas fa-file-arrow-down"></i> Resume
-        </a>
+        <div class="fv2-bottom-actions">
+          <button type="button" class="fv2-link install-btn" id="install-btn">
+            <i class="fas fa-download"></i> Install app
+          </button>
+          <a href="asset/Abhinav.pdf" target="_blank" rel="noopener noreferrer" class="fv2-resume-btn">
+            <i class="fas fa-file-arrow-down"></i> Resume
+          </a>
+        </div>
       </div>
 
     </div>
@@ -1008,5 +1084,6 @@ content="Tech Lead and Go Backend Developer building scalable distributed system
   <script src="js/magic.js" defer></script>
   <script src="js/night.js" defer></script>
   <script src="js/easter-egg.js" defer></script>
+  <script src="js/extras.js" defer></script>
 </body>
 </html>
