@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-11T12:38:42.297Z",
+  "last_updated": "2026-12-11T12:43:54.192Z",
   "provider": "apple_music",
   "currently_playing": {
     "title": "Tera Mera Rishta",
     "artist": "Pritam & Mustafa Zahid",
     "album": "Awarapan (Original Motion Picture Soundtrack)",
     "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/9d/e5/30/9de5309c-695d-860b-86aa-98d79800d6bb/5054197132803.jpg/512x512bb.jpg",
-    "is_playing": true,
+    "is_playing": false,
     "started_at": "2026-12-11T12:38:32.835Z",
     "duration_ms": 347000
   },
