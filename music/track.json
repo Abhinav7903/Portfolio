@@ -1,16 +1,7 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-11T13:46:49.151Z",
+  "last_updated": "2026-12-11T14:00:30.827Z",
   "provider": "apple_music",
-  "currently_playing": {
-    "title": "O'meri Laila",
-    "artist": "Atif Aslam & Jyotica Tangri",
-    "album": "Laila Majnu (Original Motion Picture Soundtrack)",
-    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/f7/40/79/f7407915-3efe-7888-8777-ab4ac8de9537/8718857671459.png/512x512bb.jpg",
-    "is_playing": false,
-    "started_at": "2026-12-11T13:46:39.490Z",
-    "duration_ms": 281903
-  },
   "recently_played": [
     {
       "title": "O'meri Laila",
