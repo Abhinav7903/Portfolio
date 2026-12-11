@@ -1,17 +1,25 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-11T14:36:27.261Z",
+  "last_updated": "2026-12-11T14:42:16.392Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "Saathiya",
-    "artist": "Sonu Nigam",
-    "album": "Saathiya (Original Motion Picture Soundtrack)",
-    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/5e/71/f5/5e71f586-3e35-e7c8-f4c6-46006b4d3a88/Saathiya.jpg/512x512bb.jpg",
+    "title": "Lost In Love (feat. Shahid Hussain)",
+    "artist": "Humnava, Zain Zohaib & Damsaaz",
+    "album": "Humnava  Season 1 | Hunza",
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/09/a7/9d/09a79dc7-0a13-104c-1ae9-02ae14802be1/1200214669966.jpg/512x512bb.jpg",
     "is_playing": true,
-    "started_at": "2026-12-11T14:36:16.990Z",
-    "duration_ms": 357000
+    "started_at": "2026-12-11T14:42:16.275Z",
+    "duration_ms": 499767
   },
   "recently_played": [
+    {
+      "title": "Lost In Love (feat. Shahid Hussain)",
+      "artist": "Humnava, Zain Zohaib & Damsaaz",
+      "album": "Humnava  Season 1 | Hunza",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/09/a7/9d/09a79dc7-0a13-104c-1ae9-02ae14802be1/1200214669966.jpg/512x512bb.jpg",
+      "provider": "apple_music",
+      "played_at": "2026-12-11T14:42:16.275Z"
+    },
     {
       "title": "Saathiya",
       "artist": "Sonu Nigam",
@@ -83,14 +91,6 @@
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/3d/4a/2d/3d4a2ddf-2f97-6e35-0828-f1a573f74915/840780181199.png/512x512bb.jpg",
       "provider": "apple_music",
       "played_at": "2026-12-11T12:59:48.627Z"
-    },
-    {
-      "title": "To Chalun",
-      "artist": "Roop Kumar Rathod",
-      "album": "Border (Original Motion Picture Soundtrack)",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/d7/20/98/d720985d-12f8-c7d2-73e5-5f2f16249de9/cover.jpg/512x512bb.jpg",
-      "provider": "apple_music",
-      "played_at": "2026-12-11T12:58:50.495Z"
     }
   ]
 }
