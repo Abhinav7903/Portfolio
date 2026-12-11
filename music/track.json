@@ -1,17 +1,25 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-11T15:07:43.540Z",
+  "last_updated": "2026-12-11T15:46:39.901Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "Tere Naina",
-    "artist": "Shankar Ehsaan Loy & Shafqat Amanat Ali",
-    "album": "My Name Is Khan (Original Motion Picture Soundtrack) [Deluxe Edition]",
-    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/11/c3/2d/11c32de2-54dd-492e-d63b-0f9bcc930ba4/196872318975.jpg/512x512bb.jpg",
-    "is_playing": false,
-    "started_at": "2026-12-11T14:59:27.259Z",
-    "duration_ms": 278585
+    "title": "Arziyan (From \"Delhi-6\")",
+    "artist": "Javed Ali & Kailash Kher",
+    "album": "Hits Of A.R. Rahman",
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/12/00/d2/1200d257-27ba-53c4-10f2-abde8475efcd/8903431051332_cover.jpg/512x512bb.jpg",
+    "is_playing": true,
+    "started_at": "2026-12-11T15:45:05.829Z",
+    "duration_ms": 519283
   },
   "recently_played": [
+    {
+      "title": "Arziyan (From \"Delhi-6\")",
+      "artist": "Javed Ali & Kailash Kher",
+      "album": "Hits Of A.R. Rahman",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/12/00/d2/1200d257-27ba-53c4-10f2-abde8475efcd/8903431051332_cover.jpg/512x512bb.jpg",
+      "provider": "apple_music",
+      "played_at": "2026-12-11T15:45:05.829Z"
+    },
     {
       "title": "Tere Naina",
       "artist": "Shankar Ehsaan Loy & Shafqat Amanat Ali",
@@ -83,14 +91,6 @@
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/96/d5/90/96d59055-ad7b-0ffe-01d0-78366efe19b3/5059580320430_cover.jpg/512x512bb.jpg",
       "provider": "apple_music",
       "played_at": "2026-12-11T13:18:20.204Z"
-    },
-    {
-      "title": "Mera Jahan",
-      "artist": "Gajendra Verma & Kunaal Vermaa",
-      "album": "Mera Jahan - Single",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/a9/70/da/a970dac3-4a13-f33e-ed16-ef02977ed07a/8903431643988_cover.jpg/512x512bb.jpg",
-      "provider": "apple_music",
-      "played_at": "2026-12-11T13:13:38.843Z"
     }
   ]
 }
