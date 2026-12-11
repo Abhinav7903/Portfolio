@@ -1,16 +1,7 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-11T11:55:29.988Z",
+  "last_updated": "2026-12-11T11:55:34.673Z",
   "provider": "apple_music",
-  "currently_playing": {
-    "title": "Sanam Re",
-    "artist": "Mithoon & Arijit Singh",
-    "album": "Sanam Re (Original Motion Picture Soundtrack)",
-    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/fe/1d/e4/fe1de42c-cc56-cd1d-fd40-339bbfa8f0f3/8902894357647_cover.jpg/512x512bb.jpg",
-    "is_playing": false,
-    "started_at": "2026-12-11T11:55:29.689Z",
-    "duration_ms": 312598
-  },
   "recently_played": [
     {
       "title": "Pal Pal Dil Ke Paas (From \"Blackmail\")",
