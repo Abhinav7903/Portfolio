@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-11T15:00:18.188Z",
+  "last_updated": "2026-12-11T15:07:43.540Z",
   "provider": "apple_music",
   "currently_playing": {
     "title": "Tere Naina",
     "artist": "Shankar Ehsaan Loy & Shafqat Amanat Ali",
     "album": "My Name Is Khan (Original Motion Picture Soundtrack) [Deluxe Edition]",
     "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/11/c3/2d/11c32de2-54dd-492e-d63b-0f9bcc930ba4/196872318975.jpg/512x512bb.jpg",
-    "is_playing": true,
+    "is_playing": false,
     "started_at": "2026-12-11T14:59:27.259Z",
     "duration_ms": 278585
   },
