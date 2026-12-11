@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-11T18:56:13.875Z",
+  "last_updated": "2026-12-11T18:57:55.278Z",
   "provider": "apple_music",
   "currently_playing": {
     "title": "Dooron Dooron",
@@ -8,10 +8,18 @@
     "album": "Dooron Dooron - Single",
     "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/25/d1/ba/25d1ba06-be03-e3d4-483a-46e1c8152e42/cover.jpg/512x512bb.jpg",
     "is_playing": false,
-    "started_at": "2026-12-11T18:56:03.419Z",
-    "duration_ms": 215990
+    "started_at": "2026-12-11T18:57:44.833Z",
+    "duration_ms": 215946
   },
   "recently_played": [
+    {
+      "title": "Dooron Dooron",
+      "artist": "Paresh Pahuja, Shiv Tandan & Meghdeep Bose",
+      "album": "Dooron Dooron - Single",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/25/d1/ba/25d1ba06-be03-e3d4-483a-46e1c8152e42/cover.jpg/512x512bb.jpg",
+      "provider": "apple_music",
+      "played_at": "2026-12-11T18:57:44.833Z"
+    },
     {
       "title": "Arz Kiya Hai  Coke Studio Bharat",
       "artist": "Anuv Jain",
@@ -83,14 +91,6 @@
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/f7/40/79/f7407915-3efe-7888-8777-ab4ac8de9537/8718857671459.png/512x512bb.jpg",
       "provider": "apple_music",
       "played_at": "2026-12-11T14:36:16.590Z"
-    },
-    {
-      "title": "Mohabbat Zindagi (feat. Mikey McCleary)",
-      "artist": "Lucky Ali",
-      "album": "Subah Ke Taare (feat. Mikey McCleary)",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/67/d5/e9/67d5e94e-a5f2-c0be-ce43-2d3c5855617f/cover.jpg/512x512bb.jpg",
-      "provider": "apple_music",
-      "played_at": "2026-12-11T13:29:37.417Z"
     }
   ]
 }
