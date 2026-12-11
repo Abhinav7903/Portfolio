@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-11T14:04:08.895Z",
+  "last_updated": "2026-12-11T14:09:30.886Z",
   "provider": "apple_music",
   "currently_playing": {
     "title": "O'meri Laila",
@@ -8,7 +8,7 @@
     "album": "Laila Majnu (Original Motion Picture Soundtrack)",
     "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/f7/40/79/f7407915-3efe-7888-8777-ab4ac8de9537/8718857671459.png/512x512bb.jpg",
     "is_playing": false,
-    "started_at": "2026-12-11T14:03:58.235Z",
+    "started_at": "2026-12-11T14:09:19.719Z",
     "duration_ms": 281903
   },
   "recently_played": [
