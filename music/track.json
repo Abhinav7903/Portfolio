@@ -1,17 +1,33 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-11T15:53:15.656Z",
+  "last_updated": "2026-12-11T16:04:34.409Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "Arziyan (From \"Delhi-6\")",
-    "artist": "Javed Ali & Kailash Kher",
-    "album": "Hits Of A.R. Rahman",
-    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/12/00/d2/1200d257-27ba-53c4-10f2-abde8475efcd/8903431051332_cover.jpg/512x512bb.jpg",
-    "is_playing": false,
-    "started_at": "2026-12-11T15:45:05.829Z",
-    "duration_ms": 519283
+    "title": "Arz Kiya Hai  Coke Studio Bharat",
+    "artist": "Anuv Jain",
+    "album": "Arz Kiya Hai - Coke Studio Bharat - Single",
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/02/e7/77/02e77709-a5f6-5470-9e5b-70a0d6ff45ed/25UM1IM13936.rgb.jpg/512x512bb.jpg",
+    "is_playing": true,
+    "started_at": "2026-12-11T16:04:34.201Z",
+    "duration_ms": 294543
   },
   "recently_played": [
+    {
+      "title": "Arz Kiya Hai  Coke Studio Bharat",
+      "artist": "Anuv Jain",
+      "album": "Arz Kiya Hai - Coke Studio Bharat - Single",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/02/e7/77/02e77709-a5f6-5470-9e5b-70a0d6ff45ed/25UM1IM13936.rgb.jpg/512x512bb.jpg",
+      "provider": "apple_music",
+      "played_at": "2026-12-11T16:04:34.201Z"
+    },
+    {
+      "title": "Kaise Hua",
+      "artist": "Vishal Mishra",
+      "album": "Kabir Singh (Original Motion Picture Soundtrack)",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/f6/70/84/f6708434-0123-ff36-0ac3-7401e8cf0f94/8902894360807_cover.jpg/512x512bb.jpg",
+      "provider": "apple_music",
+      "played_at": "2026-12-11T16:00:41.014Z"
+    },
     {
       "title": "Arziyan (From \"Delhi-6\")",
       "artist": "Javed Ali & Kailash Kher",
@@ -75,22 +91,6 @@
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/67/d5/e9/67d5e94e-a5f2-c0be-ce43-2d3c5855617f/cover.jpg/512x512bb.jpg",
       "provider": "apple_music",
       "played_at": "2026-12-11T13:29:37.417Z"
-    },
-    {
-      "title": "Saajna",
-      "artist": "Falak Shabbir",
-      "album": "I, Me Aur Main (Original Motion Picture Soundtrack)",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/d0/41/c5/d041c5aa-5a92-dce9-f023-2f5c38f6a237/8902894352468_cover.jpg/512x512bb.jpg",
-      "provider": "apple_music",
-      "played_at": "2026-12-11T13:22:23.097Z"
-    },
-    {
-      "title": "Aa Jao",
-      "artist": "Rudra Kaintura",
-      "album": "Aa Jao - Single",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/96/d5/90/96d59055-ad7b-0ffe-01d0-78366efe19b3/5059580320430_cover.jpg/512x512bb.jpg",
-      "provider": "apple_music",
-      "played_at": "2026-12-11T13:18:20.204Z"
     }
   ]
 }
