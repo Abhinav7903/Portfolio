@@ -1,17 +1,25 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-11T14:55:25.559Z",
+  "last_updated": "2026-12-11T15:00:18.188Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "Taaron Se",
-    "artist": "Arpit Bala, A.O.D., Angad Virk & Karan Kanchan",
-    "album": "Keychain Laalu",
-    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/a8/a4/cf/a8a4cfa5-ac8b-922a-1f5e-7d10c7cedf49/8721465049237.jpg/512x512bb.jpg",
+    "title": "Tere Naina",
+    "artist": "Shankar Ehsaan Loy & Shafqat Amanat Ali",
+    "album": "My Name Is Khan (Original Motion Picture Soundtrack) [Deluxe Edition]",
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/11/c3/2d/11c32de2-54dd-492e-d63b-0f9bcc930ba4/196872318975.jpg/512x512bb.jpg",
     "is_playing": true,
-    "started_at": "2026-12-11T14:55:04.567Z",
-    "duration_ms": 267186
+    "started_at": "2026-12-11T14:59:27.259Z",
+    "duration_ms": 278585
   },
   "recently_played": [
+    {
+      "title": "Tere Naina",
+      "artist": "Shankar Ehsaan Loy & Shafqat Amanat Ali",
+      "album": "My Name Is Khan (Original Motion Picture Soundtrack) [Deluxe Edition]",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/11/c3/2d/11c32de2-54dd-492e-d63b-0f9bcc930ba4/196872318975.jpg/512x512bb.jpg",
+      "provider": "apple_music",
+      "played_at": "2026-12-11T14:59:27.259Z"
+    },
     {
       "title": "Taaron Se",
       "artist": "Arpit Bala, A.O.D., Angad Virk & Karan Kanchan",
@@ -83,14 +91,6 @@
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/a9/70/da/a970dac3-4a13-f33e-ed16-ef02977ed07a/8903431643988_cover.jpg/512x512bb.jpg",
       "provider": "apple_music",
       "played_at": "2026-12-11T13:13:38.843Z"
-    },
-    {
-      "title": "Chaiyya Chaiyya (From \"Dil Se\")",
-      "artist": "Sukhwinder Singh & Sapna Awasthi",
-      "album": "Bollywood Ishq & Dance",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/33/5f/cb/335fcb77-9b2c-65cb-444c-fca3436a356b/cover.jpg/512x512bb.jpg",
-      "provider": "apple_music",
-      "played_at": "2026-12-11T13:06:36.234Z"
     }
   ]
 }
