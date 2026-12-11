@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-11T17:39:50.405Z",
+  "last_updated": "2026-12-11T18:38:58.634Z",
   "provider": "apple_music",
   "currently_playing": {
     "title": "Arz Kiya Hai  Coke Studio Bharat",
@@ -18,7 +18,7 @@
       "album": "Arz Kiya Hai - Coke Studio Bharat - Single",
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/02/e7/77/02e77709-a5f6-5470-9e5b-70a0d6ff45ed/25UM1IM13936.rgb.jpg/512x512bb.jpg",
       "provider": "apple_music",
-      "played_at": "2026-12-11T16:04:34.201Z"
+      "played_at": "2026-12-11T18:29:31.060Z"
     },
     {
       "title": "Kaise Hua",
