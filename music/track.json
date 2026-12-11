@@ -1,24 +1,32 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-11T14:09:30.886Z",
+  "last_updated": "2026-12-11T14:36:27.261Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "O'meri Laila",
-    "artist": "Atif Aslam & Jyotica Tangri",
-    "album": "Laila Majnu (Original Motion Picture Soundtrack)",
-    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/f7/40/79/f7407915-3efe-7888-8777-ab4ac8de9537/8718857671459.png/512x512bb.jpg",
-    "is_playing": false,
-    "started_at": "2026-12-11T14:09:19.719Z",
-    "duration_ms": 281903
+    "title": "Saathiya",
+    "artist": "Sonu Nigam",
+    "album": "Saathiya (Original Motion Picture Soundtrack)",
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/5e/71/f5/5e71f586-3e35-e7c8-f4c6-46006b4d3a88/Saathiya.jpg/512x512bb.jpg",
+    "is_playing": true,
+    "started_at": "2026-12-11T14:36:16.990Z",
+    "duration_ms": 357000
   },
   "recently_played": [
+    {
+      "title": "Saathiya",
+      "artist": "Sonu Nigam",
+      "album": "Saathiya (Original Motion Picture Soundtrack)",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/5e/71/f5/5e71f586-3e35-e7c8-f4c6-46006b4d3a88/Saathiya.jpg/512x512bb.jpg",
+      "provider": "apple_music",
+      "played_at": "2026-12-11T14:36:16.990Z"
+    },
     {
       "title": "O'meri Laila",
       "artist": "Atif Aslam & Jyotica Tangri",
       "album": "Laila Majnu (Original Motion Picture Soundtrack)",
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/f7/40/79/f7407915-3efe-7888-8777-ab4ac8de9537/8718857671459.png/512x512bb.jpg",
       "provider": "apple_music",
-      "played_at": "2026-12-11T13:30:59.925Z"
+      "played_at": "2026-12-11T14:36:16.590Z"
     },
     {
       "title": "Mohabbat Zindagi (feat. Mikey McCleary)",
@@ -83,14 +91,6 @@
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/d7/20/98/d720985d-12f8-c7d2-73e5-5f2f16249de9/cover.jpg/512x512bb.jpg",
       "provider": "apple_music",
       "played_at": "2026-12-11T12:58:50.495Z"
-    },
-    {
-      "title": "Locha-E-Ulfat (From \"2 States\")",
-      "artist": "Benny Dayal",
-      "album": "The Shankar-Ehsaan-Loy Collection",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/31/2e/6c/312e6c7a-6e08-be70-4f5c-f582ffc6cee7/8903431029799_cover.jpg/512x512bb.jpg",
-      "provider": "apple_music",
-      "played_at": "2026-12-11T12:54:03.771Z"
     }
   ]
 }
