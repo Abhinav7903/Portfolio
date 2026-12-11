@@ -1,17 +1,25 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-11T14:50:19.063Z",
+  "last_updated": "2026-12-11T14:55:25.559Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "Rishte Naate",
-    "artist": "Rahat Fateh Ali Khan & Suzanne Demello",
-    "album": "De Dana Dan (Original Motion Picture Soundtrack)",
-    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/5f/2b/f6/5f2bf617-678d-b4b8-3556-e802f0910be9/cover.jpg/512x512bb.jpg",
+    "title": "Taaron Se",
+    "artist": "Arpit Bala, A.O.D., Angad Virk & Karan Kanchan",
+    "album": "Keychain Laalu",
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/a8/a4/cf/a8a4cfa5-ac8b-922a-1f5e-7d10c7cedf49/8721465049237.jpg/512x512bb.jpg",
     "is_playing": true,
-    "started_at": "2026-12-11T14:50:18.870Z",
-    "duration_ms": 286634
+    "started_at": "2026-12-11T14:55:04.567Z",
+    "duration_ms": 267186
   },
   "recently_played": [
+    {
+      "title": "Taaron Se",
+      "artist": "Arpit Bala, A.O.D., Angad Virk & Karan Kanchan",
+      "album": "Keychain Laalu",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/a8/a4/cf/a8a4cfa5-ac8b-922a-1f5e-7d10c7cedf49/8721465049237.jpg/512x512bb.jpg",
+      "provider": "apple_music",
+      "played_at": "2026-12-11T14:55:04.567Z"
+    },
     {
       "title": "Rishte Naate",
       "artist": "Rahat Fateh Ali Khan & Suzanne Demello",
@@ -83,14 +91,6 @@
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/33/5f/cb/335fcb77-9b2c-65cb-444c-fca3436a356b/cover.jpg/512x512bb.jpg",
       "provider": "apple_music",
       "played_at": "2026-12-11T13:06:36.234Z"
-    },
-    {
-      "title": "Tu Aashiqui Hai",
-      "artist": "Vishal & Shekhar & KK",
-      "album": "Jhankaar Beats (Original Motion Picture Soundtrack)",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music49/v4/4c/06/48/4c0648b0-bbb0-8215-2cf0-2acd51b2880a/886445784718.jpg/512x512bb.jpg",
-      "provider": "apple_music",
-      "played_at": "2026-12-11T13:00:31.288Z"
     }
   ]
 }
