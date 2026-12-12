@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-12T08:08:44.421Z",
+  "last_updated": "2026-12-12T08:09:40.817Z",
   "provider": "apple_music",
   "currently_playing": {
     "title": "Alag Aasmaan",
     "artist": "Anuv Jain",
     "album": "Alag Aasmaan - Single",
     "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/fe/3e/8b/fe3e8be2-dc7d-92e0-827c-dda09361f21d/23UM1IM18353.rgb.jpg/512x512bb.jpg",
-    "is_playing": true,
-    "started_at": "2026-12-12T08:08:32.653Z",
+    "is_playing": false,
+    "started_at": "2026-12-12T08:09:30.627Z",
     "duration_ms": 212793
   },
   "recently_played": [
