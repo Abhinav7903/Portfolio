@@ -1,17 +1,25 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-12T08:53:34.627Z",
+  "last_updated": "2026-12-12T08:57:33.922Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "Farebi",
-    "artist": "Chaar Diwaari & Raftaar",
-    "album": "Farebi - Single",
-    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/59/5f/46/595f463b-6a56-c00e-8479-849da888e656/25UMGIM57295.rgb.jpg/512x512bb.jpg",
+    "title": "faaslein",
+    "artist": "HighOnWater & sufr",
+    "album": "2 antra - Single",
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/02/53/ff/0253ff59-8339-08d7-04f3-12d0c32a471b/8720765356083.jpg/512x512bb.jpg",
     "is_playing": true,
-    "started_at": "2026-12-12T08:53:24.284Z",
-    "duration_ms": 234719
+    "started_at": "2026-12-12T08:57:23.593Z",
+    "duration_ms": 184659
   },
   "recently_played": [
+    {
+      "title": "faaslein",
+      "artist": "HighOnWater & sufr",
+      "album": "2 antra - Single",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/02/53/ff/0253ff59-8339-08d7-04f3-12d0c32a471b/8720765356083.jpg/512x512bb.jpg",
+      "provider": "apple_music",
+      "played_at": "2026-12-12T08:57:23.593Z"
+    },
     {
       "title": "Farebi",
       "artist": "Chaar Diwaari & Raftaar",
@@ -83,14 +91,6 @@
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music71/v4/9f/ba/f7/9fbaf786-cc99-3c66-76a5-798d4a271938/8902894153461_cover.jpg/512x512bb.jpg",
       "provider": "apple_music",
       "played_at": "2026-12-12T08:17:13.428Z"
-    },
-    {
-      "title": "Tu Hi Das De (feat. Mickey Singh)",
-      "artist": "Tedi Pagg & Simar Panag",
-      "album": "Tu Hi Das De (feat. Mickey Singh) - Single",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/84/6f/12/846f126f-d05e-166e-2379-132dd21ca8a0/cover.jpg/512x512bb.jpg",
-      "provider": "apple_music",
-      "played_at": "2026-12-12T08:17:13.381Z"
     }
   ]
 }
