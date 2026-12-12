@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-12T04:03:55.539Z",
+  "last_updated": "2026-12-12T04:15:31.896Z",
   "provider": "apple_music",
   "currently_playing": {
     "title": "Dope Shope",
     "artist": "Yo Yo Honey Singh & Deep Money",
     "album": "International Villager",
     "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/69/1a/1e/691a1ec2-cae5-4923-4a43-72b1155c004f/8902633269552.jpg/512x512bb.jpg",
-    "is_playing": true,
+    "is_playing": false,
     "started_at": "2026-12-12T04:03:45.285Z",
     "duration_ms": 193655
   },
