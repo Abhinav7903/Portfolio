@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-12T09:00:35.431Z",
+  "last_updated": "2026-12-12T09:21:48.732Z",
   "provider": "apple_music",
   "currently_playing": {
     "title": "Maharani (feat. Arpit Bala & ReVo LEKHAK)",
     "artist": "Karun & Lambo Drive",
     "album": "Qabool Hai (Deluxe)",
     "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/79/49/2c/79492c7e-4145-a96f-ffd1-9220e2ea5666/cover.jpg/512x512bb.jpg",
-    "is_playing": true,
-    "started_at": "2026-12-12T09:00:25.206Z",
+    "is_playing": false,
+    "started_at": "2026-12-12T09:21:48.154Z",
     "duration_ms": 389624
   },
   "recently_played": [
