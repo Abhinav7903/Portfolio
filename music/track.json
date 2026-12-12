@@ -1,15 +1,15 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-12T12:12:11.598Z",
+  "last_updated": "2026-12-12T12:20:18.793Z",
   "provider": "apple_music",
   "currently_playing": {
     "title": "Kinna Sohna Tainu",
     "artist": "Nusrat Fateh Ali Khan",
     "album": "Mehfil by Nusrat Fateh Ali Khan, Vol. 3",
     "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/55/65/1d/55651df4-9cff-fef9-570f-268f0a607f2d/199538861792.jpg/512x512bb.jpg",
-    "is_playing": true,
-    "started_at": "2026-12-12T12:12:00.867Z",
-    "duration_ms": 578000
+    "is_playing": false,
+    "started_at": "2026-12-12T12:20:07.244Z",
+    "duration_ms": 578243
   },
   "recently_played": [
     {
