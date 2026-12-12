@@ -1,16 +1,7 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-12T06:40:16.058Z",
+  "last_updated": "2026-12-12T06:55:39.779Z",
   "provider": "apple_music",
-  "currently_playing": {
-    "title": "Doorie",
-    "artist": "Atif Aslam",
-    "album": "Doorie",
-    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/b3/ee/06/b3ee06b8-b90f-af94-543f-cf5df81a1142/8901854004799.jpg/512x512bb.jpg",
-    "is_playing": false,
-    "started_at": "2026-12-12T06:40:14.513Z",
-    "duration_ms": 290000
-  },
   "recently_played": [
     {
       "title": "Doorie",
