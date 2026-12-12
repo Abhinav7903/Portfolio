@@ -1,17 +1,25 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-12T08:50:24.438Z",
+  "last_updated": "2026-12-12T08:53:34.627Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "Top Fella",
-    "artist": "Karan Aujla & MXRCI",
-    "album": "Top Fella - Single",
-    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/5e/a0/99/5ea09980-2f57-46e8-9c66-a4c6986615aa/5063960832499_cover.jpg/512x512bb.jpg",
+    "title": "Farebi",
+    "artist": "Chaar Diwaari & Raftaar",
+    "album": "Farebi - Single",
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/59/5f/46/595f463b-6a56-c00e-8479-849da888e656/25UMGIM57295.rgb.jpg/512x512bb.jpg",
     "is_playing": true,
-    "started_at": "2026-12-12T08:50:13.963Z",
-    "duration_ms": 201125
+    "started_at": "2026-12-12T08:53:24.284Z",
+    "duration_ms": 234719
   },
   "recently_played": [
+    {
+      "title": "Farebi",
+      "artist": "Chaar Diwaari & Raftaar",
+      "album": "Farebi - Single",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/59/5f/46/595f463b-6a56-c00e-8479-849da888e656/25UMGIM57295.rgb.jpg/512x512bb.jpg",
+      "provider": "apple_music",
+      "played_at": "2026-12-12T08:53:24.284Z"
+    },
     {
       "title": "Top Fella",
       "artist": "Karan Aujla & MXRCI",
@@ -83,14 +91,6 @@
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/84/6f/12/846f126f-d05e-166e-2379-132dd21ca8a0/cover.jpg/512x512bb.jpg",
       "provider": "apple_music",
       "played_at": "2026-12-12T08:17:13.381Z"
-    },
-    {
-      "title": "Alag Aasmaan",
-      "artist": "Anuv Jain",
-      "album": "Alag Aasmaan - Single",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/fe/3e/8b/fe3e8be2-dc7d-92e0-827c-dda09361f21d/23UM1IM18353.rgb.jpg/512x512bb.jpg",
-      "provider": "apple_music",
-      "played_at": "2026-12-12T08:08:32.653Z"
     }
   ]
 }
