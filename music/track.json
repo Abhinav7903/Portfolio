@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-12T04:15:31.896Z",
+  "last_updated": "2026-12-12T04:34:48.060Z",
   "provider": "apple_music",
   "currently_playing": {
     "title": "Dope Shope",
@@ -8,7 +8,7 @@
     "album": "International Villager",
     "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/69/1a/1e/691a1ec2-cae5-4923-4a43-72b1155c004f/8902633269552.jpg/512x512bb.jpg",
     "is_playing": false,
-    "started_at": "2026-12-12T04:03:45.285Z",
+    "started_at": "2026-12-12T04:30:00.678Z",
     "duration_ms": 193655
   },
   "recently_played": [
