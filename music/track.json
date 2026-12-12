@@ -1,17 +1,25 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-12T08:45:17.184Z",
+  "last_updated": "2026-12-12T08:50:24.438Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "Pata Chalgea",
-    "artist": "Imran Khan",
-    "album": "Pata Chalgea - Single",
-    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/32/6e/f7/326ef77f-7ef9-828c-09cd-0b80b2759c93/cover.jpg/512x512bb.jpg",
+    "title": "Top Fella",
+    "artist": "Karan Aujla & MXRCI",
+    "album": "Top Fella - Single",
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/5e/a0/99/5ea09980-2f57-46e8-9c66-a4c6986615aa/5063960832499_cover.jpg/512x512bb.jpg",
     "is_playing": true,
-    "started_at": "2026-12-12T08:45:06.571Z",
-    "duration_ms": 285233
+    "started_at": "2026-12-12T08:50:13.963Z",
+    "duration_ms": 201125
   },
   "recently_played": [
+    {
+      "title": "Top Fella",
+      "artist": "Karan Aujla & MXRCI",
+      "album": "Top Fella - Single",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/5e/a0/99/5ea09980-2f57-46e8-9c66-a4c6986615aa/5063960832499_cover.jpg/512x512bb.jpg",
+      "provider": "apple_music",
+      "played_at": "2026-12-12T08:50:13.963Z"
+    },
     {
       "title": "Pata Chalgea",
       "artist": "Imran Khan",
@@ -83,14 +91,6 @@
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/fe/3e/8b/fe3e8be2-dc7d-92e0-827c-dda09361f21d/23UM1IM18353.rgb.jpg/512x512bb.jpg",
       "provider": "apple_music",
       "played_at": "2026-12-12T08:08:32.653Z"
-    },
-    {
-      "title": "Mere Yaar",
-      "artist": "The Local Train",
-      "album": "Vaaqif",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/6e/4c/59/6e4c59e9-342c-3da7-fc09-61959c95dcb5/197189936456.jpg/512x512bb.jpg",
-      "provider": "apple_music",
-      "played_at": "2026-12-12T08:04:00.094Z"
     }
   ]
 }
