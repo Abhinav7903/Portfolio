@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-12T08:00:14.707Z",
+  "last_updated": "2026-12-12T08:00:37.711Z",
   "provider": "apple_music",
   "currently_playing": {
     "title": "Raah",
     "artist": "Ali Zafar",
     "album": "Raah - Single",
     "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/18/db/b9/18dbb9b2-541a-80e3-c5f6-3357c7ef931e/711641463344.jpg/512x512bb.jpg",
-    "is_playing": false,
-    "started_at": "2026-12-12T07:59:06.668Z",
+    "is_playing": true,
+    "started_at": "2026-12-12T08:00:37.057Z",
     "duration_ms": 197000
   },
   "recently_played": [
@@ -18,7 +18,7 @@
       "album": "Raah - Single",
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/18/db/b9/18dbb9b2-541a-80e3-c5f6-3357c7ef931e/711641463344.jpg/512x512bb.jpg",
       "provider": "apple_music",
-      "played_at": "2026-12-12T07:59:04.166Z"
+      "played_at": "2026-12-12T08:00:37.057Z"
     },
     {
       "title": "Gadya Main Ek Luhari",
