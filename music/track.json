@@ -1,17 +1,25 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-12T08:40:10.152Z",
+  "last_updated": "2026-12-12T08:45:17.184Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "Hale Dil",
-    "artist": "Harshit Saxena",
-    "album": "Murder 2 (Original Motion Picture Soundtrack)",
-    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/bb/cc/4b/bbcc4bd9-b705-8cff-d637-6379ac87b9a6/8902894695916_cover.jpg/512x512bb.jpg",
+    "title": "Pata Chalgea",
+    "artist": "Imran Khan",
+    "album": "Pata Chalgea - Single",
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/32/6e/f7/326ef77f-7ef9-828c-09cd-0b80b2759c93/cover.jpg/512x512bb.jpg",
     "is_playing": true,
-    "started_at": "2026-12-12T08:39:59.774Z",
-    "duration_ms": 346675
+    "started_at": "2026-12-12T08:45:06.571Z",
+    "duration_ms": 285233
   },
   "recently_played": [
+    {
+      "title": "Pata Chalgea",
+      "artist": "Imran Khan",
+      "album": "Pata Chalgea - Single",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/32/6e/f7/326ef77f-7ef9-828c-09cd-0b80b2759c93/cover.jpg/512x512bb.jpg",
+      "provider": "apple_music",
+      "played_at": "2026-12-12T08:45:06.571Z"
+    },
     {
       "title": "Hale Dil",
       "artist": "Harshit Saxena",
@@ -83,14 +91,6 @@
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/6e/4c/59/6e4c59e9-342c-3da7-fc09-61959c95dcb5/197189936456.jpg/512x512bb.jpg",
       "provider": "apple_music",
       "played_at": "2026-12-12T08:04:00.094Z"
-    },
-    {
-      "title": "Aaj Woh Bhi Paraye Huye Hai",
-      "artist": "Nusrat Fateh Ali Khan",
-      "album": "Aaj Woh Bhi Paraye Huye Hai - Single",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/81/de/49/81de49de-2537-a4d7-a6de-d92f7cb1c06b/26UM1IM51680.rgb.jpg/512x512bb.jpg",
-      "provider": "apple_music",
-      "played_at": "2026-12-12T08:02:57.094Z"
     }
   ]
 }
