@@ -1,17 +1,25 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-12T03:52:27.717Z",
+  "last_updated": "2026-12-12T03:57:25.057Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "Crazy Kiya Re",
-    "artist": "Sunidhi Chauhan",
-    "album": "Dhoom:2 (Original Motion Picture Soundtrack)",
-    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/62/a2/63/62a2636a-f3cf-21e8-fa7b-8a4ca1d0bd24/849486005877_cover.jpg/512x512bb.jpg",
+    "title": "Ek Pal Ka Jeena",
+    "artist": "Lucky Ali",
+    "album": "Kaho Naa Pyaar Hai (Original Motion Picture Soundtrack)",
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/57/a5/e0/57a5e064-f087-e318-582f-27ab8eb71496/192562328149.jpg/512x512bb.jpg",
     "is_playing": true,
-    "started_at": "2026-12-12T03:52:19.063Z",
-    "duration_ms": 294552
+    "started_at": "2026-12-12T03:57:14.579Z",
+    "duration_ms": 397474
   },
   "recently_played": [
+    {
+      "title": "Ek Pal Ka Jeena",
+      "artist": "Lucky Ali",
+      "album": "Kaho Naa Pyaar Hai (Original Motion Picture Soundtrack)",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/57/a5/e0/57a5e064-f087-e318-582f-27ab8eb71496/192562328149.jpg/512x512bb.jpg",
+      "provider": "apple_music",
+      "played_at": "2026-12-12T03:57:14.579Z"
+    },
     {
       "title": "Crazy Kiya Re",
       "artist": "Sunidhi Chauhan",
@@ -81,14 +89,6 @@
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/25/d1/ba/25d1ba06-be03-e3d4-483a-46e1c8152e42/cover.jpg/512x512bb.jpg",
       "provider": "apple_music",
       "played_at": "2026-12-12T03:15:44.660Z"
-    },
-    {
-      "title": "Arz Kiya Hai  Coke Studio Bharat",
-      "artist": "Anuv Jain",
-      "album": "Arz Kiya Hai - Coke Studio Bharat - Single",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/02/e7/77/02e77709-a5f6-5470-9e5b-70a0d6ff45ed/25UM1IM13936.rgb.jpg/512x512bb.jpg",
-      "provider": "apple_music",
-      "played_at": "2026-12-11T18:29:31.060Z"
     }
   ]
 }
