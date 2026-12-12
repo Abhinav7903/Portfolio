@@ -1,17 +1,25 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-12T12:54:33.839Z",
+  "last_updated": "2026-12-12T13:12:46.175Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "Tumhen Dillagi Bhool Jaani Padegi",
+    "title": "Yeh Jo Halka Halka Saroor Hai (Guitar Version)",
     "artist": "Nusrat Fateh Ali Khan",
-    "album": "Mehfil by Nusrat Fateh Ali Khan, Vol. 4",
-    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/72/4c/8e/724c8e34-2c8e-3bd7-8ea2-348c222b61f8/199538861884.jpg/512x512bb.jpg",
-    "is_playing": true,
-    "started_at": "2026-12-12T12:54:23.350Z",
-    "duration_ms": 977812
+    "album": "Yeh Jo Halka Halka Saroor Hai (Guitar Version) - Single",
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/57/a3/da/57a3dad7-adb2-67ef-7048-c8ae0fa35ddd/24UM1IM13781.rgb.jpg/512x512bb.jpg",
+    "is_playing": false,
+    "started_at": "2026-12-12T13:09:40.568Z",
+    "duration_ms": 434642
   },
   "recently_played": [
+    {
+      "title": "Yeh Jo Halka Halka Saroor Hai (Guitar Version)",
+      "artist": "Nusrat Fateh Ali Khan",
+      "album": "Yeh Jo Halka Halka Saroor Hai (Guitar Version) - Single",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/57/a3/da/57a3dad7-adb2-67ef-7048-c8ae0fa35ddd/24UM1IM13781.rgb.jpg/512x512bb.jpg",
+      "provider": "apple_music",
+      "played_at": "2026-12-12T13:09:40.568Z"
+    },
     {
       "title": "Tumhen Dillagi Bhool Jaani Padegi",
       "artist": "Nusrat Fateh Ali Khan",
@@ -83,14 +91,6 @@
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/5e/a0/99/5ea09980-2f57-46e8-9c66-a4c6986615aa/5063960832499_cover.jpg/512x512bb.jpg",
       "provider": "apple_music",
       "played_at": "2026-12-12T08:50:13.963Z"
-    },
-    {
-      "title": "Pata Chalgea",
-      "artist": "Imran Khan",
-      "album": "Pata Chalgea - Single",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/32/6e/f7/326ef77f-7ef9-828c-09cd-0b80b2759c93/cover.jpg/512x512bb.jpg",
-      "provider": "apple_music",
-      "played_at": "2026-12-12T08:45:06.571Z"
     }
   ]
 }
