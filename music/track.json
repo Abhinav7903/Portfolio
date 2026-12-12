@@ -1,17 +1,25 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-12T12:30:02.048Z",
+  "last_updated": "2026-12-12T12:39:04.399Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "Good Luck Charm",
-    "artist": "KS Makhan",
-    "album": "Good Luck Charm",
-    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/a1/b1/48/a1b148fa-eb4f-9400-c37a-df08524d9273/mzi.nrmdfxvt.tif/512x512bb.jpg",
+    "title": "Tumhen Dillagi Bhool Jaani Padegi",
+    "artist": "Nusrat Fateh Ali Khan",
+    "album": "Mehfil by Nusrat Fateh Ali Khan, Vol. 4",
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/72/4c/8e/724c8e34-2c8e-3bd7-8ea2-348c222b61f8/199538861884.jpg/512x512bb.jpg",
     "is_playing": true,
-    "started_at": "2026-12-12T12:30:01.673Z",
-    "duration_ms": 272967
+    "started_at": "2026-12-12T12:34:28.254Z",
+    "duration_ms": 977812
   },
   "recently_played": [
+    {
+      "title": "Tumhen Dillagi Bhool Jaani Padegi",
+      "artist": "Nusrat Fateh Ali Khan",
+      "album": "Mehfil by Nusrat Fateh Ali Khan, Vol. 4",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/72/4c/8e/724c8e34-2c8e-3bd7-8ea2-348c222b61f8/199538861884.jpg/512x512bb.jpg",
+      "provider": "apple_music",
+      "played_at": "2026-12-12T12:34:28.254Z"
+    },
     {
       "title": "Good Luck Charm",
       "artist": "KS Makhan",
@@ -83,14 +91,6 @@
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/32/6e/f7/326ef77f-7ef9-828c-09cd-0b80b2759c93/cover.jpg/512x512bb.jpg",
       "provider": "apple_music",
       "played_at": "2026-12-12T08:45:06.571Z"
-    },
-    {
-      "title": "Hale Dil",
-      "artist": "Harshit Saxena",
-      "album": "Murder 2 (Original Motion Picture Soundtrack)",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/bb/cc/4b/bbcc4bd9-b705-8cff-d637-6379ac87b9a6/8902894695916_cover.jpg/512x512bb.jpg",
-      "provider": "apple_music",
-      "played_at": "2026-12-12T08:39:59.774Z"
     }
   ]
 }
