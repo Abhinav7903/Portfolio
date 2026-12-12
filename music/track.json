@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-12T02:54:17.506Z",
+  "last_updated": "2026-12-12T03:15:11.246Z",
   "provider": "apple_music",
   "currently_playing": {
     "title": "Dooron Dooron",
@@ -8,7 +8,7 @@
     "album": "Dooron Dooron - Single",
     "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/25/d1/ba/25d1ba06-be03-e3d4-483a-46e1c8152e42/cover.jpg/512x512bb.jpg",
     "is_playing": false,
-    "started_at": "2026-12-12T02:53:16.570Z",
+    "started_at": "2026-12-12T03:15:00.373Z",
     "duration_ms": 215000
   },
   "recently_played": [
