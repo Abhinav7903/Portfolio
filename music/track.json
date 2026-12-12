@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-12T08:28:08.957Z",
+  "last_updated": "2026-12-12T08:31:56.017Z",
   "provider": "apple_music",
   "currently_playing": {
     "title": "Hoshwalon Ko Khabar Kya",
     "artist": "Jagjit Singh",
     "album": "Sarfarosh (Original Motion Picture Soundtrack)",
     "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/02/79/bf/0279bf29-5473-7874-cfc8-f5441dd6b79a/8901854011223.jpg/512x512bb.jpg",
-    "is_playing": false,
-    "started_at": "2026-12-12T08:27:58.593Z",
+    "is_playing": true,
+    "started_at": "2026-12-12T08:31:45.030Z",
     "duration_ms": 307043
   },
   "recently_played": [
@@ -18,7 +18,7 @@
       "album": "Sarfarosh (Original Motion Picture Soundtrack)",
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/02/79/bf/0279bf29-5473-7874-cfc8-f5441dd6b79a/8901854011223.jpg/512x512bb.jpg",
       "provider": "apple_music",
-      "played_at": "2026-12-12T08:23:23.341Z"
+      "played_at": "2026-12-12T08:31:45.030Z"
     },
     {
       "title": "Ot Choubare Ki",
