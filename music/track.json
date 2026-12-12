@@ -1,17 +1,25 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-12T08:37:05.066Z",
+  "last_updated": "2026-12-12T08:40:10.152Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "Yeh Dil",
-    "artist": "Gajendra Verma, Showkidd & Diljan",
-    "album": "In Between - EP",
-    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/c6/55/47/c655471f-861c-fde5-6b66-3b531a989e72/196875053002.jpg/512x512bb.jpg",
+    "title": "Hale Dil",
+    "artist": "Harshit Saxena",
+    "album": "Murder 2 (Original Motion Picture Soundtrack)",
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/bb/cc/4b/bbcc4bd9-b705-8cff-d637-6379ac87b9a6/8902894695916_cover.jpg/512x512bb.jpg",
     "is_playing": true,
-    "started_at": "2026-12-12T08:36:54.783Z",
-    "duration_ms": 191064
+    "started_at": "2026-12-12T08:39:59.774Z",
+    "duration_ms": 346675
   },
   "recently_played": [
+    {
+      "title": "Hale Dil",
+      "artist": "Harshit Saxena",
+      "album": "Murder 2 (Original Motion Picture Soundtrack)",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/bb/cc/4b/bbcc4bd9-b705-8cff-d637-6379ac87b9a6/8902894695916_cover.jpg/512x512bb.jpg",
+      "provider": "apple_music",
+      "played_at": "2026-12-12T08:39:59.774Z"
+    },
     {
       "title": "Yeh Dil",
       "artist": "Gajendra Verma, Showkidd & Diljan",
@@ -83,14 +91,6 @@
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/81/de/49/81de49de-2537-a4d7-a6de-d92f7cb1c06b/26UM1IM51680.rgb.jpg/512x512bb.jpg",
       "provider": "apple_music",
       "played_at": "2026-12-12T08:02:57.094Z"
-    },
-    {
-      "title": "Raah",
-      "artist": "Ali Zafar",
-      "album": "Raah - Single",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/18/db/b9/18dbb9b2-541a-80e3-c5f6-3357c7ef931e/711641463344.jpg/512x512bb.jpg",
-      "provider": "apple_music",
-      "played_at": "2026-12-12T08:00:37.057Z"
     }
   ]
 }
