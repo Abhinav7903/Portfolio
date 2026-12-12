@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-12T03:28:30.078Z",
+  "last_updated": "2026-12-12T03:30:14.095Z",
   "provider": "apple_music",
   "currently_playing": {
     "title": "Aavagaman",
     "artist": "Sadhu Tiwari",
     "album": "Hanuman Ansh (Original Motion Picture Soundtrack)",
     "is_playing": true,
-    "started_at": "2026-12-12T03:28:19.867Z",
+    "started_at": "2026-12-12T03:30:11.705Z",
     "duration_ms": 226972
   },
   "recently_played": [
@@ -16,7 +16,7 @@
       "artist": "Sadhu Tiwari",
       "album": "Hanuman Ansh (Original Motion Picture Soundtrack)",
       "provider": "apple_music",
-      "played_at": "2026-12-12T03:28:19.867Z"
+      "played_at": "2026-12-12T03:30:11.705Z"
     },
     {
       "title": "Hey Kharari",
