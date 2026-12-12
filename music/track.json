@@ -1,24 +1,32 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-12T07:51:41.659Z",
+  "last_updated": "2026-12-12T07:53:18.090Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "Full Set",
-    "artist": "Dhanda Nyoliwala & Xvir Grewal",
-    "album": "Full Set - Single",
-    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/b3/50/83/b35083d5-f020-aae0-1329-d04babd1c605/26UM1IM51961.rgb.jpg/512x512bb.jpg",
-    "is_playing": false,
-    "started_at": "2026-12-12T07:51:31.161Z",
-    "duration_ms": 225838
+    "title": "Not Guilty",
+    "artist": "Dhanda Nyoliwala",
+    "album": "Not Guilty - Single",
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/9c/76/a6/9c76a6bf-abad-1533-861d-dadeee062600/26UMGIM00128.rgb.jpg/512x512bb.jpg",
+    "is_playing": true,
+    "started_at": "2026-12-12T07:53:16.566Z",
+    "duration_ms": 175813
   },
   "recently_played": [
+    {
+      "title": "Not Guilty",
+      "artist": "Dhanda Nyoliwala",
+      "album": "Not Guilty - Single",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/9c/76/a6/9c76a6bf-abad-1533-861d-dadeee062600/26UMGIM00128.rgb.jpg/512x512bb.jpg",
+      "provider": "apple_music",
+      "played_at": "2026-12-12T07:53:16.566Z"
+    },
     {
       "title": "Full Set",
       "artist": "Dhanda Nyoliwala & Xvir Grewal",
       "album": "Full Set - Single",
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/b3/50/83/b35083d5-f020-aae0-1329-d04babd1c605/26UM1IM51961.rgb.jpg/512x512bb.jpg",
       "provider": "apple_music",
-      "played_at": "2026-12-12T07:37:30.375Z"
+      "played_at": "2026-12-12T07:53:05.222Z"
     },
     {
       "title": "Good Luck Charm",
@@ -83,13 +91,6 @@
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/e5/11/de/e511de2e-f27b-a0f1-3f7f-441ef4709a25/820233167307.jpg/512x512bb.jpg",
       "provider": "apple_music",
       "played_at": "2026-12-12T03:52:16.775Z"
-    },
-    {
-      "title": "Parvati",
-      "artist": "Sadhu Tiwari",
-      "album": "Hanuman Ansh (Original Motion Picture Soundtrack)",
-      "provider": "apple_music",
-      "played_at": "2026-12-12T03:52:16.691Z"
     }
   ]
 }
