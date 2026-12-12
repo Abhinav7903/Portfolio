@@ -1,17 +1,25 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-12T14:14:43.783Z",
+  "last_updated": "2026-12-12T14:19:18.604Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "Russian Bandana",
-    "artist": "Dhanda Nyoliwala",
-    "album": "Russian Bandana - Single",
-    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/bf/0d/15/bf0d1594-b24c-73cb-d440-13d422c40b4b/24UMGIM96203.rgb.jpg/512x512bb.jpg",
+    "title": "Sanson Ki Mala Pey",
+    "artist": "Nusrat Fateh Ali Khan & Party",
+    "album": "Love and Devotion",
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/7c/34/26/7c3426e7-ac56-7c79-11b5-e0628d659653/0884108002995_cover.jpg/512x512bb.jpg",
     "is_playing": true,
-    "started_at": "2026-12-12T14:14:32.997Z",
-    "duration_ms": 197190
+    "started_at": "2026-12-12T14:17:47.607Z",
+    "duration_ms": 435573
   },
   "recently_played": [
+    {
+      "title": "Sanson Ki Mala Pey",
+      "artist": "Nusrat Fateh Ali Khan & Party",
+      "album": "Love and Devotion",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/7c/34/26/7c3426e7-ac56-7c79-11b5-e0628d659653/0884108002995_cover.jpg/512x512bb.jpg",
+      "provider": "apple_music",
+      "played_at": "2026-12-12T14:17:47.607Z"
+    },
     {
       "title": "Russian Bandana",
       "artist": "Dhanda Nyoliwala",
@@ -19,14 +27,6 @@
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/bf/0d/15/bf0d1594-b24c-73cb-d440-13d422c40b4b/24UMGIM96203.rgb.jpg/512x512bb.jpg",
       "provider": "apple_music",
       "played_at": "2026-12-12T14:14:32.997Z"
-    },
-    {
-      "title": "Sanson Ki Mala Pey",
-      "artist": "Nusrat Fateh Ali Khan & Party",
-      "album": "Love and Devotion",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/7c/34/26/7c3426e7-ac56-7c79-11b5-e0628d659653/0884108002995_cover.jpg/512x512bb.jpg",
-      "provider": "apple_music",
-      "played_at": "2026-12-12T14:07:17.254Z"
     },
     {
       "title": "Yeh Jo Halka Halka Saroor Hai (Guitar Version)",
