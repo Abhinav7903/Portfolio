@@ -1,17 +1,25 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-12T08:17:16.051Z",
+  "last_updated": "2026-12-12T08:20:18.243Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "Funk Song",
-    "artist": "Kidjaywest, Talwiinder & Ikath",
-    "album": "Funk Song - Single",
-    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/b0/83/8a/b0838a72-d700-0afe-d30f-a6f3a8c08982/195917356903_cover.jpg/512x512bb.jpg",
+    "title": "Ot Choubare Ki",
+    "artist": "Vikas Kumar",
+    "album": "Ot Choubare Ki - Single",
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/41/4e/93/414e9339-9acf-cd2d-a177-b91db242c997/1947190006933.jpg/512x512bb.jpg",
     "is_playing": true,
-    "started_at": "2026-12-12T08:17:15.064Z",
-    "duration_ms": 172000
+    "started_at": "2026-12-12T08:20:07.966Z",
+    "duration_ms": 197967
   },
   "recently_played": [
+    {
+      "title": "Ot Choubare Ki",
+      "artist": "Vikas Kumar",
+      "album": "Ot Choubare Ki - Single",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/41/4e/93/414e9339-9acf-cd2d-a177-b91db242c997/1947190006933.jpg/512x512bb.jpg",
+      "provider": "apple_music",
+      "played_at": "2026-12-12T08:20:07.966Z"
+    },
     {
       "title": "Funk Song",
       "artist": "Kidjaywest, Talwiinder & Ikath",
@@ -83,14 +91,6 @@
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/9c/76/a6/9c76a6bf-abad-1533-861d-dadeee062600/26UMGIM00128.rgb.jpg/512x512bb.jpg",
       "provider": "apple_music",
       "played_at": "2026-12-12T07:53:16.566Z"
-    },
-    {
-      "title": "Full Set",
-      "artist": "Dhanda Nyoliwala & Xvir Grewal",
-      "album": "Full Set - Single",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/b3/50/83/b35083d5-f020-aae0-1329-d04babd1c605/26UM1IM51961.rgb.jpg/512x512bb.jpg",
-      "provider": "apple_music",
-      "played_at": "2026-12-12T07:53:05.222Z"
     }
   ]
 }
