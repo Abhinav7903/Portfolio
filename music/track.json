@@ -1,17 +1,25 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-12T03:57:25.057Z",
+  "last_updated": "2026-12-12T04:03:55.539Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "Ek Pal Ka Jeena",
-    "artist": "Lucky Ali",
-    "album": "Kaho Naa Pyaar Hai (Original Motion Picture Soundtrack)",
-    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/57/a5/e0/57a5e064-f087-e318-582f-27ab8eb71496/192562328149.jpg/512x512bb.jpg",
+    "title": "Dope Shope",
+    "artist": "Yo Yo Honey Singh & Deep Money",
+    "album": "International Villager",
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/69/1a/1e/691a1ec2-cae5-4923-4a43-72b1155c004f/8902633269552.jpg/512x512bb.jpg",
     "is_playing": true,
-    "started_at": "2026-12-12T03:57:14.579Z",
-    "duration_ms": 397474
+    "started_at": "2026-12-12T04:03:45.285Z",
+    "duration_ms": 193655
   },
   "recently_played": [
+    {
+      "title": "Dope Shope",
+      "artist": "Yo Yo Honey Singh & Deep Money",
+      "album": "International Villager",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/69/1a/1e/691a1ec2-cae5-4923-4a43-72b1155c004f/8902633269552.jpg/512x512bb.jpg",
+      "provider": "apple_music",
+      "played_at": "2026-12-12T04:03:45.285Z"
+    },
     {
       "title": "Ek Pal Ka Jeena",
       "artist": "Lucky Ali",
@@ -81,14 +89,6 @@
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/4f/59/b4/4f59b41c-6997-9861-2a3d-8c77e7183306/191773223571.jpg/512x512bb.jpg",
       "provider": "apple_music",
       "played_at": "2026-12-12T03:16:28.951Z"
-    },
-    {
-      "title": "Dooron Dooron",
-      "artist": "Paresh Pahuja, Shiv Tandan & Meghdeep Bose",
-      "album": "Dooron Dooron - Single",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/25/d1/ba/25d1ba06-be03-e3d4-483a-46e1c8152e42/cover.jpg/512x512bb.jpg",
-      "provider": "apple_music",
-      "played_at": "2026-12-12T03:15:44.660Z"
     }
   ]
 }
