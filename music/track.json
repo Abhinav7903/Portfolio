@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-12T13:12:46.175Z",
+  "last_updated": "2026-12-12T13:20:06.054Z",
   "provider": "apple_music",
   "currently_playing": {
     "title": "Yeh Jo Halka Halka Saroor Hai (Guitar Version)",
@@ -8,7 +8,7 @@
     "album": "Yeh Jo Halka Halka Saroor Hai (Guitar Version) - Single",
     "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/57/a3/da/57a3dad7-adb2-67ef-7048-c8ae0fa35ddd/24UM1IM13781.rgb.jpg/512x512bb.jpg",
     "is_playing": false,
-    "started_at": "2026-12-12T13:09:40.568Z",
+    "started_at": "2026-12-12T13:19:55.807Z",
     "duration_ms": 434642
   },
   "recently_played": [
