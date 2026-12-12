@@ -1,17 +1,23 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-12T03:45:06.132Z",
+  "last_updated": "2026-12-12T03:47:44.855Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "Hey Kharari",
+    "title": "Aavagaman",
     "artist": "Sadhu Tiwari",
     "album": "Hanuman Ansh (Original Motion Picture Soundtrack)",
-    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/47/20/98/472098ba-3557-4af7-42c2-55df4e874fe6/8902633457058.jpg/512x512bb.jpg",
     "is_playing": true,
-    "started_at": "2026-12-12T03:44:55.864Z",
-    "duration_ms": 162580
+    "started_at": "2026-12-12T03:47:34.552Z",
+    "duration_ms": 226928
   },
   "recently_played": [
+    {
+      "title": "Aavagaman",
+      "artist": "Sadhu Tiwari",
+      "album": "Hanuman Ansh (Original Motion Picture Soundtrack)",
+      "provider": "apple_music",
+      "played_at": "2026-12-12T03:47:34.552Z"
+    },
     {
       "title": "Hey Kharari",
       "artist": "Sadhu Tiwari",
@@ -34,13 +40,6 @@
       "album": "Hanuman Ansh (Original Motion Picture Soundtrack)",
       "provider": "apple_music",
       "played_at": "2026-12-12T03:35:56.352Z"
-    },
-    {
-      "title": "Aavagaman",
-      "artist": "Sadhu Tiwari",
-      "album": "Hanuman Ansh (Original Motion Picture Soundtrack)",
-      "provider": "apple_music",
-      "played_at": "2026-12-12T03:30:11.705Z"
     },
     {
       "title": "Tumhein Apna Banane Ki",
