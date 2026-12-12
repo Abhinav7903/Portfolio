@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-12T14:27:57.738Z",
+  "last_updated": "2026-12-12T14:30:05.722Z",
   "provider": "apple_music",
   "currently_playing": {
     "title": "Tumhen Dillagi Bhool Jaani Padegi",
     "artist": "Nusrat Fateh Ali Khan",
     "album": "Mehfil by Nusrat Fateh Ali Khan, Vol. 4",
     "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/72/4c/8e/724c8e34-2c8e-3bd7-8ea2-348c222b61f8/199538861884.jpg/512x512bb.jpg",
-    "is_playing": true,
+    "is_playing": false,
     "started_at": "2026-12-12T14:20:27.097Z",
     "duration_ms": 977764
   },
