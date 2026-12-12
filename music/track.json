@@ -1,16 +1,40 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-12T03:51:31.923Z",
+  "last_updated": "2026-12-12T03:52:27.717Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "Parvati",
-    "artist": "Sadhu Tiwari",
-    "album": "Hanuman Ansh (Original Motion Picture Soundtrack)",
-    "is_playing": false,
-    "started_at": "2026-12-12T03:51:21.644Z",
-    "duration_ms": 284842
+    "title": "Crazy Kiya Re",
+    "artist": "Sunidhi Chauhan",
+    "album": "Dhoom:2 (Original Motion Picture Soundtrack)",
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/62/a2/63/62a2636a-f3cf-21e8-fa7b-8a4ca1d0bd24/849486005877_cover.jpg/512x512bb.jpg",
+    "is_playing": true,
+    "started_at": "2026-12-12T03:52:19.063Z",
+    "duration_ms": 294552
   },
   "recently_played": [
+    {
+      "title": "Crazy Kiya Re",
+      "artist": "Sunidhi Chauhan",
+      "album": "Dhoom:2 (Original Motion Picture Soundtrack)",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/62/a2/63/62a2636a-f3cf-21e8-fa7b-8a4ca1d0bd24/849486005877_cover.jpg/512x512bb.jpg",
+      "provider": "apple_music",
+      "played_at": "2026-12-12T03:52:19.063Z"
+    },
+    {
+      "title": "Boom Shaka",
+      "artist": "KR$NA & Dhanda Nyoliwala",
+      "album": "Boom Shaka - Single",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/e5/11/de/e511de2e-f27b-a0f1-3f7f-441ef4709a25/820233167307.jpg/512x512bb.jpg",
+      "provider": "apple_music",
+      "played_at": "2026-12-12T03:52:16.775Z"
+    },
+    {
+      "title": "Parvati",
+      "artist": "Sadhu Tiwari",
+      "album": "Hanuman Ansh (Original Motion Picture Soundtrack)",
+      "provider": "apple_music",
+      "played_at": "2026-12-12T03:52:16.691Z"
+    },
     {
       "title": "Aavagaman",
       "artist": "Sadhu Tiwari",
@@ -33,13 +57,6 @@
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/60/bd/88/60bd884a-5eeb-3bcf-5b93-b04994185acb/artwork.jpg/512x512bb.jpg",
       "provider": "apple_music",
       "played_at": "2026-12-12T03:40:37.517Z"
-    },
-    {
-      "title": "Parvati",
-      "artist": "Sadhu Tiwari",
-      "album": "Hanuman Ansh (Original Motion Picture Soundtrack)",
-      "provider": "apple_music",
-      "played_at": "2026-12-12T03:35:56.352Z"
     },
     {
       "title": "Tumhein Apna Banane Ki",
@@ -72,22 +89,6 @@
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/02/e7/77/02e77709-a5f6-5470-9e5b-70a0d6ff45ed/25UM1IM13936.rgb.jpg/512x512bb.jpg",
       "provider": "apple_music",
       "played_at": "2026-12-11T18:29:31.060Z"
-    },
-    {
-      "title": "Kaise Hua",
-      "artist": "Vishal Mishra",
-      "album": "Kabir Singh (Original Motion Picture Soundtrack)",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/f6/70/84/f6708434-0123-ff36-0ac3-7401e8cf0f94/8902894360807_cover.jpg/512x512bb.jpg",
-      "provider": "apple_music",
-      "played_at": "2026-12-11T16:00:41.014Z"
-    },
-    {
-      "title": "Arziyan (From \"Delhi-6\")",
-      "artist": "Javed Ali & Kailash Kher",
-      "album": "Hits Of A.R. Rahman",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/12/00/d2/1200d257-27ba-53c4-10f2-abde8475efcd/8903431051332_cover.jpg/512x512bb.jpg",
-      "provider": "apple_music",
-      "played_at": "2026-12-11T15:45:05.829Z"
     }
   ]
 }
