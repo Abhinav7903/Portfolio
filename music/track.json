@@ -1,15 +1,15 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-12T08:09:40.817Z",
+  "last_updated": "2026-12-12T08:17:03.543Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "Alag Aasmaan",
-    "artist": "Anuv Jain",
-    "album": "Alag Aasmaan - Single",
-    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/fe/3e/8b/fe3e8be2-dc7d-92e0-827c-dda09361f21d/23UM1IM18353.rgb.jpg/512x512bb.jpg",
+    "title": "Tu Hi Das De (feat. Mickey Singh)",
+    "artist": "Tedi Pagg & Simar Panag",
+    "album": "Tu Hi Das De (feat. Mickey Singh) - Single",
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/84/6f/12/846f126f-d05e-166e-2379-132dd21ca8a0/cover.jpg/512x512bb.jpg",
     "is_playing": false,
-    "started_at": "2026-12-12T08:09:30.627Z",
-    "duration_ms": 212793
+    "started_at": "2026-12-12T08:17:02.008Z",
+    "duration_ms": 172000
   },
   "recently_played": [
     {
