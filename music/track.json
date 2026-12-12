@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-12T03:30:14.095Z",
+  "last_updated": "2026-12-12T03:32:27.857Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "Aavagaman",
+    "title": "Parvati",
     "artist": "Sadhu Tiwari",
     "album": "Hanuman Ansh (Original Motion Picture Soundtrack)",
-    "is_playing": true,
-    "started_at": "2026-12-12T03:30:11.705Z",
-    "duration_ms": 226972
+    "is_playing": false,
+    "started_at": "2026-12-12T03:32:17.590Z",
+    "duration_ms": 284842
   },
   "recently_played": [
     {
