@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-13T07:00:51.035Z",
+  "last_updated": "2026-12-13T07:04:18.522Z",
   "provider": "apple_music",
   "currently_playing": {
     "title": "Russian Bandana",
@@ -8,7 +8,7 @@
     "album": "Russian Bandana - Single",
     "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/bf/0d/15/bf0d1594-b24c-73cb-d440-13d422c40b4b/24UMGIM96203.rgb.jpg/512x512bb.jpg",
     "is_playing": true,
-    "started_at": "2026-12-13T06:58:12.676Z",
+    "started_at": "2026-12-13T07:04:18.264Z",
     "duration_ms": 197190
   },
   "recently_played": [
@@ -18,7 +18,7 @@
       "album": "Russian Bandana - Single",
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/bf/0d/15/bf0d1594-b24c-73cb-d440-13d422c40b4b/24UMGIM96203.rgb.jpg/512x512bb.jpg",
       "provider": "apple_music",
-      "played_at": "2026-12-13T06:58:12.676Z"
+      "played_at": "2026-12-13T07:04:18.264Z"
     },
     {
       "title": "Not Guilty",
@@ -26,7 +26,7 @@
       "album": "Not Guilty - Single",
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/9c/76/a6/9c76a6bf-abad-1533-861d-dadeee062600/26UMGIM00128.rgb.jpg/512x512bb.jpg",
       "provider": "apple_music",
-      "played_at": "2026-12-13T06:55:20.024Z"
+      "played_at": "2026-12-13T07:01:25.813Z"
     },
     {
       "title": "Parvati",
