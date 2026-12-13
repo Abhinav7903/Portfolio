@@ -1,16 +1,23 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-13T05:00:00.900Z",
+  "last_updated": "2026-12-13T05:05:13.138Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "Tujhe Sochta Hoon",
-    "artist": "KK & Pritam",
-    "album": "Jannat 2 (Original Motion Picture Soundtrack)",
+    "title": "790001 (Outro) [feat. Longmey, Madonyx & 27]",
+    "artist": "Sono Lem",
+    "album": "Rehab Recovery - EP",
     "is_playing": true,
-    "started_at": "2026-12-13T05:00:00.443Z",
-    "duration_ms": 313933
+    "started_at": "2026-12-13T05:05:12.831Z",
+    "duration_ms": 208408
   },
   "recently_played": [
+    {
+      "title": "790001 (Outro) [feat. Longmey, Madonyx & 27]",
+      "artist": "Sono Lem",
+      "album": "Rehab Recovery - EP",
+      "provider": "apple_music",
+      "played_at": "2026-12-13T05:05:12.831Z"
+    },
     {
       "title": "Tujhe Sochta Hoon",
       "artist": "KK & Pritam",
@@ -77,14 +84,6 @@
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/bf/0d/15/bf0d1594-b24c-73cb-d440-13d422c40b4b/24UMGIM96203.rgb.jpg/512x512bb.jpg",
       "provider": "apple_music",
       "played_at": "2026-12-12T14:14:32.997Z"
-    },
-    {
-      "title": "Good Luck Charm",
-      "artist": "KS Makhan",
-      "album": "Good Luck Charm",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/a1/b1/48/a1b148fa-eb4f-9400-c37a-df08524d9273/mzi.nrmdfxvt.tif/512x512bb.jpg",
-      "provider": "apple_music",
-      "played_at": "2026-12-12T12:30:01.673Z"
     }
   ]
 }
