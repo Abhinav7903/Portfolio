@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-13T11:47:18.436Z",
+  "last_updated": "2026-12-13T11:51:49.723Z",
   "provider": "apple_music",
   "currently_playing": {
     "title": "Russian Bandana",
     "artist": "Dhanda Nyoliwala",
     "album": "Russian Bandana - Single",
     "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/bf/0d/15/bf0d1594-b24c-73cb-d440-13d422c40b4b/24UMGIM96203.rgb.jpg/512x512bb.jpg",
-    "is_playing": false,
-    "started_at": "2026-12-13T11:47:00.318Z",
+    "is_playing": true,
+    "started_at": "2026-12-13T11:51:49.417Z",
     "duration_ms": 197190
   },
   "recently_played": [
@@ -18,7 +18,7 @@
       "album": "Russian Bandana - Single",
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/bf/0d/15/bf0d1594-b24c-73cb-d440-13d422c40b4b/24UMGIM96203.rgb.jpg/512x512bb.jpg",
       "provider": "apple_music",
-      "played_at": "2026-12-13T08:09:08.449Z"
+      "played_at": "2026-12-13T11:51:49.417Z"
     },
     {
       "title": "Not Guilty",
@@ -26,7 +26,7 @@
       "album": "Not Guilty - Single",
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/9c/76/a6/9c76a6bf-abad-1533-861d-dadeee062600/26UMGIM00128.rgb.jpg/512x512bb.jpg",
       "provider": "apple_music",
-      "played_at": "2026-12-13T08:09:08.412Z"
+      "played_at": "2026-12-13T11:48:58.495Z"
     },
     {
       "title": "Parvati",
