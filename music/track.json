@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-13T08:10:09.325Z",
+  "last_updated": "2026-12-13T08:26:13.030Z",
   "provider": "apple_music",
   "currently_playing": {
     "title": "Russian Bandana",
     "artist": "Dhanda Nyoliwala",
     "album": "Russian Bandana - Single",
     "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/bf/0d/15/bf0d1594-b24c-73cb-d440-13d422c40b4b/24UMGIM96203.rgb.jpg/512x512bb.jpg",
-    "is_playing": true,
-    "started_at": "2026-12-13T08:09:08.419Z",
+    "is_playing": false,
+    "started_at": "2026-12-13T08:26:12.854Z",
     "duration_ms": 197190
   },
   "recently_played": [
