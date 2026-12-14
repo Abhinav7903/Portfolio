@@ -72,3 +72,31 @@ html[data-night="on"] .night-scene { display: block; }
 .night-btn:hover, .night-btn[aria-pressed="true"] { color: #f5c518; border-color: #f5c518; }
 
 @media (prefers-reduced-motion: reduce) { .night-beam { animation: none; } }
+
+/* ── Titan sighting: rare, easy to miss, on brand ── */
+.night-titan {
+  position: absolute;
+  bottom: 3vh;
+  left: -26vw;
+  width: clamp(180px, 24vw, 360px);
+  color: #03050a;
+  opacity: 0;
+  filter: drop-shadow(0 0 18px rgba(245, 197, 24, 0.09));
+  pointer-events: none;
+  will-change: transform, opacity;
+}
+.night-titan svg { width: 100%; height: auto; display: block; }
+.night-titan.eyeing .titan-eye { fill: #ffdc5e; filter: drop-shadow(0 0 6px #f5c518); }
+html[data-night="on"] .night-titan.passing {
+  animation: titanPass 19s linear forwards;
+}
+@keyframes titanPass {
+  0%   { transform: translate3d(0, 0, 0);      opacity: 0; }
+  6%   { opacity: 0.9; }
+  50%  { transform: translate3d(58vw, -2px, 0); opacity: 0.9; }
+  94%  { opacity: 0.9; }
+  100% { transform: translate3d(132vw, 0, 0);   opacity: 0; }
+}
+@media (prefers-reduced-motion: reduce) {
+  html[data-night="on"] .night-titan.passing { animation: none; opacity: 0; }
+}

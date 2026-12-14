@@ -64,21 +64,31 @@ document.addEventListener('DOMContentLoaded', () => {
     'ArrowLeft', 'ArrowRight', 'ArrowLeft', 'ArrowRight', 'b', 'a'];
   let step = 0;
 
-  document.addEventListener('keydown', (e) => {
+  /* Watch on window (before document listeners) so terminal history can't
+     swallow the arrows, but only stop propagation once the prefix is
+     unambiguous. The very first ↑ still belongs to history. */
+  window.addEventListener('keydown', (e) => {
     const el = document.activeElement;
     const tag = el?.tagName;
     if (tag === 'INPUT' || tag === 'TEXTAREA' || tag === 'SELECT' || el?.isContentEditable) return;
     if (e.ctrlKey || e.metaKey || e.altKey) return;
     if (document.querySelector('dialog[open], .music-modal.open')) return;
+    /* While the terminal owns the keyboard, ↑/↓ are history — Konami lives
+       in the page behind it. (Typing `tatakae` is the terminal's egg.) */
+    if (document.activeElement === document.getElementById('terminal-body')) return;
 
     const key = e.key.length === 1 ? e.key.toLowerCase() : e.key;
+    if (step > 0 && key === KONAMI[step]) e.stopImmediatePropagation();
     step = key === KONAMI[step] ? step + 1 : (key === KONAMI[0] ? 1 : 0);
+    /* Let other shortcuts see a clean slate after a completed sequence. */
     if (step === KONAMI.length) {
       step = 0;
       document.dispatchEvent(new CustomEvent('egg:clear-terminal'));
       fire('Konami code');
     }
-  });
+    clearTimeout(window.__pfKonamiTimer);
+    window.__pfKonamiTimer = setTimeout(() => { if (step === 1) step = 0; }, 700);
+  }, true);
 
   /* Let people skip the show. */
   document.addEventListener('keydown', (e) => {
@@ -87,6 +97,16 @@ document.addEventListener('DOMContentLoaded', () => {
   document.addEventListener('click', () => {
     if (overlay.classList.contains('egg-on')) end();
   }, true);
+
+  document.addEventListener('egg:salute', () => {
+    fire('salute');
+    if (!calm) {
+      document.documentElement.animate?.(
+        [{ filter: 'saturate(1)' }, { filter: 'saturate(1.6) brightness(1.08)' }, { filter: 'saturate(1)' }],
+        { duration: 900, easing: 'ease-in-out' }
+      );
+    }
+  });
 
   console.info('%c⚔ There is a word the walls remember. Try the scout\'s cry in the terminal.',
     'color:#f5c518;font-weight:600');

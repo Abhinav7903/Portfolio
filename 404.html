@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>404 · Beyond the Walls — Abhinav Ashish</title>
+  <meta name="robots" content="noindex">
+  <link rel="icon" href="asset/logo.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700;900&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/easter-egg.css">
+  <style>
+    body { display: grid; place-items: center; min-height: 100vh; text-align: center; padding: 24px; }
+    .lost { position: relative; z-index: 1; max-width: 620px; }
+    .lost-code { font-family: var(--mono); color: var(--accent-2); letter-spacing: .4em; font-size: .8rem; }
+    .lost-title { font-size: clamp(4rem, 18vw, 10rem); font-weight: 900; line-height: .9; letter-spacing: -.04em; background: var(--gradient); -webkit-background-clip: text; background-clip: text; color: transparent; }
+    .lost-sub { color: var(--text-secondary); margin: 18px auto 28px; font-size: 1rem; }
+    .lost-actions { display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; }
+    .lost-gate { position: fixed; inset: 0; pointer-events: none; opacity: .18; background: repeating-linear-gradient(90deg, transparent 0 68px, var(--accent) 68px 74px), linear-gradient(transparent 62%, var(--accent-2) 62.4% 63%); }
+  </style>
+</head>
+<body>
+  <div class="lost-gate" aria-hidden="true"></div>
+  <div class="lost">
+    <p class="lost-code">SIGNAL LOST · OUTSIDE THE WALLS</p>
+    <h1 class="lost-title">404</h1>
+    <p class="lost-sub">This route fell beyond the wall. No scouting party found it — but the HQ is still standing.</p>
+    <div class="lost-actions">
+      <a class="btn btn-primary" href="./#hero">Return to HQ</a>
+      <a class="btn btn-ghost" href="./#projects">See the projects</a>
+    </div>
+  </div>
+</body>
+</html>

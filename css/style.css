@@ -58,7 +58,7 @@
 
   --text-primary: #12121e;
   --text-secondary: #555570;
-  --text-tertiary: #9090a8;
+  --text-tertiary: #6e6e88;
 
   --accent: #b71c1c;
   --accent-2: #cda434;
@@ -1753,6 +1753,22 @@ textarea {
    ║  RESPONSIVE — 1024 → 768 → 480 → 375 (iPhone mini) ║
    ╚══════════════════════════════════════════════════════╝ */
 
+/* ── Small laptop: the desktop nav no longer fits ── */
+@media (max-width: 1100px) {
+
+  .header .nav-list {
+    display: none;
+  }
+
+  .hamburger {
+    display: flex;
+  }
+
+  .close-btn {
+    display: flex;
+  }
+}
+
 /* ── Tablet / small laptop ── */
 @media (max-width: 1024px) {
 
@@ -2094,7 +2110,14 @@ textarea {
     gap: 12px;
   }
 
-  .fv2-resume-btn {
+  .fv2-bottom-actions {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.fv2-resume-btn {
     width: 100%;
     justify-content: center;
   }

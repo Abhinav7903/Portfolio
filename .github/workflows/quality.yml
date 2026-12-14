@@ -1,0 +1,55 @@
+name: Quality checks
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  static:
+    runs-on: ubuntu-latest
+    continue-on-error: true
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - name: HTML validation
+        run: |
+          npx --yes html-validate@8 index.html 404.html || true
+
+      - name: Broken internal links
+        run: |
+          node - <<'NODE'
+          const fs = require('fs');
+          const path = require('path');
+          const files = ['index.html', '404.html'];
+          let bad = 0;
+          for (const file of files) {
+            const html = fs.readFileSync(file, 'utf8');
+            const dir = path.dirname(file);
+            const re = /(?:href|src)="([^"]+)"/g;
+            let m;
+            while ((m = re.exec(html))) {
+              const link = m[1];
+              if (/^(https?:|mailto:|tel:|#|data:)/.test(link)) continue;
+              const clean = link.split('#')[0].split('?')[0];
+              if (!clean) continue;
+              const target = path.resolve(dir, clean);
+              const ok = fs.existsSync(target) || fs.existsSync(target + '.html') || fs.existsSync(path.join(target, 'index.html'));
+              if (!ok) { console.log(`BROKEN ${file} → ${link}`); bad++; }
+            }
+          }
+          console.log(bad ? `${bad} broken internal link(s)` : 'All internal links resolve.');
+          process.exit(bad ? 1 : 0);
+          NODE
+
+      - name: JS syntax
+        run: |
+          for f in js/*.js sw.js; do node --check "$f"; done

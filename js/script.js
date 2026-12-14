@@ -33,7 +33,8 @@ document.addEventListener('DOMContentLoaded', () => {
     localStorage.setItem('pf-theme', t);
   };
 
-  applyTheme(localStorage.getItem('pf-theme') || 'dark');
+  const savedTheme = localStorage.getItem('pf-theme');
+  applyTheme(savedTheme || (matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark'));
   on(tBtn, 'click', () => applyTheme(html.dataset.theme === 'dark' ? 'light' : 'dark'));
 
 
@@ -108,7 +109,11 @@ document.addEventListener('DOMContentLoaded', () => {
       const id     = s.id;
       const link   = $$(`.nav-link[data-section="${id}"]`);
       const active = offset >= top && offset < bottom;
-      link.forEach(l => l.classList.toggle('active-link', active));
+      link.forEach(l => {
+        l.classList.toggle('active-link', active);
+        if (active) l.setAttribute('aria-current', 'page');
+        else l.removeAttribute('aria-current');
+      });
     });
   };
 
@@ -679,11 +684,23 @@ if (terminalText && terminalHistory && terminalBody) {
     github:     'github.com/Abhinav7903 (Witness precision)',
     linkedin:   'linkedin.com/in/abhinav-ashish-8328bb1b5',
     mail:       'abhinavashish4@gmail.com',
-    help:       "Commands: whoami  experience  stack  projects  github  linkedin  mail  clear  ·  one command isn't listed",
+    help:       "Commands: whoami  experience  stack  projects  github  linkedin  resume  mail  neofetch  ping  deploy  hire  coffee  sudo  titan  date  ls  clear  ·  one command isn't listed",
     tatakae:    'TATAKAE. The walls are listening… ODM gear engaged.',
     sasageyo:   'Shinzou wo Sasageyo. Heart dedicated. Now ship it.',
+    resume:     'asset/Abhinav.pdf — 2 pages, no fluff. Open it from the footer or the hero.',
+    ls:         'about/  skills/  experience/  projects/  blog/  music/  contact/  resume.pdf',
+    neofetch:   'abhinav@survey-corps\n──────────────────────\nOS: Go 1.23 · Linux\nRole: Tech Lead @ Hornet\nUptime: 2+ years\nShell: zsh + tmux\nEditor: Neovim\nFocus: distributed systems, OSINT\nStatus: accepting interesting problems',
+    ping:       'PING hornet (10.0.0.7): 56 data bytes\n64 bytes from hornet: icmp_seq=0 ttl=64 time=0.42 ms\n64 bytes from hornet: icmp_seq=1 ttl=64 time=0.38 ms\n--- 0% packet loss ---',
+    deploy:     'Shipping to production… 3/3 pods healthy. No titans detected. ✔',
+    hire:       'Good choice. → abhinavashish4@gmail.com · linkedin.com/in/abhinav-ashish-8328bb1b5',
+    sudo:       "Nice try. You're not in the Survey Corps yet.",
+    coffee:     '☕ Earl Grey. Hot. (The only correct answer.)',
+    titan:      'Coordinates received: 51.5074° N, 0.1278° W. Do not engage alone.',
   };
   const SECRETS = new Set(['tatakae', 'sasageyo']);
+  const RESPONSE_FNS = { date: () => new Date().toString() };
+  const history = [];
+  let hIdx = -1;
 
   /* ── Shared: render current command & scroll ── */
   const render = () => {
@@ -694,6 +711,11 @@ if (terminalText && terminalHistory && terminalBody) {
   /* ── Shared: execute command (Enter) ── */
   const execCmd = () => {
     const entered = currentCmd.trim().toLowerCase();
+    if (entered && !SECRETS.has(entered)) {
+      if (history[0] !== currentCmd.trim()) history.unshift(currentCmd.trim());
+      if (history.length > 50) history.pop();
+    }
+    hIdx = -1;
     const cmdLine = document.createElement('div');
     cmdLine.className = 'terminal-line';
     cmdLine.innerHTML = `<span class="prompt">master@backend:~$</span> ${currentCmd}`;
@@ -704,7 +726,9 @@ if (terminalText && terminalHistory && terminalBody) {
     } else {
       const out = document.createElement('div');
       out.className = 'terminal-output';
-      out.textContent = responses[entered] || "command not found — try 'help'";
+      const res = RESPONSE_FNS[entered] ? RESPONSE_FNS[entered]() : responses[entered];
+      out.textContent = res || "command not found — try 'help'";
+      if (entered === 'neofetch' || entered === 'ping' || entered === 'ls') out.style.whiteSpace = 'pre';
       terminalHistory.appendChild(out);
     }
     currentCmd = '';
@@ -721,6 +745,54 @@ if (terminalText && terminalHistory && terminalBody) {
     currentCmd = String(cmd);
     execCmd();
   };
+
+  /* Silent history recall — no output line, just fills the live prompt. */
+  const recall = (cmd) => {
+    currentCmd = cmd;
+    /* Keep the hidden mobile input in sync so the next keystroke diffs right. */
+    if (mobileInput && document.activeElement === mobileInput) {
+      mobileInput.value = cmd;
+      prevInputVal = cmd;
+    }
+    render();
+  };
+
+  /* Readline-style keys. Capture phase so the palette / Konami handlers
+     never see them, and inputs are excluded so typing works normally. */
+  document.addEventListener('keydown', (e) => {
+    const el = document.activeElement;
+    const tag = el?.tagName;
+    if (tag === 'INPUT' || tag === 'TEXTAREA' || el?.isContentEditable) return;
+    if (document.querySelector('dialog[open], .music-modal.open, .case-overlay.open, .keys-overlay.open')) return;
+
+    if (e.key === 'ArrowUp') {
+      if (!history.length || hIdx >= history.length) return;
+      e.preventDefault();
+      e.stopPropagation();
+      hIdx++;
+      recall(history[hIdx]);
+    } else if (e.key === 'ArrowDown') {
+      if (hIdx < 0) return;
+      e.preventDefault();
+      e.stopPropagation();
+      hIdx--;
+      recall(hIdx >= 0 ? history[hIdx] : '');
+    } else if (e.key === 'Tab') {
+      const frag = currentCmd.trim().toLowerCase();
+      if (!frag) return;
+      const names = [...Object.keys(responses), 'clear'];
+      const match = names.find((c) => c.startsWith(frag) && c !== frag);
+      if (match) {
+        e.preventDefault();
+        e.stopPropagation();
+        window.runTerminalCommand(match);
+      }
+    } else if (e.key === 'l' && (e.ctrlKey || e.metaKey)) {
+      e.preventDefault();
+      e.stopPropagation();
+      window.runTerminalCommand('clear');
+    }
+  }, true);
 
   /* The Konami code types "ba" into the terminal before firing; clear it. */
   document.addEventListener('egg:clear-terminal', () => {
@@ -768,7 +840,17 @@ if (terminalText && terminalHistory && terminalBody) {
 
     /* keydown on hidden input — catches Enter + explicit Backspace */
     mobileInput.addEventListener('keydown', (e) => {
-      if (e.key === 'Enter') {
+      if (e.key === 'ArrowUp') {
+        if (!history.length || hIdx >= history.length) return;
+        e.preventDefault();
+        hIdx++;
+        recall(history[hIdx]);
+      } else if (e.key === 'ArrowDown') {
+        if (hIdx < 0) return;
+        e.preventDefault();
+        hIdx--;
+        recall(hIdx >= 0 ? history[hIdx] : '');
+      } else if (e.key === 'Enter') {
         e.preventDefault();
         execCmd();
         // Reset the hidden input so future input events diff correctly

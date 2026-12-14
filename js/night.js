@@ -33,7 +33,11 @@ document.addEventListener('DOMContentLoaded', () => {
   const scene = document.createElement('div');
   scene.className = 'night-scene';
   scene.setAttribute('aria-hidden', 'true');
-  scene.innerHTML = '<div class="night-beam one"></div><div class="night-beam two"></div><canvas></canvas>';
+  scene.innerHTML = '<div class="night-beam one"></div><div class="night-beam two"></div><canvas></canvas>' +
+    '<div class="night-titan" aria-hidden="true"><svg viewBox="0 0 200 260" fill="currentColor">' +
+    '<path d="M78 14c-9 4-13 13-11 22-7 0-13 5-15 12l-9 39c-2 8 2 14 9 16l17 5-7 31-15 77c-2 10 5 17 15 17 8 0 13-5 15-13l13-54 5 54c1 9 7 14 15 14 10 0 16-7 14-17l-15-78-7-31 18-5c8-2 11-8 9-16l-9-39c-2-7-8-12-15-12 2-9-2-18-11-22-5-3-11-3-16 0z" />' +
+    '<circle class="titan-eye" cx="88" cy="34" r="3.2" fill="#f5c518" opacity="0.8"/>' +
+    '</svg></div>';
   document.body.prepend(scene);
   const canvas = scene.querySelector('canvas');
   const ctx = canvas.getContext('2d');
@@ -116,6 +120,23 @@ document.addEventListener('DOMContentLoaded', () => {
     if (themeIcon) themeIcon.className = root.getAttribute('data-theme') === 'dark' ? 'fas fa-sun' : 'fas fa-moon';
   };
 
+  /* ── Rare titan sighting (night mode only, easy to miss) ── */
+  const titan = scene.querySelector('.night-titan');
+  let titanTimer = 0;
+  const scheduleTitan = () => {
+    clearTimeout(titanTimer);
+    if (!root.hasAttribute('data-night') || calm) return;
+    titanTimer = setTimeout(() => {
+      if (!root.hasAttribute('data-night')) return;
+      titan.classList.remove('passing', 'eyeing');
+      void titan.offsetWidth;
+      titan.classList.add('passing');
+      setTimeout(() => titan.classList.add('eyeing'), 9000);
+      setTimeout(() => titan.classList.remove('passing', 'eyeing'), 19500);
+      scheduleTitan();
+    }, 45000 + Math.random() * 90000);
+  };
+
   const setNight = (on) => {
     if (on) root.setAttribute('data-night', 'on');
     else root.removeAttribute('data-night');
@@ -125,6 +146,7 @@ document.addEventListener('DOMContentLoaded', () => {
     COPY.forEach((c) => { c.el.innerHTML = on ? c.night : c.day; });
     cancelAnimationFrame(frame);
     if (on) start();
+    scheduleTitan();
     store.set('pf-night', on ? 'on' : 'off');
   };
 
