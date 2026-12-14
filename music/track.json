@@ -1,16 +1,23 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-14T14:51:19.772Z",
+  "last_updated": "2026-12-14T14:56:03.860Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "Sheila Ki Jawani",
-    "artist": "Sunidhi Chauhan, Vishal Dadlani & Vishal & Shekhar",
-    "album": "Tees Maar Khan (Original Motion Picture Soundtrack)",
+    "title": "Woh Lamhe Woh Baatein (Lofi Flip \\ From \"Zeher\")",
+    "artist": "Atif Aslam, Mithun Sharma & VIBIE",
+    "album": "Woh Lamhe Woh Baatein (Lofi Flip \\ From \"Zeher\") - Single",
     "is_playing": true,
-    "started_at": "2026-12-14T14:51:09.597Z",
-    "duration_ms": 281707
+    "started_at": "2026-12-14T14:56:03.603Z",
+    "duration_ms": 217150
   },
   "recently_played": [
+    {
+      "title": "Woh Lamhe Woh Baatein (Lofi Flip \\ From \"Zeher\")",
+      "artist": "Atif Aslam, Mithun Sharma & VIBIE",
+      "album": "Woh Lamhe Woh Baatein (Lofi Flip \\ From \"Zeher\") - Single",
+      "provider": "apple_music",
+      "played_at": "2026-12-14T14:56:03.603Z"
+    },
     {
       "title": "Sheila Ki Jawani",
       "artist": "Sunidhi Chauhan, Vishal Dadlani & Vishal & Shekhar",
@@ -77,13 +84,6 @@
       "album": "In Between - EP",
       "provider": "apple_music",
       "played_at": "2026-12-14T12:29:51.559Z"
-    },
-    {
-      "title": "Hosh",
-      "artist": "Gajendra Verma & Showkidd",
-      "album": "In Between - EP",
-      "provider": "apple_music",
-      "played_at": "2026-12-14T12:27:32.829Z"
     }
   ]
 }
