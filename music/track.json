@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-14T04:52:08.416Z",
+  "last_updated": "2026-12-14T04:52:13.538Z",
   "provider": "apple_music",
   "currently_playing": {
     "title": "Ishq Bawla  Coke Studio Bharat",
     "artist": "Dhanda Nyoliwala & Xvir Grewal",
     "album": "Ishq Bawla  Coke Studio Bharat - Single",
     "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/41/db/43/41db43f1-a8a4-f1a5-9d21-a3c1cb709387/25UMGIM73688.rgb.jpg/512x512bb.jpg",
-    "is_playing": false,
-    "started_at": "2026-12-14T04:52:07.957Z",
+    "is_playing": true,
+    "started_at": "2026-12-14T04:52:10.264Z",
     "duration_ms": 272443
   },
   "recently_played": [
@@ -18,7 +18,7 @@
       "album": "Ishq Bawla  Coke Studio Bharat - Single",
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/41/db/43/41db43f1-a8a4-f1a5-9d21-a3c1cb709387/25UMGIM73688.rgb.jpg/512x512bb.jpg",
       "provider": "apple_music",
-      "played_at": "2026-12-14T04:50:33.147Z"
+      "played_at": "2026-12-14T04:52:10.264Z"
     },
     {
       "title": "BLACK RIDE",
