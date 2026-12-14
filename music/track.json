@@ -1,17 +1,33 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-14T04:52:13.538Z",
+  "last_updated": "2026-12-14T04:59:59.077Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "Ishq Bawla  Coke Studio Bharat",
-    "artist": "Dhanda Nyoliwala & Xvir Grewal",
-    "album": "Ishq Bawla  Coke Studio Bharat - Single",
-    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/41/db/43/41db43f1-a8a4-f1a5-9d21-a3c1cb709387/25UMGIM73688.rgb.jpg/512x512bb.jpg",
+    "title": "Tension",
+    "artist": "Dhanda Nyoliwala",
+    "album": "Tension - Single",
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ba/5b/1a/ba5b1a00-6c37-2174-3aee-4e9305f82a44/25UM1IM18801.rgb.jpg/512x512bb.jpg",
     "is_playing": true,
-    "started_at": "2026-12-14T04:52:10.264Z",
-    "duration_ms": 272443
+    "started_at": "2026-12-14T04:59:58.836Z",
+    "duration_ms": 143724
   },
   "recently_played": [
+    {
+      "title": "Tension",
+      "artist": "Dhanda Nyoliwala",
+      "album": "Tension - Single",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ba/5b/1a/ba5b1a00-6c37-2174-3aee-4e9305f82a44/25UM1IM18801.rgb.jpg/512x512bb.jpg",
+      "provider": "apple_music",
+      "played_at": "2026-12-14T04:59:58.836Z"
+    },
+    {
+      "title": "Jat Clan",
+      "artist": "Dhanda Nyoliwala & Yogi Aulakh",
+      "album": "Jat Clan - Single",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/51/90/65/5190659b-b801-9c7c-959e-c86e5725b192/24UMGIM31366.rgb.jpg/512x512bb.jpg",
+      "provider": "apple_music",
+      "played_at": "2026-12-14T04:56:41.308Z"
+    },
     {
       "title": "Ishq Bawla  Coke Studio Bharat",
       "artist": "Dhanda Nyoliwala & Xvir Grewal",
@@ -75,22 +91,6 @@
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/13/ef/18/13ef187d-dce6-4821-2278-0d2ac80b6a10/859781031082.jpg/512x512bb.jpg",
       "provider": "apple_music",
       "played_at": "2026-12-14T04:31:11.652Z"
-    },
-    {
-      "title": "Tumhen Dillagi Bhool Jaani Padegi",
-      "artist": "Nusrat Fateh Ali Khan",
-      "album": "Mehfil by Nusrat Fateh Ali Khan, Vol. 4",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/72/4c/8e/724c8e34-2c8e-3bd7-8ea2-348c222b61f8/199538861884.jpg/512x512bb.jpg",
-      "provider": "apple_music",
-      "played_at": "2026-12-13T12:50:34.244Z"
-    },
-    {
-      "title": "Yeh Jo Halka Halka Saroor Hai (Guitar Version)",
-      "artist": "Nusrat Fateh Ali Khan",
-      "album": "Yeh Jo Halka Halka Saroor Hai (Guitar Version) - Single",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/57/a3/da/57a3dad7-adb2-67ef-7048-c8ae0fa35ddd/24UM1IM13781.rgb.jpg/512x512bb.jpg",
-      "provider": "apple_music",
-      "played_at": "2026-12-13T12:43:26.017Z"
     }
   ]
 }
