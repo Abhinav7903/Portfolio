@@ -1,16 +1,23 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-14T14:59:35.252Z",
+  "last_updated": "2026-12-14T15:05:41.837Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "O Sanam",
-    "artist": "Lucky Ali",
-    "album": "Sunoh",
+    "title": "Tere Liye",
+    "artist": "Atif Aslam & Shreya Ghoshal",
+    "album": "Prince (Original Motion Picture Soundtrack)",
     "is_playing": true,
-    "started_at": "2026-12-14T14:59:34.960Z",
-    "duration_ms": 223091
+    "started_at": "2026-12-14T15:03:10.593Z",
+    "duration_ms": 279826
   },
   "recently_played": [
+    {
+      "title": "Tere Liye",
+      "artist": "Atif Aslam & Shreya Ghoshal",
+      "album": "Prince (Original Motion Picture Soundtrack)",
+      "provider": "apple_music",
+      "played_at": "2026-12-14T15:03:10.593Z"
+    },
     {
       "title": "O Sanam",
       "artist": "Lucky Ali",
@@ -77,13 +84,6 @@
       "album": "In Between - EP",
       "provider": "apple_music",
       "played_at": "2026-12-14T13:00:51.265Z"
-    },
-    {
-      "title": "Yeh Dil",
-      "artist": "Gajendra Verma, Showkidd & Diljan",
-      "album": "In Between - EP",
-      "provider": "apple_music",
-      "played_at": "2026-12-14T12:32:38.573Z"
     }
   ]
 }
