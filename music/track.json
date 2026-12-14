@@ -1,17 +1,25 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-14T14:23:45.302Z",
+  "last_updated": "2026-12-14T14:30:58.737Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "Yeh Jo Halka Halka Saroor Hai (Guitar Version)",
-    "artist": "Nusrat Fateh Ali Khan",
-    "album": "Yeh Jo Halka Halka Saroor Hai (Guitar Version) - Single",
-    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/57/a3/da/57a3dad7-adb2-67ef-7048-c8ae0fa35ddd/24UM1IM13781.rgb.jpg/3000x3000bb.jpg",
+    "title": "Not Guilty",
+    "artist": "Dhanda Nyoliwala",
+    "album": "Not Guilty - Single",
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/9c/76/a6/9c76a6bf-abad-1533-861d-dadeee062600/26UMGIM00128.rgb.jpg/3000x3000bb.jpg",
     "is_playing": true,
-    "started_at": "2026-12-14T14:23:35.104Z",
-    "duration_ms": 434594
+    "started_at": "2026-12-14T14:30:48.399Z",
+    "duration_ms": 175813
   },
   "recently_played": [
+    {
+      "title": "Not Guilty",
+      "artist": "Dhanda Nyoliwala",
+      "album": "Not Guilty - Single",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/9c/76/a6/9c76a6bf-abad-1533-861d-dadeee062600/26UMGIM00128.rgb.jpg/3000x3000bb.jpg",
+      "provider": "apple_music",
+      "played_at": "2026-12-14T14:30:48.399Z"
+    },
     {
       "title": "Yeh Jo Halka Halka Saroor Hai (Guitar Version)",
       "artist": "Nusrat Fateh Ali Khan",
@@ -42,14 +50,6 @@
       "album": "Mann Mera (Original Version) - Single",
       "provider": "apple_music",
       "played_at": "2026-12-14T14:13:03.127Z"
-    },
-    {
-      "title": "Not Guilty",
-      "artist": "Dhanda Nyoliwala",
-      "album": "Not Guilty - Single",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/9c/76/a6/9c76a6bf-abad-1533-861d-dadeee062600/26UMGIM00128.rgb.jpg/3000x3000bb.jpg",
-      "provider": "apple_music",
-      "played_at": "2026-12-14T14:10:07.592Z"
     },
     {
       "title": "Sahra",
