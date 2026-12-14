@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-14T13:28:11.845Z",
+  "last_updated": "2026-12-14T13:33:58.170Z",
   "provider": "apple_music",
   "currently_playing": {
     "title": "Yeh Jo Halka Halka Saroor Hai (Guitar Version)",
@@ -8,7 +8,7 @@
     "album": "Yeh Jo Halka Halka Saroor Hai (Guitar Version) - Single",
     "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/57/a3/da/57a3dad7-adb2-67ef-7048-c8ae0fa35ddd/24UM1IM13781.rgb.jpg/3000x3000bb.jpg",
     "is_playing": true,
-    "started_at": "2026-12-14T13:28:05.238Z",
+    "started_at": "2026-12-14T13:33:49.969Z",
     "duration_ms": 434000
   },
   "recently_played": [
@@ -18,7 +18,7 @@
       "album": "Yeh Jo Halka Halka Saroor Hai (Guitar Version) - Single",
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/57/a3/da/57a3dad7-adb2-67ef-7048-c8ae0fa35ddd/24UM1IM13781.rgb.jpg/3000x3000bb.jpg",
       "provider": "apple_music",
-      "played_at": "2026-12-14T13:28:05.238Z"
+      "played_at": "2026-12-14T13:33:49.969Z"
     },
     {
       "title": "Maruti",
