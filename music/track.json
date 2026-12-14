@@ -1,16 +1,7 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-14T05:45:25.218Z",
+  "last_updated": "2026-12-14T05:57:28.214Z",
   "provider": "apple_music",
-  "currently_playing": {
-    "title": "Ego Killer",
-    "artist": "Dhanda Nyoliwala",
-    "album": "Ego Killer - Single",
-    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/87/98/5e/87985e60-0607-58b8-27e6-78e8711fec41/24UMGIM49646.rgb.jpg/512x512bb.jpg",
-    "is_playing": false,
-    "started_at": "2026-12-14T05:45:14.066Z",
-    "duration_ms": 188571
-  },
   "recently_played": [
     {
       "title": "Ego Killer",
