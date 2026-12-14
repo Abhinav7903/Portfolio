@@ -1,15 +1,7 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-14T15:42:41.658Z",
+  "last_updated": "2026-12-14T15:59:02.868Z",
   "provider": "apple_music",
-  "currently_playing": {
-    "title": "Tere Mast Mast Do Nain",
-    "artist": "Rahat Fateh Ali Khan",
-    "album": "Dabangg (Original Motion Picture Soundtrack)",
-    "is_playing": false,
-    "started_at": "2026-12-14T15:23:23.966Z",
-    "duration_ms": 363744
-  },
   "recently_played": [
     {
       "title": "Tere Mast Mast Do Nain",
