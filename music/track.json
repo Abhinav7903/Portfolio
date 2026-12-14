@@ -1,16 +1,23 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-14T12:24:02.023Z",
+  "last_updated": "2026-12-14T12:29:08.097Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "Sahra",
-    "artist": "Gajendra Verma & Jivitesh Kharbanda",
+    "title": "Hosh",
+    "artist": "Gajendra Verma & Showkidd",
     "album": "In Between - EP",
     "is_playing": true,
-    "started_at": "2026-12-14T12:23:51.178Z",
-    "duration_ms": 178000
+    "started_at": "2026-12-14T12:27:32.829Z",
+    "duration_ms": 138770
   },
   "recently_played": [
+    {
+      "title": "Hosh",
+      "artist": "Gajendra Verma & Showkidd",
+      "album": "In Between - EP",
+      "provider": "apple_music",
+      "played_at": "2026-12-14T12:27:32.829Z"
+    },
     {
       "title": "Sahra",
       "artist": "Gajendra Verma & Jivitesh Kharbanda",
@@ -81,14 +88,6 @@
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/8c/ab/e0/8cabe047-7bb5-b563-2d3d-2aab4f90928b/197188154158.jpg/512x512bb.jpg",
       "provider": "apple_music",
       "played_at": "2026-12-14T04:37:24.781Z"
-    },
-    {
-      "title": "Knife Brows",
-      "artist": "Dhanda Nyoliwala",
-      "album": "DNW Vol. 1 - EP",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/82/fd/c8/82fdc8b3-0ed3-d5d8-a0c5-32f0bd8e27e0/24UM1IM13158.rgb.jpg/512x512bb.jpg",
-      "provider": "apple_music",
-      "played_at": "2026-12-14T04:34:31.155Z"
     }
   ]
 }
