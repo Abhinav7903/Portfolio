@@ -1,16 +1,23 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-14T12:29:08.097Z",
+  "last_updated": "2026-12-14T12:30:01.775Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "Hosh",
-    "artist": "Gajendra Verma & Showkidd",
+    "title": "Sajaniya",
+    "artist": "Gajendra Verma",
     "album": "In Between - EP",
     "is_playing": true,
-    "started_at": "2026-12-14T12:27:32.829Z",
-    "duration_ms": 138770
+    "started_at": "2026-12-14T12:29:51.559Z",
+    "duration_ms": 166993
   },
   "recently_played": [
+    {
+      "title": "Sajaniya",
+      "artist": "Gajendra Verma",
+      "album": "In Between - EP",
+      "provider": "apple_music",
+      "played_at": "2026-12-14T12:29:51.559Z"
+    },
     {
       "title": "Hosh",
       "artist": "Gajendra Verma & Showkidd",
@@ -80,14 +87,6 @@
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/e5/11/de/e511de2e-f27b-a0f1-3f7f-441ef4709a25/820233167307.jpg/512x512bb.jpg",
       "provider": "apple_music",
       "played_at": "2026-12-14T04:44:04.002Z"
-    },
-    {
-      "title": "No Mercy",
-      "artist": "Dhanda Nyoliwala & Desi Melbourniye",
-      "album": "No Mercy - Single",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/8c/ab/e0/8cabe047-7bb5-b563-2d3d-2aab4f90928b/197188154158.jpg/512x512bb.jpg",
-      "provider": "apple_music",
-      "played_at": "2026-12-14T04:37:24.781Z"
     }
   ]
 }
