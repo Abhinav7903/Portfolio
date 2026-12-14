@@ -1,16 +1,25 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-14T14:15:42.931Z",
+  "last_updated": "2026-12-14T14:16:57.275Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "Mann Mera (Original Version)",
-    "artist": "Gajendra Verma",
-    "album": "Mann Mera (Original Version) - Single",
+    "title": "Russian Bandana",
+    "artist": "Dhanda Nyoliwala",
+    "album": "Russian Bandana - Single",
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/bf/0d/15/bf0d1594-b24c-73cb-d440-13d422c40b4b/24UMGIM96203.rgb.jpg/3000x3000bb.jpg",
     "is_playing": true,
-    "started_at": "2026-12-14T14:13:03.127Z",
-    "duration_ms": 228000
+    "started_at": "2026-12-14T14:16:46.961Z",
+    "duration_ms": 197142
   },
   "recently_played": [
+    {
+      "title": "Russian Bandana",
+      "artist": "Dhanda Nyoliwala",
+      "album": "Russian Bandana - Single",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/bf/0d/15/bf0d1594-b24c-73cb-d440-13d422c40b4b/24UMGIM96203.rgb.jpg/3000x3000bb.jpg",
+      "provider": "apple_music",
+      "played_at": "2026-12-14T14:16:46.961Z"
+    },
     {
       "title": "Mann Mera (Original Version)",
       "artist": "Gajendra Verma",
@@ -41,14 +50,6 @@
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/a3/62/53/a3625300-63d6-fb99-9ed4-e70258d08ac6/25UM1IM24416.rgb.jpg/3000x3000bb.jpg",
       "provider": "apple_music",
       "played_at": "2026-12-14T14:00:20.866Z"
-    },
-    {
-      "title": "Russian Bandana",
-      "artist": "Dhanda Nyoliwala",
-      "album": "Russian Bandana - Single",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/bf/0d/15/bf0d1594-b24c-73cb-d440-13d422c40b4b/24UMGIM96203.rgb.jpg/3000x3000bb.jpg",
-      "provider": "apple_music",
-      "played_at": "2026-12-14T13:57:05.086Z"
     },
     {
       "title": "Sahra",
