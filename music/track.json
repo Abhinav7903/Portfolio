@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-14T15:05:41.837Z",
+  "last_updated": "2026-12-14T15:05:47.375Z",
   "provider": "apple_music",
   "currently_playing": {
     "title": "Tere Liye",
     "artist": "Atif Aslam & Shreya Ghoshal",
     "album": "Prince (Original Motion Picture Soundtrack)",
-    "is_playing": true,
+    "is_playing": false,
     "started_at": "2026-12-14T15:03:10.593Z",
     "duration_ms": 279826
   },
