@@ -1,17 +1,25 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-14T04:37:25.083Z",
+  "last_updated": "2026-12-14T04:40:39.622Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "No Mercy",
-    "artist": "Dhanda Nyoliwala & Desi Melbourniye",
-    "album": "No Mercy - Single",
-    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/8c/ab/e0/8cabe047-7bb5-b563-2d3d-2aab4f90928b/197188154158.jpg/512x512bb.jpg",
+    "title": "Boom Shaka",
+    "artist": "KR$NA & Dhanda Nyoliwala",
+    "album": "Boom Shaka - Single",
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/e5/11/de/e511de2e-f27b-a0f1-3f7f-441ef4709a25/820233167307.jpg/512x512bb.jpg",
     "is_playing": true,
-    "started_at": "2026-12-14T04:37:24.781Z",
-    "duration_ms": 185573
+    "started_at": "2026-12-14T04:40:29.100Z",
+    "duration_ms": 218813
   },
   "recently_played": [
+    {
+      "title": "Boom Shaka",
+      "artist": "KR$NA & Dhanda Nyoliwala",
+      "album": "Boom Shaka - Single",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/e5/11/de/e511de2e-f27b-a0f1-3f7f-441ef4709a25/820233167307.jpg/512x512bb.jpg",
+      "provider": "apple_music",
+      "played_at": "2026-12-14T04:40:29.100Z"
+    },
     {
       "title": "No Mercy",
       "artist": "Dhanda Nyoliwala & Desi Melbourniye",
@@ -82,14 +90,6 @@
       "album": "Hanuman Ansh (Original Motion Picture Soundtrack)",
       "provider": "apple_music",
       "played_at": "2026-12-13T06:33:13.319Z"
-    },
-    {
-      "title": "Good Luck Charm",
-      "artist": "KS Makhan",
-      "album": "Good Luck Charm",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/a1/b1/48/a1b148fa-eb4f-9400-c37a-df08524d9273/mzi.nrmdfxvt.tif/512x512bb.jpg",
-      "provider": "apple_music",
-      "played_at": "2026-12-13T06:01:57.914Z"
     }
   ]
 }
