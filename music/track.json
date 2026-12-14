@@ -1,16 +1,23 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-14T14:56:03.860Z",
+  "last_updated": "2026-12-14T14:59:35.252Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "Woh Lamhe Woh Baatein (Lofi Flip \\ From \"Zeher\")",
-    "artist": "Atif Aslam, Mithun Sharma & VIBIE",
-    "album": "Woh Lamhe Woh Baatein (Lofi Flip \\ From \"Zeher\") - Single",
+    "title": "O Sanam",
+    "artist": "Lucky Ali",
+    "album": "Sunoh",
     "is_playing": true,
-    "started_at": "2026-12-14T14:56:03.603Z",
-    "duration_ms": 217150
+    "started_at": "2026-12-14T14:59:34.960Z",
+    "duration_ms": 223091
   },
   "recently_played": [
+    {
+      "title": "O Sanam",
+      "artist": "Lucky Ali",
+      "album": "Sunoh",
+      "provider": "apple_music",
+      "played_at": "2026-12-14T14:59:34.960Z"
+    },
     {
       "title": "Woh Lamhe Woh Baatein (Lofi Flip \\ From \"Zeher\")",
       "artist": "Atif Aslam, Mithun Sharma & VIBIE",
@@ -77,13 +84,6 @@
       "album": "In Between - EP",
       "provider": "apple_music",
       "played_at": "2026-12-14T12:32:38.573Z"
-    },
-    {
-      "title": "Sajaniya",
-      "artist": "Gajendra Verma",
-      "album": "In Between - EP",
-      "provider": "apple_music",
-      "played_at": "2026-12-14T12:29:51.559Z"
     }
   ]
 }
