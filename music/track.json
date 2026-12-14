@@ -1,24 +1,40 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-14T04:40:39.622Z",
+  "last_updated": "2026-12-14T04:47:43.432Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "Boom Shaka",
-    "artist": "KR$NA & Dhanda Nyoliwala",
-    "album": "Boom Shaka - Single",
-    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/e5/11/de/e511de2e-f27b-a0f1-3f7f-441ef4709a25/820233167307.jpg/512x512bb.jpg",
+    "title": "BLACK RIDE",
+    "artist": "Dhanda Nyoliwala & Hammy Muzic",
+    "album": "BLACK RIDE - Single",
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/00/ce/36/00ce3668-0448-2001-4afb-dc8ccc3f1a14/25UM1IM52042.rgb.jpg/512x512bb.jpg",
     "is_playing": true,
-    "started_at": "2026-12-14T04:40:29.100Z",
-    "duration_ms": 218813
+    "started_at": "2026-12-14T04:47:43.211Z",
+    "duration_ms": 169847
   },
   "recently_played": [
+    {
+      "title": "BLACK RIDE",
+      "artist": "Dhanda Nyoliwala & Hammy Muzic",
+      "album": "BLACK RIDE - Single",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/00/ce/36/00ce3668-0448-2001-4afb-dc8ccc3f1a14/25UM1IM52042.rgb.jpg/512x512bb.jpg",
+      "provider": "apple_music",
+      "played_at": "2026-12-14T04:47:43.211Z"
+    },
+    {
+      "title": "Maruti",
+      "artist": "Dhanda Nyoliwala, Ron Likhari & Miki Malang",
+      "album": "Maruti - Single",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/a3/62/53/a3625300-63d6-fb99-9ed4-e70258d08ac6/25UM1IM24416.rgb.jpg/512x512bb.jpg",
+      "provider": "apple_music",
+      "played_at": "2026-12-14T04:44:09.698Z"
+    },
     {
       "title": "Boom Shaka",
       "artist": "KR$NA & Dhanda Nyoliwala",
       "album": "Boom Shaka - Single",
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/e5/11/de/e511de2e-f27b-a0f1-3f7f-441ef4709a25/820233167307.jpg/512x512bb.jpg",
       "provider": "apple_music",
-      "played_at": "2026-12-14T04:40:29.100Z"
+      "played_at": "2026-12-14T04:44:04.002Z"
     },
     {
       "title": "No Mercy",
@@ -75,21 +91,6 @@
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/55/65/1d/55651df4-9cff-fef9-570f-268f0a607f2d/199538861792.jpg/512x512bb.jpg",
       "provider": "apple_music",
       "played_at": "2026-12-13T12:33:49.011Z"
-    },
-    {
-      "title": "Not Guilty",
-      "artist": "Dhanda Nyoliwala",
-      "album": "Not Guilty - Single",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/9c/76/a6/9c76a6bf-abad-1533-861d-dadeee062600/26UMGIM00128.rgb.jpg/512x512bb.jpg",
-      "provider": "apple_music",
-      "played_at": "2026-12-13T12:30:58.119Z"
-    },
-    {
-      "title": "Parvati",
-      "artist": "Sadhu Tiwari",
-      "album": "Hanuman Ansh (Original Motion Picture Soundtrack)",
-      "provider": "apple_music",
-      "played_at": "2026-12-13T06:33:13.319Z"
     }
   ]
 }
