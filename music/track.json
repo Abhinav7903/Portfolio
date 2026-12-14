@@ -1,17 +1,23 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-14T14:30:58.737Z",
+  "last_updated": "2026-12-14T14:51:19.772Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "Not Guilty",
-    "artist": "Dhanda Nyoliwala",
-    "album": "Not Guilty - Single",
-    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/9c/76/a6/9c76a6bf-abad-1533-861d-dadeee062600/26UMGIM00128.rgb.jpg/3000x3000bb.jpg",
+    "title": "Sheila Ki Jawani",
+    "artist": "Sunidhi Chauhan, Vishal Dadlani & Vishal & Shekhar",
+    "album": "Tees Maar Khan (Original Motion Picture Soundtrack)",
     "is_playing": true,
-    "started_at": "2026-12-14T14:30:48.399Z",
-    "duration_ms": 175813
+    "started_at": "2026-12-14T14:51:09.597Z",
+    "duration_ms": 281707
   },
   "recently_played": [
+    {
+      "title": "Sheila Ki Jawani",
+      "artist": "Sunidhi Chauhan, Vishal Dadlani & Vishal & Shekhar",
+      "album": "Tees Maar Khan (Original Motion Picture Soundtrack)",
+      "provider": "apple_music",
+      "played_at": "2026-12-14T14:51:09.597Z"
+    },
     {
       "title": "Not Guilty",
       "artist": "Dhanda Nyoliwala",
@@ -78,14 +84,6 @@
       "album": "In Between - EP",
       "provider": "apple_music",
       "played_at": "2026-12-14T12:27:32.829Z"
-    },
-    {
-      "title": "Ego Killer",
-      "artist": "Dhanda Nyoliwala",
-      "album": "Ego Killer - Single",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/87/98/5e/87985e60-0607-58b8-27e6-78e8711fec41/24UMGIM49646.rgb.jpg/512x512bb.jpg",
-      "provider": "apple_music",
-      "played_at": "2026-12-14T12:23:50.930Z"
     }
   ]
 }
