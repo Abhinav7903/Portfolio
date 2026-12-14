@@ -1,17 +1,25 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-14T13:42:36.113Z",
+  "last_updated": "2026-12-14T13:46:08.532Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "Maruti",
-    "artist": "Dhanda Nyoliwala, Ron Likhari & Miki Malang",
-    "album": "Maruti - Single",
-    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/a3/62/53/a3625300-63d6-fb99-9ed4-e70258d08ac6/25UM1IM24416.rgb.jpg/3000x3000bb.jpg",
+    "title": "Yeh Jo Halka Halka Saroor Hai (Guitar Version)",
+    "artist": "Nusrat Fateh Ali Khan",
+    "album": "Yeh Jo Halka Halka Saroor Hai (Guitar Version) - Single",
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/57/a3/da/57a3dad7-adb2-67ef-7048-c8ae0fa35ddd/24UM1IM13781.rgb.jpg/3000x3000bb.jpg",
     "is_playing": true,
-    "started_at": "2026-12-14T13:42:35.985Z",
-    "duration_ms": 213851
+    "started_at": "2026-12-14T13:46:08.290Z",
+    "duration_ms": 434594
   },
   "recently_played": [
+    {
+      "title": "Yeh Jo Halka Halka Saroor Hai (Guitar Version)",
+      "artist": "Nusrat Fateh Ali Khan",
+      "album": "Yeh Jo Halka Halka Saroor Hai (Guitar Version) - Single",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/57/a3/da/57a3dad7-adb2-67ef-7048-c8ae0fa35ddd/24UM1IM13781.rgb.jpg/3000x3000bb.jpg",
+      "provider": "apple_music",
+      "played_at": "2026-12-14T13:46:08.290Z"
+    },
     {
       "title": "Maruti",
       "artist": "Dhanda Nyoliwala, Ron Likhari & Miki Malang",
@@ -34,14 +42,6 @@
       "album": "Mann Mera (Original Version) - Single",
       "provider": "apple_music",
       "played_at": "2026-12-14T13:35:37.094Z"
-    },
-    {
-      "title": "Yeh Jo Halka Halka Saroor Hai (Guitar Version)",
-      "artist": "Nusrat Fateh Ali Khan",
-      "album": "Yeh Jo Halka Halka Saroor Hai (Guitar Version) - Single",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/57/a3/da/57a3dad7-adb2-67ef-7048-c8ae0fa35ddd/24UM1IM13781.rgb.jpg/3000x3000bb.jpg",
-      "provider": "apple_music",
-      "played_at": "2026-12-14T13:33:49.969Z"
     },
     {
       "title": "Sahra",
