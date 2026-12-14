@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-14T04:59:59.077Z",
+  "last_updated": "2026-12-14T05:01:30.717Z",
   "provider": "apple_music",
   "currently_playing": {
     "title": "Tension",
     "artist": "Dhanda Nyoliwala",
     "album": "Tension - Single",
     "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ba/5b/1a/ba5b1a00-6c37-2174-3aee-4e9305f82a44/25UM1IM18801.rgb.jpg/512x512bb.jpg",
-    "is_playing": true,
-    "started_at": "2026-12-14T04:59:58.836Z",
+    "is_playing": false,
+    "started_at": "2026-12-14T05:01:20.457Z",
     "duration_ms": 143724
   },
   "recently_played": [
