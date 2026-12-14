@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-14T12:34:21.010Z",
+  "last_updated": "2026-12-14T12:36:14.036Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "Yeh Dil",
-    "artist": "Gajendra Verma, Showkidd & Diljan",
+    "title": "Sahra",
+    "artist": "Gajendra Verma & Jivitesh Kharbanda",
     "album": "In Between - EP",
-    "is_playing": true,
-    "started_at": "2026-12-14T12:32:38.573Z",
-    "duration_ms": 191064
+    "is_playing": false,
+    "started_at": "2026-12-14T12:35:49.836Z",
+    "duration_ms": 178647
   },
   "recently_played": [
     {
