@@ -1,15 +1,7 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-14T12:46:00.295Z",
+  "last_updated": "2026-12-14T12:59:18.177Z",
   "provider": "apple_music",
-  "currently_playing": {
-    "title": "Sahra",
-    "artist": "Gajendra Verma & Jivitesh Kharbanda",
-    "album": "In Between - EP",
-    "is_playing": false,
-    "started_at": "2026-12-14T12:45:50.121Z",
-    "duration_ms": 178647
-  },
   "recently_played": [
     {
       "title": "Yeh Dil",
