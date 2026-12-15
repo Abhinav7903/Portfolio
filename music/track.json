@@ -1,16 +1,23 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-15T06:48:13.246Z",
+  "last_updated": "2026-12-15T06:48:43.165Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "Pinky",
-    "artist": "Mamta Sharma & Meet Bros Anjjan",
-    "album": "Zanjeer (Original Motion Picture Soundtrack)",
+    "title": "Tu Hi Haqeeqat (From \"Tum Mile\")",
+    "artist": "Pritam, Javed Ali, Irshan Ashraf & Shadab",
+    "album": "Pritam (All Time Hits)",
     "is_playing": true,
-    "started_at": "2026-12-15T06:44:33.521Z",
-    "duration_ms": 250941
+    "started_at": "2026-12-15T06:48:40.744Z",
+    "duration_ms": 302026
   },
   "recently_played": [
+    {
+      "title": "Tu Hi Haqeeqat (From \"Tum Mile\")",
+      "artist": "Pritam, Javed Ali, Irshan Ashraf & Shadab",
+      "album": "Pritam (All Time Hits)",
+      "provider": "apple_music",
+      "played_at": "2026-12-15T06:48:40.744Z"
+    },
     {
       "title": "Pinky",
       "artist": "Mamta Sharma & Meet Bros Anjjan",
@@ -73,13 +80,6 @@
       "album": "Dabangg (Original Motion Picture Soundtrack)",
       "provider": "apple_music",
       "played_at": "2026-12-15T06:05:46.202Z"
-    },
-    {
-      "title": "Sajde",
-      "artist": "Pritam, KK & Sunidhi Chauhan",
-      "album": "Khatta Meetha (Original Motion Picture Soundtrack)",
-      "provider": "apple_music",
-      "played_at": "2026-12-14T15:18:20.609Z"
     }
   ]
 }
