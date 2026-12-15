@@ -1,16 +1,23 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-15T14:19:20.273Z",
+  "last_updated": "2026-12-15T14:25:39.139Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "Labon Ko",
-    "artist": "Pritam & KK",
-    "album": "Bhool Bhulaiyaa (Original Motion Picture Soundtrack)",
+    "title": "Tere Sang Yaara",
+    "artist": "Atif Aslam",
+    "album": "Rustom (Original Motion Picture Soundtrack)",
     "is_playing": true,
-    "started_at": "2026-12-15T14:19:09.895Z",
-    "duration_ms": 341027
+    "started_at": "2026-12-15T14:24:47.806Z",
+    "duration_ms": 286380
   },
   "recently_played": [
+    {
+      "title": "Tere Sang Yaara",
+      "artist": "Atif Aslam",
+      "album": "Rustom (Original Motion Picture Soundtrack)",
+      "provider": "apple_music",
+      "played_at": "2026-12-15T14:24:47.806Z"
+    },
     {
       "title": "Labon Ko",
       "artist": "Pritam & KK",
@@ -73,13 +80,6 @@
       "album": "Jab We Met (Original Motion Picture Soundtrack)",
       "provider": "apple_music",
       "played_at": "2026-12-15T13:36:46.550Z"
-    },
-    {
-      "title": "Tujhe Aksa Beach Ghuma Doon",
-      "artist": "Wajid & Amrita Kak",
-      "album": "God Tussi Great Ho (Original Motion Picture Soundtrack)",
-      "provider": "apple_music",
-      "played_at": "2026-12-15T09:20:45.508Z"
     }
   ]
 }
