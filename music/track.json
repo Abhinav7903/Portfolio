@@ -1,16 +1,23 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-15T09:20:45.846Z",
+  "last_updated": "2026-12-15T09:24:51.213Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "Tujhe Aksa Beach Ghuma Doon",
-    "artist": "Wajid & Amrita Kak",
-    "album": "God Tussi Great Ho (Original Motion Picture Soundtrack)",
+    "title": "Tum Se Hi",
+    "artist": "Pritam & Mohit Chauhan",
+    "album": "Jab We Met (Original Motion Picture Soundtrack)",
     "is_playing": true,
-    "started_at": "2026-12-15T09:20:45.508Z",
-    "duration_ms": 249068
+    "started_at": "2026-12-15T09:24:50.772Z",
+    "duration_ms": 331264
   },
   "recently_played": [
+    {
+      "title": "Tum Se Hi",
+      "artist": "Pritam & Mohit Chauhan",
+      "album": "Jab We Met (Original Motion Picture Soundtrack)",
+      "provider": "apple_music",
+      "played_at": "2026-12-15T09:24:50.772Z"
+    },
     {
       "title": "Tujhe Aksa Beach Ghuma Doon",
       "artist": "Wajid & Amrita Kak",
@@ -73,13 +80,6 @@
       "album": "Kal Ho Naa Ho (Original Motion Picture Soundtrack)",
       "provider": "apple_music",
       "played_at": "2026-12-15T07:58:54.860Z"
-    },
-    {
-      "title": "Aankhein Khuli",
-      "artist": "Ishaan, Lata Mangeshkar, Manohar Shetty, Pritha Mazumdar, Shah Rukh Khan, Shweta Pandit, Sonali Bhatawdekar, Udbhav & Udit Narayan",
-      "album": "Mohabbatein (Original Motion Picture Soundtrack)",
-      "provider": "apple_music",
-      "played_at": "2026-12-15T07:51:31.479Z"
     }
   ]
 }
