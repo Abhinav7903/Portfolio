@@ -1,16 +1,23 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-15T13:51:05.568Z",
+  "last_updated": "2026-12-15T13:53:52.728Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "Bhool Bhulaiyaa",
-    "artist": "Pritam & Neeraj Shridhar",
-    "album": "Bhool Bhulaiyaa (Original Motion Picture Soundtrack)",
+    "title": "Kun Faya Kun",
+    "artist": "A.R. Rahman, Javed Ali & Mohit Chauhan",
+    "album": "Rockstar (Original Motion Picture Soundtrack)",
     "is_playing": true,
-    "started_at": "2026-12-15T13:48:28.734Z",
-    "duration_ms": 329493
+    "started_at": "2026-12-15T13:53:52.351Z",
+    "duration_ms": 470499
   },
   "recently_played": [
+    {
+      "title": "Kun Faya Kun",
+      "artist": "A.R. Rahman, Javed Ali & Mohit Chauhan",
+      "album": "Rockstar (Original Motion Picture Soundtrack)",
+      "provider": "apple_music",
+      "played_at": "2026-12-15T13:53:52.351Z"
+    },
     {
       "title": "Bhool Bhulaiyaa",
       "artist": "Pritam & Neeraj Shridhar",
@@ -73,13 +80,6 @@
       "album": "HELP EVER HURT NEVER",
       "provider": "apple_music",
       "played_at": "2026-12-15T09:07:59.279Z"
-    },
-    {
-      "title": "Blue Eyes",
-      "artist": "Yo Yo Honey Singh",
-      "album": "Blue Eyes - Single",
-      "provider": "apple_music",
-      "played_at": "2026-12-15T08:14:02.940Z"
     }
   ]
 }
