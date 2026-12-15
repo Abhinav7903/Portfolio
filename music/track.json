@@ -1,16 +1,23 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-15T07:35:53.560Z",
+  "last_updated": "2026-12-15T07:45:57.674Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "Tujhe Sochta Hoon",
-    "artist": "KK & Pritam",
-    "album": "Jannat 2 (Original Motion Picture Soundtrack)",
+    "title": "Nagan Si Lugai (feat. Manish Tyagi KTC & RAHUL MULHEDA)",
+    "artist": "Farmani Naaz",
+    "album": "Nagan Si Lugai (feat. Manish Tyagi KTC & RAHUL MULHEDA) - Single",
     "is_playing": true,
-    "started_at": "2026-12-15T07:35:53.120Z",
-    "duration_ms": 313933
+    "started_at": "2026-12-15T07:45:47.453Z",
+    "duration_ms": 124285
   },
   "recently_played": [
+    {
+      "title": "Nagan Si Lugai (feat. Manish Tyagi KTC & RAHUL MULHEDA)",
+      "artist": "Farmani Naaz",
+      "album": "Nagan Si Lugai (feat. Manish Tyagi KTC & RAHUL MULHEDA) - Single",
+      "provider": "apple_music",
+      "played_at": "2026-12-15T07:45:47.453Z"
+    },
     {
       "title": "Tujhe Sochta Hoon",
       "artist": "KK & Pritam",
@@ -73,13 +80,6 @@
       "album": "Saugaat",
       "provider": "apple_music",
       "played_at": "2026-12-15T06:42:32.240Z"
-    },
-    {
-      "title": "Tu Hi Meri Shab Hai (From \"Gangster\")",
-      "artist": "Pritam & KK",
-      "album": "Gangster (Original Motion Picture Soundtrack)",
-      "provider": "apple_music",
-      "played_at": "2026-12-15T06:36:10.693Z"
     }
   ]
 }
