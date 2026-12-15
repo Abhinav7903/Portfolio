@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-15T13:17:27.454Z",
+  "last_updated": "2026-12-15T13:27:30.203Z",
   "provider": "apple_music",
   "currently_playing": {
     "title": "Tum Se Hi",
     "artist": "Pritam & Mohit Chauhan",
     "album": "Jab We Met (Original Motion Picture Soundtrack)",
     "is_playing": false,
-    "started_at": "2026-12-15T13:17:17.317Z",
+    "started_at": "2026-12-15T13:27:19.708Z",
     "duration_ms": 331264
   },
   "recently_played": [
