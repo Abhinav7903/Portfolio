@@ -1,16 +1,23 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-15T14:25:39.139Z",
+  "last_updated": "2026-12-15T14:29:40.179Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "Tere Sang Yaara",
-    "artist": "Atif Aslam",
-    "album": "Rustom (Original Motion Picture Soundtrack)",
+    "title": "Diamond",
+    "artist": "Twinbeatz",
+    "album": "Diamond - Single",
     "is_playing": true,
-    "started_at": "2026-12-15T14:24:47.806Z",
-    "duration_ms": 286380
+    "started_at": "2026-12-15T14:29:29.942Z",
+    "duration_ms": 152666
   },
   "recently_played": [
+    {
+      "title": "Diamond",
+      "artist": "Twinbeatz",
+      "album": "Diamond - Single",
+      "provider": "apple_music",
+      "played_at": "2026-12-15T14:29:29.942Z"
+    },
     {
       "title": "Tere Sang Yaara",
       "artist": "Atif Aslam",
@@ -73,13 +80,6 @@
       "album": "Main Hoon Na (Original Motion Picture Soundtrack)",
       "provider": "apple_music",
       "played_at": "2026-12-15T13:38:40.657Z"
-    },
-    {
-      "title": "Tum Se Hi",
-      "artist": "Pritam & Mohit Chauhan",
-      "album": "Jab We Met (Original Motion Picture Soundtrack)",
-      "provider": "apple_music",
-      "played_at": "2026-12-15T13:36:46.550Z"
     }
   ]
 }
