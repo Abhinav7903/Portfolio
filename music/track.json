@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-15T07:02:58.101Z",
+  "last_updated": "2026-12-15T07:13:21.882Z",
   "provider": "apple_music",
   "currently_playing": {
     "title": "Woh Lamhe Woh Baatein (From \"Zeher\")",
     "artist": "Atif Aslam, Roop Kumar Rathod, Mithun Sharma & Naresh Sharma",
     "album": "Zeher (Original Motion Picture Soundtrack)",
     "is_playing": false,
-    "started_at": "2026-12-15T06:59:04.777Z",
+    "started_at": "2026-12-15T07:13:11.522Z",
     "duration_ms": 320040
   },
   "recently_played": [
