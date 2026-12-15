@@ -1,16 +1,23 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-15T13:47:24.879Z",
+  "last_updated": "2026-12-15T13:51:05.568Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "Choo Lo",
-    "artist": "The Local Train",
-    "album": "Aalas Ka Pedh",
+    "title": "Bhool Bhulaiyaa",
+    "artist": "Pritam & Neeraj Shridhar",
+    "album": "Bhool Bhulaiyaa (Original Motion Picture Soundtrack)",
     "is_playing": true,
-    "started_at": "2026-12-15T13:44:40.319Z",
-    "duration_ms": 233630
+    "started_at": "2026-12-15T13:48:28.734Z",
+    "duration_ms": 329493
   },
   "recently_played": [
+    {
+      "title": "Bhool Bhulaiyaa",
+      "artist": "Pritam & Neeraj Shridhar",
+      "album": "Bhool Bhulaiyaa (Original Motion Picture Soundtrack)",
+      "provider": "apple_music",
+      "played_at": "2026-12-15T13:48:28.734Z"
+    },
     {
       "title": "Choo Lo",
       "artist": "The Local Train",
@@ -73,13 +80,6 @@
       "album": "Blue Eyes - Single",
       "provider": "apple_music",
       "played_at": "2026-12-15T08:14:02.940Z"
-    },
-    {
-      "title": "Kya Mujhe Pyaar Hai",
-      "artist": "Pritam & KK",
-      "album": "Woh Lamhe (Original Motion Picture Soundtrack)",
-      "provider": "apple_music",
-      "played_at": "2026-12-15T08:09:43.677Z"
     }
   ]
 }
