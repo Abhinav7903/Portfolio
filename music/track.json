@@ -1,16 +1,23 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-15T06:30:40.781Z",
+  "last_updated": "2026-12-15T06:36:21.040Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "Tumhi Dekho Naa",
-    "artist": "Alka Yagnik, Shankar Ehsaan Loy & Sonu Nigam",
-    "album": "Kabhi Alvida Naa Kehna (Original Motion Picture Soundtrack)",
+    "title": "Tu Hi Meri Shab Hai (From \"Gangster\")",
+    "artist": "Pritam & KK",
+    "album": "Gangster (Original Motion Picture Soundtrack)",
     "is_playing": true,
-    "started_at": "2026-12-15T06:30:30.177Z",
-    "duration_ms": 347453
+    "started_at": "2026-12-15T06:36:10.693Z",
+    "duration_ms": 387947
   },
   "recently_played": [
+    {
+      "title": "Tu Hi Meri Shab Hai (From \"Gangster\")",
+      "artist": "Pritam & KK",
+      "album": "Gangster (Original Motion Picture Soundtrack)",
+      "provider": "apple_music",
+      "played_at": "2026-12-15T06:36:10.693Z"
+    },
     {
       "title": "Tumhi Dekho Naa",
       "artist": "Alka Yagnik, Shankar Ehsaan Loy & Sonu Nigam",
@@ -73,13 +80,6 @@
       "album": "Dhoom:2 (Original Motion Picture Soundtrack)",
       "provider": "apple_music",
       "played_at": "2026-12-14T15:07:56.457Z"
-    },
-    {
-      "title": "Tere Liye",
-      "artist": "Atif Aslam & Shreya Ghoshal",
-      "album": "Prince (Original Motion Picture Soundtrack)",
-      "provider": "apple_music",
-      "played_at": "2026-12-14T15:03:10.593Z"
     }
   ]
 }
