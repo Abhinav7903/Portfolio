@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-15T15:08:21.449Z",
+  "last_updated": "2026-12-15T15:18:06.349Z",
   "provider": "apple_music",
   "currently_playing": {
     "title": "Ae Meri Zohrajabeen",
     "artist": "Himesh Reshammiya",
     "album": "Phir Hera Pheri (Original Motion Picture Soundtrack)",
     "is_playing": false,
-    "started_at": "2026-12-15T15:06:33.669Z",
+    "started_at": "2026-12-15T15:17:55.632Z",
     "duration_ms": 323079
   },
   "recently_played": [
