@@ -1,16 +1,23 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-15T06:16:42.829Z",
+  "last_updated": "2026-12-15T06:22:36.352Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "Falak Tak",
-    "artist": "Vishal & Shekhar, Mahalakshmi Iyer & Udit Narayan",
-    "album": "Tashan (Original Motion Picture Soundtrack)",
+    "title": "Baarish da Mausam",
+    "artist": "Talwiinder",
+    "album": "Baarish da Mausam - Single",
     "is_playing": true,
-    "started_at": "2026-12-15T06:16:42.313Z",
-    "duration_ms": 356179
+    "started_at": "2026-12-15T06:22:26.267Z",
+    "duration_ms": 193170
   },
   "recently_played": [
+    {
+      "title": "Baarish da Mausam",
+      "artist": "Talwiinder",
+      "album": "Baarish da Mausam - Single",
+      "provider": "apple_music",
+      "played_at": "2026-12-15T06:22:26.267Z"
+    },
     {
       "title": "Falak Tak",
       "artist": "Vishal & Shekhar, Mahalakshmi Iyer & Udit Narayan",
@@ -73,13 +80,6 @@
       "album": "Woh Lamhe Woh Baatein (Lofi Flip \\ From \"Zeher\") - Single",
       "provider": "apple_music",
       "played_at": "2026-12-14T14:56:03.603Z"
-    },
-    {
-      "title": "Sheila Ki Jawani",
-      "artist": "Sunidhi Chauhan, Vishal Dadlani & Vishal & Shekhar",
-      "album": "Tees Maar Khan (Original Motion Picture Soundtrack)",
-      "provider": "apple_music",
-      "played_at": "2026-12-14T14:51:09.597Z"
     }
   ]
 }
