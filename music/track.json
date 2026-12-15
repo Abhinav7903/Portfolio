@@ -1,16 +1,23 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-15T14:56:34.443Z",
+  "last_updated": "2026-12-15T15:01:39.530Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "Tujhe Main Pyar Karu",
-    "artist": "Kailash Kher",
-    "album": "1920 (Original Motion Picture Soundtrack)",
+    "title": "Tinku Jiya",
+    "artist": "Mamta Sharma & Javed Ali",
+    "album": "Yamla Pagla Deewana (Original Motion Picture Soundtrack)",
     "is_playing": true,
-    "started_at": "2026-12-15T14:56:34.058Z",
-    "duration_ms": 307478
+    "started_at": "2026-12-15T15:01:39.240Z",
+    "duration_ms": 298210
   },
   "recently_played": [
+    {
+      "title": "Tinku Jiya",
+      "artist": "Mamta Sharma & Javed Ali",
+      "album": "Yamla Pagla Deewana (Original Motion Picture Soundtrack)",
+      "provider": "apple_music",
+      "played_at": "2026-12-15T15:01:39.240Z"
+    },
     {
       "title": "Tujhe Main Pyar Karu",
       "artist": "Kailash Kher",
@@ -73,13 +80,6 @@
       "album": "Bhool Bhulaiyaa (Original Motion Picture Soundtrack)",
       "provider": "apple_music",
       "played_at": "2026-12-15T14:14:43.145Z"
-    },
-    {
-      "title": "Phir Se Ud Chala",
-      "artist": "Mohit Chauhan",
-      "album": "Rockstar (Original Motion Picture Soundtrack)",
-      "provider": "apple_music",
-      "played_at": "2026-12-15T14:10:15.909Z"
     }
   ]
 }
