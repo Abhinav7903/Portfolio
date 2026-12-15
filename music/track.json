@@ -1,16 +1,23 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-15T07:47:56.913Z",
+  "last_updated": "2026-12-15T07:51:41.863Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "Ilahi",
-    "artist": "Pritam & Arijit Singh",
-    "album": "Yeh Jawaani Hai Deewani (Original Motion Picture Soundtrack)",
+    "title": "Aankhein Khuli",
+    "artist": "Ishaan, Lata Mangeshkar, Manohar Shetty, Pritha Mazumdar, Shah Rukh Khan, Shweta Pandit, Sonali Bhatawdekar, Udbhav & Udit Narayan",
+    "album": "Mohabbatein (Original Motion Picture Soundtrack)",
     "is_playing": true,
-    "started_at": "2026-12-15T07:47:46.699Z",
-    "duration_ms": 228982
+    "started_at": "2026-12-15T07:51:31.479Z",
+    "duration_ms": 410056
   },
   "recently_played": [
+    {
+      "title": "Aankhein Khuli",
+      "artist": "Ishaan, Lata Mangeshkar, Manohar Shetty, Pritha Mazumdar, Shah Rukh Khan, Shweta Pandit, Sonali Bhatawdekar, Udbhav & Udit Narayan",
+      "album": "Mohabbatein (Original Motion Picture Soundtrack)",
+      "provider": "apple_music",
+      "played_at": "2026-12-15T07:51:31.479Z"
+    },
     {
       "title": "Ilahi",
       "artist": "Pritam & Arijit Singh",
@@ -73,13 +80,6 @@
       "album": "Pritam (All Time Hits)",
       "provider": "apple_music",
       "played_at": "2026-12-15T06:48:40.744Z"
-    },
-    {
-      "title": "Pinky",
-      "artist": "Mamta Sharma & Meet Bros Anjjan",
-      "album": "Zanjeer (Original Motion Picture Soundtrack)",
-      "provider": "apple_music",
-      "played_at": "2026-12-15T06:44:33.521Z"
     }
   ]
 }
