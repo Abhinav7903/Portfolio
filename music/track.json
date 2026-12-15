@@ -1,16 +1,23 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-15T08:05:55.693Z",
+  "last_updated": "2026-12-15T08:09:44.645Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "Khair Mangdi",
-    "artist": "Bilal Saeed",
-    "album": "Twelve",
+    "title": "Kya Mujhe Pyaar Hai",
+    "artist": "Pritam & KK",
+    "album": "Woh Lamhe (Original Motion Picture Soundtrack)",
     "is_playing": true,
-    "started_at": "2026-12-15T08:05:55.084Z",
-    "duration_ms": 234187
+    "started_at": "2026-12-15T08:09:43.677Z",
+    "duration_ms": 266653
   },
   "recently_played": [
+    {
+      "title": "Kya Mujhe Pyaar Hai",
+      "artist": "Pritam & KK",
+      "album": "Woh Lamhe (Original Motion Picture Soundtrack)",
+      "provider": "apple_music",
+      "played_at": "2026-12-15T08:09:43.677Z"
+    },
     {
       "title": "Khair Mangdi",
       "artist": "Bilal Saeed",
@@ -73,13 +80,6 @@
       "album": "Jaguar - Single (feat. Bohemia) - Single",
       "provider": "apple_music",
       "played_at": "2026-12-15T07:23:20.074Z"
-    },
-    {
-      "title": "Woh Lamhe Woh Baatein (From \"Zeher\")",
-      "artist": "Atif Aslam, Roop Kumar Rathod, Mithun Sharma & Naresh Sharma",
-      "album": "Zeher (Original Motion Picture Soundtrack)",
-      "provider": "apple_music",
-      "played_at": "2026-12-15T07:22:03.557Z"
     }
   ]
 }
