@@ -1,16 +1,23 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-15T14:53:14.833Z",
+  "last_updated": "2026-12-15T14:56:34.443Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "Dope Shope",
-    "artist": "Yo Yo Honey Singh & Deep Money",
-    "album": "Chaar Ikke",
+    "title": "Tujhe Main Pyar Karu",
+    "artist": "Kailash Kher",
+    "album": "1920 (Original Motion Picture Soundtrack)",
     "is_playing": true,
-    "started_at": "2026-12-15T14:53:14.554Z",
-    "duration_ms": 211764
+    "started_at": "2026-12-15T14:56:34.058Z",
+    "duration_ms": 307478
   },
   "recently_played": [
+    {
+      "title": "Tujhe Main Pyar Karu",
+      "artist": "Kailash Kher",
+      "album": "1920 (Original Motion Picture Soundtrack)",
+      "provider": "apple_music",
+      "played_at": "2026-12-15T14:56:34.058Z"
+    },
     {
       "title": "Dope Shope",
       "artist": "Yo Yo Honey Singh & Deep Money",
@@ -73,13 +80,6 @@
       "album": "Rockstar (Original Motion Picture Soundtrack)",
       "provider": "apple_music",
       "played_at": "2026-12-15T14:10:15.909Z"
-    },
-    {
-      "title": "Kal Chaudhvin Ki Raat Thi",
-      "artist": "Jagjit Singh",
-      "album": "Duniya Jise Kahte Hain",
-      "provider": "apple_music",
-      "played_at": "2026-12-15T14:01:25.780Z"
     }
   ]
 }
