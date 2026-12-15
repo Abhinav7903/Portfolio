@@ -1,16 +1,23 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-15T14:11:32.087Z",
+  "last_updated": "2026-12-15T14:14:53.389Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "Phir Se Ud Chala",
-    "artist": "Mohit Chauhan",
-    "album": "Rockstar (Original Motion Picture Soundtrack)",
+    "title": "Allah Hafiz",
+    "artist": "Pritam & KK",
+    "album": "Bhool Bhulaiyaa (Original Motion Picture Soundtrack)",
     "is_playing": true,
-    "started_at": "2026-12-15T14:10:15.909Z",
-    "duration_ms": 268833
+    "started_at": "2026-12-15T14:14:43.145Z",
+    "duration_ms": 274936
   },
   "recently_played": [
+    {
+      "title": "Allah Hafiz",
+      "artist": "Pritam & KK",
+      "album": "Bhool Bhulaiyaa (Original Motion Picture Soundtrack)",
+      "provider": "apple_music",
+      "played_at": "2026-12-15T14:14:43.145Z"
+    },
     {
       "title": "Phir Se Ud Chala",
       "artist": "Mohit Chauhan",
@@ -73,13 +80,6 @@
       "album": "Table No. 21 (Original Motion Picture Soundtrack) - EP",
       "provider": "apple_music",
       "played_at": "2026-12-15T09:17:28.289Z"
-    },
-    {
-      "title": "Bol Na Halke Halke (From \"Jhoom Barabar Jhoom\")",
-      "artist": "Rahat Fateh Ali Khan & Mahalakshmi Iyer",
-      "album": "Hits Penned By Gulzar",
-      "provider": "apple_music",
-      "played_at": "2026-12-15T09:08:03.365Z"
     }
   ]
 }
