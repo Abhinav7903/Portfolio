@@ -1,16 +1,30 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-15T07:23:55.499Z",
+  "last_updated": "2026-12-15T07:31:31.166Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "Jaguar (feat. Bohemia)",
-    "artist": "Sukh-E Muzical Doctorz",
-    "album": "Jaguar - Single (feat. Bohemia) - Single",
+    "title": "Lets Rock Soniye (Remix)",
+    "artist": "Tulsi Kumar, Shaan & Pritam",
+    "album": "Bhool Bhulaiyaa (Original Motion Picture Soundtrack)",
     "is_playing": true,
-    "started_at": "2026-12-15T07:23:20.074Z",
-    "duration_ms": 167053
+    "started_at": "2026-12-15T07:31:30.700Z",
+    "duration_ms": 268856
   },
   "recently_played": [
+    {
+      "title": "Lets Rock Soniye (Remix)",
+      "artist": "Tulsi Kumar, Shaan & Pritam",
+      "album": "Bhool Bhulaiyaa (Original Motion Picture Soundtrack)",
+      "provider": "apple_music",
+      "played_at": "2026-12-15T07:31:30.700Z"
+    },
+    {
+      "title": "Such Keh Raha Hai",
+      "artist": "KK",
+      "album": "Rehnaa Hai Terre Dil Mein (Original Motion Picture Soundtrack)",
+      "provider": "apple_music",
+      "played_at": "2026-12-15T07:26:04.551Z"
+    },
     {
       "title": "Jaguar (feat. Bohemia)",
       "artist": "Sukh-E Muzical Doctorz",
@@ -66,20 +80,6 @@
       "album": "Kabhi Alvida Naa Kehna (Original Motion Picture Soundtrack)",
       "provider": "apple_music",
       "played_at": "2026-12-15T06:30:30.177Z"
-    },
-    {
-      "title": "Teri Yaadon Mein",
-      "artist": "KK & Shreya Ghoshal",
-      "album": "The Killer (Original Motion Picture Soundtrack)",
-      "provider": "apple_music",
-      "played_at": "2026-12-15T06:25:35.146Z"
-    },
-    {
-      "title": "Baarish da Mausam",
-      "artist": "Talwiinder",
-      "album": "Baarish da Mausam - Single",
-      "provider": "apple_music",
-      "played_at": "2026-12-15T06:22:26.267Z"
     }
   ]
 }
