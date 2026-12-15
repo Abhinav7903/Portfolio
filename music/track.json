@@ -1,16 +1,23 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-15T06:26:33.893Z",
+  "last_updated": "2026-12-15T06:30:40.781Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "Teri Yaadon Mein",
-    "artist": "KK & Shreya Ghoshal",
-    "album": "The Killer (Original Motion Picture Soundtrack)",
-    "is_playing": false,
-    "started_at": "2026-12-15T06:25:35.146Z",
-    "duration_ms": 287213
+    "title": "Tumhi Dekho Naa",
+    "artist": "Alka Yagnik, Shankar Ehsaan Loy & Sonu Nigam",
+    "album": "Kabhi Alvida Naa Kehna (Original Motion Picture Soundtrack)",
+    "is_playing": true,
+    "started_at": "2026-12-15T06:30:30.177Z",
+    "duration_ms": 347453
   },
   "recently_played": [
+    {
+      "title": "Tumhi Dekho Naa",
+      "artist": "Alka Yagnik, Shankar Ehsaan Loy & Sonu Nigam",
+      "album": "Kabhi Alvida Naa Kehna (Original Motion Picture Soundtrack)",
+      "provider": "apple_music",
+      "played_at": "2026-12-15T06:30:30.177Z"
+    },
     {
       "title": "Teri Yaadon Mein",
       "artist": "KK & Shreya Ghoshal",
@@ -73,13 +80,6 @@
       "album": "Prince (Original Motion Picture Soundtrack)",
       "provider": "apple_music",
       "played_at": "2026-12-14T15:03:10.593Z"
-    },
-    {
-      "title": "O Sanam",
-      "artist": "Lucky Ali",
-      "album": "Sunoh",
-      "provider": "apple_music",
-      "played_at": "2026-12-14T14:59:34.960Z"
     }
   ]
 }
