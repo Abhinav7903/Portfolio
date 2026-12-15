@@ -1,16 +1,23 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-15T06:48:43.165Z",
+  "last_updated": "2026-12-15T06:53:49.329Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "Tu Hi Haqeeqat (From \"Tum Mile\")",
-    "artist": "Pritam, Javed Ali, Irshan Ashraf & Shadab",
-    "album": "Pritam (All Time Hits)",
+    "title": "Pal Pal Dil Ke Paas",
+    "artist": "Kishore Kumar",
+    "album": "Blackmail (Original Soundtrack)",
     "is_playing": true,
-    "started_at": "2026-12-15T06:48:40.744Z",
-    "duration_ms": 302026
+    "started_at": "2026-12-15T06:53:39.091Z",
+    "duration_ms": 329066
   },
   "recently_played": [
+    {
+      "title": "Pal Pal Dil Ke Paas",
+      "artist": "Kishore Kumar",
+      "album": "Blackmail (Original Soundtrack)",
+      "provider": "apple_music",
+      "played_at": "2026-12-15T06:53:39.091Z"
+    },
     {
       "title": "Tu Hi Haqeeqat (From \"Tum Mile\")",
       "artist": "Pritam, Javed Ali, Irshan Ashraf & Shadab",
@@ -73,13 +80,6 @@
       "album": "Dil Chahta Hai (Original Motion Picture Soundtrack)",
       "provider": "apple_music",
       "played_at": "2026-12-15T06:11:41.415Z"
-    },
-    {
-      "title": "Tere Mast Mast Do Nain",
-      "artist": "Rahat Fateh Ali Khan",
-      "album": "Dabangg (Original Motion Picture Soundtrack)",
-      "provider": "apple_music",
-      "played_at": "2026-12-15T06:05:46.202Z"
     }
   ]
 }
