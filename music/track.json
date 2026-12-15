@@ -1,16 +1,23 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-15T07:22:27.953Z",
+  "last_updated": "2026-12-15T07:23:55.499Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "Woh Lamhe Woh Baatein (From \"Zeher\")",
-    "artist": "Atif Aslam, Roop Kumar Rathod, Mithun Sharma & Naresh Sharma",
-    "album": "Zeher (Original Motion Picture Soundtrack)",
+    "title": "Jaguar (feat. Bohemia)",
+    "artist": "Sukh-E Muzical Doctorz",
+    "album": "Jaguar - Single (feat. Bohemia) - Single",
     "is_playing": true,
-    "started_at": "2026-12-15T07:22:03.557Z",
-    "duration_ms": 320040
+    "started_at": "2026-12-15T07:23:20.074Z",
+    "duration_ms": 167053
   },
   "recently_played": [
+    {
+      "title": "Jaguar (feat. Bohemia)",
+      "artist": "Sukh-E Muzical Doctorz",
+      "album": "Jaguar - Single (feat. Bohemia) - Single",
+      "provider": "apple_music",
+      "played_at": "2026-12-15T07:23:20.074Z"
+    },
     {
       "title": "Woh Lamhe Woh Baatein (From \"Zeher\")",
       "artist": "Atif Aslam, Roop Kumar Rathod, Mithun Sharma & Naresh Sharma",
@@ -73,13 +80,6 @@
       "album": "Baarish da Mausam - Single",
       "provider": "apple_music",
       "played_at": "2026-12-15T06:22:26.267Z"
-    },
-    {
-      "title": "Falak Tak",
-      "artist": "Vishal & Shekhar, Mahalakshmi Iyer & Udit Narayan",
-      "album": "Tashan (Original Motion Picture Soundtrack)",
-      "provider": "apple_music",
-      "played_at": "2026-12-15T06:16:42.313Z"
     }
   ]
 }
