@@ -1,16 +1,23 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-15T14:33:15.337Z",
+  "last_updated": "2026-12-15T14:45:19.793Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "Shiv Tandav Stotram",
-    "artist": "Shankar Mahadevan",
-    "album": "Shiv Tandav Stotram - Single",
-    "is_playing": true,
-    "started_at": "2026-12-15T14:32:46.829Z",
-    "duration_ms": 553227
+    "title": "Jhoom (R&B Mix)",
+    "artist": "Ali Zafar",
+    "album": "Jhoom",
+    "is_playing": false,
+    "started_at": "2026-12-15T14:44:09.898Z",
+    "duration_ms": 298986
   },
   "recently_played": [
+    {
+      "title": "Jhoom (R&B Mix)",
+      "artist": "Ali Zafar",
+      "album": "Jhoom",
+      "provider": "apple_music",
+      "played_at": "2026-12-15T14:44:09.898Z"
+    },
     {
       "title": "Shiv Tandav Stotram",
       "artist": "Shankar Mahadevan",
@@ -73,13 +80,6 @@
       "album": "Bhool Bhulaiyaa (Original Motion Picture Soundtrack)",
       "provider": "apple_music",
       "played_at": "2026-12-15T13:48:28.734Z"
-    },
-    {
-      "title": "Choo Lo",
-      "artist": "The Local Train",
-      "album": "Aalas Ka Pedh",
-      "provider": "apple_music",
-      "played_at": "2026-12-15T13:44:40.319Z"
     }
   ]
 }
