@@ -1,16 +1,23 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-15T14:14:53.389Z",
+  "last_updated": "2026-12-15T14:19:20.273Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "Allah Hafiz",
+    "title": "Labon Ko",
     "artist": "Pritam & KK",
     "album": "Bhool Bhulaiyaa (Original Motion Picture Soundtrack)",
     "is_playing": true,
-    "started_at": "2026-12-15T14:14:43.145Z",
-    "duration_ms": 274936
+    "started_at": "2026-12-15T14:19:09.895Z",
+    "duration_ms": 341027
   },
   "recently_played": [
+    {
+      "title": "Labon Ko",
+      "artist": "Pritam & KK",
+      "album": "Bhool Bhulaiyaa (Original Motion Picture Soundtrack)",
+      "provider": "apple_music",
+      "played_at": "2026-12-15T14:19:09.895Z"
+    },
     {
       "title": "Allah Hafiz",
       "artist": "Pritam & KK",
@@ -73,13 +80,6 @@
       "album": "God Tussi Great Ho (Original Motion Picture Soundtrack)",
       "provider": "apple_music",
       "played_at": "2026-12-15T09:20:45.508Z"
-    },
-    {
-      "title": "Mann Mera",
-      "artist": "Gajendra Verma",
-      "album": "Table No. 21 (Original Motion Picture Soundtrack) - EP",
-      "provider": "apple_music",
-      "played_at": "2026-12-15T09:17:28.289Z"
     }
   ]
 }
