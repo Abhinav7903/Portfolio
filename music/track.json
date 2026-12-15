@@ -1,16 +1,23 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-15T08:09:44.645Z",
+  "last_updated": "2026-12-15T08:14:03.181Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "Kya Mujhe Pyaar Hai",
-    "artist": "Pritam & KK",
-    "album": "Woh Lamhe (Original Motion Picture Soundtrack)",
+    "title": "Blue Eyes",
+    "artist": "Yo Yo Honey Singh",
+    "album": "Blue Eyes - Single",
     "is_playing": true,
-    "started_at": "2026-12-15T08:09:43.677Z",
-    "duration_ms": 266653
+    "started_at": "2026-12-15T08:14:02.940Z",
+    "duration_ms": 220943
   },
   "recently_played": [
+    {
+      "title": "Blue Eyes",
+      "artist": "Yo Yo Honey Singh",
+      "album": "Blue Eyes - Single",
+      "provider": "apple_music",
+      "played_at": "2026-12-15T08:14:02.940Z"
+    },
     {
       "title": "Kya Mujhe Pyaar Hai",
       "artist": "Pritam & KK",
@@ -73,13 +80,6 @@
       "album": "Rehnaa Hai Terre Dil Mein (Original Motion Picture Soundtrack)",
       "provider": "apple_music",
       "played_at": "2026-12-15T07:26:04.551Z"
-    },
-    {
-      "title": "Jaguar (feat. Bohemia)",
-      "artist": "Sukh-E Muzical Doctorz",
-      "album": "Jaguar - Single (feat. Bohemia) - Single",
-      "provider": "apple_music",
-      "played_at": "2026-12-15T07:23:20.074Z"
     }
   ]
 }
