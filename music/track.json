@@ -1,16 +1,23 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-15T09:17:28.639Z",
+  "last_updated": "2026-12-15T09:20:45.846Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "Mann Mera",
-    "artist": "Gajendra Verma",
-    "album": "Table No. 21 (Original Motion Picture Soundtrack) - EP",
+    "title": "Tujhe Aksa Beach Ghuma Doon",
+    "artist": "Wajid & Amrita Kak",
+    "album": "God Tussi Great Ho (Original Motion Picture Soundtrack)",
     "is_playing": true,
-    "started_at": "2026-12-15T09:17:28.289Z",
-    "duration_ms": 200119
+    "started_at": "2026-12-15T09:20:45.508Z",
+    "duration_ms": 249068
   },
   "recently_played": [
+    {
+      "title": "Tujhe Aksa Beach Ghuma Doon",
+      "artist": "Wajid & Amrita Kak",
+      "album": "God Tussi Great Ho (Original Motion Picture Soundtrack)",
+      "provider": "apple_music",
+      "played_at": "2026-12-15T09:20:45.508Z"
+    },
     {
       "title": "Mann Mera",
       "artist": "Gajendra Verma",
@@ -73,13 +80,6 @@
       "album": "Mohabbatein (Original Motion Picture Soundtrack)",
       "provider": "apple_music",
       "played_at": "2026-12-15T07:51:31.479Z"
-    },
-    {
-      "title": "Ilahi",
-      "artist": "Pritam & Arijit Singh",
-      "album": "Yeh Jawaani Hai Deewani (Original Motion Picture Soundtrack)",
-      "provider": "apple_music",
-      "played_at": "2026-12-15T07:47:46.699Z"
     }
   ]
 }
