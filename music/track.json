@@ -1,16 +1,23 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-15T06:53:49.329Z",
+  "last_updated": "2026-12-15T07:02:58.101Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "Pal Pal Dil Ke Paas",
-    "artist": "Kishore Kumar",
-    "album": "Blackmail (Original Soundtrack)",
-    "is_playing": true,
-    "started_at": "2026-12-15T06:53:39.091Z",
-    "duration_ms": 329066
+    "title": "Woh Lamhe Woh Baatein (From \"Zeher\")",
+    "artist": "Atif Aslam, Roop Kumar Rathod, Mithun Sharma & Naresh Sharma",
+    "album": "Zeher (Original Motion Picture Soundtrack)",
+    "is_playing": false,
+    "started_at": "2026-12-15T06:59:04.777Z",
+    "duration_ms": 320040
   },
   "recently_played": [
+    {
+      "title": "Woh Lamhe Woh Baatein (From \"Zeher\")",
+      "artist": "Atif Aslam, Roop Kumar Rathod, Mithun Sharma & Naresh Sharma",
+      "album": "Zeher (Original Motion Picture Soundtrack)",
+      "provider": "apple_music",
+      "played_at": "2026-12-15T06:59:04.777Z"
+    },
     {
       "title": "Pal Pal Dil Ke Paas",
       "artist": "Kishore Kumar",
@@ -73,13 +80,6 @@
       "album": "Tashan (Original Motion Picture Soundtrack)",
       "provider": "apple_music",
       "played_at": "2026-12-15T06:16:42.313Z"
-    },
-    {
-      "title": "Woh Ladki Hai Kahan",
-      "artist": "Shaan & Kavita Subrahmanyam",
-      "album": "Dil Chahta Hai (Original Motion Picture Soundtrack)",
-      "provider": "apple_music",
-      "played_at": "2026-12-15T06:11:41.415Z"
     }
   ]
 }
