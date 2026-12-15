@@ -1,16 +1,23 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-15T09:08:09.630Z",
+  "last_updated": "2026-12-15T09:17:28.639Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "Bol Na Halke Halke (From \"Jhoom Barabar Jhoom\")",
-    "artist": "Rahat Fateh Ali Khan & Mahalakshmi Iyer",
-    "album": "Hits Penned By Gulzar",
+    "title": "Mann Mera",
+    "artist": "Gajendra Verma",
+    "album": "Table No. 21 (Original Motion Picture Soundtrack) - EP",
     "is_playing": true,
-    "started_at": "2026-12-15T09:08:03.365Z",
-    "duration_ms": 306000
+    "started_at": "2026-12-15T09:17:28.289Z",
+    "duration_ms": 200119
   },
   "recently_played": [
+    {
+      "title": "Mann Mera",
+      "artist": "Gajendra Verma",
+      "album": "Table No. 21 (Original Motion Picture Soundtrack) - EP",
+      "provider": "apple_music",
+      "played_at": "2026-12-15T09:17:28.289Z"
+    },
     {
       "title": "Bol Na Halke Halke (From \"Jhoom Barabar Jhoom\")",
       "artist": "Rahat Fateh Ali Khan & Mahalakshmi Iyer",
@@ -73,13 +80,6 @@
       "album": "Yeh Jawaani Hai Deewani (Original Motion Picture Soundtrack)",
       "provider": "apple_music",
       "played_at": "2026-12-15T07:47:46.699Z"
-    },
-    {
-      "title": "Nagan Si Lugai (feat. Manish Tyagi KTC & RAHUL MULHEDA)",
-      "artist": "Farmani Naaz",
-      "album": "Nagan Si Lugai (feat. Manish Tyagi KTC & RAHUL MULHEDA) - Single",
-      "provider": "apple_music",
-      "played_at": "2026-12-15T07:45:47.453Z"
     }
   ]
 }
