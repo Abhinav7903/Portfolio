@@ -1,16 +1,23 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-15T06:22:36.352Z",
+  "last_updated": "2026-12-15T06:26:33.893Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "Baarish da Mausam",
-    "artist": "Talwiinder",
-    "album": "Baarish da Mausam - Single",
-    "is_playing": true,
-    "started_at": "2026-12-15T06:22:26.267Z",
-    "duration_ms": 193170
+    "title": "Teri Yaadon Mein",
+    "artist": "KK & Shreya Ghoshal",
+    "album": "The Killer (Original Motion Picture Soundtrack)",
+    "is_playing": false,
+    "started_at": "2026-12-15T06:25:35.146Z",
+    "duration_ms": 287213
   },
   "recently_played": [
+    {
+      "title": "Teri Yaadon Mein",
+      "artist": "KK & Shreya Ghoshal",
+      "album": "The Killer (Original Motion Picture Soundtrack)",
+      "provider": "apple_music",
+      "played_at": "2026-12-15T06:25:35.146Z"
+    },
     {
       "title": "Baarish da Mausam",
       "artist": "Talwiinder",
@@ -73,13 +80,6 @@
       "album": "Sunoh",
       "provider": "apple_music",
       "played_at": "2026-12-14T14:59:34.960Z"
-    },
-    {
-      "title": "Woh Lamhe Woh Baatein (Lofi Flip \\ From \"Zeher\")",
-      "artist": "Atif Aslam, Mithun Sharma & VIBIE",
-      "album": "Woh Lamhe Woh Baatein (Lofi Flip \\ From \"Zeher\") - Single",
-      "provider": "apple_music",
-      "played_at": "2026-12-14T14:56:03.603Z"
     }
   ]
 }
