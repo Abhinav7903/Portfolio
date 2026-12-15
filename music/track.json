@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-15T08:17:51.919Z",
+  "last_updated": "2026-12-15T08:28:34.267Z",
   "provider": "apple_music",
   "currently_playing": {
     "title": "Shinunoga E-Wa",
     "artist": "Fujii Kaze",
     "album": "HELP EVER HURT NEVER",
-    "is_playing": true,
-    "started_at": "2026-12-15T08:17:41.651Z",
+    "is_playing": false,
+    "started_at": "2026-12-15T08:28:24.108Z",
     "duration_ms": 185573
   },
   "recently_played": [
