@@ -1,16 +1,30 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-15T14:45:19.793Z",
+  "last_updated": "2026-12-15T14:53:14.833Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "Jhoom (R&B Mix)",
-    "artist": "Ali Zafar",
-    "album": "Jhoom",
-    "is_playing": false,
-    "started_at": "2026-12-15T14:44:09.898Z",
-    "duration_ms": 298986
+    "title": "Dope Shope",
+    "artist": "Yo Yo Honey Singh & Deep Money",
+    "album": "Chaar Ikke",
+    "is_playing": true,
+    "started_at": "2026-12-15T14:53:14.554Z",
+    "duration_ms": 211764
   },
   "recently_played": [
+    {
+      "title": "Dope Shope",
+      "artist": "Yo Yo Honey Singh & Deep Money",
+      "album": "Chaar Ikke",
+      "provider": "apple_music",
+      "played_at": "2026-12-15T14:53:14.554Z"
+    },
+    {
+      "title": "Kailashpati",
+      "artist": "Raanjha, Smokey & Lucky",
+      "album": "Kailashpati - Single",
+      "provider": "apple_music",
+      "played_at": "2026-12-15T14:50:09.473Z"
+    },
     {
       "title": "Jhoom (R&B Mix)",
       "artist": "Ali Zafar",
@@ -66,20 +80,6 @@
       "album": "Duniya Jise Kahte Hain",
       "provider": "apple_music",
       "played_at": "2026-12-15T14:01:25.780Z"
-    },
-    {
-      "title": "Kun Faya Kun",
-      "artist": "A.R. Rahman, Javed Ali & Mohit Chauhan",
-      "album": "Rockstar (Original Motion Picture Soundtrack)",
-      "provider": "apple_music",
-      "played_at": "2026-12-15T13:53:52.351Z"
-    },
-    {
-      "title": "Bhool Bhulaiyaa",
-      "artist": "Pritam & Neeraj Shridhar",
-      "album": "Bhool Bhulaiyaa (Original Motion Picture Soundtrack)",
-      "provider": "apple_music",
-      "played_at": "2026-12-15T13:48:28.734Z"
     }
   ]
 }
