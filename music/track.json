@@ -1,16 +1,23 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-15T07:59:05.136Z",
+  "last_updated": "2026-12-15T08:05:55.693Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "Pretty Woman",
-    "artist": "Shankar Ehsaan Loy, Shankar Mahadevan & Ravi 'Rags' Khote",
-    "album": "Kal Ho Naa Ho (Original Motion Picture Soundtrack)",
+    "title": "Khair Mangdi",
+    "artist": "Bilal Saeed",
+    "album": "Twelve",
     "is_playing": true,
-    "started_at": "2026-12-15T07:58:54.860Z",
-    "duration_ms": 353879
+    "started_at": "2026-12-15T08:05:55.084Z",
+    "duration_ms": 234187
   },
   "recently_played": [
+    {
+      "title": "Khair Mangdi",
+      "artist": "Bilal Saeed",
+      "album": "Twelve",
+      "provider": "apple_music",
+      "played_at": "2026-12-15T08:05:55.084Z"
+    },
     {
       "title": "Pretty Woman",
       "artist": "Shankar Ehsaan Loy, Shankar Mahadevan & Ravi 'Rags' Khote",
@@ -73,13 +80,6 @@
       "album": "Zeher (Original Motion Picture Soundtrack)",
       "provider": "apple_music",
       "played_at": "2026-12-15T07:22:03.557Z"
-    },
-    {
-      "title": "Pal Pal Dil Ke Paas",
-      "artist": "Kishore Kumar",
-      "album": "Blackmail (Original Soundtrack)",
-      "provider": "apple_music",
-      "played_at": "2026-12-15T06:53:39.091Z"
     }
   ]
 }
