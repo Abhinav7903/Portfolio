@@ -1,16 +1,23 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-15T13:53:52.728Z",
+  "last_updated": "2026-12-15T14:01:26.138Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "Kun Faya Kun",
-    "artist": "A.R. Rahman, Javed Ali & Mohit Chauhan",
-    "album": "Rockstar (Original Motion Picture Soundtrack)",
+    "title": "Kal Chaudhvin Ki Raat Thi",
+    "artist": "Jagjit Singh",
+    "album": "Duniya Jise Kahte Hain",
     "is_playing": true,
-    "started_at": "2026-12-15T13:53:52.351Z",
-    "duration_ms": 470499
+    "started_at": "2026-12-15T14:01:25.780Z",
+    "duration_ms": 371893
   },
   "recently_played": [
+    {
+      "title": "Kal Chaudhvin Ki Raat Thi",
+      "artist": "Jagjit Singh",
+      "album": "Duniya Jise Kahte Hain",
+      "provider": "apple_music",
+      "played_at": "2026-12-15T14:01:25.780Z"
+    },
     {
       "title": "Kun Faya Kun",
       "artist": "A.R. Rahman, Javed Ali & Mohit Chauhan",
@@ -73,13 +80,6 @@
       "album": "Rang- Rara Riri Rara",
       "provider": "apple_music",
       "played_at": "2026-12-15T09:08:01.346Z"
-    },
-    {
-      "title": "Shinunoga E-Wa",
-      "artist": "Fujii Kaze",
-      "album": "HELP EVER HURT NEVER",
-      "provider": "apple_music",
-      "played_at": "2026-12-15T09:07:59.279Z"
     }
   ]
 }
