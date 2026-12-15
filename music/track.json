@@ -1,16 +1,23 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-15T08:14:03.181Z",
+  "last_updated": "2026-12-15T08:17:51.919Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "Blue Eyes",
-    "artist": "Yo Yo Honey Singh",
-    "album": "Blue Eyes - Single",
+    "title": "Shinunoga E-Wa",
+    "artist": "Fujii Kaze",
+    "album": "HELP EVER HURT NEVER",
     "is_playing": true,
-    "started_at": "2026-12-15T08:14:02.940Z",
-    "duration_ms": 220943
+    "started_at": "2026-12-15T08:17:41.651Z",
+    "duration_ms": 185573
   },
   "recently_played": [
+    {
+      "title": "Shinunoga E-Wa",
+      "artist": "Fujii Kaze",
+      "album": "HELP EVER HURT NEVER",
+      "provider": "apple_music",
+      "played_at": "2026-12-15T08:17:41.651Z"
+    },
     {
       "title": "Blue Eyes",
       "artist": "Yo Yo Honey Singh",
@@ -73,13 +80,6 @@
       "album": "Bhool Bhulaiyaa (Original Motion Picture Soundtrack)",
       "provider": "apple_music",
       "played_at": "2026-12-15T07:31:30.700Z"
-    },
-    {
-      "title": "Such Keh Raha Hai",
-      "artist": "KK",
-      "album": "Rehnaa Hai Terre Dil Mein (Original Motion Picture Soundtrack)",
-      "provider": "apple_music",
-      "played_at": "2026-12-15T07:26:04.551Z"
     }
   ]
 }
