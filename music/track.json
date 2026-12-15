@@ -1,16 +1,23 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-15T13:40:33.405Z",
+  "last_updated": "2026-12-15T13:47:24.879Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "Tumse Milke Dil Ka",
-    "artist": "Sonu Nigam & Sabri Brothers",
-    "album": "Main Hoon Na (Original Motion Picture Soundtrack)",
+    "title": "Choo Lo",
+    "artist": "The Local Train",
+    "album": "Aalas Ka Pedh",
     "is_playing": true,
-    "started_at": "2026-12-15T13:38:40.657Z",
-    "duration_ms": 359253
+    "started_at": "2026-12-15T13:44:40.319Z",
+    "duration_ms": 233630
   },
   "recently_played": [
+    {
+      "title": "Choo Lo",
+      "artist": "The Local Train",
+      "album": "Aalas Ka Pedh",
+      "provider": "apple_music",
+      "played_at": "2026-12-15T13:44:40.319Z"
+    },
     {
       "title": "Tumse Milke Dil Ka",
       "artist": "Sonu Nigam & Sabri Brothers",
@@ -73,13 +80,6 @@
       "album": "Woh Lamhe (Original Motion Picture Soundtrack)",
       "provider": "apple_music",
       "played_at": "2026-12-15T08:09:43.677Z"
-    },
-    {
-      "title": "Khair Mangdi",
-      "artist": "Bilal Saeed",
-      "album": "Twelve",
-      "provider": "apple_music",
-      "played_at": "2026-12-15T08:05:55.084Z"
     }
   ]
 }
