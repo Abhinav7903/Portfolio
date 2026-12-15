@@ -1,16 +1,23 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-15T15:01:39.530Z",
+  "last_updated": "2026-12-15T15:08:21.449Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "Tinku Jiya",
-    "artist": "Mamta Sharma & Javed Ali",
-    "album": "Yamla Pagla Deewana (Original Motion Picture Soundtrack)",
-    "is_playing": true,
-    "started_at": "2026-12-15T15:01:39.240Z",
-    "duration_ms": 298210
+    "title": "Ae Meri Zohrajabeen",
+    "artist": "Himesh Reshammiya",
+    "album": "Phir Hera Pheri (Original Motion Picture Soundtrack)",
+    "is_playing": false,
+    "started_at": "2026-12-15T15:06:33.669Z",
+    "duration_ms": 323079
   },
   "recently_played": [
+    {
+      "title": "Ae Meri Zohrajabeen",
+      "artist": "Himesh Reshammiya",
+      "album": "Phir Hera Pheri (Original Motion Picture Soundtrack)",
+      "provider": "apple_music",
+      "played_at": "2026-12-15T15:06:33.669Z"
+    },
     {
       "title": "Tinku Jiya",
       "artist": "Mamta Sharma & Javed Ali",
@@ -73,13 +80,6 @@
       "album": "Bhool Bhulaiyaa (Original Motion Picture Soundtrack)",
       "provider": "apple_music",
       "played_at": "2026-12-15T14:19:09.895Z"
-    },
-    {
-      "title": "Allah Hafiz",
-      "artist": "Pritam & KK",
-      "album": "Bhool Bhulaiyaa (Original Motion Picture Soundtrack)",
-      "provider": "apple_music",
-      "played_at": "2026-12-15T14:14:43.145Z"
     }
   ]
 }
