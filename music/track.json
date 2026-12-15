@@ -1,16 +1,30 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-15T06:36:21.040Z",
+  "last_updated": "2026-12-15T06:48:13.246Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "Tu Hi Meri Shab Hai (From \"Gangster\")",
-    "artist": "Pritam & KK",
-    "album": "Gangster (Original Motion Picture Soundtrack)",
+    "title": "Pinky",
+    "artist": "Mamta Sharma & Meet Bros Anjjan",
+    "album": "Zanjeer (Original Motion Picture Soundtrack)",
     "is_playing": true,
-    "started_at": "2026-12-15T06:36:10.693Z",
-    "duration_ms": 387947
+    "started_at": "2026-12-15T06:44:33.521Z",
+    "duration_ms": 250941
   },
   "recently_played": [
+    {
+      "title": "Pinky",
+      "artist": "Mamta Sharma & Meet Bros Anjjan",
+      "album": "Zanjeer (Original Motion Picture Soundtrack)",
+      "provider": "apple_music",
+      "played_at": "2026-12-15T06:44:33.521Z"
+    },
+    {
+      "title": "Mrignaini (feat. Nanku)",
+      "artist": "Karun",
+      "album": "Saugaat",
+      "provider": "apple_music",
+      "played_at": "2026-12-15T06:42:32.240Z"
+    },
     {
       "title": "Tu Hi Meri Shab Hai (From \"Gangster\")",
       "artist": "Pritam & KK",
@@ -66,20 +80,6 @@
       "album": "Khatta Meetha (Original Motion Picture Soundtrack)",
       "provider": "apple_music",
       "played_at": "2026-12-14T15:18:20.609Z"
-    },
-    {
-      "title": "Deewana Kar Raha Hai",
-      "artist": "Javed Ali",
-      "album": "Raaz 3 (Original Motion Picture Soundtrack)",
-      "provider": "apple_music",
-      "played_at": "2026-12-14T15:12:47.710Z"
-    },
-    {
-      "title": "Crazy Kiya Re",
-      "artist": "Sunidhi Chauhan",
-      "album": "Dhoom:2 (Original Motion Picture Soundtrack)",
-      "provider": "apple_music",
-      "played_at": "2026-12-14T15:07:56.457Z"
     }
   ]
 }
