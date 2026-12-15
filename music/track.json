@@ -1,16 +1,23 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-15T06:11:41.939Z",
+  "last_updated": "2026-12-15T06:16:42.829Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "Woh Ladki Hai Kahan",
-    "artist": "Shaan & Kavita Subrahmanyam",
-    "album": "Dil Chahta Hai (Original Motion Picture Soundtrack)",
+    "title": "Falak Tak",
+    "artist": "Vishal & Shekhar, Mahalakshmi Iyer & Udit Narayan",
+    "album": "Tashan (Original Motion Picture Soundtrack)",
     "is_playing": true,
-    "started_at": "2026-12-15T06:11:41.415Z",
-    "duration_ms": 306133
+    "started_at": "2026-12-15T06:16:42.313Z",
+    "duration_ms": 356179
   },
   "recently_played": [
+    {
+      "title": "Falak Tak",
+      "artist": "Vishal & Shekhar, Mahalakshmi Iyer & Udit Narayan",
+      "album": "Tashan (Original Motion Picture Soundtrack)",
+      "provider": "apple_music",
+      "played_at": "2026-12-15T06:16:42.313Z"
+    },
     {
       "title": "Woh Ladki Hai Kahan",
       "artist": "Shaan & Kavita Subrahmanyam",
@@ -73,14 +80,6 @@
       "album": "Tees Maar Khan (Original Motion Picture Soundtrack)",
       "provider": "apple_music",
       "played_at": "2026-12-14T14:51:09.597Z"
-    },
-    {
-      "title": "Not Guilty",
-      "artist": "Dhanda Nyoliwala",
-      "album": "Not Guilty - Single",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/9c/76/a6/9c76a6bf-abad-1533-861d-dadeee062600/26UMGIM00128.rgb.jpg/3000x3000bb.jpg",
-      "provider": "apple_music",
-      "played_at": "2026-12-14T14:30:48.399Z"
     }
   ]
 }
