@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-15T13:27:30.203Z",
+  "last_updated": "2026-12-15T13:36:55.944Z",
   "provider": "apple_music",
   "currently_playing": {
     "title": "Tum Se Hi",
     "artist": "Pritam & Mohit Chauhan",
     "album": "Jab We Met (Original Motion Picture Soundtrack)",
-    "is_playing": false,
-    "started_at": "2026-12-15T13:27:19.708Z",
+    "is_playing": true,
+    "started_at": "2026-12-15T13:36:45.293Z",
     "duration_ms": 331264
   },
   "recently_played": [
@@ -16,7 +16,7 @@
       "artist": "Pritam & Mohit Chauhan",
       "album": "Jab We Met (Original Motion Picture Soundtrack)",
       "provider": "apple_music",
-      "played_at": "2026-12-15T09:24:50.772Z"
+      "played_at": "2026-12-15T13:36:46.550Z"
     },
     {
       "title": "Tujhe Aksa Beach Ghuma Doon",
