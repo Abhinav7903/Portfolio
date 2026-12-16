@@ -1,16 +1,30 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-16T04:43:33.969Z",
+  "last_updated": "2026-12-16T04:49:49.509Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "Tere Naina",
-    "artist": "Shankar Ehsaan Loy & Shafqat Amanat Ali",
-    "album": "My Name Is Khan (Original Motion Picture Soundtrack) - EP",
+    "title": "Daaru Party",
+    "artist": "Millind Gaba",
+    "album": "Daaru Party - Single",
     "is_playing": true,
-    "started_at": "2026-12-16T04:41:50.797Z",
-    "duration_ms": 278546
+    "started_at": "2026-12-16T04:49:49.527Z",
+    "duration_ms": 208483
   },
   "recently_played": [
+    {
+      "title": "Daaru Party",
+      "artist": "Millind Gaba",
+      "album": "Daaru Party - Single",
+      "provider": "apple_music",
+      "played_at": "2026-12-16T04:49:49.527Z"
+    },
+    {
+      "title": "Na Na Na Na",
+      "artist": "J. Star",
+      "album": "Na Na Na Na - Single",
+      "provider": "apple_music",
+      "played_at": "2026-12-16T04:46:22.029Z"
+    },
     {
       "title": "Tere Naina",
       "artist": "Shankar Ehsaan Loy & Shafqat Amanat Ali",
@@ -66,20 +80,6 @@
       "album": "Ajab Prem Ki Ghazab Kahani (Original Motion Picture Soundtrack)",
       "provider": "apple_music",
       "played_at": "2026-12-16T04:00:11.127Z"
-    },
-    {
-      "title": "Dhoom Machale",
-      "artist": "Sunidhi Chauhan",
-      "album": "Dhoom (Original Motion Picture Soundtrack)",
-      "provider": "apple_music",
-      "played_at": "2026-12-16T03:54:04.252Z"
-    },
-    {
-      "title": "Ae Meri Zohrajabeen",
-      "artist": "Himesh Reshammiya",
-      "album": "Phir Hera Pheri (Original Motion Picture Soundtrack)",
-      "provider": "apple_music",
-      "played_at": "2026-12-16T03:48:42.010Z"
     }
   ]
 }
