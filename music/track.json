@@ -1,16 +1,23 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-16T04:56:06.680Z",
+  "last_updated": "2026-12-16T05:01:09.154Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "Aaoge Tum Kabhi",
-    "artist": "The Local Train",
-    "album": "Aalas Ka Pedh",
+    "title": "Mausam Hai Bada Qatil",
+    "artist": "Sonu Nigam",
+    "album": "Chup Chup Ke (Original Motion Picture Soundtrack)",
     "is_playing": true,
-    "started_at": "2026-12-16T04:56:06.609Z",
-    "duration_ms": 313163
+    "started_at": "2026-12-16T05:01:08.853Z",
+    "duration_ms": 261626
   },
   "recently_played": [
+    {
+      "title": "Mausam Hai Bada Qatil",
+      "artist": "Sonu Nigam",
+      "album": "Chup Chup Ke (Original Motion Picture Soundtrack)",
+      "provider": "apple_music",
+      "played_at": "2026-12-16T05:01:08.853Z"
+    },
     {
       "title": "Aaoge Tum Kabhi",
       "artist": "The Local Train",
@@ -73,13 +80,6 @@
       "album": "3 Idiots (Original Motion Picture Soundtrack)",
       "provider": "apple_music",
       "played_at": "2026-12-16T04:13:20.503Z"
-    },
-    {
-      "title": "Sawaar Loon",
-      "artist": "Monali Thakur & Amit Trivedi",
-      "album": "Lootera (Original Motion Picture Soundtrack)",
-      "provider": "apple_music",
-      "played_at": "2026-12-16T04:09:09.470Z"
     }
   ]
 }
