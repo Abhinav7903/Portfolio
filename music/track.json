@@ -1,16 +1,23 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-16T05:01:09.154Z",
+  "last_updated": "2026-12-16T05:05:25.515Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "Mausam Hai Bada Qatil",
-    "artist": "Sonu Nigam",
-    "album": "Chup Chup Ke (Original Motion Picture Soundtrack)",
+    "title": "Khudaya Khair",
+    "artist": "Pritam, Soham, Akriti Kakkar & Monali",
+    "album": "Billu (Original Motion Picture Soundtrack)",
     "is_playing": true,
-    "started_at": "2026-12-16T05:01:08.853Z",
-    "duration_ms": 261626
+    "started_at": "2026-12-16T05:05:25.199Z",
+    "duration_ms": 280557
   },
   "recently_played": [
+    {
+      "title": "Khudaya Khair",
+      "artist": "Pritam, Soham, Akriti Kakkar & Monali",
+      "album": "Billu (Original Motion Picture Soundtrack)",
+      "provider": "apple_music",
+      "played_at": "2026-12-16T05:05:25.199Z"
+    },
     {
       "title": "Mausam Hai Bada Qatil",
       "artist": "Sonu Nigam",
@@ -73,13 +80,6 @@
       "album": "Dhundhala - Single",
       "provider": "apple_music",
       "played_at": "2026-12-16T04:17:26.857Z"
-    },
-    {
-      "title": "Zoobi Doobi",
-      "artist": "Sonu Nigam & Shreya Ghoshal",
-      "album": "3 Idiots (Original Motion Picture Soundtrack)",
-      "provider": "apple_music",
-      "played_at": "2026-12-16T04:13:20.503Z"
     }
   ]
 }
