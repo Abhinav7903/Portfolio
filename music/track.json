@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-16T10:20:02.574Z",
+  "last_updated": "2026-12-16T10:33:57.396Z",
   "provider": "apple_music",
   "currently_playing": {
     "title": "Bandook 2",
     "artist": "Narender Bhagana & Poonam Gosawmi",
     "album": "Bandook 2 - Single",
     "is_playing": true,
-    "started_at": "2026-12-16T10:19:52.006Z",
+    "started_at": "2026-12-16T10:33:57.090Z",
     "duration_ms": 275045
   },
   "recently_played": [
@@ -16,7 +16,14 @@
       "artist": "Narender Bhagana & Poonam Gosawmi",
       "album": "Bandook 2 - Single",
       "provider": "apple_music",
-      "played_at": "2026-12-16T10:19:52.006Z"
+      "played_at": "2026-12-16T10:33:57.090Z"
+    },
+    {
+      "title": "Dhundhala",
+      "artist": "Yashraj, Dropped Out & Talwiinder",
+      "album": "Dhundhala - Single",
+      "provider": "apple_music",
+      "played_at": "2026-12-16T10:30:54.667Z"
     },
     {
       "title": "Khudaya Khair",
@@ -73,13 +80,6 @@
       "album": "King of Romance - Dilip Kumar",
       "provider": "apple_music",
       "played_at": "2026-12-16T04:33:58.604Z"
-    },
-    {
-      "title": "My Dil Goes Mmmm",
-      "artist": "Vishal & Shekhar, Gayatri Iyer & Shaan",
-      "album": "Salaam Namaste (Original Motion Picture Soundtrack)",
-      "provider": "apple_music",
-      "played_at": "2026-12-16T04:32:29.420Z"
     }
   ]
 }
