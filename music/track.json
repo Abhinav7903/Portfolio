@@ -1,16 +1,23 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-16T04:00:11.652Z",
+  "last_updated": "2026-12-16T04:03:47.191Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "Tera Hone Laga Hoon",
-    "artist": "Atif Aslam, Alisha Chinai & Pritam",
-    "album": "Ajab Prem Ki Ghazab Kahani (Original Motion Picture Soundtrack)",
+    "title": "Dilko Tumse Pyar Hua",
+    "artist": "Roop Kumar Rathod",
+    "album": "Rehnaa Hai Terre Dil Mein (Original Motion Picture Soundtrack)",
     "is_playing": true,
-    "started_at": "2026-12-16T04:00:11.127Z",
-    "duration_ms": 299827
+    "started_at": "2026-12-16T04:03:36.685Z",
+    "duration_ms": 331467
   },
   "recently_played": [
+    {
+      "title": "Dilko Tumse Pyar Hua",
+      "artist": "Roop Kumar Rathod",
+      "album": "Rehnaa Hai Terre Dil Mein (Original Motion Picture Soundtrack)",
+      "provider": "apple_music",
+      "played_at": "2026-12-16T04:03:36.685Z"
+    },
     {
       "title": "Tera Hone Laga Hoon",
       "artist": "Atif Aslam, Alisha Chinai & Pritam",
@@ -73,13 +80,6 @@
       "album": "Shiv Tandav Stotram - Single",
       "provider": "apple_music",
       "played_at": "2026-12-15T14:32:46.829Z"
-    },
-    {
-      "title": "Diamond",
-      "artist": "Twinbeatz",
-      "album": "Diamond - Single",
-      "provider": "apple_music",
-      "played_at": "2026-12-15T14:29:29.942Z"
     }
   ]
 }
