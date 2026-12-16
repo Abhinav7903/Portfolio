@@ -1,16 +1,23 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-16T04:32:39.686Z",
+  "last_updated": "2026-12-16T04:34:08.901Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "My Dil Goes Mmmm",
-    "artist": "Vishal & Shekhar, Gayatri Iyer & Shaan",
-    "album": "Salaam Namaste (Original Motion Picture Soundtrack)",
+    "title": "Uden Jab Jab Zulfen Teri (From \"Naya Daur\")",
+    "artist": "Mohd. Rafi & Asha Bhosle",
+    "album": "King of Romance - Dilip Kumar",
     "is_playing": true,
-    "started_at": "2026-12-16T04:32:29.420Z",
-    "duration_ms": 452832
+    "started_at": "2026-12-16T04:33:58.604Z",
+    "duration_ms": 295000
   },
   "recently_played": [
+    {
+      "title": "Uden Jab Jab Zulfen Teri (From \"Naya Daur\")",
+      "artist": "Mohd. Rafi & Asha Bhosle",
+      "album": "King of Romance - Dilip Kumar",
+      "provider": "apple_music",
+      "played_at": "2026-12-16T04:33:58.604Z"
+    },
     {
       "title": "My Dil Goes Mmmm",
       "artist": "Vishal & Shekhar, Gayatri Iyer & Shaan",
@@ -73,13 +80,6 @@
       "album": "Yamla Pagla Deewana (Original Motion Picture Soundtrack)",
       "provider": "apple_music",
       "played_at": "2026-12-15T15:01:39.240Z"
-    },
-    {
-      "title": "Tujhe Main Pyar Karu",
-      "artist": "Kailash Kher",
-      "album": "1920 (Original Motion Picture Soundtrack)",
-      "provider": "apple_music",
-      "played_at": "2026-12-15T14:56:34.058Z"
     }
   ]
 }
