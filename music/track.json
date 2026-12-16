@@ -1,22 +1,29 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-16T06:19:05.472Z",
+  "last_updated": "2026-12-16T10:20:02.574Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "Khudaya Khair",
-    "artist": "Pritam, Soham, Akriti Kakkar & Monali",
-    "album": "Billu (Original Motion Picture Soundtrack)",
-    "is_playing": false,
-    "started_at": "2026-12-16T06:18:54.308Z",
-    "duration_ms": 280557
+    "title": "Bandook 2",
+    "artist": "Narender Bhagana & Poonam Gosawmi",
+    "album": "Bandook 2 - Single",
+    "is_playing": true,
+    "started_at": "2026-12-16T10:19:52.006Z",
+    "duration_ms": 275045
   },
   "recently_played": [
+    {
+      "title": "Bandook 2",
+      "artist": "Narender Bhagana & Poonam Gosawmi",
+      "album": "Bandook 2 - Single",
+      "provider": "apple_music",
+      "played_at": "2026-12-16T10:19:52.006Z"
+    },
     {
       "title": "Khudaya Khair",
       "artist": "Pritam, Soham, Akriti Kakkar & Monali",
       "album": "Billu (Original Motion Picture Soundtrack)",
       "provider": "apple_music",
-      "played_at": "2026-12-16T05:05:25.199Z"
+      "played_at": "2026-12-16T10:19:51.963Z"
     },
     {
       "title": "Mausam Hai Bada Qatil",
@@ -73,13 +80,6 @@
       "album": "Salaam Namaste (Original Motion Picture Soundtrack)",
       "provider": "apple_music",
       "played_at": "2026-12-16T04:32:29.420Z"
-    },
-    {
-      "title": "Dhundhala",
-      "artist": "Yashraj, Dropped Out & Talwiinder",
-      "album": "Dhundhala - Single",
-      "provider": "apple_music",
-      "played_at": "2026-12-16T04:17:26.857Z"
     }
   ]
 }
