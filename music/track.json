@@ -1,17 +1,15 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-16T13:38:26.331Z",
+  "last_updated": "2026-12-16T13:39:19.699Z",
   "provider": "apple_music",
-  "currently_playing": {
-    "title": "Jale 2",
-    "artist": "Shiva Choudhary & Sapna Choudhary",
-    "album": "Jale 2 - Single",
-    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/4e/54/31/4e5431e7-ca2b-351d-7adc-584182959805/197338205259.png/512x512bb.jpg",
-    "is_playing": true,
-    "started_at": "2026-12-16T13:38:16.070Z",
-    "duration_ms": 159000
-  },
   "recently_played": [
+    {
+      "title": "Aaoge Jab Tum",
+      "artist": "Rashid Khan",
+      "album": "Jab We Met (Original Motion Picture Soundtrack)",
+      "provider": "apple_music",
+      "played_at": "2026-12-16T13:39:09.078Z"
+    },
     {
       "title": "Jale 2",
       "artist": "Shiva Choudhary & Sapna Choudhary",
@@ -75,13 +73,6 @@
       "album": "Na Na Na Na - Single",
       "provider": "apple_music",
       "played_at": "2026-12-16T04:46:22.029Z"
-    },
-    {
-      "title": "Tere Naina",
-      "artist": "Shankar Ehsaan Loy & Shafqat Amanat Ali",
-      "album": "My Name Is Khan (Original Motion Picture Soundtrack) - EP",
-      "provider": "apple_music",
-      "played_at": "2026-12-16T04:41:50.797Z"
     }
   ]
 }
