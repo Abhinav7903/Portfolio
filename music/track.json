@@ -1,16 +1,30 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-16T03:48:47.526Z",
+  "last_updated": "2026-12-16T04:00:11.652Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "Ae Meri Zohrajabeen",
-    "artist": "Himesh Reshammiya",
-    "album": "Phir Hera Pheri (Original Motion Picture Soundtrack)",
+    "title": "Tera Hone Laga Hoon",
+    "artist": "Atif Aslam, Alisha Chinai & Pritam",
+    "album": "Ajab Prem Ki Ghazab Kahani (Original Motion Picture Soundtrack)",
     "is_playing": true,
-    "started_at": "2026-12-16T03:48:36.969Z",
-    "duration_ms": 323000
+    "started_at": "2026-12-16T04:00:11.127Z",
+    "duration_ms": 299827
   },
   "recently_played": [
+    {
+      "title": "Tera Hone Laga Hoon",
+      "artist": "Atif Aslam, Alisha Chinai & Pritam",
+      "album": "Ajab Prem Ki Ghazab Kahani (Original Motion Picture Soundtrack)",
+      "provider": "apple_music",
+      "played_at": "2026-12-16T04:00:11.127Z"
+    },
+    {
+      "title": "Dhoom Machale",
+      "artist": "Sunidhi Chauhan",
+      "album": "Dhoom (Original Motion Picture Soundtrack)",
+      "provider": "apple_music",
+      "played_at": "2026-12-16T03:54:04.252Z"
+    },
     {
       "title": "Ae Meri Zohrajabeen",
       "artist": "Himesh Reshammiya",
@@ -66,20 +80,6 @@
       "album": "Diamond - Single",
       "provider": "apple_music",
       "played_at": "2026-12-15T14:29:29.942Z"
-    },
-    {
-      "title": "Tere Sang Yaara",
-      "artist": "Atif Aslam",
-      "album": "Rustom (Original Motion Picture Soundtrack)",
-      "provider": "apple_music",
-      "played_at": "2026-12-15T14:24:47.806Z"
-    },
-    {
-      "title": "Labon Ko",
-      "artist": "Pritam & KK",
-      "album": "Bhool Bhulaiyaa (Original Motion Picture Soundtrack)",
-      "provider": "apple_music",
-      "played_at": "2026-12-15T14:19:09.895Z"
     }
   ]
 }
