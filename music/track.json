@@ -1,16 +1,23 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-16T16:37:09.117Z",
+  "last_updated": "2026-12-16T16:38:52.012Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "Aaoge Jab Tum",
-    "artist": "Rashid Khan",
-    "album": "Jab We Met (Original Motion Picture Soundtrack)",
+    "title": "Tujhe Main Pyar Karu",
+    "artist": "Kailash Kher",
+    "album": "1920 (Original Motion Picture Soundtrack)",
     "is_playing": true,
-    "started_at": "2026-12-16T16:37:09.025Z",
-    "duration_ms": 355113
+    "started_at": "2026-12-16T16:38:47.059Z",
+    "duration_ms": 307000
   },
   "recently_played": [
+    {
+      "title": "Tujhe Main Pyar Karu",
+      "artist": "Kailash Kher",
+      "album": "1920 (Original Motion Picture Soundtrack)",
+      "provider": "apple_music",
+      "played_at": "2026-12-16T16:38:47.059Z"
+    },
     {
       "title": "Aaoge Jab Tum",
       "artist": "Rashid Khan",
@@ -75,13 +82,6 @@
       "album": "P-POP CULTURE",
       "provider": "apple_music",
       "played_at": "2026-12-16T04:53:15.118Z"
-    },
-    {
-      "title": "Daaru Party",
-      "artist": "Millind Gaba",
-      "album": "Daaru Party - Single",
-      "provider": "apple_music",
-      "played_at": "2026-12-16T04:49:49.527Z"
     }
   ]
 }
