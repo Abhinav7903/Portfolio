@@ -1,7 +1,15 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-16T11:57:03.067Z",
+  "last_updated": "2026-12-16T12:19:09.714Z",
   "provider": "apple_music",
+  "currently_playing": {
+    "title": "Bandook 2",
+    "artist": "Narender Bhagana & Poonam Gosawmi",
+    "album": "Bandook 2 - Single",
+    "is_playing": false,
+    "started_at": "2026-12-16T12:19:09.616Z",
+    "duration_ms": 275045
+  },
   "recently_played": [
     {
       "title": "Bandook 2",
