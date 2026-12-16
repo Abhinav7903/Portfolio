@@ -1,16 +1,23 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-16T04:49:49.509Z",
+  "last_updated": "2026-12-16T04:53:17.735Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "Daaru Party",
-    "artist": "Millind Gaba",
-    "album": "Daaru Party - Single",
+    "title": "For A Reason",
+    "artist": "Karan Aujla & Ikky",
+    "album": "P-POP CULTURE",
     "is_playing": true,
-    "started_at": "2026-12-16T04:49:49.527Z",
-    "duration_ms": 208483
+    "started_at": "2026-12-16T04:53:15.118Z",
+    "duration_ms": 179999
   },
   "recently_played": [
+    {
+      "title": "For A Reason",
+      "artist": "Karan Aujla & Ikky",
+      "album": "P-POP CULTURE",
+      "provider": "apple_music",
+      "played_at": "2026-12-16T04:53:15.118Z"
+    },
     {
       "title": "Daaru Party",
       "artist": "Millind Gaba",
@@ -73,13 +80,6 @@
       "album": "Rehnaa Hai Terre Dil Mein (Original Motion Picture Soundtrack)",
       "provider": "apple_music",
       "played_at": "2026-12-16T04:03:36.685Z"
-    },
-    {
-      "title": "Tera Hone Laga Hoon",
-      "artist": "Atif Aslam, Alisha Chinai & Pritam",
-      "album": "Ajab Prem Ki Ghazab Kahani (Original Motion Picture Soundtrack)",
-      "provider": "apple_music",
-      "played_at": "2026-12-16T04:00:11.127Z"
     }
   ]
 }
