@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-16T12:19:09.714Z",
+  "last_updated": "2026-12-16T13:38:03.181Z",
   "provider": "apple_music",
   "currently_playing": {
     "title": "Bandook 2",
     "artist": "Narender Bhagana & Poonam Gosawmi",
     "album": "Bandook 2 - Single",
-    "is_playing": false,
-    "started_at": "2026-12-16T12:19:09.616Z",
+    "is_playing": true,
+    "started_at": "2026-12-16T13:37:52.147Z",
     "duration_ms": 275045
   },
   "recently_played": [
@@ -16,7 +16,7 @@
       "artist": "Narender Bhagana & Poonam Gosawmi",
       "album": "Bandook 2 - Single",
       "provider": "apple_music",
-      "played_at": "2026-12-16T11:11:38.154Z"
+      "played_at": "2026-12-16T13:37:52.147Z"
     },
     {
       "title": "Dhundhala",
