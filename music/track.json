@@ -1,16 +1,23 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-16T04:34:08.901Z",
+  "last_updated": "2026-12-16T04:43:33.969Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "Uden Jab Jab Zulfen Teri (From \"Naya Daur\")",
-    "artist": "Mohd. Rafi & Asha Bhosle",
-    "album": "King of Romance - Dilip Kumar",
+    "title": "Tere Naina",
+    "artist": "Shankar Ehsaan Loy & Shafqat Amanat Ali",
+    "album": "My Name Is Khan (Original Motion Picture Soundtrack) - EP",
     "is_playing": true,
-    "started_at": "2026-12-16T04:33:58.604Z",
-    "duration_ms": 295000
+    "started_at": "2026-12-16T04:41:50.797Z",
+    "duration_ms": 278546
   },
   "recently_played": [
+    {
+      "title": "Tere Naina",
+      "artist": "Shankar Ehsaan Loy & Shafqat Amanat Ali",
+      "album": "My Name Is Khan (Original Motion Picture Soundtrack) - EP",
+      "provider": "apple_music",
+      "played_at": "2026-12-16T04:41:50.797Z"
+    },
     {
       "title": "Uden Jab Jab Zulfen Teri (From \"Naya Daur\")",
       "artist": "Mohd. Rafi & Asha Bhosle",
@@ -73,13 +80,6 @@
       "album": "Phir Hera Pheri (Original Motion Picture Soundtrack)",
       "provider": "apple_music",
       "played_at": "2026-12-16T03:48:42.010Z"
-    },
-    {
-      "title": "Tinku Jiya",
-      "artist": "Mamta Sharma & Javed Ali",
-      "album": "Yamla Pagla Deewana (Original Motion Picture Soundtrack)",
-      "provider": "apple_music",
-      "played_at": "2026-12-15T15:01:39.240Z"
     }
   ]
 }
