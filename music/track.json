@@ -1,29 +1,29 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-16T10:38:28.328Z",
+  "last_updated": "2026-12-16T10:41:27.857Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "Dhundhala",
-    "artist": "Yashraj, Dropped Out & Talwiinder",
-    "album": "Dhundhala - Single",
+    "title": "Bandook 2",
+    "artist": "Narender Bhagana & Poonam Gosawmi",
+    "album": "Bandook 2 - Single",
     "is_playing": true,
-    "started_at": "2026-12-16T10:38:28.039Z",
-    "duration_ms": 182399
+    "started_at": "2026-12-16T10:41:27.477Z",
+    "duration_ms": 275045
   },
   "recently_played": [
+    {
+      "title": "Bandook 2",
+      "artist": "Narender Bhagana & Poonam Gosawmi",
+      "album": "Bandook 2 - Single",
+      "provider": "apple_music",
+      "played_at": "2026-12-16T10:41:27.477Z"
+    },
     {
       "title": "Dhundhala",
       "artist": "Yashraj, Dropped Out & Talwiinder",
       "album": "Dhundhala - Single",
       "provider": "apple_music",
       "played_at": "2026-12-16T10:38:28.039Z"
-    },
-    {
-      "title": "Bandook 2",
-      "artist": "Narender Bhagana & Poonam Gosawmi",
-      "album": "Bandook 2 - Single",
-      "provider": "apple_music",
-      "played_at": "2026-12-16T10:33:57.090Z"
     },
     {
       "title": "Khudaya Khair",
