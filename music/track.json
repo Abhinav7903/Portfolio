@@ -1,17 +1,23 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-16T13:48:39.135Z",
+  "last_updated": "2026-12-16T13:49:55.933Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "Jale 2",
-    "artist": "Shiva Choudhary & Sapna Choudhary",
-    "album": "Jale 2 - Single",
-    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/4e/54/31/4e5431e7-ca2b-351d-7adc-584182959805/197338205259.png/512x512bb.jpg",
+    "title": "Aaoge Jab Tum",
+    "artist": "Rashid Khan",
+    "album": "Jab We Met (Original Motion Picture Soundtrack)",
     "is_playing": true,
-    "started_at": "2026-12-16T13:47:12.555Z",
-    "duration_ms": 159407
+    "started_at": "2026-12-16T13:49:44.341Z",
+    "duration_ms": 363520
   },
   "recently_played": [
+    {
+      "title": "Aaoge Jab Tum",
+      "artist": "Rashid Khan",
+      "album": "Jab We Met (Original Motion Picture Soundtrack)",
+      "provider": "apple_music",
+      "played_at": "2026-12-16T13:49:44.341Z"
+    },
     {
       "title": "Jale 2",
       "artist": "Shiva Choudhary & Sapna Choudhary",
@@ -19,13 +25,6 @@
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/4e/54/31/4e5431e7-ca2b-351d-7adc-584182959805/197338205259.png/512x512bb.jpg",
       "provider": "apple_music",
       "played_at": "2026-12-16T13:47:12.555Z"
-    },
-    {
-      "title": "Aaoge Jab Tum",
-      "artist": "Rashid Khan",
-      "album": "Jab We Met (Original Motion Picture Soundtrack)",
-      "provider": "apple_music",
-      "played_at": "2026-12-16T13:39:20.184Z"
     },
     {
       "title": "Bandook 2",
