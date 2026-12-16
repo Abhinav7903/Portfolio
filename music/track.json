@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-16T13:49:55.933Z",
+  "last_updated": "2026-12-16T13:57:25.182Z",
   "provider": "apple_music",
   "currently_playing": {
     "title": "Aaoge Jab Tum",
     "artist": "Rashid Khan",
     "album": "Jab We Met (Original Motion Picture Soundtrack)",
-    "is_playing": true,
+    "is_playing": false,
     "started_at": "2026-12-16T13:49:44.341Z",
-    "duration_ms": 363520
+    "duration_ms": 355113
   },
   "recently_played": [
     {
