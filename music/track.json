@@ -1,15 +1,14 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-16T16:58:24.397Z",
+  "last_updated": "2026-12-16T17:06:34.472Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "Jale 2",
-    "artist": "Shiva Choudhary & Sapna Choudhary",
-    "album": "Jale 2 - Single",
-    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/4e/54/31/4e5431e7-ca2b-351d-7adc-584182959805/197338205259.png/512x512bb.jpg",
+    "title": "Aaoge Jab Tum",
+    "artist": "Rashid Khan",
+    "album": "Jab We Met (Original Motion Picture Soundtrack)",
     "is_playing": false,
-    "started_at": "2026-12-16T16:55:24.068Z",
-    "duration_ms": 159359
+    "started_at": "2026-12-16T17:06:26.190Z",
+    "duration_ms": 363520
   },
   "recently_played": [
     {
