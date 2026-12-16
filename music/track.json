@@ -1,15 +1,7 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-16T05:22:56.950Z",
+  "last_updated": "2026-12-16T05:37:59.136Z",
   "provider": "apple_music",
-  "currently_playing": {
-    "title": "Khudaya Khair",
-    "artist": "Pritam, Soham, Akriti Kakkar & Monali",
-    "album": "Billu (Original Motion Picture Soundtrack)",
-    "is_playing": false,
-    "started_at": "2026-12-16T05:22:54.480Z",
-    "duration_ms": 280557
-  },
   "recently_played": [
     {
       "title": "Khudaya Khair",
