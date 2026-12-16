@@ -1,16 +1,23 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-16T04:53:17.735Z",
+  "last_updated": "2026-12-16T04:56:06.680Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "For A Reason",
-    "artist": "Karan Aujla & Ikky",
-    "album": "P-POP CULTURE",
+    "title": "Aaoge Tum Kabhi",
+    "artist": "The Local Train",
+    "album": "Aalas Ka Pedh",
     "is_playing": true,
-    "started_at": "2026-12-16T04:53:15.118Z",
-    "duration_ms": 179999
+    "started_at": "2026-12-16T04:56:06.609Z",
+    "duration_ms": 313163
   },
   "recently_played": [
+    {
+      "title": "Aaoge Tum Kabhi",
+      "artist": "The Local Train",
+      "album": "Aalas Ka Pedh",
+      "provider": "apple_music",
+      "played_at": "2026-12-16T04:56:06.609Z"
+    },
     {
       "title": "For A Reason",
       "artist": "Karan Aujla & Ikky",
@@ -73,13 +80,6 @@
       "album": "Lootera (Original Motion Picture Soundtrack)",
       "provider": "apple_music",
       "played_at": "2026-12-16T04:09:09.470Z"
-    },
-    {
-      "title": "Dilko Tumse Pyar Hua",
-      "artist": "Roop Kumar Rathod",
-      "album": "Rehnaa Hai Terre Dil Mein (Original Motion Picture Soundtrack)",
-      "provider": "apple_music",
-      "played_at": "2026-12-16T04:03:36.685Z"
     }
   ]
 }
