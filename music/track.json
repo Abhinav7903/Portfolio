@@ -1,14 +1,22 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-15T15:42:29.793Z",
+  "last_updated": "2026-12-16T03:48:47.526Z",
   "provider": "apple_music",
+  "currently_playing": {
+    "title": "Ae Meri Zohrajabeen",
+    "artist": "Himesh Reshammiya",
+    "album": "Phir Hera Pheri (Original Motion Picture Soundtrack)",
+    "is_playing": true,
+    "started_at": "2026-12-16T03:48:36.969Z",
+    "duration_ms": 323000
+  },
   "recently_played": [
     {
       "title": "Ae Meri Zohrajabeen",
       "artist": "Himesh Reshammiya",
       "album": "Phir Hera Pheri (Original Motion Picture Soundtrack)",
       "provider": "apple_music",
-      "played_at": "2026-12-15T15:06:33.669Z"
+      "played_at": "2026-12-16T03:48:42.010Z"
     },
     {
       "title": "Tinku Jiya",
