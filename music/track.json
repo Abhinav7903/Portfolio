@@ -1,16 +1,30 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-16T04:03:47.191Z",
+  "last_updated": "2026-12-16T04:13:20.754Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "Dilko Tumse Pyar Hua",
-    "artist": "Roop Kumar Rathod",
-    "album": "Rehnaa Hai Terre Dil Mein (Original Motion Picture Soundtrack)",
+    "title": "Zoobi Doobi",
+    "artist": "Sonu Nigam & Shreya Ghoshal",
+    "album": "3 Idiots (Original Motion Picture Soundtrack)",
     "is_playing": true,
-    "started_at": "2026-12-16T04:03:36.685Z",
-    "duration_ms": 331467
+    "started_at": "2026-12-16T04:13:20.503Z",
+    "duration_ms": 246166
   },
   "recently_played": [
+    {
+      "title": "Zoobi Doobi",
+      "artist": "Sonu Nigam & Shreya Ghoshal",
+      "album": "3 Idiots (Original Motion Picture Soundtrack)",
+      "provider": "apple_music",
+      "played_at": "2026-12-16T04:13:20.503Z"
+    },
+    {
+      "title": "Sawaar Loon",
+      "artist": "Monali Thakur & Amit Trivedi",
+      "album": "Lootera (Original Motion Picture Soundtrack)",
+      "provider": "apple_music",
+      "played_at": "2026-12-16T04:09:09.470Z"
+    },
     {
       "title": "Dilko Tumse Pyar Hua",
       "artist": "Roop Kumar Rathod",
@@ -66,20 +80,6 @@
       "album": "Kailashpati - Single",
       "provider": "apple_music",
       "played_at": "2026-12-15T14:50:09.473Z"
-    },
-    {
-      "title": "Jhoom (R&B Mix)",
-      "artist": "Ali Zafar",
-      "album": "Jhoom",
-      "provider": "apple_music",
-      "played_at": "2026-12-15T14:44:09.898Z"
-    },
-    {
-      "title": "Shiv Tandav Stotram",
-      "artist": "Shankar Mahadevan",
-      "album": "Shiv Tandav Stotram - Single",
-      "provider": "apple_music",
-      "played_at": "2026-12-15T14:32:46.829Z"
     }
   ]
 }
