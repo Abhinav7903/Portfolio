@@ -1,17 +1,25 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-17T13:58:37.298Z",
+  "last_updated": "2026-12-17T14:00:04.204Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "Full Set",
-    "artist": "Dhanda Nyoliwala & Xvir Grewal",
-    "album": "Full Set - Single",
-    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/b3/50/83/b35083d5-f020-aae0-1329-d04babd1c605/26UM1IM51961.rgb.jpg/512x512bb.jpg",
+    "title": "Ek Mulaqat - Jubin",
+    "artist": "Jubin Nautiyal",
+    "album": "Sonali Cable (Original Motion Picture Soundtrack)",
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/3d/4a/2d/3d4a2ddf-2f97-6e35-0828-f1a573f74915/840780181199.png/512x512bb.jpg",
     "is_playing": true,
-    "started_at": "2026-12-17T13:58:29.551Z",
-    "duration_ms": 225000
+    "started_at": "2026-12-17T13:59:53.649Z",
+    "duration_ms": 313000
   },
   "recently_played": [
+    {
+      "title": "Ek Mulaqat - Jubin",
+      "artist": "Jubin Nautiyal",
+      "album": "Sonali Cable (Original Motion Picture Soundtrack)",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/3d/4a/2d/3d4a2ddf-2f97-6e35-0828-f1a573f74915/840780181199.png/512x512bb.jpg",
+      "provider": "apple_music",
+      "played_at": "2026-12-17T13:59:53.649Z"
+    },
     {
       "title": "Full Set",
       "artist": "Dhanda Nyoliwala & Xvir Grewal",
@@ -77,13 +85,6 @@
       "album": "Chup Chup Ke (Original Motion Picture Soundtrack)",
       "provider": "apple_music",
       "played_at": "2026-12-16T05:01:08.853Z"
-    },
-    {
-      "title": "Aaoge Tum Kabhi",
-      "artist": "The Local Train",
-      "album": "Aalas Ka Pedh",
-      "provider": "apple_music",
-      "played_at": "2026-12-16T04:56:06.609Z"
     }
   ]
 }
