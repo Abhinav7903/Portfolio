@@ -1,29 +1,29 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-17T09:54:53.559Z",
+  "last_updated": "2026-12-17T09:59:46.955Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "Tujhe Main Pyar Karu",
-    "artist": "Kailash Kher",
-    "album": "1920 (Original Motion Picture Soundtrack)",
+    "title": "Aaoge Jab Tum",
+    "artist": "Rashid Khan",
+    "album": "Jab We Met (Original Motion Picture Soundtrack)",
     "is_playing": true,
-    "started_at": "2026-12-17T09:54:43.229Z",
-    "duration_ms": 307478
+    "started_at": "2026-12-17T09:59:46.778Z",
+    "duration_ms": 363520
   },
   "recently_played": [
+    {
+      "title": "Aaoge Jab Tum",
+      "artist": "Rashid Khan",
+      "album": "Jab We Met (Original Motion Picture Soundtrack)",
+      "provider": "apple_music",
+      "played_at": "2026-12-17T09:59:46.778Z"
+    },
     {
       "title": "Tujhe Main Pyar Karu",
       "artist": "Kailash Kher",
       "album": "1920 (Original Motion Picture Soundtrack)",
       "provider": "apple_music",
       "played_at": "2026-12-17T09:54:43.229Z"
-    },
-    {
-      "title": "Aaoge Jab Tum",
-      "artist": "Rashid Khan",
-      "album": "Jab We Met (Original Motion Picture Soundtrack)",
-      "provider": "apple_music",
-      "played_at": "2026-12-17T09:48:49.529Z"
     },
     {
       "title": "Jale 2",
