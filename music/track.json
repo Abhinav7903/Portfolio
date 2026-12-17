@@ -1,16 +1,23 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-17T13:47:30.715Z",
+  "last_updated": "2026-12-17T13:53:24.902Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "Aaoge Jab Tum",
-    "artist": "Rashid Khan",
-    "album": "Jab We Met (Original Motion Picture Soundtrack)",
+    "title": "Tujhe Main Pyar Karu",
+    "artist": "Kailash Kher",
+    "album": "1920 (Original Motion Picture Soundtrack)",
     "is_playing": true,
-    "started_at": "2026-12-17T13:47:30.488Z",
-    "duration_ms": 363520
+    "started_at": "2026-12-17T13:53:24.464Z",
+    "duration_ms": 307478
   },
   "recently_played": [
+    {
+      "title": "Tujhe Main Pyar Karu",
+      "artist": "Kailash Kher",
+      "album": "1920 (Original Motion Picture Soundtrack)",
+      "provider": "apple_music",
+      "played_at": "2026-12-17T13:53:24.464Z"
+    },
     {
       "title": "Aaoge Jab Tum",
       "artist": "Rashid Khan",
@@ -33,13 +40,6 @@
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/83/30/d7/8330d72e-2e8c-9737-d646-12861dad1ecd/00602537027408.rgb.jpg/512x512bb.jpg",
       "provider": "apple_music",
       "played_at": "2026-12-17T13:44:59.550Z"
-    },
-    {
-      "title": "Tujhe Main Pyar Karu",
-      "artist": "Kailash Kher",
-      "album": "1920 (Original Motion Picture Soundtrack)",
-      "provider": "apple_music",
-      "played_at": "2026-12-17T09:54:43.229Z"
     },
     {
       "title": "Bandook 2",
