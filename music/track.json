@@ -1,16 +1,7 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-17T15:58:16.486Z",
+  "last_updated": "2026-12-17T16:08:25.828Z",
   "provider": "apple_music",
-  "currently_playing": {
-    "title": "Phir Se Mausam Bahaaron",
-    "artist": "Jagjit Singh",
-    "album": "Visions, Vol. 2",
-    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/6a/e6/bf/6ae6bfcf-844b-6d6a-b42d-eaeb4b97a98f/8901854008490.jpg/512x512bb.jpg",
-    "is_playing": false,
-    "started_at": "2026-12-17T15:58:03.011Z",
-    "duration_ms": 326181
-  },
   "recently_played": [
     {
       "title": "Phir Se Mausam Bahaaron",
