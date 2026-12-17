@@ -1,17 +1,25 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-17T14:28:16.703Z",
+  "last_updated": "2026-12-17T14:33:43.223Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "Humnava",
-    "artist": "Mithoon & Papon",
-    "album": "Hamari Adhuri Kahani (Original Motion Picture Soundtrack)",
-    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/28/94/26/28942687-425c-d8d0-4284-3a54e4d1170b/886445273656.jpg/512x512bb.jpg",
+    "title": "Sheesha (Aakhya Mai Aakh Ghali Jo Beran)",
+    "artist": "Mitta Ror & Swara Verma",
+    "album": "Sheesha (Aakhya Mai Aakh Ghali Jo Beran) - Single",
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/65/21/5b/65215b1d-1609-70ce-a01e-15bf41ef593b/859794030034.jpg/512x512bb.jpg",
     "is_playing": true,
-    "started_at": "2026-12-17T14:28:16.421Z",
-    "duration_ms": 328901
+    "started_at": "2026-12-17T14:33:42.987Z",
+    "duration_ms": 196297
   },
   "recently_played": [
+    {
+      "title": "Sheesha (Aakhya Mai Aakh Ghali Jo Beran)",
+      "artist": "Mitta Ror & Swara Verma",
+      "album": "Sheesha (Aakhya Mai Aakh Ghali Jo Beran) - Single",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/65/21/5b/65215b1d-1609-70ce-a01e-15bf41ef593b/859794030034.jpg/512x512bb.jpg",
+      "provider": "apple_music",
+      "played_at": "2026-12-17T14:33:42.987Z"
+    },
     {
       "title": "Humnava",
       "artist": "Mithoon & Papon",
@@ -83,14 +91,6 @@
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/3d/4a/2d/3d4a2ddf-2f97-6e35-0828-f1a573f74915/840780181199.png/512x512bb.jpg",
       "provider": "apple_music",
       "played_at": "2026-12-17T13:59:53.649Z"
-    },
-    {
-      "title": "Full Set",
-      "artist": "Dhanda Nyoliwala & Xvir Grewal",
-      "album": "Full Set - Single",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/b3/50/83/b35083d5-f020-aae0-1329-d04babd1c605/26UM1IM51961.rgb.jpg/512x512bb.jpg",
-      "provider": "apple_music",
-      "played_at": "2026-12-17T13:58:29.551Z"
     }
   ]
 }
