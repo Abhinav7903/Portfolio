@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-17T20:09:27.168Z",
+  "last_updated": "2026-12-17T20:11:00.358Z",
   "provider": "apple_music",
   "currently_playing": {
     "title": "Phir Se Mausam Bahaaron",
     "artist": "Jagjit Singh",
     "album": "Visions, Vol. 2",
     "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/6a/e6/bf/6ae6bfcf-844b-6d6a-b42d-eaeb4b97a98f/8901854008490.jpg/512x512bb.jpg",
-    "is_playing": false,
-    "started_at": "2026-12-17T20:09:16.734Z",
+    "is_playing": true,
+    "started_at": "2026-12-17T20:10:49.533Z",
     "duration_ms": 326181
   },
   "recently_played": [
@@ -18,7 +18,7 @@
       "album": "Visions, Vol. 2",
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/6a/e6/bf/6ae6bfcf-844b-6d6a-b42d-eaeb4b97a98f/8901854008490.jpg/512x512bb.jpg",
       "provider": "apple_music",
-      "played_at": "2026-12-17T15:44:21.525Z"
+      "played_at": "2026-12-17T20:10:49.533Z"
     },
     {
       "title": "Kharch Karod (Slow Version)",
