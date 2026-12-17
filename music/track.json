@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-17T15:14:46.359Z",
+  "last_updated": "2026-12-17T15:16:04.019Z",
   "provider": "apple_music",
   "currently_playing": {
     "title": "The Winner Takes It All",
     "artist": "ABBA",
     "album": "ABBA Gold: Greatest Hits",
     "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/60/f8/a6/60f8a6bc-e875-238d-f2f8-f34a6034e6d2/14UMGIM07615.rgb.jpg/512x512bb.jpg",
-    "is_playing": false,
-    "started_at": "2026-12-17T15:14:46.301Z",
+    "is_playing": true,
+    "started_at": "2026-12-17T15:15:53.578Z",
     "duration_ms": 294806
   },
   "recently_played": [
@@ -18,7 +18,7 @@
       "album": "ABBA Gold: Greatest Hits",
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/60/f8/a6/60f8a6bc-e875-238d-f2f8-f34a6034e6d2/14UMGIM07615.rgb.jpg/512x512bb.jpg",
       "provider": "apple_music",
-      "played_at": "2026-12-17T15:14:30.720Z"
+      "played_at": "2026-12-17T15:15:54.539Z"
     },
     {
       "title": "Tujhe Sochta Hoon",
