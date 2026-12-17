@@ -1,17 +1,25 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-17T15:34:40.590Z",
+  "last_updated": "2026-12-17T15:38:42.950Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "Mann Mera (Original Version)",
-    "artist": "Gajendra Verma",
-    "album": "Mann Mera (Original Version) - Single",
-    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/8d/56/16/8d561645-95ea-61d5-589e-e9baf25ac9a9/196873134451.jpg/512x512bb.jpg",
+    "title": "O Sanam",
+    "artist": "Lucky Ali",
+    "album": "Sunoh",
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/12/81/f2/1281f22f-db57-8519-a2b4-405df48217aa/886445838497.jpg/512x512bb.jpg",
     "is_playing": true,
-    "started_at": "2026-12-17T15:34:40.285Z",
-    "duration_ms": 228000
+    "started_at": "2026-12-17T15:38:23.557Z",
+    "duration_ms": 223091
   },
   "recently_played": [
+    {
+      "title": "O Sanam",
+      "artist": "Lucky Ali",
+      "album": "Sunoh",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/12/81/f2/1281f22f-db57-8519-a2b4-405df48217aa/886445838497.jpg/512x512bb.jpg",
+      "provider": "apple_music",
+      "played_at": "2026-12-17T15:38:23.557Z"
+    },
     {
       "title": "Mann Mera (Original Version)",
       "artist": "Gajendra Verma",
@@ -83,14 +91,6 @@
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/a8/a4/cf/a8a4cfa5-ac8b-922a-1f5e-7d10c7cedf49/8721465049237.jpg/512x512bb.jpg",
       "provider": "apple_music",
       "played_at": "2026-12-17T14:21:13.411Z"
-    },
-    {
-      "title": "Mann Mera",
-      "artist": "Gajendra Verma",
-      "album": "Table No. 21 (Original Motion Picture Soundtrack) - EP",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/8b/f8/1f/8bf81ff0-3576-db66-1ad8-33e02dcd3c47/196871086196.jpg/512x512bb.jpg",
-      "provider": "apple_music",
-      "played_at": "2026-12-17T14:17:56.822Z"
     }
   ]
 }
