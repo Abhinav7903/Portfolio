@@ -1,7 +1,16 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-17T12:26:22.697Z",
+  "last_updated": "2026-12-17T13:40:30.750Z",
   "provider": "apple_music",
+  "currently_playing": {
+    "title": "Rukh Se Parda",
+    "artist": "Jagjit Singh",
+    "album": "The Legend Forever: Jagjit Singh, Vol. 1",
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/83/30/d7/8330d72e-2e8c-9737-d646-12861dad1ecd/00602537027408.rgb.jpg/512x512bb.jpg",
+    "is_playing": true,
+    "started_at": "2026-12-17T13:40:20.486Z",
+    "duration_ms": 349000
+  },
   "recently_played": [
     {
       "title": "Rukh Se Parda",
@@ -9,7 +18,7 @@
       "album": "The Legend Forever: Jagjit Singh, Vol. 1",
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/83/30/d7/8330d72e-2e8c-9737-d646-12861dad1ecd/00602537027408.rgb.jpg/512x512bb.jpg",
       "provider": "apple_music",
-      "played_at": "2026-12-17T10:05:37.021Z"
+      "played_at": "2026-12-17T13:40:24.976Z"
     },
     {
       "title": "Aaoge Jab Tum",
