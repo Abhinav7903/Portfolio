@@ -1,16 +1,23 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-16T17:36:40.601Z",
+  "last_updated": "2026-12-17T03:20:29.016Z",
   "provider": "apple_music",
   "currently_playing": {
     "title": "Aaoge Jab Tum",
     "artist": "Rashid Khan",
     "album": "Jab We Met (Original Motion Picture Soundtrack)",
     "is_playing": false,
-    "started_at": "2026-12-16T17:36:30.268Z",
-    "duration_ms": 355000
+    "started_at": "2026-12-17T03:20:28.703Z",
+    "duration_ms": 363520
   },
   "recently_played": [
+    {
+      "title": "Aaoge Jab Tum",
+      "artist": "Rashid Khan",
+      "album": "Jab We Met (Original Motion Picture Soundtrack)",
+      "provider": "apple_music",
+      "played_at": "2026-12-17T03:10:06.599Z"
+    },
     {
       "title": "Jale 2",
       "artist": "Shiva Choudhary & Sapna Choudhary",
@@ -26,13 +33,6 @@
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/83/30/d7/8330d72e-2e8c-9737-d646-12861dad1ecd/00602537027408.rgb.jpg/512x512bb.jpg",
       "provider": "apple_music",
       "played_at": "2026-12-16T16:49:42.630Z"
-    },
-    {
-      "title": "Aaoge Jab Tum",
-      "artist": "Rashid Khan",
-      "album": "Jab We Met (Original Motion Picture Soundtrack)",
-      "provider": "apple_music",
-      "played_at": "2026-12-16T16:43:54.772Z"
     },
     {
       "title": "Tujhe Main Pyar Karu",
