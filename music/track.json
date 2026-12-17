@@ -1,17 +1,33 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-17T15:38:42.950Z",
+  "last_updated": "2026-12-17T15:44:22.014Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "O Sanam",
-    "artist": "Lucky Ali",
-    "album": "Sunoh",
-    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/12/81/f2/1281f22f-db57-8519-a2b4-405df48217aa/886445838497.jpg/512x512bb.jpg",
+    "title": "Phir Se Mausam Bahaaron",
+    "artist": "Jagjit Singh",
+    "album": "Visions, Vol. 2",
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/6a/e6/bf/6ae6bfcf-844b-6d6a-b42d-eaeb4b97a98f/8901854008490.jpg/512x512bb.jpg",
     "is_playing": true,
-    "started_at": "2026-12-17T15:38:23.557Z",
-    "duration_ms": 223091
+    "started_at": "2026-12-17T15:44:21.525Z",
+    "duration_ms": 326181
   },
   "recently_played": [
+    {
+      "title": "Phir Se Mausam Bahaaron",
+      "artist": "Jagjit Singh",
+      "album": "Visions, Vol. 2",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/6a/e6/bf/6ae6bfcf-844b-6d6a-b42d-eaeb4b97a98f/8901854008490.jpg/512x512bb.jpg",
+      "provider": "apple_music",
+      "played_at": "2026-12-17T15:44:21.525Z"
+    },
+    {
+      "title": "Kharch Karod (Slow Version)",
+      "artist": "Vikas Kumar",
+      "album": "Laal Rang (Original Motion Picture Soundtrack)",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music20/v4/91/c6/6c/91c66cc0-1cc6-0763-b0d4-f98c9ef6fab6/8902894357975_cover.jpg/512x512bb.jpg",
+      "provider": "apple_music",
+      "played_at": "2026-12-17T15:41:59.507Z"
+    },
     {
       "title": "O Sanam",
       "artist": "Lucky Ali",
@@ -75,22 +91,6 @@
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/28/94/26/28942687-425c-d8d0-4284-3a54e4d1170b/886445273656.jpg/512x512bb.jpg",
       "provider": "apple_music",
       "played_at": "2026-12-17T14:28:16.421Z"
-    },
-    {
-      "title": "Choo Lo",
-      "artist": "The Local Train",
-      "album": "Aalas Ka Pedh",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/b4/ab/c3/b4abc3c3-bd25-b8cb-0011-4311e3f9497e/197189936111.jpg/512x512bb.jpg",
-      "provider": "apple_music",
-      "played_at": "2026-12-17T14:24:27.952Z"
-    },
-    {
-      "title": "Rakhlo Tum Chupaake",
-      "artist": "Arpit Bala & Adil",
-      "album": "Keychain Laalu",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/a8/a4/cf/a8a4cfa5-ac8b-922a-1f5e-7d10c7cedf49/8721465049237.jpg/512x512bb.jpg",
-      "provider": "apple_music",
-      "played_at": "2026-12-17T14:21:13.411Z"
     }
   ]
 }
