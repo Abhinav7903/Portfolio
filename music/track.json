@@ -1,17 +1,25 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-18T13:24:59.895Z",
+  "last_updated": "2026-12-18T13:28:00.098Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "Aarzu",
-    "artist": "Khan, Noor & Madhurxo",
-    "album": "Aarzu - EP",
-    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f7/be/35/f7be358b-63b0-e992-d45b-4e33827fe29e/26UMGIM13781.rgb.jpg/512x512bb.jpg",
+    "title": "Haaye Re",
+    "artist": "Banjaare, Swati Shukla & MaxxTurnn",
+    "album": "Haaye Re - Single",
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/c4/dd/e7/c4dde789-e4a3-2325-249d-e5fa6b4a8f90/5026854206486.jpg/512x512bb.jpg",
     "is_playing": true,
-    "started_at": "2026-12-18T13:24:59.496Z",
-    "duration_ms": 187615
+    "started_at": "2026-12-18T13:27:59.863Z",
+    "duration_ms": 156488
   },
   "recently_played": [
+    {
+      "title": "Haaye Re",
+      "artist": "Banjaare, Swati Shukla & MaxxTurnn",
+      "album": "Haaye Re - Single",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/c4/dd/e7/c4dde789-e4a3-2325-249d-e5fa6b4a8f90/5026854206486.jpg/512x512bb.jpg",
+      "provider": "apple_music",
+      "played_at": "2026-12-18T13:27:59.863Z"
+    },
     {
       "title": "Aarzu",
       "artist": "Khan, Noor & Madhurxo",
@@ -83,14 +91,6 @@
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Features4/v4/1e/96/46/1e96463d-506c-dcfc-7d10-dc95d3a78a7e/dj.sqnctxra.jpg/512x512bb.jpg",
       "provider": "apple_music",
       "played_at": "2026-12-18T12:45:29.767Z"
-    },
-    {
-      "title": "Jhoom (R&B Mix)",
-      "artist": "Ali Zafar",
-      "album": "Jhoom",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/8e/56/4c/8e564c25-0f3e-600f-8d57-21cf5cbda747/7316470424158.jpg/512x512bb.jpg",
-      "provider": "apple_music",
-      "played_at": "2026-12-18T12:40:38.900Z"
     }
   ]
 }
