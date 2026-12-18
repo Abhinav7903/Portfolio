@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-18T14:01:59.531Z",
+  "last_updated": "2026-12-18T14:35:27.655Z",
   "provider": "apple_music",
   "currently_playing": {
     "title": "Meri Kahani",
     "artist": "Atif Aslam",
     "album": "Meri Kahani",
     "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/ea/d6/be/ead6be34-3386-51c9-259d-e4c8411a61db/8901854004850.jpg/512x512bb.jpg",
-    "is_playing": true,
+    "is_playing": false,
     "started_at": "2026-12-18T13:30:34.779Z",
     "duration_ms": 192919
   },
