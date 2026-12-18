@@ -1,17 +1,25 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-18T13:20:29.111Z",
+  "last_updated": "2026-12-18T13:24:59.895Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "Jaat Gelya Yaari",
-    "artist": "Naveen Punia",
-    "album": "Jaat Gelya Yaari - Single",
-    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e2/5b/44/e25b44c4-58d9-f3e5-aa30-b5e6488296a0/3617053566888_cover.jpg/512x512bb.jpg",
+    "title": "Aarzu",
+    "artist": "Khan, Noor & Madhurxo",
+    "album": "Aarzu - EP",
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f7/be/35/f7be358b-63b0-e992-d45b-4e33827fe29e/26UMGIM13781.rgb.jpg/512x512bb.jpg",
     "is_playing": true,
-    "started_at": "2026-12-18T13:20:28.503Z",
-    "duration_ms": 276574
+    "started_at": "2026-12-18T13:24:59.496Z",
+    "duration_ms": 187615
   },
   "recently_played": [
+    {
+      "title": "Aarzu",
+      "artist": "Khan, Noor & Madhurxo",
+      "album": "Aarzu - EP",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f7/be/35/f7be358b-63b0-e992-d45b-4e33827fe29e/26UMGIM13781.rgb.jpg/512x512bb.jpg",
+      "provider": "apple_music",
+      "played_at": "2026-12-18T13:24:59.496Z"
+    },
     {
       "title": "Jaat Gelya Yaari",
       "artist": "Naveen Punia",
@@ -83,14 +91,6 @@
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/8e/56/4c/8e564c25-0f3e-600f-8d57-21cf5cbda747/7316470424158.jpg/512x512bb.jpg",
       "provider": "apple_music",
       "played_at": "2026-12-18T12:40:38.900Z"
-    },
-    {
-      "title": "Tere Liye",
-      "artist": "Atif Aslam & Shreya Ghoshal",
-      "album": "Prince (Original Motion Picture Soundtrack)",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/88/92/1d/88921d57-d5b1-25f7-8897-3dbb3858e1d4/8901854003938.jpg/512x512bb.jpg",
-      "provider": "apple_music",
-      "played_at": "2026-12-18T12:36:03.513Z"
     }
   ]
 }
