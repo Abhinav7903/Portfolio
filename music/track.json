@@ -1,17 +1,33 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-18T13:11:36.574Z",
+  "last_updated": "2026-12-18T13:20:29.111Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "Haan Tu Hain",
-    "artist": "KK & Pritam",
-    "album": "Jannat (Original Motion Picture Soundtrack)",
-    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/e9/a3/cf/e9a3cf5e-09c3-3d6b-3bf2-c609475b6543/888880551801.jpg/512x512bb.jpg",
-    "is_playing": false,
-    "started_at": "2026-12-18T13:11:13.248Z",
-    "duration_ms": 324879
+    "title": "Jaat Gelya Yaari",
+    "artist": "Naveen Punia",
+    "album": "Jaat Gelya Yaari - Single",
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e2/5b/44/e25b44c4-58d9-f3e5-aa30-b5e6488296a0/3617053566888_cover.jpg/512x512bb.jpg",
+    "is_playing": true,
+    "started_at": "2026-12-18T13:20:28.503Z",
+    "duration_ms": 276574
   },
   "recently_played": [
+    {
+      "title": "Jaat Gelya Yaari",
+      "artist": "Naveen Punia",
+      "album": "Jaat Gelya Yaari - Single",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e2/5b/44/e25b44c4-58d9-f3e5-aa30-b5e6488296a0/3617053566888_cover.jpg/512x512bb.jpg",
+      "provider": "apple_music",
+      "played_at": "2026-12-18T13:20:28.503Z"
+    },
+    {
+      "title": "O Mere Khuda",
+      "artist": "Atif Aslam & Garima Jhingon",
+      "album": "Prince (Original Motion Picture Soundtrack)",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/88/92/1d/88921d57-d5b1-25f7-8897-3dbb3858e1d4/8901854003938.jpg/512x512bb.jpg",
+      "provider": "apple_music",
+      "played_at": "2026-12-18T13:17:12.151Z"
+    },
     {
       "title": "Haan Tu Hain",
       "artist": "KK & Pritam",
@@ -75,22 +91,6 @@
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/88/92/1d/88921d57-d5b1-25f7-8897-3dbb3858e1d4/8901854003938.jpg/512x512bb.jpg",
       "provider": "apple_music",
       "played_at": "2026-12-18T12:36:03.513Z"
-    },
-    {
-      "title": "Tu Jaane Na",
-      "artist": "Atif Aslam & Pritam",
-      "album": "Ajab Prem Ki Ghazab Kahani (Original Motion Picture Soundtrack)",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/43/fb/d8/43fbd870-9a3b-ccd9-8866-2a2c6dc48287/8901854003792.jpg/512x512bb.jpg",
-      "provider": "apple_music",
-      "played_at": "2026-12-18T12:30:29.729Z"
-    },
-    {
-      "title": "Mere Nishan",
-      "artist": "Mohammed",
-      "album": "Mere Nishan - Single",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/cf/6f/92/cf6f927e-cca1-b86a-b8ff-c2227cf05cd1/8445888034181.png/512x512bb.jpg",
-      "provider": "apple_music",
-      "played_at": "2026-12-18T12:25:41.571Z"
     }
   ]
 }
