@@ -1,7 +1,16 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-20T09:19:54.801Z",
+  "last_updated": "2026-12-20T12:42:46.224Z",
   "provider": "apple_music",
+  "currently_playing": {
+    "title": "Dhan Dhan Bhola Nath (Bhajan) [Live]",
+    "artist": "Pujya Rajan Ji Official",
+    "album": "Dhan Dhan Bhola Nath (Bhajan) [Live] - Single",
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/13/ef/18/13ef187d-dce6-4821-2278-0d2ac80b6a10/859781031082.jpg/512x512bb.jpg",
+    "is_playing": false,
+    "started_at": "2026-12-20T12:42:35.093Z",
+    "duration_ms": 415374
+  },
   "recently_played": [
     {
       "title": "Dhan Dhan Bhola Nath (Bhajan) [Live]",
