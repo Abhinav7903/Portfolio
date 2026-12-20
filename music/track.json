@@ -1,17 +1,25 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-20T14:41:46.217Z",
+  "last_updated": "2026-12-20T14:46:17.705Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "Forever",
-    "artist": "Dhanda Nyoliwala",
-    "album": "Forever - Single",
-    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a7/2a/98/a72a98a6-5c0a-353a-a974-de5675f7c8c5/25UM1IM88874.rgb.jpg/512x512bb.jpg",
+    "title": "Dhan Dhan Bhola Nath (Bhajan) [Live]",
+    "artist": "Pujya Rajan Ji Official",
+    "album": "Dhan Dhan Bhola Nath (Bhajan) [Live] - Single",
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/13/ef/18/13ef187d-dce6-4821-2278-0d2ac80b6a10/859781031082.jpg/512x512bb.jpg",
     "is_playing": true,
-    "started_at": "2026-12-20T14:40:49.003Z",
-    "duration_ms": 156476
+    "started_at": "2026-12-20T14:43:21.094Z",
+    "duration_ms": 415374
   },
   "recently_played": [
+    {
+      "title": "Dhan Dhan Bhola Nath (Bhajan) [Live]",
+      "artist": "Pujya Rajan Ji Official",
+      "album": "Dhan Dhan Bhola Nath (Bhajan) [Live] - Single",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/13/ef/18/13ef187d-dce6-4821-2278-0d2ac80b6a10/859781031082.jpg/512x512bb.jpg",
+      "provider": "apple_music",
+      "played_at": "2026-12-20T14:43:21.094Z"
+    },
     {
       "title": "Forever",
       "artist": "Dhanda Nyoliwala",
@@ -67,14 +75,6 @@
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/47/20/98/472098ba-3557-4af7-42c2-55df4e874fe6/8902633457058.jpg/512x512bb.jpg",
       "provider": "apple_music",
       "played_at": "2026-12-20T14:18:14.898Z"
-    },
-    {
-      "title": "Dhan Dhan Bhola Nath (Bhajan) [Live]",
-      "artist": "Pujya Rajan Ji Official",
-      "album": "Dhan Dhan Bhola Nath (Bhajan) [Live] - Single",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/13/ef/18/13ef187d-dce6-4821-2278-0d2ac80b6a10/859781031082.jpg/512x512bb.jpg",
-      "provider": "apple_music",
-      "played_at": "2026-12-20T13:58:39.910Z"
     },
     {
       "title": "Shankar Teri Jata Me (Bhajan) [Live]",
