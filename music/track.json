@@ -1,17 +1,25 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-20T14:36:54.852Z",
+  "last_updated": "2026-12-20T14:38:38.348Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "Maruti",
-    "artist": "Dhanda Nyoliwala, Ron Likhari & Miki Malang",
-    "album": "Maruti - Single",
-    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/a3/62/53/a3625300-63d6-fb99-9ed4-e70258d08ac6/25UM1IM24416.rgb.jpg/512x512bb.jpg",
+    "title": "Not Guilty",
+    "artist": "Dhanda Nyoliwala",
+    "album": "Not Guilty - Single",
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/9c/76/a6/9c76a6bf-abad-1533-861d-dadeee062600/26UMGIM00128.rgb.jpg/512x512bb.jpg",
     "is_playing": true,
-    "started_at": "2026-12-20T14:34:23.820Z",
-    "duration_ms": 213899
+    "started_at": "2026-12-20T14:37:56.135Z",
+    "duration_ms": 175861
   },
   "recently_played": [
+    {
+      "title": "Not Guilty",
+      "artist": "Dhanda Nyoliwala",
+      "album": "Not Guilty - Single",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/9c/76/a6/9c76a6bf-abad-1533-861d-dadeee062600/26UMGIM00128.rgb.jpg/512x512bb.jpg",
+      "provider": "apple_music",
+      "played_at": "2026-12-20T14:37:56.135Z"
+    },
     {
       "title": "Maruti",
       "artist": "Dhanda Nyoliwala, Ron Likhari & Miki Malang",
@@ -67,14 +75,6 @@
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a7/2a/98/a72a98a6-5c0a-353a-a974-de5675f7c8c5/25UM1IM88874.rgb.jpg/512x512bb.jpg",
       "provider": "apple_music",
       "played_at": "2026-12-20T13:56:07.866Z"
-    },
-    {
-      "title": "Not Guilty",
-      "artist": "Dhanda Nyoliwala",
-      "album": "Not Guilty - Single",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/9c/76/a6/9c76a6bf-abad-1533-861d-dadeee062600/26UMGIM00128.rgb.jpg/512x512bb.jpg",
-      "provider": "apple_music",
-      "played_at": "2026-12-20T13:53:14.847Z"
     },
     {
       "title": "Shankar Teri Jata Me (Bhajan) [Live]",
