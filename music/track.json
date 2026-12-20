@@ -1,17 +1,25 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-20T14:31:08.128Z",
+  "last_updated": "2026-12-20T14:36:54.852Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "Russian Bandana",
-    "artist": "Dhanda Nyoliwala",
-    "album": "Russian Bandana - Single",
-    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/bf/0d/15/bf0d1594-b24c-73cb-d440-13d422c40b4b/24UMGIM96203.rgb.jpg/512x512bb.jpg",
+    "title": "Maruti",
+    "artist": "Dhanda Nyoliwala, Ron Likhari & Miki Malang",
+    "album": "Maruti - Single",
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/a3/62/53/a3625300-63d6-fb99-9ed4-e70258d08ac6/25UM1IM24416.rgb.jpg/512x512bb.jpg",
     "is_playing": true,
-    "started_at": "2026-12-20T14:31:07.982Z",
-    "duration_ms": 197190
+    "started_at": "2026-12-20T14:34:23.820Z",
+    "duration_ms": 213899
   },
   "recently_played": [
+    {
+      "title": "Maruti",
+      "artist": "Dhanda Nyoliwala, Ron Likhari & Miki Malang",
+      "album": "Maruti - Single",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/a3/62/53/a3625300-63d6-fb99-9ed4-e70258d08ac6/25UM1IM24416.rgb.jpg/512x512bb.jpg",
+      "provider": "apple_music",
+      "played_at": "2026-12-20T14:34:23.820Z"
+    },
     {
       "title": "Russian Bandana",
       "artist": "Dhanda Nyoliwala",
@@ -67,14 +75,6 @@
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/9c/76/a6/9c76a6bf-abad-1533-861d-dadeee062600/26UMGIM00128.rgb.jpg/512x512bb.jpg",
       "provider": "apple_music",
       "played_at": "2026-12-20T13:53:14.847Z"
-    },
-    {
-      "title": "Maruti",
-      "artist": "Dhanda Nyoliwala, Ron Likhari & Miki Malang",
-      "album": "Maruti - Single",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/a3/62/53/a3625300-63d6-fb99-9ed4-e70258d08ac6/25UM1IM24416.rgb.jpg/512x512bb.jpg",
-      "provider": "apple_music",
-      "played_at": "2026-12-20T13:49:42.420Z"
     },
     {
       "title": "Shankar Teri Jata Me (Bhajan) [Live]",
