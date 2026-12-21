@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-21T12:35:39.193Z",
+  "last_updated": "2026-12-21T12:38:16.905Z",
   "provider": "apple_music",
   "currently_playing": {
     "title": "Tu Jo Hans Hans Ke (Raja Bhaiya / Soundtrack Version)",
     "artist": "Udit Narayan & Kavita Krishnamurthy",
     "album": "Raja Bhaiya (OST)",
     "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/9f/f2/fe/9ff2fe4c-2b4e-5b27-9aa3-d06bc9e41f64/00602498095560.rgb.jpg/512x512bb.jpg",
-    "is_playing": true,
+    "is_playing": false,
     "started_at": "2026-12-21T12:35:39.026Z",
     "duration_ms": 302514
   },
