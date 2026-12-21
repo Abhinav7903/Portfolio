@@ -1,17 +1,25 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-21T10:11:40.277Z",
+  "last_updated": "2026-12-21T10:22:12.723Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "Jale 2",
-    "artist": "Shiva Choudhary & Sapna Choudhary",
-    "album": "Jale 2 - Single",
-    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/4e/54/31/4e5431e7-ca2b-351d-7adc-584182959805/197338205259.png/512x512bb.jpg",
+    "title": "Good Luck Charm",
+    "artist": "KS Makhan",
+    "album": "Good Luck Charm",
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/a1/b1/48/a1b148fa-eb4f-9400-c37a-df08524d9273/mzi.nrmdfxvt.tif/512x512bb.jpg",
     "is_playing": true,
-    "started_at": "2026-12-21T10:11:33.607Z",
-    "duration_ms": 159359
+    "started_at": "2026-12-21T10:22:01.236Z",
+    "duration_ms": 272000
   },
   "recently_played": [
+    {
+      "title": "Good Luck Charm",
+      "artist": "KS Makhan",
+      "album": "Good Luck Charm",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/a1/b1/48/a1b148fa-eb4f-9400-c37a-df08524d9273/mzi.nrmdfxvt.tif/512x512bb.jpg",
+      "provider": "apple_music",
+      "played_at": "2026-12-21T10:22:01.236Z"
+    },
     {
       "title": "Jale 2",
       "artist": "Shiva Choudhary & Sapna Choudhary",
@@ -83,14 +91,6 @@
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/9c/76/a6/9c76a6bf-abad-1533-861d-dadeee062600/26UMGIM00128.rgb.jpg/512x512bb.jpg",
       "provider": "apple_music",
       "played_at": "2026-12-20T14:37:56.135Z"
-    },
-    {
-      "title": "Maruti",
-      "artist": "Dhanda Nyoliwala, Ron Likhari & Miki Malang",
-      "album": "Maruti - Single",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/a3/62/53/a3625300-63d6-fb99-9ed4-e70258d08ac6/25UM1IM24416.rgb.jpg/512x512bb.jpg",
-      "provider": "apple_music",
-      "played_at": "2026-12-20T14:34:23.820Z"
     }
   ]
 }
