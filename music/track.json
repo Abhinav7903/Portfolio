@@ -1,24 +1,24 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-21T10:07:41.673Z",
+  "last_updated": "2026-12-21T10:11:40.277Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "HOPE",
-    "artist": "NF",
-    "album": "HOPE",
-    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/5a/6d/1a/5a6d1a4e-ac13-c7e8-1eba-e80a35651622/23UMGIM07672.rgb.jpg/512x512bb.jpg",
+    "title": "Jale 2",
+    "artist": "Shiva Choudhary & Sapna Choudhary",
+    "album": "Jale 2 - Single",
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/4e/54/31/4e5431e7-ca2b-351d-7adc-584182959805/197338205259.png/512x512bb.jpg",
     "is_playing": true,
-    "started_at": "2026-12-21T10:07:22.137Z",
-    "duration_ms": 264000
+    "started_at": "2026-12-21T10:11:33.607Z",
+    "duration_ms": 159359
   },
   "recently_played": [
     {
-      "title": "HOPE",
-      "artist": "NF",
-      "album": "HOPE",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/5a/6d/1a/5a6d1a4e-ac13-c7e8-1eba-e80a35651622/23UMGIM07672.rgb.jpg/512x512bb.jpg",
+      "title": "Jale 2",
+      "artist": "Shiva Choudhary & Sapna Choudhary",
+      "album": "Jale 2 - Single",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/4e/54/31/4e5431e7-ca2b-351d-7adc-584182959805/197338205259.png/512x512bb.jpg",
       "provider": "apple_music",
-      "played_at": "2026-12-21T10:07:22.137Z"
+      "played_at": "2026-12-21T10:11:33.607Z"
     },
     {
       "title": "The Search",
@@ -26,7 +26,15 @@
       "album": "The Search - Single",
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/f6/73/be/f673bed1-8b81-7af1-14bd-103ccdb9b3f2/19UMGIM46307.rgb.jpg/512x512bb.jpg",
       "provider": "apple_music",
-      "played_at": "2026-12-21T05:51:32.021Z"
+      "played_at": "2026-12-21T10:11:30.045Z"
+    },
+    {
+      "title": "HOPE",
+      "artist": "NF",
+      "album": "HOPE",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/5a/6d/1a/5a6d1a4e-ac13-c7e8-1eba-e80a35651622/23UMGIM07672.rgb.jpg/512x512bb.jpg",
+      "provider": "apple_music",
+      "played_at": "2026-12-21T10:11:30.025Z"
     },
     {
       "title": "Russian Bandana",
@@ -35,14 +43,6 @@
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/bf/0d/15/bf0d1594-b24c-73cb-d440-13d422c40b4b/24UMGIM96203.rgb.jpg/512x512bb.jpg",
       "provider": "apple_music",
       "played_at": "2026-12-20T18:57:53.068Z"
-    },
-    {
-      "title": "Jale 2",
-      "artist": "Shiva Choudhary & Sapna Choudhary",
-      "album": "Jale 2 - Single",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/4e/54/31/4e5431e7-ca2b-351d-7adc-584182959805/197338205259.png/512x512bb.jpg",
-      "provider": "apple_music",
-      "played_at": "2026-12-20T15:04:45.504Z"
     },
     {
       "title": "Rukh Se Parda",
