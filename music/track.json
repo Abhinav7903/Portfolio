@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-21T07:37:04.229Z",
+  "last_updated": "2026-12-21T08:17:14.392Z",
   "provider": "apple_music",
   "currently_playing": {
     "title": "HOPE",
@@ -8,7 +8,7 @@
     "album": "HOPE",
     "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/5a/6d/1a/5a6d1a4e-ac13-c7e8-1eba-e80a35651622/23UMGIM07672.rgb.jpg/512x512bb.jpg",
     "is_playing": false,
-    "started_at": "2026-12-21T07:36:59.753Z",
+    "started_at": "2026-12-21T08:17:12.937Z",
     "duration_ms": 264537
   },
   "recently_played": [
