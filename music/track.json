@@ -1,7 +1,16 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-21T05:24:48.141Z",
+  "last_updated": "2026-12-21T05:51:39.095Z",
   "provider": "apple_music",
+  "currently_playing": {
+    "title": "The Search",
+    "artist": "NF",
+    "album": "The Search - Single",
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/f6/73/be/f673bed1-8b81-7af1-14bd-103ccdb9b3f2/19UMGIM46307.rgb.jpg/512x512bb.jpg",
+    "is_playing": true,
+    "started_at": "2026-12-21T05:51:28.776Z",
+    "duration_ms": 248000
+  },
   "recently_played": [
     {
       "title": "The Search",
@@ -9,7 +18,7 @@
       "album": "The Search - Single",
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/f6/73/be/f673bed1-8b81-7af1-14bd-103ccdb9b3f2/19UMGIM46307.rgb.jpg/512x512bb.jpg",
       "provider": "apple_music",
-      "played_at": "2026-12-20T18:58:33.934Z"
+      "played_at": "2026-12-21T05:51:32.021Z"
     },
     {
       "title": "HOPE",
