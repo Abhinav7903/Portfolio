@@ -1,17 +1,25 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-21T14:01:52.320Z",
+  "last_updated": "2026-12-21T14:12:39.334Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "Rakhlo Tum Chupaake",
-    "artist": "Arpit Bala & Adil",
-    "album": "Keychain Laalu",
-    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/a8/a4/cf/a8a4cfa5-ac8b-922a-1f5e-7d10c7cedf49/8721465049237.jpg/512x512bb.jpg",
-    "is_playing": false,
-    "started_at": "2026-12-21T13:50:53.677Z",
-    "duration_ms": 205800
+    "title": "Tera Mera Rishta",
+    "artist": "Pritam & Mustafa Zahid",
+    "album": "Awarapan (Original Motion Picture Soundtrack)",
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/9d/e5/30/9de5309c-695d-860b-86aa-98d79800d6bb/5054197132803.jpg/512x512bb.jpg",
+    "is_playing": true,
+    "started_at": "2026-12-21T14:12:29.020Z",
+    "duration_ms": 347087
   },
   "recently_played": [
+    {
+      "title": "Tera Mera Rishta",
+      "artist": "Pritam & Mustafa Zahid",
+      "album": "Awarapan (Original Motion Picture Soundtrack)",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/9d/e5/30/9de5309c-695d-860b-86aa-98d79800d6bb/5054197132803.jpg/512x512bb.jpg",
+      "provider": "apple_music",
+      "played_at": "2026-12-21T14:12:29.020Z"
+    },
     {
       "title": "Rakhlo Tum Chupaake",
       "artist": "Arpit Bala & Adil",
@@ -83,14 +91,6 @@
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/d7/5c/d0/d75cd0e6-93c6-9219-cfcd-9436c6b85ba7/886443444584.jpg/512x512bb.jpg",
       "provider": "apple_music",
       "played_at": "2026-12-21T13:15:16.928Z"
-    },
-    {
-      "title": "Tu Jo Hans Hans Ke (Raja Bhaiya / Soundtrack Version)",
-      "artist": "Udit Narayan & Kavita Krishnamurthy",
-      "album": "Raja Bhaiya (OST)",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/9f/f2/fe/9ff2fe4c-2b4e-5b27-9aa3-d06bc9e41f64/00602498095560.rgb.jpg/512x512bb.jpg",
-      "provider": "apple_music",
-      "played_at": "2026-12-21T13:12:52.768Z"
     }
   ]
 }
