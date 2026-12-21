@@ -1,17 +1,25 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-21T05:51:39.095Z",
+  "last_updated": "2026-12-21T05:59:05.754Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "The Search",
+    "title": "HOPE",
     "artist": "NF",
-    "album": "The Search - Single",
-    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/f6/73/be/f673bed1-8b81-7af1-14bd-103ccdb9b3f2/19UMGIM46307.rgb.jpg/512x512bb.jpg",
-    "is_playing": true,
-    "started_at": "2026-12-21T05:51:28.776Z",
-    "duration_ms": 248000
+    "album": "HOPE",
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/5a/6d/1a/5a6d1a4e-ac13-c7e8-1eba-e80a35651622/23UMGIM07672.rgb.jpg/512x512bb.jpg",
+    "is_playing": false,
+    "started_at": "2026-12-21T05:52:04.608Z",
+    "duration_ms": 264537
   },
   "recently_played": [
+    {
+      "title": "HOPE",
+      "artist": "NF",
+      "album": "HOPE",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/5a/6d/1a/5a6d1a4e-ac13-c7e8-1eba-e80a35651622/23UMGIM07672.rgb.jpg/512x512bb.jpg",
+      "provider": "apple_music",
+      "played_at": "2026-12-21T05:52:04.608Z"
+    },
     {
       "title": "The Search",
       "artist": "NF",
@@ -19,14 +27,6 @@
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/f6/73/be/f673bed1-8b81-7af1-14bd-103ccdb9b3f2/19UMGIM46307.rgb.jpg/512x512bb.jpg",
       "provider": "apple_music",
       "played_at": "2026-12-21T05:51:32.021Z"
-    },
-    {
-      "title": "HOPE",
-      "artist": "NF",
-      "album": "HOPE",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/5a/6d/1a/5a6d1a4e-ac13-c7e8-1eba-e80a35651622/23UMGIM07672.rgb.jpg/512x512bb.jpg",
-      "provider": "apple_music",
-      "played_at": "2026-12-20T18:57:53.129Z"
     },
     {
       "title": "Russian Bandana",
