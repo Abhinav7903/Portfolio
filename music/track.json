@@ -1,17 +1,25 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-21T12:25:14.997Z",
+  "last_updated": "2026-12-21T12:33:57.071Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "Such Keh Raha Hai",
-    "artist": "KK",
-    "album": "Rehnaa Hai Terre Dil Mein (Original Motion Picture Soundtrack)",
-    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/0e/25/2b/0e252b14-76a3-1ef4-ab77-45f45637bbc5/196925034876.jpg/512x512bb.jpg",
+    "title": "Aaoge Tum Kabhi",
+    "artist": "The Local Train",
+    "album": "Aalas Ka Pedh",
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/b4/ab/c3/b4abc3c3-bd25-b8cb-0011-4311e3f9497e/197189936111.jpg/512x512bb.jpg",
     "is_playing": true,
-    "started_at": "2026-12-21T12:25:04.737Z",
-    "duration_ms": 328879
+    "started_at": "2026-12-21T12:30:31.567Z",
+    "duration_ms": 313163
   },
   "recently_played": [
+    {
+      "title": "Aaoge Tum Kabhi",
+      "artist": "The Local Train",
+      "album": "Aalas Ka Pedh",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/b4/ab/c3/b4abc3c3-bd25-b8cb-0011-4311e3f9497e/197189936111.jpg/512x512bb.jpg",
+      "provider": "apple_music",
+      "played_at": "2026-12-21T12:30:31.567Z"
+    },
     {
       "title": "Such Keh Raha Hai",
       "artist": "KK",
@@ -83,14 +91,6 @@
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/5a/6d/1a/5a6d1a4e-ac13-c7e8-1eba-e80a35651622/23UMGIM07672.rgb.jpg/512x512bb.jpg",
       "provider": "apple_music",
       "played_at": "2026-12-21T10:11:30.025Z"
-    },
-    {
-      "title": "Rukh Se Parda",
-      "artist": "Jagjit Singh",
-      "album": "The Legend Forever: Jagjit Singh, Vol. 1",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/83/30/d7/8330d72e-2e8c-9737-d646-12861dad1ecd/00602537027408.rgb.jpg/512x512bb.jpg",
-      "provider": "apple_music",
-      "played_at": "2026-12-20T14:58:58.586Z"
     }
   ]
 }
