@@ -1,17 +1,33 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-21T14:25:39.610Z",
+  "last_updated": "2026-12-21T14:36:04.380Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "Tu Hi Meri Shab Hai",
-    "artist": "Pritam & KK",
-    "album": "Gangster (Original Motion Picture Soundtrack)",
-    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/e3/42/b4/e342b46e-fd2c-8659-703c-ebc2af4df418/0602465585810.jpg/512x512bb.jpg",
+    "title": "Haaye Re",
+    "artist": "Banjaare, Swati Shukla & MaxxTurnn",
+    "album": "Haaye Re - Single",
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/c4/dd/e7/c4dde789-e4a3-2325-249d-e5fa6b4a8f90/5026854206486.jpg/512x512bb.jpg",
     "is_playing": true,
-    "started_at": "2026-12-21T14:25:39.326Z",
-    "duration_ms": 387947
+    "started_at": "2026-12-21T14:36:03.996Z",
+    "duration_ms": 156488
   },
   "recently_played": [
+    {
+      "title": "Haaye Re",
+      "artist": "Banjaare, Swati Shukla & MaxxTurnn",
+      "album": "Haaye Re - Single",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/c4/dd/e7/c4dde789-e4a3-2325-249d-e5fa6b4a8f90/5026854206486.jpg/512x512bb.jpg",
+      "provider": "apple_music",
+      "played_at": "2026-12-21T14:36:03.996Z"
+    },
+    {
+      "title": "Mere Nishan",
+      "artist": "Mohammed",
+      "album": "Mere Nishan - Single",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/cf/6f/92/cf6f927e-cca1-b86a-b8ff-c2227cf05cd1/8445888034181.png/512x512bb.jpg",
+      "provider": "apple_music",
+      "played_at": "2026-12-21T14:32:00.639Z"
+    },
     {
       "title": "Tu Hi Meri Shab Hai",
       "artist": "Pritam & KK",
@@ -75,22 +91,6 @@
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/4d/21/e3/4d21e305-9471-4698-5cdc-0cccc08e35ee/8718521127114.jpg/512x512bb.jpg",
       "provider": "apple_music",
       "played_at": "2026-12-21T13:37:44.339Z"
-    },
-    {
-      "title": "Jhoom",
-      "artist": "Ali Zafar",
-      "album": "Jhoom",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/8e/56/4c/8e564c25-0f3e-600f-8d57-21cf5cbda747/7316470424158.jpg/512x512bb.jpg",
-      "provider": "apple_music",
-      "played_at": "2026-12-21T13:30:43.734Z"
-    },
-    {
-      "title": "Sheesha (Aakhya Mai Aakh Ghali Jo Beran)",
-      "artist": "Mitta Ror & Swara Verma",
-      "album": "Sheesha (Aakhya Mai Aakh Ghali Jo Beran) - Single",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/65/21/5b/65215b1d-1609-70ce-a01e-15bf41ef593b/859794030034.jpg/512x512bb.jpg",
-      "provider": "apple_music",
-      "played_at": "2026-12-21T13:27:31.334Z"
     }
   ]
 }
