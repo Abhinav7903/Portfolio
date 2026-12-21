@@ -1,17 +1,25 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-21T16:03:25.319Z",
+  "last_updated": "2026-12-21T16:08:11.544Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "Teri Yaadon Mein",
-    "artist": "KK & Shreya Ghoshal",
-    "album": "The Killer (Original Motion Picture Soundtrack)",
-    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music20/v4/ae/03/5f/ae035ff8-6527-6ed0-160c-5a32033f3be4/8902894601504_cover.jpg/512x512bb.jpg",
+    "title": "Bandook 2",
+    "artist": "Narender Bhagana & Poonam Gosawmi",
+    "album": "Bandook 2 - Single",
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/fa/28/f5/fa28f5eb-80da-f6be-167e-fba73133ee9d/4823112088393.jpg/512x512bb.jpg",
     "is_playing": true,
-    "started_at": "2026-12-21T16:03:19.202Z",
-    "duration_ms": 287000
+    "started_at": "2026-12-21T16:08:00.810Z",
+    "duration_ms": 275045
   },
   "recently_played": [
+    {
+      "title": "Bandook 2",
+      "artist": "Narender Bhagana & Poonam Gosawmi",
+      "album": "Bandook 2 - Single",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/fa/28/f5/fa28f5eb-80da-f6be-167e-fba73133ee9d/4823112088393.jpg/512x512bb.jpg",
+      "provider": "apple_music",
+      "played_at": "2026-12-21T16:08:00.810Z"
+    },
     {
       "title": "Teri Yaadon Mein",
       "artist": "KK & Shreya Ghoshal",
@@ -83,14 +91,6 @@
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/e9/a3/cf/e9a3cf5e-09c3-3d6b-3bf2-c609475b6543/888880551801.jpg/512x512bb.jpg",
       "provider": "apple_music",
       "played_at": "2026-12-21T14:18:10.966Z"
-    },
-    {
-      "title": "Tera Mera Rishta",
-      "artist": "Pritam & Mustafa Zahid",
-      "album": "Awarapan (Original Motion Picture Soundtrack)",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/9d/e5/30/9de5309c-695d-860b-86aa-98d79800d6bb/5054197132803.jpg/512x512bb.jpg",
-      "provider": "apple_music",
-      "played_at": "2026-12-21T14:12:29.020Z"
     }
   ]
 }
