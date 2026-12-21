@@ -1,16 +1,7 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-21T14:52:06.242Z",
+  "last_updated": "2026-12-21T15:26:24.762Z",
   "provider": "apple_music",
-  "currently_playing": {
-    "title": "790001 (Outro) [feat. Longmey, Madonyx & 27]",
-    "artist": "Sono Lem",
-    "album": "Rehab Recovery - EP",
-    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/21/5f/6a/215f6a92-d563-9b8d-7fd3-49035f5a9ba6/7300344173549.jpg/512x512bb.jpg",
-    "is_playing": false,
-    "started_at": "2026-12-21T14:47:04.217Z",
-    "duration_ms": 208408
-  },
   "recently_played": [
     {
       "title": "790001 (Outro) [feat. Longmey, Madonyx & 27]",
