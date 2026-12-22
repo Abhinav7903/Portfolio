@@ -1,17 +1,31 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-22T12:56:07.861Z",
+  "last_updated": "2026-12-22T13:02:57.881Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "Good Luck Charm",
-    "artist": "KS Makhan",
-    "album": "Good Luck Charm",
-    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/a1/b1/48/a1b148fa-eb4f-9400-c37a-df08524d9273/mzi.nrmdfxvt.tif/512x512bb.jpg",
+    "title": "Parvati",
+    "artist": "Sadhu Tiwari",
+    "album": "Hanuman Ansh (Original Motion Picture Soundtrack)",
     "is_playing": true,
-    "started_at": "2026-12-22T12:56:07.674Z",
-    "duration_ms": 272967
+    "started_at": "2026-12-22T13:03:07.296Z",
+    "duration_ms": 284842
   },
   "recently_played": [
+    {
+      "title": "Parvati",
+      "artist": "Sadhu Tiwari",
+      "album": "Hanuman Ansh (Original Motion Picture Soundtrack)",
+      "provider": "apple_music",
+      "played_at": "2026-12-22T13:03:07.296Z"
+    },
+    {
+      "title": "Jale 2",
+      "artist": "Shiva Choudhary & Sapna Choudhary",
+      "album": "Jale 2 - Single",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/4e/54/31/4e5431e7-ca2b-351d-7adc-584182959805/197338205259.png/512x512bb.jpg",
+      "provider": "apple_music",
+      "played_at": "2026-12-22T13:00:34.040Z"
+    },
     {
       "title": "Good Luck Charm",
       "artist": "KS Makhan",
@@ -59,21 +73,6 @@
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/bf/0d/15/bf0d1594-b24c-73cb-d440-13d422c40b4b/24UMGIM96203.rgb.jpg/512x512bb.jpg",
       "provider": "apple_music",
       "played_at": "2026-12-22T12:36:34.378Z"
-    },
-    {
-      "title": "Parvati",
-      "artist": "Sadhu Tiwari",
-      "album": "Hanuman Ansh (Original Motion Picture Soundtrack)",
-      "provider": "apple_music",
-      "played_at": "2026-12-22T12:31:51.493Z"
-    },
-    {
-      "title": "Jale 2",
-      "artist": "Shiva Choudhary & Sapna Choudhary",
-      "album": "Jale 2 - Single",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/4e/54/31/4e5431e7-ca2b-351d-7adc-584182959805/197338205259.png/512x512bb.jpg",
-      "provider": "apple_music",
-      "played_at": "2026-12-22T12:29:18.103Z"
     },
     {
       "title": "Bandook 2",
