@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-22T13:36:29.499Z",
+  "last_updated": "2026-12-22T13:41:05.602Z",
   "provider": "apple_music",
   "currently_playing": {
     "title": "Dhan Dhan Bhola Nath (Bhajan) [Live]",
     "artist": "Pujya Rajan Ji Official",
     "album": "Dhan Dhan Bhola Nath (Bhajan) [Live] - Single",
     "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/13/ef/18/13ef187d-dce6-4821-2278-0d2ac80b6a10/859781031082.jpg/512x512bb.jpg",
-    "is_playing": false,
-    "started_at": "2026-12-22T13:36:26.954Z",
+    "is_playing": true,
+    "started_at": "2026-12-22T13:37:25.865Z",
     "duration_ms": 415374
   },
   "recently_played": [
@@ -18,7 +18,7 @@
       "album": "Dhan Dhan Bhola Nath (Bhajan) [Live] - Single",
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/13/ef/18/13ef187d-dce6-4821-2278-0d2ac80b6a10/859781031082.jpg/512x512bb.jpg",
       "provider": "apple_music",
-      "played_at": "2026-12-22T13:33:32.876Z"
+      "played_at": "2026-12-22T13:37:25.865Z"
     },
     {
       "title": "Meri Kahani",
