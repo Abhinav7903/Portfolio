@@ -1,16 +1,33 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-22T12:31:51.617Z",
+  "last_updated": "2026-12-22T12:39:47.971Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "Parvati",
-    "artist": "Sadhu Tiwari",
-    "album": "Hanuman Ansh (Original Motion Picture Soundtrack)",
+    "title": "Not Guilty",
+    "artist": "Dhanda Nyoliwala",
+    "album": "Not Guilty - Single",
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/9c/76/a6/9c76a6bf-abad-1533-861d-dadeee062600/26UMGIM00128.rgb.jpg/512x512bb.jpg",
     "is_playing": true,
-    "started_at": "2026-12-22T12:31:51.493Z",
-    "duration_ms": 284886
+    "started_at": "2026-12-22T12:39:47.679Z",
+    "duration_ms": 175861
   },
   "recently_played": [
+    {
+      "title": "Not Guilty",
+      "artist": "Dhanda Nyoliwala",
+      "album": "Not Guilty - Single",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/9c/76/a6/9c76a6bf-abad-1533-861d-dadeee062600/26UMGIM00128.rgb.jpg/512x512bb.jpg",
+      "provider": "apple_music",
+      "played_at": "2026-12-22T12:39:47.679Z"
+    },
+    {
+      "title": "Russian Bandana",
+      "artist": "Dhanda Nyoliwala",
+      "album": "Russian Bandana - Single",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/bf/0d/15/bf0d1594-b24c-73cb-d440-13d422c40b4b/24UMGIM96203.rgb.jpg/512x512bb.jpg",
+      "provider": "apple_music",
+      "played_at": "2026-12-22T12:36:34.378Z"
+    },
     {
       "title": "Parvati",
       "artist": "Sadhu Tiwari",
@@ -57,22 +74,6 @@
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/ea/d6/be/ead6be34-3386-51c9-259d-e4c8411a61db/8901854004850.jpg/512x512bb.jpg",
       "provider": "apple_music",
       "played_at": "2026-12-22T12:11:28.112Z"
-    },
-    {
-      "title": "Not Guilty",
-      "artist": "Dhanda Nyoliwala",
-      "album": "Not Guilty - Single",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/9c/76/a6/9c76a6bf-abad-1533-861d-dadeee062600/26UMGIM00128.rgb.jpg/512x512bb.jpg",
-      "provider": "apple_music",
-      "played_at": "2026-12-22T12:08:33.773Z"
-    },
-    {
-      "title": "Russian Bandana",
-      "artist": "Dhanda Nyoliwala",
-      "album": "Russian Bandana - Single",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/bf/0d/15/bf0d1594-b24c-73cb-d440-13d422c40b4b/24UMGIM96203.rgb.jpg/512x512bb.jpg",
-      "provider": "apple_music",
-      "played_at": "2026-12-22T12:05:20.450Z"
     },
     {
       "title": "Bandook 2",
