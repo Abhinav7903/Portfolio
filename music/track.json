@@ -1,24 +1,24 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-22T11:28:03.817Z",
+  "last_updated": "2026-12-22T11:52:03.858Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "Dhan Dhan Bhola Nath (Bhajan) [Live]",
-    "artist": "Pujya Rajan Ji Official",
-    "album": "Dhan Dhan Bhola Nath (Bhajan) [Live] - Single",
-    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/13/ef/18/13ef187d-dce6-4821-2278-0d2ac80b6a10/859781031082.jpg/512x512bb.jpg",
+    "title": "Good Luck Charm",
+    "artist": "KS Makhan",
+    "album": "Good Luck Charm",
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/a1/b1/48/a1b148fa-eb4f-9400-c37a-df08524d9273/mzi.nrmdfxvt.tif/512x512bb.jpg",
     "is_playing": true,
-    "started_at": "2026-12-22T11:27:53.286Z",
-    "duration_ms": 415000
+    "started_at": "2026-12-22T11:52:03.396Z",
+    "duration_ms": 272967
   },
   "recently_played": [
     {
-      "title": "Dhan Dhan Bhola Nath (Bhajan) [Live]",
-      "artist": "Pujya Rajan Ji Official",
-      "album": "Dhan Dhan Bhola Nath (Bhajan) [Live] - Single",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/13/ef/18/13ef187d-dce6-4821-2278-0d2ac80b6a10/859781031082.jpg/512x512bb.jpg",
+      "title": "Good Luck Charm",
+      "artist": "KS Makhan",
+      "album": "Good Luck Charm",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/a1/b1/48/a1b148fa-eb4f-9400-c37a-df08524d9273/mzi.nrmdfxvt.tif/512x512bb.jpg",
       "provider": "apple_music",
-      "played_at": "2026-12-22T11:27:53.295Z"
+      "played_at": "2026-12-22T11:52:03.396Z"
     },
     {
       "title": "Hai Mera Dil",
@@ -26,7 +26,15 @@
       "album": "Alfaaz",
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/4d/30/6e/4d306ecf-39d2-f00e-93fb-e69468f80aa2/8902633266735.jpg/512x512bb.jpg",
       "provider": "apple_music",
-      "played_at": "2026-12-22T11:27:53.226Z"
+      "played_at": "2026-12-22T11:48:38.008Z"
+    },
+    {
+      "title": "Dhan Dhan Bhola Nath (Bhajan) [Live]",
+      "artist": "Pujya Rajan Ji Official",
+      "album": "Dhan Dhan Bhola Nath (Bhajan) [Live] - Single",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/13/ef/18/13ef187d-dce6-4821-2278-0d2ac80b6a10/859781031082.jpg/512x512bb.jpg",
+      "provider": "apple_music",
+      "played_at": "2026-12-22T11:27:53.295Z"
     },
     {
       "title": "Bandook 2",
@@ -83,14 +91,6 @@
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/cf/6f/92/cf6f927e-cca1-b86a-b8ff-c2227cf05cd1/8445888034181.png/512x512bb.jpg",
       "provider": "apple_music",
       "played_at": "2026-12-21T14:32:00.639Z"
-    },
-    {
-      "title": "Tu Hi Meri Shab Hai",
-      "artist": "Pritam & KK",
-      "album": "Gangster (Original Motion Picture Soundtrack)",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/e3/42/b4/e342b46e-fd2c-8659-703c-ebc2af4df418/0602465585810.jpg/512x512bb.jpg",
-      "provider": "apple_music",
-      "played_at": "2026-12-21T14:25:39.326Z"
     }
   ]
 }
