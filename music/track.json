@@ -1,15 +1,7 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-22T15:27:27.918Z",
+  "last_updated": "2026-12-22T15:40:13.398Z",
   "provider": "apple_music",
-  "currently_playing": {
-    "title": "Parvati",
-    "artist": "Sadhu Tiwari",
-    "album": "Hanuman Ansh (Original Motion Picture Soundtrack)",
-    "is_playing": false,
-    "started_at": "2026-12-22T15:27:16.731Z",
-    "duration_ms": 284886
-  },
   "recently_played": [
     {
       "title": "Parvati",
