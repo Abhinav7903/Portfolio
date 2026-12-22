@@ -1,24 +1,48 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-22T14:47:42.966Z",
+  "last_updated": "2026-12-22T15:02:04.769Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "Hai Mera Dil",
-    "artist": "Alfaaz",
-    "album": "Alfaaz",
-    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/4d/30/6e/4d306ecf-39d2-f00e-93fb-e69468f80aa2/8902633266735.jpg/512x512bb.jpg",
+    "title": "Jale 2",
+    "artist": "Shiva Choudhary & Sapna Choudhary",
+    "album": "Jale 2 - Single",
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/4e/54/31/4e5431e7-ca2b-351d-7adc-584182959805/197338205259.png/512x512bb.jpg",
     "is_playing": true,
-    "started_at": "2026-12-22T14:47:42.706Z",
-    "duration_ms": 209941
+    "started_at": "2026-12-22T15:02:04.396Z",
+    "duration_ms": 159407
   },
   "recently_played": [
+    {
+      "title": "Jale 2",
+      "artist": "Shiva Choudhary & Sapna Choudhary",
+      "album": "Jale 2 - Single",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/4e/54/31/4e5431e7-ca2b-351d-7adc-584182959805/197338205259.png/512x512bb.jpg",
+      "provider": "apple_music",
+      "played_at": "2026-12-22T15:02:04.396Z"
+    },
+    {
+      "title": "Bandook 2",
+      "artist": "Narender Bhagana & Poonam Gosawmi",
+      "album": "Bandook 2 - Single",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/fa/28/f5/fa28f5eb-80da-f6be-167e-fba73133ee9d/4823112088393.jpg/512x512bb.jpg",
+      "provider": "apple_music",
+      "played_at": "2026-12-22T14:57:31.273Z"
+    },
+    {
+      "title": "Good Luck Charm",
+      "artist": "KS Makhan",
+      "album": "Good Luck Charm",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/a1/b1/48/a1b148fa-eb4f-9400-c37a-df08524d9273/mzi.nrmdfxvt.tif/512x512bb.jpg",
+      "provider": "apple_music",
+      "played_at": "2026-12-22T14:53:04.925Z"
+    },
     {
       "title": "Hai Mera Dil",
       "artist": "Alfaaz",
       "album": "Alfaaz",
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/4d/30/6e/4d306ecf-39d2-f00e-93fb-e69468f80aa2/8902633266735.jpg/512x512bb.jpg",
       "provider": "apple_music",
-      "played_at": "2026-12-22T14:47:42.706Z"
+      "played_at": "2026-12-22T14:50:44.402Z"
     },
     {
       "title": "Dhan Dhan Bhola Nath (Bhajan) [Live]",
@@ -58,30 +82,6 @@
       "album": "Hanuman Ansh (Original Motion Picture Soundtrack)",
       "provider": "apple_music",
       "played_at": "2026-12-22T14:02:03.732Z"
-    },
-    {
-      "title": "Jale 2",
-      "artist": "Shiva Choudhary & Sapna Choudhary",
-      "album": "Jale 2 - Single",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/4e/54/31/4e5431e7-ca2b-351d-7adc-584182959805/197338205259.png/512x512bb.jpg",
-      "provider": "apple_music",
-      "played_at": "2026-12-22T13:59:30.099Z"
-    },
-    {
-      "title": "Bandook 2",
-      "artist": "Narender Bhagana & Poonam Gosawmi",
-      "album": "Bandook 2 - Single",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/fa/28/f5/fa28f5eb-80da-f6be-167e-fba73133ee9d/4823112088393.jpg/512x512bb.jpg",
-      "provider": "apple_music",
-      "played_at": "2026-12-22T13:52:55.194Z"
-    },
-    {
-      "title": "Good Luck Charm",
-      "artist": "KS Makhan",
-      "album": "Good Luck Charm",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/a1/b1/48/a1b148fa-eb4f-9400-c37a-df08524d9273/mzi.nrmdfxvt.tif/512x512bb.jpg",
-      "provider": "apple_music",
-      "played_at": "2026-12-22T13:48:28.801Z"
     },
     {
       "title": "Teri Yaadon Mein",
