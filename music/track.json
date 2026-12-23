@@ -1,17 +1,25 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-23T12:26:05.614Z",
+  "last_updated": "2026-12-23T12:26:22.493Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "Parvati",
-    "artist": "Sadhu Tiwari",
-    "album": "Hanuman Ansh (Original Motion Picture Soundtrack)",
-    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/47/20/98/472098ba-3557-4af7-42c2-55df4e874fe6/8902633457058.jpg/512x512bb.jpg",
+    "title": "Labon Ko",
+    "artist": "Pritam & KK",
+    "album": "Bhool Bhulaiyaa (Original Motion Picture Soundtrack)",
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/eb/1b/38/eb1b3835-41fd-de2e-2550-4e9780fa6443/8902894623056_cover.jpg/512x512bb.jpg",
     "is_playing": true,
-    "started_at": "2026-12-23T12:21:32.042Z",
-    "duration_ms": 284842
+    "started_at": "2026-12-23T12:26:12.337Z",
+    "duration_ms": 341027
   },
   "recently_played": [
+    {
+      "title": "Labon Ko",
+      "artist": "Pritam & KK",
+      "album": "Bhool Bhulaiyaa (Original Motion Picture Soundtrack)",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/eb/1b/38/eb1b3835-41fd-de2e-2550-4e9780fa6443/8902894623056_cover.jpg/512x512bb.jpg",
+      "provider": "apple_music",
+      "played_at": "2026-12-23T12:26:12.337Z"
+    },
     {
       "title": "Parvati",
       "artist": "Sadhu Tiwari",
@@ -83,14 +91,6 @@
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/9c/76/a6/9c76a6bf-abad-1533-861d-dadeee062600/26UMGIM00128.rgb.jpg/512x512bb.jpg",
       "provider": "apple_music",
       "played_at": "2026-12-23T11:25:07.198Z"
-    },
-    {
-      "title": "Russian Bandana",
-      "artist": "Dhanda Nyoliwala",
-      "album": "Russian Bandana - Single",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/bf/0d/15/bf0d1594-b24c-73cb-d440-13d422c40b4b/24UMGIM96203.rgb.jpg/512x512bb.jpg",
-      "provider": "apple_music",
-      "played_at": "2026-12-23T09:10:18.380Z"
     }
   ]
 }
