@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-23T13:02:49.638Z",
+  "last_updated": "2026-12-23T13:03:02.436Z",
   "provider": "apple_music",
   "currently_playing": {
     "title": "Mann Mera (Original Version)",
     "artist": "Gajendra Verma",
     "album": "Mann Mera (Original Version) - Single",
     "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/8d/56/16/8d561645-95ea-61d5-589e-e9baf25ac9a9/196873134451.jpg/512x512bb.jpg",
-    "is_playing": false,
+    "is_playing": true,
     "started_at": "2026-12-23T13:02:09.601Z",
     "duration_ms": 228000
   },
