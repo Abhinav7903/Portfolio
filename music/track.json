@@ -1,17 +1,25 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-23T12:05:10.324Z",
+  "last_updated": "2026-12-23T12:11:14.517Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "Teri Yaadon Mein",
-    "artist": "KK & Shreya Ghoshal",
-    "album": "The Killer (Original Motion Picture Soundtrack)",
-    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music20/v4/ae/03/5f/ae035ff8-6527-6ed0-160c-5a32033f3be4/8902894601504_cover.jpg/512x512bb.jpg",
-    "is_playing": false,
-    "started_at": "2026-12-23T12:04:39.700Z",
-    "duration_ms": 287213
+    "title": "Kya Mujhe Pyaar Hai",
+    "artist": "Pritam & KK",
+    "album": "Woh Lamhe (Original Motion Picture Soundtrack)",
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/23/f2/02/23f2021c-ae86-a637-ee5a-6e9e9b1bcc26/8902894601832_cover.jpg/512x512bb.jpg",
+    "is_playing": true,
+    "started_at": "2026-12-23T12:11:04.250Z",
+    "duration_ms": 266653
   },
   "recently_played": [
+    {
+      "title": "Kya Mujhe Pyaar Hai",
+      "artist": "Pritam & KK",
+      "album": "Woh Lamhe (Original Motion Picture Soundtrack)",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/23/f2/02/23f2021c-ae86-a637-ee5a-6e9e9b1bcc26/8902894601832_cover.jpg/512x512bb.jpg",
+      "provider": "apple_music",
+      "played_at": "2026-12-23T12:11:04.250Z"
+    },
     {
       "title": "Teri Yaadon Mein",
       "artist": "KK & Shreya Ghoshal",
@@ -83,12 +91,6 @@
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/a1/b1/48/a1b148fa-eb4f-9400-c37a-df08524d9273/mzi.nrmdfxvt.tif/512x512bb.jpg",
       "provider": "apple_music",
       "played_at": "2026-12-23T09:04:47.632Z"
-    },
-    {
-      "title": "Daddy Yankee: The Zane Lowe Interview",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Features211/v4/66/07/28/6607280b-ce34-cef8-34d5-4cc51430313f/584a6d2d-2dd5-4bfd-9c18-f5881e121b58.png/750x750SC.DN02.jpg",
-      "provider": "apple_music",
-      "played_at": "2026-12-23T04:59:26.599Z"
     }
   ]
 }
