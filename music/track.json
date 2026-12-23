@@ -1,19 +1,30 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-23T04:59:25.122Z",
+  "last_updated": "2026-12-23T04:59:29.288Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "Daddy Yankee: The Zane Lowe Interview",
-    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Features211/v4/66/07/28/6607280b-ce34-cef8-34d5-4cc51430313f/584a6d2d-2dd5-4bfd-9c18-f5881e121b58.png/750x750SC.DN02.jpg",
-    "is_playing": false,
-    "started_at": "2026-12-23T04:59:19.723Z"
+    "title": "Jale 2",
+    "artist": "Shiva Choudhary & Sapna Choudhary",
+    "album": "Jale 2 - Single",
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/4e/54/31/4e5431e7-ca2b-351d-7adc-584182959805/197338205259.png/512x512bb.jpg",
+    "is_playing": true,
+    "started_at": "2026-12-23T04:59:26.656Z",
+    "duration_ms": 159000
   },
   "recently_played": [
+    {
+      "title": "Jale 2",
+      "artist": "Shiva Choudhary & Sapna Choudhary",
+      "album": "Jale 2 - Single",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/4e/54/31/4e5431e7-ca2b-351d-7adc-584182959805/197338205259.png/512x512bb.jpg",
+      "provider": "apple_music",
+      "played_at": "2026-12-23T04:59:26.656Z"
+    },
     {
       "title": "Daddy Yankee: The Zane Lowe Interview",
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Features211/v4/66/07/28/6607280b-ce34-cef8-34d5-4cc51430313f/584a6d2d-2dd5-4bfd-9c18-f5881e121b58.png/750x750SC.DN02.jpg",
       "provider": "apple_music",
-      "played_at": "2026-12-23T04:59:15.036Z"
+      "played_at": "2026-12-23T04:59:26.599Z"
     },
     {
       "title": "Parvati",
@@ -21,14 +32,6 @@
       "album": "Hanuman Ansh (Original Motion Picture Soundtrack)",
       "provider": "apple_music",
       "played_at": "2026-12-22T15:04:37.761Z"
-    },
-    {
-      "title": "Jale 2",
-      "artist": "Shiva Choudhary & Sapna Choudhary",
-      "album": "Jale 2 - Single",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/4e/54/31/4e5431e7-ca2b-351d-7adc-584182959805/197338205259.png/512x512bb.jpg",
-      "provider": "apple_music",
-      "played_at": "2026-12-22T15:02:04.396Z"
     },
     {
       "title": "Bandook 2",
