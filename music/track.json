@@ -1,17 +1,33 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-23T12:48:08.893Z",
+  "last_updated": "2026-12-23T12:53:48.480Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "O Sanam",
-    "artist": "Lucky Ali",
-    "album": "Sunoh",
-    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/12/81/f2/1281f22f-db57-8519-a2b4-405df48217aa/886445838497.jpg/512x512bb.jpg",
+    "title": "Tere Liye",
+    "artist": "Atif Aslam & Shreya Ghoshal",
+    "album": "Prince (Original Motion Picture Soundtrack)",
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/88/92/1d/88921d57-d5b1-25f7-8897-3dbb3858e1d4/8901854003938.jpg/512x512bb.jpg",
     "is_playing": true,
-    "started_at": "2026-12-23T12:48:08.587Z",
-    "duration_ms": 223091
+    "started_at": "2026-12-23T12:53:48.251Z",
+    "duration_ms": 279826
   },
   "recently_played": [
+    {
+      "title": "Tere Liye",
+      "artist": "Atif Aslam & Shreya Ghoshal",
+      "album": "Prince (Original Motion Picture Soundtrack)",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/88/92/1d/88921d57-d5b1-25f7-8897-3dbb3858e1d4/8901854003938.jpg/512x512bb.jpg",
+      "provider": "apple_music",
+      "played_at": "2026-12-23T12:53:48.251Z"
+    },
+    {
+      "title": "Mrignaini (feat. Nanku)",
+      "artist": "Karun",
+      "album": "Saugaat",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/5a/64/84/5a6484f6-43ec-396a-f520-379500544544/cover.jpg/512x512bb.jpg",
+      "provider": "apple_music",
+      "played_at": "2026-12-23T12:51:47.841Z"
+    },
     {
       "title": "O Sanam",
       "artist": "Lucky Ali",
@@ -75,22 +91,6 @@
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/57/a5/5b/57a55bf3-d9d9-1dd9-ecd9-6cc3b5669d2d/191773348571.jpg/512x512bb.jpg",
       "provider": "apple_music",
       "played_at": "2026-12-23T12:15:22.257Z"
-    },
-    {
-      "title": "Kya Mujhe Pyaar Hai",
-      "artist": "Pritam & KK",
-      "album": "Woh Lamhe (Original Motion Picture Soundtrack)",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/23/f2/02/23f2021c-ae86-a637-ee5a-6e9e9b1bcc26/8902894601832_cover.jpg/512x512bb.jpg",
-      "provider": "apple_music",
-      "played_at": "2026-12-23T12:11:04.250Z"
-    },
-    {
-      "title": "Teri Yaadon Mein",
-      "artist": "KK & Shreya Ghoshal",
-      "album": "The Killer (Original Motion Picture Soundtrack)",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music20/v4/ae/03/5f/ae035ff8-6527-6ed0-160c-5a32033f3be4/8902894601504_cover.jpg/512x512bb.jpg",
-      "provider": "apple_music",
-      "played_at": "2026-12-23T12:04:39.700Z"
     }
   ]
 }
