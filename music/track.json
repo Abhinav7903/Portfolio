@@ -1,8 +1,20 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-22T15:40:13.398Z",
+  "last_updated": "2026-12-23T04:59:25.122Z",
   "provider": "apple_music",
+  "currently_playing": {
+    "title": "Daddy Yankee: The Zane Lowe Interview",
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Features211/v4/66/07/28/6607280b-ce34-cef8-34d5-4cc51430313f/584a6d2d-2dd5-4bfd-9c18-f5881e121b58.png/750x750SC.DN02.jpg",
+    "is_playing": false,
+    "started_at": "2026-12-23T04:59:19.723Z"
+  },
   "recently_played": [
+    {
+      "title": "Daddy Yankee: The Zane Lowe Interview",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Features211/v4/66/07/28/6607280b-ce34-cef8-34d5-4cc51430313f/584a6d2d-2dd5-4bfd-9c18-f5881e121b58.png/750x750SC.DN02.jpg",
+      "provider": "apple_music",
+      "played_at": "2026-12-23T04:59:15.036Z"
+    },
     {
       "title": "Parvati",
       "artist": "Sadhu Tiwari",
@@ -73,14 +85,6 @@
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/bf/0d/15/bf0d1594-b24c-73cb-d440-13d422c40b4b/24UMGIM96203.rgb.jpg/512x512bb.jpg",
       "provider": "apple_music",
       "played_at": "2026-12-22T14:32:42.412Z"
-    },
-    {
-      "title": "Teri Yaadon Mein",
-      "artist": "KK & Shreya Ghoshal",
-      "album": "The Killer (Original Motion Picture Soundtrack)",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music20/v4/ae/03/5f/ae035ff8-6527-6ed0-160c-5a32033f3be4/8902894601504_cover.jpg/512x512bb.jpg",
-      "provider": "apple_music",
-      "played_at": "2026-12-21T16:03:20.177Z"
     }
   ]
 }
