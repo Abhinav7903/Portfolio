@@ -1,24 +1,32 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-24T13:03:39.637Z",
+  "last_updated": "2026-12-24T13:16:54.231Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "Hai Mera Dil",
-    "artist": "Alfaaz",
-    "album": "Alfaaz",
-    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/4d/30/6e/4d306ecf-39d2-f00e-93fb-e69468f80aa2/8902633266735.jpg/512x512bb.jpg",
+    "title": "Dhan Dhan Bhola Nath (Bhajan) [Live]",
+    "artist": "Pujya Rajan Ji Official",
+    "album": "Dhan Dhan Bhola Nath (Bhajan) [Live] - Single",
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/13/ef/18/13ef187d-dce6-4821-2278-0d2ac80b6a10/859781031082.jpg/512x512bb.jpg",
     "is_playing": true,
-    "started_at": "2026-12-24T13:03:29.334Z",
-    "duration_ms": 209000
+    "started_at": "2026-12-24T13:16:53.953Z",
+    "duration_ms": 415422
   },
   "recently_played": [
+    {
+      "title": "Dhan Dhan Bhola Nath (Bhajan) [Live]",
+      "artist": "Pujya Rajan Ji Official",
+      "album": "Dhan Dhan Bhola Nath (Bhajan) [Live] - Single",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/13/ef/18/13ef187d-dce6-4821-2278-0d2ac80b6a10/859781031082.jpg/512x512bb.jpg",
+      "provider": "apple_music",
+      "played_at": "2026-12-24T13:16:54.030Z"
+    },
     {
       "title": "Hai Mera Dil",
       "artist": "Alfaaz",
       "album": "Alfaaz",
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/4d/30/6e/4d306ecf-39d2-f00e-93fb-e69468f80aa2/8902633266735.jpg/512x512bb.jpg",
       "provider": "apple_music",
-      "played_at": "2026-12-24T13:03:29.334Z"
+      "played_at": "2026-12-24T13:16:53.921Z"
     },
     {
       "title": "Phir Se Mausam Bahaaron",
@@ -83,14 +91,6 @@
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a7/2a/98/a72a98a6-5c0a-353a-a974-de5675f7c8c5/25UM1IM88874.rgb.jpg/512x512bb.jpg",
       "provider": "apple_music",
       "played_at": "2026-12-23T12:40:27.915Z"
-    },
-    {
-      "title": "Dhundhala",
-      "artist": "Yashraj, Dropped Out & Talwiinder",
-      "album": "Dhundhala - Single",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/30/63/c3/3063c36c-8537-ce66-4451-e9de6c2a13dc/23UM1IM04836.rgb.jpg/512x512bb.jpg",
-      "provider": "apple_music",
-      "played_at": "2026-12-23T12:37:29.877Z"
     }
   ]
 }
