@@ -1,16 +1,23 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-24T15:19:59.401Z",
+  "last_updated": "2026-12-24T15:22:55.578Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "Parvati",
-    "artist": "Sadhu Tiwari",
-    "album": "Hanuman Ansh (Original Motion Picture Soundtrack)",
+    "title": "Tujhe Main Pyar Karu",
+    "artist": "Kailash Kher",
+    "album": "1920 (Original Motion Picture Soundtrack)",
     "is_playing": true,
-    "started_at": "2026-12-24T15:19:59.153Z",
-    "duration_ms": 284842
+    "started_at": "2026-12-24T15:20:31.361Z",
+    "duration_ms": 307000
   },
   "recently_played": [
+    {
+      "title": "Tujhe Main Pyar Karu",
+      "artist": "Kailash Kher",
+      "album": "1920 (Original Motion Picture Soundtrack)",
+      "provider": "apple_music",
+      "played_at": "2026-12-24T15:20:31.361Z"
+    },
     {
       "title": "Parvati",
       "artist": "Sadhu Tiwari",
@@ -81,14 +88,6 @@
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/5a/64/84/5a6484f6-43ec-396a-f520-379500544544/cover.jpg/512x512bb.jpg",
       "provider": "apple_music",
       "played_at": "2026-12-23T12:51:47.841Z"
-    },
-    {
-      "title": "O Sanam",
-      "artist": "Lucky Ali",
-      "album": "Sunoh",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/12/81/f2/1281f22f-db57-8519-a2b4-405df48217aa/886445838497.jpg/512x512bb.jpg",
-      "provider": "apple_music",
-      "played_at": "2026-12-23T12:48:08.587Z"
     }
   ]
 }
