@@ -1,17 +1,41 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-25T13:21:31.591Z",
+  "last_updated": "2026-12-25T13:36:19.623Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "Russian Bandana",
-    "artist": "Dhanda Nyoliwala",
-    "album": "Russian Bandana - Single",
-    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/bf/0d/15/bf0d1594-b24c-73cb-d440-13d422c40b4b/24UMGIM96203.rgb.jpg/512x512bb.jpg",
+    "title": "Dhan Dhan Bhola Nath (Bhajan) [Live]",
+    "artist": "Pujya Rajan Ji Official",
+    "album": "Dhan Dhan Bhola Nath (Bhajan) [Live] - Single",
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/13/ef/18/13ef187d-dce6-4821-2278-0d2ac80b6a10/859781031082.jpg/512x512bb.jpg",
     "is_playing": true,
-    "started_at": "2026-12-25T13:21:31.353Z",
-    "duration_ms": 197190
+    "started_at": "2026-12-25T13:31:00.883Z",
+    "duration_ms": 415374
   },
   "recently_played": [
+    {
+      "title": "Dhan Dhan Bhola Nath (Bhajan) [Live]",
+      "artist": "Pujya Rajan Ji Official",
+      "album": "Dhan Dhan Bhola Nath (Bhajan) [Live] - Single",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/13/ef/18/13ef187d-dce6-4821-2278-0d2ac80b6a10/859781031082.jpg/512x512bb.jpg",
+      "provider": "apple_music",
+      "played_at": "2026-12-25T13:31:00.883Z"
+    },
+    {
+      "title": "Hai Mera Dil",
+      "artist": "Alfaaz",
+      "album": "Alfaaz",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/4d/30/6e/4d306ecf-39d2-f00e-93fb-e69468f80aa2/8902633266735.jpg/512x512bb.jpg",
+      "provider": "apple_music",
+      "played_at": "2026-12-25T13:27:33.505Z"
+    },
+    {
+      "title": "Not Guilty",
+      "artist": "Dhanda Nyoliwala",
+      "album": "Not Guilty - Single",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/9c/76/a6/9c76a6bf-abad-1533-861d-dadeee062600/26UMGIM00128.rgb.jpg/512x512bb.jpg",
+      "provider": "apple_music",
+      "played_at": "2026-12-25T13:24:44.724Z"
+    },
     {
       "title": "Russian Bandana",
       "artist": "Dhanda Nyoliwala",
@@ -26,30 +50,6 @@
       "album": "Hanuman Ansh (Original Motion Picture Soundtrack)",
       "provider": "apple_music",
       "played_at": "2026-12-25T13:16:48.511Z"
-    },
-    {
-      "title": "Dhan Dhan Bhola Nath (Bhajan) [Live]",
-      "artist": "Pujya Rajan Ji Official",
-      "album": "Dhan Dhan Bhola Nath (Bhajan) [Live] - Single",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/13/ef/18/13ef187d-dce6-4821-2278-0d2ac80b6a10/859781031082.jpg/512x512bb.jpg",
-      "provider": "apple_music",
-      "played_at": "2026-12-25T13:09:55.135Z"
-    },
-    {
-      "title": "Hai Mera Dil",
-      "artist": "Alfaaz",
-      "album": "Alfaaz",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/4d/30/6e/4d306ecf-39d2-f00e-93fb-e69468f80aa2/8902633266735.jpg/512x512bb.jpg",
-      "provider": "apple_music",
-      "played_at": "2026-12-25T13:06:25.793Z"
-    },
-    {
-      "title": "Not Guilty",
-      "artist": "Dhanda Nyoliwala",
-      "album": "Not Guilty - Single",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/9c/76/a6/9c76a6bf-abad-1533-861d-dadeee062600/26UMGIM00128.rgb.jpg/512x512bb.jpg",
-      "provider": "apple_music",
-      "played_at": "2026-12-25T13:03:36.945Z"
     },
     {
       "title": "Mann Mera (Original Version)",
