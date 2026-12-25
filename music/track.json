@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-25T05:06:22.621Z",
+  "last_updated": "2026-12-25T05:16:40.616Z",
   "provider": "apple_music",
   "currently_playing": {
     "title": "Parvati",
     "artist": "Sadhu Tiwari",
     "album": "Hanuman Ansh (Original Motion Picture Soundtrack)",
-    "is_playing": false,
-    "started_at": "2026-12-25T05:06:11.688Z",
+    "is_playing": true,
+    "started_at": "2026-12-25T05:16:30.088Z",
     "duration_ms": 284842
   },
   "recently_played": [
@@ -16,7 +16,7 @@
       "artist": "Sadhu Tiwari",
       "album": "Hanuman Ansh (Original Motion Picture Soundtrack)",
       "provider": "apple_music",
-      "played_at": "2026-12-25T04:22:00.918Z"
+      "played_at": "2026-12-25T05:16:30.088Z"
     },
     {
       "title": "Dhan Dhan Bhola Nath (Bhajan) [Live]",
