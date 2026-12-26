@@ -1,16 +1,7 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-26T04:10:29.907Z",
+  "last_updated": "2026-12-26T10:18:56.959Z",
   "provider": "apple_music",
-  "currently_playing": {
-    "title": "Jale 2",
-    "artist": "Shiva Choudhary & Sapna Choudhary",
-    "album": "Jale 2 - Single",
-    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/4e/54/31/4e5431e7-ca2b-351d-7adc-584182959805/197338205259.png/512x512bb.jpg",
-    "is_playing": false,
-    "started_at": "2026-12-26T04:10:18.383Z",
-    "duration_ms": 159407
-  },
   "recently_played": [
     {
       "title": "Jale 2",
