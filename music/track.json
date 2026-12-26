@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-26T18:59:35.746Z",
+  "last_updated": "2026-12-26T19:13:11.708Z",
   "provider": "apple_music",
   "currently_playing": {
     "title": "Rukh Se Parda",
@@ -8,8 +8,8 @@
     "album": "The Legend Forever: Jagjit Singh, Vol. 1",
     "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/83/30/d7/8330d72e-2e8c-9737-d646-12861dad1ecd/00602537027408.rgb.jpg/512x512bb.jpg",
     "is_playing": false,
-    "started_at": "2026-12-26T18:59:24.997Z",
-    "duration_ms": 349000
+    "started_at": "2026-12-26T19:13:00.271Z",
+    "duration_ms": 349973
   },
   "recently_played": [
     {
@@ -18,7 +18,7 @@
       "album": "The Legend Forever: Jagjit Singh, Vol. 1",
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/83/30/d7/8330d72e-2e8c-9737-d646-12861dad1ecd/00602537027408.rgb.jpg/512x512bb.jpg",
       "provider": "apple_music",
-      "played_at": "2026-12-26T14:48:15.360Z"
+      "played_at": "2026-12-26T19:13:00.271Z"
     },
     {
       "title": "Parvati",
