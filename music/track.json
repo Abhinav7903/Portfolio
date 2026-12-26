@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-26T15:22:39.325Z",
+  "last_updated": "2026-12-26T15:22:43.897Z",
   "provider": "apple_music",
   "currently_playing": {
     "title": "Rukh Se Parda",
@@ -8,7 +8,7 @@
     "album": "The Legend Forever: Jagjit Singh, Vol. 1",
     "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/83/30/d7/8330d72e-2e8c-9737-d646-12861dad1ecd/00602537027408.rgb.jpg/512x512bb.jpg",
     "is_playing": false,
-    "started_at": "2026-12-26T15:22:39.123Z",
+    "started_at": "2026-12-26T15:22:39.174Z",
     "duration_ms": 349000
   },
   "recently_played": [
