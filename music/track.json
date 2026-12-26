@@ -1,17 +1,25 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-26T13:22:00.063Z",
+  "last_updated": "2026-12-26T13:25:22.638Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "Hai Mera Dil",
-    "artist": "Alfaaz",
-    "album": "Alfaaz",
-    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/4d/30/6e/4d306ecf-39d2-f00e-93fb-e69468f80aa2/8902633266735.jpg/512x512bb.jpg",
+    "title": "Good Luck Charm",
+    "artist": "KS Makhan",
+    "album": "Good Luck Charm",
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/a1/b1/48/a1b148fa-eb4f-9400-c37a-df08524d9273/mzi.nrmdfxvt.tif/512x512bb.jpg",
     "is_playing": true,
-    "started_at": "2026-12-26T13:21:59.795Z",
-    "duration_ms": 209893
+    "started_at": "2026-12-26T13:25:22.479Z",
+    "duration_ms": 272919
   },
   "recently_played": [
+    {
+      "title": "Good Luck Charm",
+      "artist": "KS Makhan",
+      "album": "Good Luck Charm",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/a1/b1/48/a1b148fa-eb4f-9400-c37a-df08524d9273/mzi.nrmdfxvt.tif/512x512bb.jpg",
+      "provider": "apple_music",
+      "played_at": "2026-12-26T13:25:22.479Z"
+    },
     {
       "title": "Hai Mera Dil",
       "artist": "Alfaaz",
@@ -34,14 +42,6 @@
       "album": "Hanuman Ansh (Original Motion Picture Soundtrack)",
       "provider": "apple_music",
       "played_at": "2026-12-26T13:11:39.612Z"
-    },
-    {
-      "title": "Good Luck Charm",
-      "artist": "KS Makhan",
-      "album": "Good Luck Charm",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/a1/b1/48/a1b148fa-eb4f-9400-c37a-df08524d9273/mzi.nrmdfxvt.tif/512x512bb.jpg",
-      "provider": "apple_music",
-      "played_at": "2026-12-26T13:07:12.200Z"
     },
     {
       "title": "Jale 2",
