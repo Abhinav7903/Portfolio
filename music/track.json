@@ -1,17 +1,31 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-27T06:20:11.249Z",
+  "last_updated": "2026-12-27T06:32:39.953Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "Dhan Dhan Bhola Nath (Bhajan) [Live]",
+    "title": "Shankar Teri Jata Me (Bhajan) [Live]",
     "artist": "Pujya Rajan Ji Official",
-    "album": "Dhan Dhan Bhola Nath (Bhajan) [Live] - Single",
-    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/13/ef/18/13ef187d-dce6-4821-2278-0d2ac80b6a10/859781031082.jpg/512x512bb.jpg",
+    "album": "Shankar Teri Jata Me (Bhajan) [Live] - Single",
     "is_playing": true,
-    "started_at": "2026-12-27T06:18:47.451Z",
-    "duration_ms": 415000
+    "started_at": "2026-12-27T06:29:05.312Z",
+    "duration_ms": 272844
   },
   "recently_played": [
+    {
+      "title": "Shankar Teri Jata Me (Bhajan) [Live]",
+      "artist": "Pujya Rajan Ji Official",
+      "album": "Shankar Teri Jata Me (Bhajan) [Live] - Single",
+      "provider": "apple_music",
+      "played_at": "2026-12-27T06:29:05.312Z"
+    },
+    {
+      "title": "Hai Mera Dil",
+      "artist": "Alfaaz",
+      "album": "Alfaaz",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/4d/30/6e/4d306ecf-39d2-f00e-93fb-e69468f80aa2/8902633266735.jpg/512x512bb.jpg",
+      "provider": "apple_music",
+      "played_at": "2026-12-27T06:25:44.748Z"
+    },
     {
       "title": "Dhan Dhan Bhola Nath (Bhajan) [Live]",
       "artist": "Pujya Rajan Ji Official",
@@ -21,27 +35,12 @@
       "played_at": "2026-12-27T06:18:47.451Z"
     },
     {
-      "title": "Shankar Teri Jata Me (Bhajan) [Live]",
-      "artist": "Pujya Rajan Ji Official",
-      "album": "Shankar Teri Jata Me (Bhajan) [Live] - Single",
-      "provider": "apple_music",
-      "played_at": "2026-12-27T05:48:27.688Z"
-    },
-    {
       "title": "Jale 2",
       "artist": "Shiva Choudhary & Sapna Choudhary",
       "album": "Jale 2 - Single",
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/4e/54/31/4e5431e7-ca2b-351d-7adc-584182959805/197338205259.png/512x512bb.jpg",
       "provider": "apple_music",
       "played_at": "2026-12-27T05:45:53.106Z"
-    },
-    {
-      "title": "Hai Mera Dil",
-      "artist": "Alfaaz",
-      "album": "Alfaaz",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/4d/30/6e/4d306ecf-39d2-f00e-93fb-e69468f80aa2/8902633266735.jpg/512x512bb.jpg",
-      "provider": "apple_music",
-      "played_at": "2026-12-27T05:42:29.205Z"
     },
     {
       "title": "Good Luck Charm",
