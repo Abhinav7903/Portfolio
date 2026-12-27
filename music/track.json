@@ -1,17 +1,33 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-27T13:17:27.146Z",
+  "last_updated": "2026-12-27T13:21:36.281Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "Rukh Se Parda",
-    "artist": "Jagjit Singh",
-    "album": "The Legend Forever: Jagjit Singh, Vol. 1",
-    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/83/30/d7/8330d72e-2e8c-9737-d646-12861dad1ecd/00602537027408.rgb.jpg/512x512bb.jpg",
+    "title": "Not Guilty",
+    "artist": "Dhanda Nyoliwala",
+    "album": "Not Guilty - Single",
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/9c/76/a6/9c76a6bf-abad-1533-861d-dadeee062600/26UMGIM00128.rgb.jpg/512x512bb.jpg",
     "is_playing": true,
-    "started_at": "2026-12-27T13:12:43.862Z",
-    "duration_ms": 349973
+    "started_at": "2026-12-27T13:21:36.122Z",
+    "duration_ms": 175813
   },
   "recently_played": [
+    {
+      "title": "Not Guilty",
+      "artist": "Dhanda Nyoliwala",
+      "album": "Not Guilty - Single",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/9c/76/a6/9c76a6bf-abad-1533-861d-dadeee062600/26UMGIM00128.rgb.jpg/512x512bb.jpg",
+      "provider": "apple_music",
+      "played_at": "2026-12-27T13:21:36.122Z"
+    },
+    {
+      "title": "Russian Bandana",
+      "artist": "Dhanda Nyoliwala",
+      "album": "Russian Bandana - Single",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/bf/0d/15/bf0d1594-b24c-73cb-d440-13d422c40b4b/24UMGIM96203.rgb.jpg/512x512bb.jpg",
+      "provider": "apple_music",
+      "played_at": "2026-12-27T13:18:25.337Z"
+    },
     {
       "title": "Rukh Se Parda",
       "artist": "Jagjit Singh",
@@ -49,22 +65,6 @@
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/4d/30/6e/4d306ecf-39d2-f00e-93fb-e69468f80aa2/8902633266735.jpg/512x512bb.jpg",
       "provider": "apple_music",
       "played_at": "2026-12-27T12:50:50.680Z"
-    },
-    {
-      "title": "Not Guilty",
-      "artist": "Dhanda Nyoliwala",
-      "album": "Not Guilty - Single",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/9c/76/a6/9c76a6bf-abad-1533-861d-dadeee062600/26UMGIM00128.rgb.jpg/512x512bb.jpg",
-      "provider": "apple_music",
-      "played_at": "2026-12-27T12:40:14.748Z"
-    },
-    {
-      "title": "Russian Bandana",
-      "artist": "Dhanda Nyoliwala",
-      "album": "Russian Bandana - Single",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/bf/0d/15/bf0d1594-b24c-73cb-d440-13d422c40b4b/24UMGIM96203.rgb.jpg/512x512bb.jpg",
-      "provider": "apple_music",
-      "played_at": "2026-12-27T12:37:04.053Z"
     },
     {
       "title": "Jale 2",
