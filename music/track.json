@@ -1,14 +1,15 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-27T06:01:07.097Z",
+  "last_updated": "2026-12-27T06:13:08.736Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "Shankar Teri Jata Me (Bhajan) [Live]",
+    "title": "Dhan Dhan Bhola Nath (Bhajan) [Live]",
     "artist": "Pujya Rajan Ji Official",
-    "album": "Shankar Teri Jata Me (Bhajan) [Live] - Single",
+    "album": "Dhan Dhan Bhola Nath (Bhajan) [Live] - Single",
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/13/ef/18/13ef187d-dce6-4821-2278-0d2ac80b6a10/859781031082.jpg/512x512bb.jpg",
     "is_playing": false,
-    "started_at": "2026-12-27T06:00:56.066Z",
-    "duration_ms": 272844
+    "started_at": "2026-12-27T06:13:04.158Z",
+    "duration_ms": 415000
   },
   "recently_played": [
     {
