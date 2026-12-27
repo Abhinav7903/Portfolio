@@ -1,17 +1,23 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-27T14:45:10.793Z",
+  "last_updated": "2026-12-27T14:48:36.807Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "Hai Mera Dil",
-    "artist": "Alfaaz",
-    "album": "Alfaaz",
-    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/4d/30/6e/4d306ecf-39d2-f00e-93fb-e69468f80aa2/8902633266735.jpg/512x512bb.jpg",
-    "is_playing": true,
-    "started_at": "2026-12-27T14:45:00.493Z",
-    "duration_ms": 209893
+    "title": "Shankar Teri Jata Me (Bhajan) [Live]",
+    "artist": "Pujya Rajan Ji Official",
+    "album": "Shankar Teri Jata Me (Bhajan) [Live] - Single",
+    "is_playing": false,
+    "started_at": "2026-12-27T14:48:26.476Z",
+    "duration_ms": 272844
   },
   "recently_played": [
+    {
+      "title": "Shankar Teri Jata Me (Bhajan) [Live]",
+      "artist": "Pujya Rajan Ji Official",
+      "album": "Shankar Teri Jata Me (Bhajan) [Live] - Single",
+      "provider": "apple_music",
+      "played_at": "2026-12-27T14:48:26.476Z"
+    },
     {
       "title": "Hai Mera Dil",
       "artist": "Alfaaz",
@@ -58,13 +64,6 @@
       "album": "Hanuman Ansh (Original Motion Picture Soundtrack)",
       "provider": "apple_music",
       "played_at": "2026-12-27T14:21:44.606Z"
-    },
-    {
-      "title": "Shankar Teri Jata Me (Bhajan) [Live]",
-      "artist": "Pujya Rajan Ji Official",
-      "album": "Shankar Teri Jata Me (Bhajan) [Live] - Single",
-      "provider": "apple_music",
-      "played_at": "2026-12-27T14:10:20.480Z"
     },
     {
       "title": "Jale 2",
