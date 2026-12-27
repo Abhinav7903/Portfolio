@@ -1,17 +1,25 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-27T12:40:14.938Z",
+  "last_updated": "2026-12-27T12:43:09.442Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "Not Guilty",
-    "artist": "Dhanda Nyoliwala",
-    "album": "Not Guilty - Single",
-    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/9c/76/a6/9c76a6bf-abad-1533-861d-dadeee062600/26UMGIM00128.rgb.jpg/512x512bb.jpg",
+    "title": "Dhan Dhan Bhola Nath (Bhajan) [Live]",
+    "artist": "Pujya Rajan Ji Official",
+    "album": "Dhan Dhan Bhola Nath (Bhajan) [Live] - Single",
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/13/ef/18/13ef187d-dce6-4821-2278-0d2ac80b6a10/859781031082.jpg/512x512bb.jpg",
     "is_playing": true,
-    "started_at": "2026-12-27T12:40:14.748Z",
-    "duration_ms": 175861
+    "started_at": "2026-12-27T12:43:09.340Z",
+    "duration_ms": 415374
   },
   "recently_played": [
+    {
+      "title": "Dhan Dhan Bhola Nath (Bhajan) [Live]",
+      "artist": "Pujya Rajan Ji Official",
+      "album": "Dhan Dhan Bhola Nath (Bhajan) [Live] - Single",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/13/ef/18/13ef187d-dce6-4821-2278-0d2ac80b6a10/859781031082.jpg/512x512bb.jpg",
+      "provider": "apple_music",
+      "played_at": "2026-12-27T12:43:09.340Z"
+    },
     {
       "title": "Not Guilty",
       "artist": "Dhanda Nyoliwala",
@@ -42,14 +50,6 @@
       "album": "Hanuman Ansh (Original Motion Picture Soundtrack)",
       "provider": "apple_music",
       "played_at": "2026-12-27T12:26:43.618Z"
-    },
-    {
-      "title": "Dhan Dhan Bhola Nath (Bhajan) [Live]",
-      "artist": "Pujya Rajan Ji Official",
-      "album": "Dhan Dhan Bhola Nath (Bhajan) [Live] - Single",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/13/ef/18/13ef187d-dce6-4821-2278-0d2ac80b6a10/859781031082.jpg/512x512bb.jpg",
-      "provider": "apple_music",
-      "played_at": "2026-12-27T12:19:50.195Z"
     },
     {
       "title": "Shankar Teri Jata Me (Bhajan) [Live]",
