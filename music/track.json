@@ -1,17 +1,41 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-27T15:27:01.630Z",
+  "last_updated": "2026-12-27T15:42:01.750Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "Rukh Se Parda",
-    "artist": "Jagjit Singh",
-    "album": "The Legend Forever: Jagjit Singh, Vol. 1",
-    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/83/30/d7/8330d72e-2e8c-9737-d646-12861dad1ecd/00602537027408.rgb.jpg/512x512bb.jpg",
+    "title": "Not Guilty",
+    "artist": "Dhanda Nyoliwala",
+    "album": "Not Guilty - Single",
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/9c/76/a6/9c76a6bf-abad-1533-861d-dadeee062600/26UMGIM00128.rgb.jpg/512x512bb.jpg",
     "is_playing": true,
-    "started_at": "2026-12-27T15:26:51.065Z",
-    "duration_ms": 349973
+    "started_at": "2026-12-27T15:40:48.934Z",
+    "duration_ms": 175813
   },
   "recently_played": [
+    {
+      "title": "Not Guilty",
+      "artist": "Dhanda Nyoliwala",
+      "album": "Not Guilty - Single",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/9c/76/a6/9c76a6bf-abad-1533-861d-dadeee062600/26UMGIM00128.rgb.jpg/512x512bb.jpg",
+      "provider": "apple_music",
+      "played_at": "2026-12-27T15:40:48.934Z"
+    },
+    {
+      "title": "Russian Bandana",
+      "artist": "Dhanda Nyoliwala",
+      "album": "Russian Bandana - Single",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/bf/0d/15/bf0d1594-b24c-73cb-d440-13d422c40b4b/24UMGIM96203.rgb.jpg/512x512bb.jpg",
+      "provider": "apple_music",
+      "played_at": "2026-12-27T15:37:35.702Z"
+    },
+    {
+      "title": "Hoshwalon Ko Khabar Kya",
+      "artist": "Jagjit Singh",
+      "album": "Sarfarosh (Original Motion Picture Soundtrack)",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/02/79/bf/0279bf29-5473-7874-cfc8-f5441dd6b79a/8901854011223.jpg/512x512bb.jpg",
+      "provider": "apple_music",
+      "played_at": "2026-12-27T15:32:35.577Z"
+    },
     {
       "title": "Rukh Se Parda",
       "artist": "Jagjit Singh",
@@ -51,22 +75,6 @@
       "played_at": "2026-12-27T14:45:00.493Z"
     },
     {
-      "title": "Not Guilty",
-      "artist": "Dhanda Nyoliwala",
-      "album": "Not Guilty - Single",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/9c/76/a6/9c76a6bf-abad-1533-861d-dadeee062600/26UMGIM00128.rgb.jpg/512x512bb.jpg",
-      "provider": "apple_music",
-      "played_at": "2026-12-27T14:35:15.795Z"
-    },
-    {
-      "title": "Russian Bandana",
-      "artist": "Dhanda Nyoliwala",
-      "album": "Russian Bandana - Single",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/bf/0d/15/bf0d1594-b24c-73cb-d440-13d422c40b4b/24UMGIM96203.rgb.jpg/512x512bb.jpg",
-      "provider": "apple_music",
-      "played_at": "2026-12-27T14:32:05.240Z"
-    },
-    {
       "title": "Jale 2",
       "artist": "Shiva Choudhary & Sapna Choudhary",
       "album": "Jale 2 - Single",
@@ -81,14 +89,6 @@
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/a1/b1/48/a1b148fa-eb4f-9400-c37a-df08524d9273/mzi.nrmdfxvt.tif/512x512bb.jpg",
       "provider": "apple_music",
       "played_at": "2026-12-27T05:03:09.101Z"
-    },
-    {
-      "title": "Mann Mera (Original Version)",
-      "artist": "Gajendra Verma",
-      "album": "Mann Mera (Original Version) - Single",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/8d/56/16/8d561645-95ea-61d5-589e-e9baf25ac9a9/196873134451.jpg/512x512bb.jpg",
-      "provider": "apple_music",
-      "played_at": "2026-12-24T15:28:16.095Z"
     }
   ]
 }
