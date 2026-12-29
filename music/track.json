@@ -1,22 +1,29 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-29T08:33:23.705Z",
+  "last_updated": "2026-12-29T08:37:58.771Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "Khudaya Khair",
-    "artist": "Pritam, Soham, Akriti Kakkar & Monali",
-    "album": "Billu (Original Motion Picture Soundtrack)",
+    "title": "Pretty Woman",
+    "artist": "Shankar Ehsaan Loy, Shankar Mahadevan & Ravi 'Rags' Khote",
+    "album": "Kal Ho Naa Ho (Original Motion Picture Soundtrack)",
     "is_playing": true,
-    "started_at": "2026-12-29T08:33:12.872Z",
-    "duration_ms": 280557
+    "started_at": "2026-12-29T08:37:48.047Z",
+    "duration_ms": 353879
   },
   "recently_played": [
+    {
+      "title": "Pretty Woman",
+      "artist": "Shankar Ehsaan Loy, Shankar Mahadevan & Ravi 'Rags' Khote",
+      "album": "Kal Ho Naa Ho (Original Motion Picture Soundtrack)",
+      "provider": "apple_music",
+      "played_at": "2026-12-29T08:37:48.047Z"
+    },
     {
       "title": "Khudaya Khair",
       "artist": "Pritam, Soham, Akriti Kakkar & Monali",
       "album": "Billu (Original Motion Picture Soundtrack)",
       "provider": "apple_music",
-      "played_at": "2026-12-29T08:33:12.872Z"
+      "played_at": "2026-12-29T08:37:48.000Z"
     },
     {
       "title": "Rishte Naate",
@@ -73,13 +80,6 @@
       "album": "Rehnaa Hai Terre Dil Mein (Original Motion Picture Soundtrack)",
       "provider": "apple_music",
       "played_at": "2026-12-29T08:01:31.829Z"
-    },
-    {
-      "title": "Woh Lamhe Woh Baatein (Lofi Flip \\ From \"Zeher\")",
-      "artist": "Atif Aslam, Mithun Sharma & VIBIE",
-      "album": "Woh Lamhe Woh Baatein (Lofi Flip \\ From \"Zeher\") - Single",
-      "provider": "apple_music",
-      "played_at": "2026-12-29T07:58:43.923Z"
     }
   ]
 }
