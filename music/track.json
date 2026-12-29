@@ -1,16 +1,23 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-29T07:37:46.674Z",
+  "last_updated": "2026-12-29T07:43:15.044Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "Aadat (From \"Kalyug\")",
-    "artist": "Atif Aslam, Jal & Mithun Sharma",
-    "album": "Kalyug (Original Motion Picture Soundtrack)",
+    "title": "Tere Liye",
+    "artist": "Atif Aslam & Shreya Ghoshal",
+    "album": "Prince (Original Motion Picture Soundtrack)",
     "is_playing": true,
-    "started_at": "2026-12-29T07:37:36.372Z",
-    "duration_ms": 333740
+    "started_at": "2026-12-29T07:43:04.515Z",
+    "duration_ms": 279826
   },
   "recently_played": [
+    {
+      "title": "Tere Liye",
+      "artist": "Atif Aslam & Shreya Ghoshal",
+      "album": "Prince (Original Motion Picture Soundtrack)",
+      "provider": "apple_music",
+      "played_at": "2026-12-29T07:43:04.515Z"
+    },
     {
       "title": "Aadat (From \"Kalyug\")",
       "artist": "Atif Aslam, Jal & Mithun Sharma",
@@ -73,13 +80,6 @@
       "album": "The Train (Original Motion Picture Soundtrack)",
       "provider": "apple_music",
       "played_at": "2026-12-29T06:53:47.047Z"
-    },
-    {
-      "title": "Such Keh Raha Hai",
-      "artist": "KK",
-      "album": "Rehnaa Hai Terre Dil Mein (Original Motion Picture Soundtrack)",
-      "provider": "apple_music",
-      "played_at": "2026-12-29T06:48:21.813Z"
     }
   ]
 }
