@@ -1,16 +1,23 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-29T08:01:42.533Z",
+  "last_updated": "2026-12-29T08:06:28.864Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "Teri Yaadon Mein",
-    "artist": "KK & Shreya Ghoshal",
-    "album": "The Killer (Original Motion Picture Soundtrack)",
+    "title": "Dilko Tumse Pyar Hua",
+    "artist": "Roop Kumar Rathod",
+    "album": "Rehnaa Hai Terre Dil Mein (Original Motion Picture Soundtrack)",
     "is_playing": true,
-    "started_at": "2026-12-29T08:01:38.741Z",
-    "duration_ms": 287213
+    "started_at": "2026-12-29T08:06:18.539Z",
+    "duration_ms": 331467
   },
   "recently_played": [
+    {
+      "title": "Dilko Tumse Pyar Hua",
+      "artist": "Roop Kumar Rathod",
+      "album": "Rehnaa Hai Terre Dil Mein (Original Motion Picture Soundtrack)",
+      "provider": "apple_music",
+      "played_at": "2026-12-29T08:06:18.539Z"
+    },
     {
       "title": "Teri Yaadon Mein",
       "artist": "KK & Shreya Ghoshal",
@@ -73,13 +80,6 @@
       "album": "Back 2 Love",
       "provider": "apple_music",
       "played_at": "2026-12-29T07:27:15.097Z"
-    },
-    {
-      "title": "Tu Hi Meri Shab Hai (From \"Gangster\")",
-      "artist": "Pritam & KK",
-      "album": "Gangster (Original Motion Picture Soundtrack)",
-      "provider": "apple_music",
-      "played_at": "2026-12-29T07:20:53.949Z"
     }
   ]
 }
