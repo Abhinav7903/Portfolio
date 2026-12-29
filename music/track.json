@@ -1,17 +1,25 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-29T04:21:52.420Z",
+  "last_updated": "2026-12-29T04:24:25.482Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "Jale 2",
-    "artist": "Shiva Choudhary & Sapna Choudhary",
-    "album": "Jale 2 - Single",
-    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/4e/54/31/4e5431e7-ca2b-351d-7adc-584182959805/197338205259.png/512x512bb.jpg",
+    "title": "Ashke",
+    "artist": "Karan Aujla & MXRCI",
+    "album": "AUJLA SZN 1 - EP",
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f7/6d/78/f76d78c5-cc9c-f2d6-8603-ba690eaa5c7d/5064089826918_cover.jpg/512x512bb.jpg",
     "is_playing": true,
-    "started_at": "2026-12-29T04:21:42.190Z",
-    "duration_ms": 159359
+    "started_at": "2026-12-29T04:24:15.223Z",
+    "duration_ms": 217625
   },
   "recently_played": [
+    {
+      "title": "Ashke",
+      "artist": "Karan Aujla & MXRCI",
+      "album": "AUJLA SZN 1 - EP",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f7/6d/78/f76d78c5-cc9c-f2d6-8603-ba690eaa5c7d/5064089826918_cover.jpg/512x512bb.jpg",
+      "provider": "apple_music",
+      "played_at": "2026-12-29T04:24:15.223Z"
+    },
     {
       "title": "Jale 2",
       "artist": "Shiva Choudhary & Sapna Choudhary",
@@ -81,13 +89,6 @@
       "album": "Shankar Teri Jata Me (Bhajan) [Live] - Single",
       "provider": "apple_music",
       "played_at": "2026-12-29T03:53:20.501Z"
-    },
-    {
-      "title": "Jhoom (R&B Mix)",
-      "artist": "Ali Zafar",
-      "album": "Jhoom",
-      "provider": "apple_music",
-      "played_at": "2026-12-29T03:48:32.352Z"
     }
   ]
 }
