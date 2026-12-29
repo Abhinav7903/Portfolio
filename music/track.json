@@ -1,15 +1,7 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-29T05:18:45.523Z",
+  "last_updated": "2026-12-29T05:31:55.790Z",
   "provider": "apple_music",
-  "currently_playing": {
-    "title": "Sajde",
-    "artist": "Pritam, KK & Sunidhi Chauhan",
-    "album": "Khatta Meetha (Original Motion Picture Soundtrack)",
-    "is_playing": false,
-    "started_at": "2026-12-29T05:18:33.206Z",
-    "duration_ms": 305583
-  },
   "recently_played": [
     {
       "title": "Sajde",
