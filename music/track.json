@@ -1,16 +1,23 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-29T06:33:53.884Z",
+  "last_updated": "2026-12-29T06:39:07.806Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "Zara Sa",
+    "title": "Haan Tu Hain",
     "artist": "KK & Pritam",
     "album": "Jannat (Original Motion Picture Soundtrack)",
     "is_playing": true,
-    "started_at": "2026-12-29T06:33:43.577Z",
-    "duration_ms": 303679
+    "started_at": "2026-12-29T06:38:55.668Z",
+    "duration_ms": 324879
   },
   "recently_played": [
+    {
+      "title": "Haan Tu Hain",
+      "artist": "KK & Pritam",
+      "album": "Jannat (Original Motion Picture Soundtrack)",
+      "provider": "apple_music",
+      "played_at": "2026-12-29T06:38:55.668Z"
+    },
     {
       "title": "Zara Sa",
       "artist": "KK & Pritam",
@@ -31,13 +38,6 @@
       "album": "Khatta Meetha (Original Motion Picture Soundtrack)",
       "provider": "apple_music",
       "played_at": "2026-12-29T06:28:12.866Z"
-    },
-    {
-      "title": "Haan Tu Hain",
-      "artist": "KK & Pritam",
-      "album": "Jannat (Original Motion Picture Soundtrack)",
-      "provider": "apple_music",
-      "played_at": "2026-12-29T05:15:08.907Z"
     },
     {
       "title": "Not Guilty",
