@@ -1,16 +1,23 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-29T10:35:12.843Z",
+  "last_updated": "2026-12-29T10:42:49.985Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "My Dil Goes Mmmm",
-    "artist": "Vishal & Shekhar, Gayatri Iyer & Shaan",
-    "album": "Salaam Namaste (Original Motion Picture Soundtrack)",
+    "title": "Ambarsariya",
+    "artist": "Sona Mohapatra",
+    "album": "Fukrey (Original Motion Picture Soundtrack)",
     "is_playing": true,
-    "started_at": "2026-12-29T10:35:02.527Z",
-    "duration_ms": 452832
+    "started_at": "2026-12-29T10:42:28.204Z",
+    "duration_ms": 248182
   },
   "recently_played": [
+    {
+      "title": "Ambarsariya",
+      "artist": "Sona Mohapatra",
+      "album": "Fukrey (Original Motion Picture Soundtrack)",
+      "provider": "apple_music",
+      "played_at": "2026-12-29T10:42:28.204Z"
+    },
     {
       "title": "My Dil Goes Mmmm",
       "artist": "Vishal & Shekhar, Gayatri Iyer & Shaan",
@@ -73,13 +80,6 @@
       "album": "King of Romance - Dilip Kumar",
       "provider": "apple_music",
       "played_at": "2026-12-29T09:56:30.740Z"
-    },
-    {
-      "title": "Zoobi Doobi",
-      "artist": "Sonu Nigam & Shreya Ghoshal",
-      "album": "3 Idiots (Original Motion Picture Soundtrack)",
-      "provider": "apple_music",
-      "played_at": "2026-12-29T09:52:27.476Z"
     }
   ]
 }
