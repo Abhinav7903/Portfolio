@@ -1,16 +1,23 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-29T10:29:16.752Z",
+  "last_updated": "2026-12-29T10:35:12.843Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "Falak Tak",
-    "artist": "Vishal & Shekhar, Mahalakshmi Iyer & Udit Narayan",
-    "album": "Tashan (Original Motion Picture Soundtrack)",
+    "title": "My Dil Goes Mmmm",
+    "artist": "Vishal & Shekhar, Gayatri Iyer & Shaan",
+    "album": "Salaam Namaste (Original Motion Picture Soundtrack)",
     "is_playing": true,
-    "started_at": "2026-12-29T10:29:16.378Z",
-    "duration_ms": 356179
+    "started_at": "2026-12-29T10:35:02.527Z",
+    "duration_ms": 452832
   },
   "recently_played": [
+    {
+      "title": "My Dil Goes Mmmm",
+      "artist": "Vishal & Shekhar, Gayatri Iyer & Shaan",
+      "album": "Salaam Namaste (Original Motion Picture Soundtrack)",
+      "provider": "apple_music",
+      "played_at": "2026-12-29T10:35:02.527Z"
+    },
     {
       "title": "Falak Tak",
       "artist": "Vishal & Shekhar, Mahalakshmi Iyer & Udit Narayan",
@@ -73,13 +80,6 @@
       "album": "3 Idiots (Original Motion Picture Soundtrack)",
       "provider": "apple_music",
       "played_at": "2026-12-29T09:52:27.476Z"
-    },
-    {
-      "title": "Mausam Hai Bada Qatil",
-      "artist": "Sonu Nigam",
-      "album": "Chup Chup Ke (Original Motion Picture Soundtrack)",
-      "provider": "apple_music",
-      "played_at": "2026-12-29T09:48:14.412Z"
     }
   ]
 }
