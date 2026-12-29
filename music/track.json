@@ -1,7 +1,15 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-29T16:12:42.798Z",
+  "last_updated": "2026-12-29T18:29:02.110Z",
   "provider": "apple_music",
+  "currently_playing": {
+    "title": "Ambarsariya",
+    "artist": "Sona Mohapatra",
+    "album": "Fukrey (Original Motion Picture Soundtrack)",
+    "is_playing": false,
+    "started_at": "2026-12-29T18:29:01.866Z",
+    "duration_ms": 248182
+  },
   "recently_played": [
     {
       "title": "Ambarsariya",
