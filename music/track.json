@@ -1,16 +1,23 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-29T10:14:06.423Z",
+  "last_updated": "2026-12-29T10:20:21.965Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "Mitwa",
-    "artist": "Caralisa Monteiro, Shafqat Amanat Ali, Shankar Mahadevan & Shankar Ehsaan Loy",
-    "album": "Kabhi Alvida Naa Kehna (Original Motion Picture Soundtrack)",
+    "title": "Tera Deedar Hua",
+    "artist": "Rahat Fateh Ali Khan, Pritam & Anupam Amod",
+    "album": "Jannat 2 (Original Motion Picture Soundtrack)",
     "is_playing": true,
-    "started_at": "2026-12-29T10:14:06.117Z",
-    "duration_ms": 382973
+    "started_at": "2026-12-29T10:20:21.435Z",
+    "duration_ms": 347573
   },
   "recently_played": [
+    {
+      "title": "Tera Deedar Hua",
+      "artist": "Rahat Fateh Ali Khan, Pritam & Anupam Amod",
+      "album": "Jannat 2 (Original Motion Picture Soundtrack)",
+      "provider": "apple_music",
+      "played_at": "2026-12-29T10:20:21.435Z"
+    },
     {
       "title": "Mitwa",
       "artist": "Caralisa Monteiro, Shafqat Amanat Ali, Shankar Mahadevan & Shankar Ehsaan Loy",
@@ -73,13 +80,6 @@
       "album": "Billu (Original Motion Picture Soundtrack)",
       "provider": "apple_music",
       "played_at": "2026-12-29T08:37:48.000Z"
-    },
-    {
-      "title": "Rishte Naate",
-      "artist": "Rahat Fateh Ali Khan & Suzanne Demello",
-      "album": "De Dana Dan (Original Motion Picture Soundtrack)",
-      "provider": "apple_music",
-      "played_at": "2026-12-29T08:28:26.795Z"
     }
   ]
 }
