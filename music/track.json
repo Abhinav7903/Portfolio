@@ -1,16 +1,23 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-29T10:20:21.965Z",
+  "last_updated": "2026-12-29T10:26:01.456Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "Tera Deedar Hua",
-    "artist": "Rahat Fateh Ali Khan, Pritam & Anupam Amod",
-    "album": "Jannat 2 (Original Motion Picture Soundtrack)",
+    "title": "Mann Mera",
+    "artist": "Gajendra Verma",
+    "album": "Table No. 21 (Original Motion Picture Soundtrack) - EP",
     "is_playing": true,
-    "started_at": "2026-12-29T10:20:21.435Z",
-    "duration_ms": 347573
+    "started_at": "2026-12-29T10:26:01.181Z",
+    "duration_ms": 200119
   },
   "recently_played": [
+    {
+      "title": "Mann Mera",
+      "artist": "Gajendra Verma",
+      "album": "Table No. 21 (Original Motion Picture Soundtrack) - EP",
+      "provider": "apple_music",
+      "played_at": "2026-12-29T10:26:01.181Z"
+    },
     {
       "title": "Tera Deedar Hua",
       "artist": "Rahat Fateh Ali Khan, Pritam & Anupam Amod",
@@ -73,13 +80,6 @@
       "album": "Kal Ho Naa Ho (Original Motion Picture Soundtrack)",
       "provider": "apple_music",
       "played_at": "2026-12-29T09:43:52.235Z"
-    },
-    {
-      "title": "Khudaya Khair",
-      "artist": "Pritam, Soham, Akriti Kakkar & Monali",
-      "album": "Billu (Original Motion Picture Soundtrack)",
-      "provider": "apple_music",
-      "played_at": "2026-12-29T08:37:48.000Z"
     }
   ]
 }
