@@ -1,16 +1,30 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-29T09:48:14.672Z",
+  "last_updated": "2026-12-29T09:56:30.849Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "Mausam Hai Bada Qatil",
-    "artist": "Sonu Nigam",
-    "album": "Chup Chup Ke (Original Motion Picture Soundtrack)",
+    "title": "Uden Jab Jab Zulfen Teri (From \"Naya Daur\")",
+    "artist": "Mohd. Rafi & Asha Bhosle",
+    "album": "King of Romance - Dilip Kumar",
     "is_playing": true,
-    "started_at": "2026-12-29T09:48:14.412Z",
-    "duration_ms": 261626
+    "started_at": "2026-12-29T09:56:30.740Z",
+    "duration_ms": 295926
   },
   "recently_played": [
+    {
+      "title": "Uden Jab Jab Zulfen Teri (From \"Naya Daur\")",
+      "artist": "Mohd. Rafi & Asha Bhosle",
+      "album": "King of Romance - Dilip Kumar",
+      "provider": "apple_music",
+      "played_at": "2026-12-29T09:56:30.740Z"
+    },
+    {
+      "title": "Zoobi Doobi",
+      "artist": "Sonu Nigam & Shreya Ghoshal",
+      "album": "3 Idiots (Original Motion Picture Soundtrack)",
+      "provider": "apple_music",
+      "played_at": "2026-12-29T09:52:27.476Z"
+    },
     {
       "title": "Mausam Hai Bada Qatil",
       "artist": "Sonu Nigam",
@@ -66,20 +80,6 @@
       "album": "Rehnaa Hai Terre Dil Mein (Original Motion Picture Soundtrack)",
       "provider": "apple_music",
       "played_at": "2026-12-29T08:06:18.539Z"
-    },
-    {
-      "title": "Teri Yaadon Mein",
-      "artist": "KK & Shreya Ghoshal",
-      "album": "The Killer (Original Motion Picture Soundtrack)",
-      "provider": "apple_music",
-      "played_at": "2026-12-29T08:01:38.741Z"
-    },
-    {
-      "title": "Tere Naina",
-      "artist": "Shankar Ehsaan Loy & Shafqat Amanat Ali",
-      "album": "My Name Is Khan (Original Motion Picture Soundtrack) - EP",
-      "provider": "apple_music",
-      "played_at": "2026-12-29T08:01:35.884Z"
     }
   ]
 }
