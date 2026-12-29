@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-29T08:49:57.232Z",
+  "last_updated": "2026-12-29T09:31:45.830Z",
   "provider": "apple_music",
   "currently_playing": {
     "title": "Pretty Woman",
     "artist": "Shankar Ehsaan Loy, Shankar Mahadevan & Ravi 'Rags' Khote",
     "album": "Kal Ho Naa Ho (Original Motion Picture Soundtrack)",
     "is_playing": false,
-    "started_at": "2026-12-29T08:49:55.238Z",
+    "started_at": "2026-12-29T09:31:43.130Z",
     "duration_ms": 353879
   },
   "recently_played": [
