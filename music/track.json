@@ -1,17 +1,25 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-29T04:18:28.730Z",
+  "last_updated": "2026-12-29T04:21:52.420Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "Hai Mera Dil",
-    "artist": "Alfaaz",
-    "album": "Alfaaz",
-    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/4d/30/6e/4d306ecf-39d2-f00e-93fb-e69468f80aa2/8902633266735.jpg/512x512bb.jpg",
+    "title": "Jale 2",
+    "artist": "Shiva Choudhary & Sapna Choudhary",
+    "album": "Jale 2 - Single",
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/4e/54/31/4e5431e7-ca2b-351d-7adc-584182959805/197338205259.png/512x512bb.jpg",
     "is_playing": true,
-    "started_at": "2026-12-29T04:18:18.487Z",
-    "duration_ms": 209893
+    "started_at": "2026-12-29T04:21:42.190Z",
+    "duration_ms": 159359
   },
   "recently_played": [
+    {
+      "title": "Jale 2",
+      "artist": "Shiva Choudhary & Sapna Choudhary",
+      "album": "Jale 2 - Single",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/4e/54/31/4e5431e7-ca2b-351d-7adc-584182959805/197338205259.png/512x512bb.jpg",
+      "provider": "apple_music",
+      "played_at": "2026-12-29T04:21:42.190Z"
+    },
     {
       "title": "Hai Mera Dil",
       "artist": "Alfaaz",
@@ -80,14 +88,6 @@
       "album": "Jhoom",
       "provider": "apple_music",
       "played_at": "2026-12-29T03:48:32.352Z"
-    },
-    {
-      "title": "Jhalak Dikhlaja",
-      "artist": "Himesh Reshammiya",
-      "album": "Aksar (Original Motion Picture Soundtrack)",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music18/v4/0b/17/91/0b179147-e6d9-060d-c071-6b88718ce4b7/8902894600644_cover.jpg/512x512bb.jpg",
-      "provider": "apple_music",
-      "played_at": "2026-12-29T03:43:20.015Z"
     }
   ]
 }
