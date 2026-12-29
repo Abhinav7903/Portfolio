@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-29T05:13:58.702Z",
+  "last_updated": "2026-12-29T05:15:21.014Z",
   "provider": "apple_music",
   "currently_playing": {
     "title": "Haan Tu Hain",
     "artist": "KK & Pritam",
     "album": "Jannat (Original Motion Picture Soundtrack)",
-    "is_playing": false,
-    "started_at": "2026-12-29T05:13:48.313Z",
+    "is_playing": true,
+    "started_at": "2026-12-29T05:15:08.867Z",
     "duration_ms": 324879
   },
   "recently_played": [
@@ -16,7 +16,7 @@
       "artist": "KK & Pritam",
       "album": "Jannat (Original Motion Picture Soundtrack)",
       "provider": "apple_music",
-      "played_at": "2026-12-29T05:11:35.927Z"
+      "played_at": "2026-12-29T05:15:08.907Z"
     },
     {
       "title": "Zara Sa",
