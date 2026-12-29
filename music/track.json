@@ -1,16 +1,23 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-29T10:09:03.713Z",
+  "last_updated": "2026-12-29T10:14:06.423Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "Woh Ladki Hai Kahan",
-    "artist": "Shaan & Kavita Subrahmanyam",
-    "album": "Dil Chahta Hai (Original Motion Picture Soundtrack)",
+    "title": "Mitwa",
+    "artist": "Caralisa Monteiro, Shafqat Amanat Ali, Shankar Mahadevan & Shankar Ehsaan Loy",
+    "album": "Kabhi Alvida Naa Kehna (Original Motion Picture Soundtrack)",
     "is_playing": true,
-    "started_at": "2026-12-29T10:09:03.336Z",
-    "duration_ms": 306133
+    "started_at": "2026-12-29T10:14:06.117Z",
+    "duration_ms": 382973
   },
   "recently_played": [
+    {
+      "title": "Mitwa",
+      "artist": "Caralisa Monteiro, Shafqat Amanat Ali, Shankar Mahadevan & Shankar Ehsaan Loy",
+      "album": "Kabhi Alvida Naa Kehna (Original Motion Picture Soundtrack)",
+      "provider": "apple_music",
+      "played_at": "2026-12-29T10:14:06.117Z"
+    },
     {
       "title": "Woh Ladki Hai Kahan",
       "artist": "Shaan & Kavita Subrahmanyam",
@@ -73,13 +80,6 @@
       "album": "De Dana Dan (Original Motion Picture Soundtrack)",
       "provider": "apple_music",
       "played_at": "2026-12-29T08:28:26.795Z"
-    },
-    {
-      "title": "Tera Hone Laga Hoon",
-      "artist": "Atif Aslam, Alisha Chinai & Pritam",
-      "album": "Ajab Prem Ki Ghazab Kahani (Original Motion Picture Soundtrack)",
-      "provider": "apple_music",
-      "played_at": "2026-12-29T08:23:20.237Z"
     }
   ]
 }
