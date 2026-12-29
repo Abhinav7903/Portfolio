@@ -1,16 +1,23 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-29T07:04:24.235Z",
+  "last_updated": "2026-12-29T07:10:45.271Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "Labon Ko",
+    "title": "Dil Ibaadat",
     "artist": "Pritam & KK",
-    "album": "Bhool Bhulaiyaa (Original Motion Picture Soundtrack)",
+    "album": "Musical Duo - KK and Pritam",
     "is_playing": true,
-    "started_at": "2026-12-29T07:04:13.711Z",
-    "duration_ms": 341027
+    "started_at": "2026-12-29T07:10:34.747Z",
+    "duration_ms": 329386
   },
   "recently_played": [
+    {
+      "title": "Dil Ibaadat",
+      "artist": "Pritam & KK",
+      "album": "Musical Duo - KK and Pritam",
+      "provider": "apple_music",
+      "played_at": "2026-12-29T07:10:34.747Z"
+    },
     {
       "title": "Labon Ko",
       "artist": "Pritam & KK",
@@ -74,14 +81,6 @@
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/9c/76/a6/9c76a6bf-abad-1533-861d-dadeee062600/26UMGIM00128.rgb.jpg/512x512bb.jpg",
       "provider": "apple_music",
       "played_at": "2026-12-29T04:27:50.411Z"
-    },
-    {
-      "title": "Ashke",
-      "artist": "Karan Aujla & MXRCI",
-      "album": "AUJLA SZN 1 - EP",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f7/6d/78/f76d78c5-cc9c-f2d6-8603-ba690eaa5c7d/5064089826918_cover.jpg/512x512bb.jpg",
-      "provider": "apple_music",
-      "played_at": "2026-12-29T04:24:15.223Z"
     }
   ]
 }
