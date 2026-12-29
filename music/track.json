@@ -1,16 +1,23 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-29T07:33:05.619Z",
+  "last_updated": "2026-12-29T07:37:46.674Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "Tere Sang Yaara",
-    "artist": "Atif Aslam",
-    "album": "Rustom (Original Motion Picture Soundtrack)",
+    "title": "Aadat (From \"Kalyug\")",
+    "artist": "Atif Aslam, Jal & Mithun Sharma",
+    "album": "Kalyug (Original Motion Picture Soundtrack)",
     "is_playing": true,
-    "started_at": "2026-12-29T07:32:55.329Z",
-    "duration_ms": 286380
+    "started_at": "2026-12-29T07:37:36.372Z",
+    "duration_ms": 333740
   },
   "recently_played": [
+    {
+      "title": "Aadat (From \"Kalyug\")",
+      "artist": "Atif Aslam, Jal & Mithun Sharma",
+      "album": "Kalyug (Original Motion Picture Soundtrack)",
+      "provider": "apple_music",
+      "played_at": "2026-12-29T07:37:36.372Z"
+    },
     {
       "title": "Tere Sang Yaara",
       "artist": "Atif Aslam",
@@ -73,13 +80,6 @@
       "album": "Rehnaa Hai Terre Dil Mein (Original Motion Picture Soundtrack)",
       "provider": "apple_music",
       "played_at": "2026-12-29T06:48:21.813Z"
-    },
-    {
-      "title": "Sajde",
-      "artist": "Pritam, KK & Sunidhi Chauhan",
-      "album": "Khatta Meetha (Original Motion Picture Soundtrack)",
-      "provider": "apple_music",
-      "played_at": "2026-12-29T06:43:23.674Z"
     }
   ]
 }
