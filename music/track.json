@@ -1,17 +1,23 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-29T03:43:30.240Z",
+  "last_updated": "2026-12-29T03:48:42.644Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "Jhalak Dikhlaja",
-    "artist": "Himesh Reshammiya",
-    "album": "Aksar (Original Motion Picture Soundtrack)",
-    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music18/v4/0b/17/91/0b179147-e6d9-060d-c071-6b88718ce4b7/8902894600644_cover.jpg/512x512bb.jpg",
+    "title": "Jhoom (R&B Mix)",
+    "artist": "Ali Zafar",
+    "album": "Jhoom",
     "is_playing": true,
-    "started_at": "2026-12-29T03:43:20.015Z",
-    "duration_ms": 317607
+    "started_at": "2026-12-29T03:48:32.352Z",
+    "duration_ms": 298986
   },
   "recently_played": [
+    {
+      "title": "Jhoom (R&B Mix)",
+      "artist": "Ali Zafar",
+      "album": "Jhoom",
+      "provider": "apple_music",
+      "played_at": "2026-12-29T03:48:32.352Z"
+    },
     {
       "title": "Jhalak Dikhlaja",
       "artist": "Himesh Reshammiya",
@@ -82,14 +88,6 @@
       "album": "Hanuman Ansh (Original Motion Picture Soundtrack)",
       "provider": "apple_music",
       "played_at": "2026-12-29T03:17:07.280Z"
-    },
-    {
-      "title": "Good Luck Charm",
-      "artist": "KS Makhan",
-      "album": "Good Luck Charm",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/a1/b1/48/a1b148fa-eb4f-9400-c37a-df08524d9273/mzi.nrmdfxvt.tif/512x512bb.jpg",
-      "provider": "apple_music",
-      "played_at": "2026-12-29T03:12:39.693Z"
     }
   ]
 }
