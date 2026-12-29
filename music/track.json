@@ -1,16 +1,23 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-29T06:28:26.930Z",
+  "last_updated": "2026-12-29T06:28:49.463Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "Sajde",
-    "artist": "Pritam, KK & Sunidhi Chauhan",
-    "album": "Khatta Meetha (Original Motion Picture Soundtrack)",
-    "is_playing": false,
-    "started_at": "2026-12-29T06:28:12.526Z",
-    "duration_ms": 305583
+    "title": "Kya Mujhe Pyaar Hai",
+    "artist": "Pritam & KK",
+    "album": "Woh Lamhe (Original Motion Picture Soundtrack)",
+    "is_playing": true,
+    "started_at": "2026-12-29T06:28:38.683Z",
+    "duration_ms": 266653
   },
   "recently_played": [
+    {
+      "title": "Kya Mujhe Pyaar Hai",
+      "artist": "Pritam & KK",
+      "album": "Woh Lamhe (Original Motion Picture Soundtrack)",
+      "provider": "apple_music",
+      "played_at": "2026-12-29T06:28:38.683Z"
+    },
     {
       "title": "Sajde",
       "artist": "Pritam, KK & Sunidhi Chauhan",
@@ -31,13 +38,6 @@
       "album": "Jannat (Original Motion Picture Soundtrack)",
       "provider": "apple_music",
       "played_at": "2026-12-29T04:34:13.801Z"
-    },
-    {
-      "title": "Kya Mujhe Pyaar Hai",
-      "artist": "Pritam & KK",
-      "album": "Woh Lamhe (Original Motion Picture Soundtrack)",
-      "provider": "apple_music",
-      "played_at": "2026-12-29T04:29:57.230Z"
     },
     {
       "title": "Not Guilty",
