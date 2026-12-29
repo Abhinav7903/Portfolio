@@ -1,17 +1,25 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-29T03:34:29.763Z",
+  "last_updated": "2026-12-29T03:37:02.906Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "Jale 2",
-    "artist": "Shiva Choudhary & Sapna Choudhary",
-    "album": "Jale 2 - Single",
-    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/4e/54/31/4e5431e7-ca2b-351d-7adc-584182959805/197338205259.png/512x512bb.jpg",
+    "title": "Ashke",
+    "artist": "Karan Aujla & MXRCI",
+    "album": "AUJLA SZN 1 - EP",
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f7/6d/78/f76d78c5-cc9c-f2d6-8603-ba690eaa5c7d/5064089826918_cover.jpg/512x512bb.jpg",
     "is_playing": true,
-    "started_at": "2026-12-29T03:34:19.491Z",
-    "duration_ms": 159407
+    "started_at": "2026-12-29T03:36:52.655Z",
+    "duration_ms": 217669
   },
   "recently_played": [
+    {
+      "title": "Ashke",
+      "artist": "Karan Aujla & MXRCI",
+      "album": "AUJLA SZN 1 - EP",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f7/6d/78/f76d78c5-cc9c-f2d6-8603-ba690eaa5c7d/5064089826918_cover.jpg/512x512bb.jpg",
+      "provider": "apple_music",
+      "played_at": "2026-12-29T03:36:52.655Z"
+    },
     {
       "title": "Jale 2",
       "artist": "Shiva Choudhary & Sapna Choudhary",
@@ -82,14 +90,6 @@
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/9c/76/a6/9c76a6bf-abad-1533-861d-dadeee062600/26UMGIM00128.rgb.jpg/512x512bb.jpg",
       "provider": "apple_music",
       "played_at": "2026-12-29T03:00:52.635Z"
-    },
-    {
-      "title": "Hoshwalon Ko Khabar Kya",
-      "artist": "Jagjit Singh",
-      "album": "Sarfarosh (Original Motion Picture Soundtrack)",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/02/79/bf/0279bf29-5473-7874-cfc8-f5441dd6b79a/8901854011223.jpg/512x512bb.jpg",
-      "provider": "apple_music",
-      "played_at": "2026-12-27T15:32:35.577Z"
     }
   ]
 }
