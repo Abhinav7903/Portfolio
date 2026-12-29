@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-29T06:00:15.999Z",
+  "last_updated": "2026-12-29T06:28:26.930Z",
   "provider": "apple_music",
   "currently_playing": {
     "title": "Sajde",
     "artist": "Pritam, KK & Sunidhi Chauhan",
     "album": "Khatta Meetha (Original Motion Picture Soundtrack)",
     "is_playing": false,
-    "started_at": "2026-12-29T06:00:05.327Z",
+    "started_at": "2026-12-29T06:28:12.526Z",
     "duration_ms": 305583
   },
   "recently_played": [
@@ -16,7 +16,7 @@
       "artist": "Pritam, KK & Sunidhi Chauhan",
       "album": "Khatta Meetha (Original Motion Picture Soundtrack)",
       "provider": "apple_music",
-      "played_at": "2026-12-29T05:17:51.226Z"
+      "played_at": "2026-12-29T06:28:12.866Z"
     },
     {
       "title": "Haan Tu Hain",
