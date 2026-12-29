@@ -1,17 +1,25 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-29T04:24:25.482Z",
+  "last_updated": "2026-12-29T04:28:00.620Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "Ashke",
-    "artist": "Karan Aujla & MXRCI",
-    "album": "AUJLA SZN 1 - EP",
-    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f7/6d/78/f76d78c5-cc9c-f2d6-8603-ba690eaa5c7d/5064089826918_cover.jpg/512x512bb.jpg",
+    "title": "Not Guilty",
+    "artist": "Dhanda Nyoliwala",
+    "album": "Not Guilty - Single",
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/9c/76/a6/9c76a6bf-abad-1533-861d-dadeee062600/26UMGIM00128.rgb.jpg/512x512bb.jpg",
     "is_playing": true,
-    "started_at": "2026-12-29T04:24:15.223Z",
-    "duration_ms": 217625
+    "started_at": "2026-12-29T04:27:50.411Z",
+    "duration_ms": 175813
   },
   "recently_played": [
+    {
+      "title": "Not Guilty",
+      "artist": "Dhanda Nyoliwala",
+      "album": "Not Guilty - Single",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/9c/76/a6/9c76a6bf-abad-1533-861d-dadeee062600/26UMGIM00128.rgb.jpg/512x512bb.jpg",
+      "provider": "apple_music",
+      "played_at": "2026-12-29T04:27:50.411Z"
+    },
     {
       "title": "Ashke",
       "artist": "Karan Aujla & MXRCI",
@@ -82,13 +90,6 @@
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/47/20/98/472098ba-3557-4af7-42c2-55df4e874fe6/8902633457058.jpg/512x512bb.jpg",
       "provider": "apple_music",
       "played_at": "2026-12-29T03:57:50.942Z"
-    },
-    {
-      "title": "Shankar Teri Jata Me (Bhajan) [Live]",
-      "artist": "Pujya Rajan Ji Official",
-      "album": "Shankar Teri Jata Me (Bhajan) [Live] - Single",
-      "provider": "apple_music",
-      "played_at": "2026-12-29T03:53:20.501Z"
     }
   ]
 }
