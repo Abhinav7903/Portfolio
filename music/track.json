@@ -1,16 +1,23 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-29T06:28:49.463Z",
+  "last_updated": "2026-12-29T06:33:53.884Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "Kya Mujhe Pyaar Hai",
-    "artist": "Pritam & KK",
-    "album": "Woh Lamhe (Original Motion Picture Soundtrack)",
+    "title": "Zara Sa",
+    "artist": "KK & Pritam",
+    "album": "Jannat (Original Motion Picture Soundtrack)",
     "is_playing": true,
-    "started_at": "2026-12-29T06:28:38.683Z",
-    "duration_ms": 266653
+    "started_at": "2026-12-29T06:33:43.577Z",
+    "duration_ms": 303679
   },
   "recently_played": [
+    {
+      "title": "Zara Sa",
+      "artist": "KK & Pritam",
+      "album": "Jannat (Original Motion Picture Soundtrack)",
+      "provider": "apple_music",
+      "played_at": "2026-12-29T06:33:43.577Z"
+    },
     {
       "title": "Kya Mujhe Pyaar Hai",
       "artist": "Pritam & KK",
@@ -31,13 +38,6 @@
       "album": "Jannat (Original Motion Picture Soundtrack)",
       "provider": "apple_music",
       "played_at": "2026-12-29T05:15:08.907Z"
-    },
-    {
-      "title": "Zara Sa",
-      "artist": "KK & Pritam",
-      "album": "Jannat (Original Motion Picture Soundtrack)",
-      "provider": "apple_music",
-      "played_at": "2026-12-29T04:34:13.801Z"
     },
     {
       "title": "Not Guilty",
