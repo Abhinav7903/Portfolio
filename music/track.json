@@ -1,16 +1,23 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-29T07:10:45.271Z",
+  "last_updated": "2026-12-29T07:16:06.408Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "Dil Ibaadat",
-    "artist": "Pritam & KK",
-    "album": "Musical Duo - KK and Pritam",
+    "title": "Tu Hi Haqeeqat (From \"Tum Mile\")",
+    "artist": "Pritam, Javed Ali, Irshan Ashraf & Shadab",
+    "album": "Pritam (All Time Hits)",
     "is_playing": true,
-    "started_at": "2026-12-29T07:10:34.747Z",
-    "duration_ms": 329386
+    "started_at": "2026-12-29T07:15:55.561Z",
+    "duration_ms": 302026
   },
   "recently_played": [
+    {
+      "title": "Tu Hi Haqeeqat (From \"Tum Mile\")",
+      "artist": "Pritam, Javed Ali, Irshan Ashraf & Shadab",
+      "album": "Pritam (All Time Hits)",
+      "provider": "apple_music",
+      "played_at": "2026-12-29T07:15:55.561Z"
+    },
     {
       "title": "Dil Ibaadat",
       "artist": "Pritam & KK",
@@ -73,14 +80,6 @@
       "album": "Woh Lamhe (Original Motion Picture Soundtrack)",
       "provider": "apple_music",
       "played_at": "2026-12-29T06:28:38.683Z"
-    },
-    {
-      "title": "Not Guilty",
-      "artist": "Dhanda Nyoliwala",
-      "album": "Not Guilty - Single",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/9c/76/a6/9c76a6bf-abad-1533-861d-dadeee062600/26UMGIM00128.rgb.jpg/512x512bb.jpg",
-      "provider": "apple_music",
-      "played_at": "2026-12-29T04:27:50.411Z"
     }
   ]
 }
