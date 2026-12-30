@@ -1,14 +1,36 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-30T02:45:33.683Z",
+  "last_updated": "2026-12-30T06:27:22.656Z",
   "provider": "apple_music",
+  "currently_playing": {
+    "title": "Zara Sa",
+    "artist": "KK & Pritam",
+    "album": "Jannat (Original Motion Picture Soundtrack)",
+    "is_playing": true,
+    "started_at": "2026-12-30T06:27:22.299Z",
+    "duration_ms": 303679
+  },
   "recently_played": [
+    {
+      "title": "Zara Sa",
+      "artist": "KK & Pritam",
+      "album": "Jannat (Original Motion Picture Soundtrack)",
+      "provider": "apple_music",
+      "played_at": "2026-12-30T06:27:22.299Z"
+    },
+    {
+      "title": "Kya Mujhe Pyaar Hai",
+      "artist": "Pritam & KK",
+      "album": "Woh Lamhe (Original Motion Picture Soundtrack)",
+      "provider": "apple_music",
+      "played_at": "2026-12-30T06:23:01.921Z"
+    },
     {
       "title": "Ambarsariya",
       "artist": "Sona Mohapatra",
       "album": "Fukrey (Original Motion Picture Soundtrack)",
       "provider": "apple_music",
-      "played_at": "2026-12-29T11:23:03.076Z"
+      "played_at": "2026-12-30T06:23:00.226Z"
     },
     {
       "title": "My Dil Goes Mmmm",
@@ -58,20 +80,6 @@
       "album": "Jaane Tu... Ya Jaane Na (Original Motion Picture Soundtrack)",
       "provider": "apple_music",
       "played_at": "2026-12-29T10:05:30.644Z"
-    },
-    {
-      "title": "Sawaar Loon",
-      "artist": "Monali Thakur & Amit Trivedi",
-      "album": "Lootera (Original Motion Picture Soundtrack)",
-      "provider": "apple_music",
-      "played_at": "2026-12-29T10:01:25.052Z"
-    },
-    {
-      "title": "Uden Jab Jab Zulfen Teri (From \"Naya Daur\")",
-      "artist": "Mohd. Rafi & Asha Bhosle",
-      "album": "King of Romance - Dilip Kumar",
-      "provider": "apple_music",
-      "played_at": "2026-12-29T09:56:30.740Z"
     }
   ]
 }
