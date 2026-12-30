@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-30T15:05:07.016Z",
+  "last_updated": "2026-12-30T17:10:45.854Z",
   "provider": "apple_music",
   "currently_playing": {
     "title": "Zara Sa",
     "artist": "KK & Pritam",
     "album": "Jannat (Original Motion Picture Soundtrack)",
     "is_playing": false,
-    "started_at": "2026-12-30T15:04:56.379Z",
+    "started_at": "2026-12-30T17:10:34.226Z",
     "duration_ms": 303679
   },
   "recently_played": [
