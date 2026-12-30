@@ -1,7 +1,15 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-30T18:08:46.254Z",
+  "last_updated": "2026-12-30T19:38:31.644Z",
   "provider": "apple_music",
+  "currently_playing": {
+    "title": "Haan Tu Hain",
+    "artist": "KK & Pritam",
+    "album": "Jannat (Original Motion Picture Soundtrack)",
+    "is_playing": false,
+    "started_at": "2026-12-30T19:38:21.150Z",
+    "duration_ms": 324879
+  },
   "recently_played": [
     {
       "title": "Haan Tu Hain",
