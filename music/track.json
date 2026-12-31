@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-31T13:37:33.491Z",
+  "last_updated": "2026-12-31T13:41:44.328Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "Ambarsariya",
-    "artist": "Sona Mohapatra",
-    "album": "Fukrey (Original Motion Picture Soundtrack)",
-    "is_playing": true,
-    "started_at": "2026-12-31T13:37:22.956Z",
-    "duration_ms": 248182
+    "title": "Tumhi Dekho Naa",
+    "artist": "Alka Yagnik, Shankar Ehsaan Loy & Sonu Nigam",
+    "album": "Kabhi Alvida Naa Kehna (Original Motion Picture Soundtrack)",
+    "is_playing": false,
+    "started_at": "2026-12-31T13:41:34.034Z",
+    "duration_ms": 347453
   },
   "recently_played": [
     {
