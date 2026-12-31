@@ -1,16 +1,30 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-31T13:09:59.424Z",
+  "last_updated": "2026-12-31T13:20:13.573Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "Tera Deedar Hua",
-    "artist": "Rahat Fateh Ali Khan, Pritam & Anupam Amod",
-    "album": "Jannat 2 (Original Motion Picture Soundtrack)",
+    "title": "Falak Tak",
+    "artist": "Vishal & Shekhar, Mahalakshmi Iyer & Udit Narayan",
+    "album": "Tashan (Original Motion Picture Soundtrack)",
     "is_playing": true,
-    "started_at": "2026-12-31T13:09:59.061Z",
-    "duration_ms": 347573
+    "started_at": "2026-12-31T13:20:13.226Z",
+    "duration_ms": 356179
   },
   "recently_played": [
+    {
+      "title": "Falak Tak",
+      "artist": "Vishal & Shekhar, Mahalakshmi Iyer & Udit Narayan",
+      "album": "Tashan (Original Motion Picture Soundtrack)",
+      "provider": "apple_music",
+      "played_at": "2026-12-31T13:20:13.226Z"
+    },
+    {
+      "title": "Mann Mera",
+      "artist": "Gajendra Verma",
+      "album": "Table No. 21 (Original Motion Picture Soundtrack) - EP",
+      "provider": "apple_music",
+      "played_at": "2026-12-31T13:16:57.766Z"
+    },
     {
       "title": "Tera Deedar Hua",
       "artist": "Rahat Fateh Ali Khan, Pritam & Anupam Amod",
@@ -66,20 +80,6 @@
       "album": "Chup Chup Ke (Original Motion Picture Soundtrack)",
       "provider": "apple_music",
       "played_at": "2026-12-31T12:36:44.388Z"
-    },
-    {
-      "title": "Pretty Woman",
-      "artist": "Shankar Ehsaan Loy, Shankar Mahadevan & Ravi 'Rags' Khote",
-      "album": "Kal Ho Naa Ho (Original Motion Picture Soundtrack)",
-      "provider": "apple_music",
-      "played_at": "2026-12-31T12:30:56.173Z"
-    },
-    {
-      "title": "Khudaya Khair",
-      "artist": "Pritam, Soham, Akriti Kakkar & Monali",
-      "album": "Billu (Original Motion Picture Soundtrack)",
-      "provider": "apple_music",
-      "played_at": "2026-12-31T12:26:20.746Z"
     }
   ]
 }
