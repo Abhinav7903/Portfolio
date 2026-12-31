@@ -1,16 +1,23 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-31T13:52:16.498Z",
+  "last_updated": "2026-12-31T13:52:22.056Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "Choo Lo",
-    "artist": "The Local Train",
-    "album": "Aalas Ka Pedh",
+    "title": "Kya Mujhe Pyaar Hai",
+    "artist": "Pritam & KK",
+    "album": "Woh Lamhe (Original Motion Picture Soundtrack)",
     "is_playing": true,
-    "started_at": "2026-12-31T13:48:29.035Z",
-    "duration_ms": 233630
+    "started_at": "2026-12-31T13:52:18.386Z",
+    "duration_ms": 266653
   },
   "recently_played": [
+    {
+      "title": "Kya Mujhe Pyaar Hai",
+      "artist": "Pritam & KK",
+      "album": "Woh Lamhe (Original Motion Picture Soundtrack)",
+      "provider": "apple_music",
+      "played_at": "2026-12-31T13:52:18.386Z"
+    },
     {
       "title": "Choo Lo",
       "artist": "The Local Train",
@@ -73,13 +80,6 @@
       "album": "Kabhi Alvida Naa Kehna (Original Motion Picture Soundtrack)",
       "provider": "apple_music",
       "played_at": "2026-12-31T13:03:43.579Z"
-    },
-    {
-      "title": "Woh Ladki Hai Kahan",
-      "artist": "Shaan & Kavita Subrahmanyam",
-      "album": "Dil Chahta Hai (Original Motion Picture Soundtrack)",
-      "provider": "apple_music",
-      "played_at": "2026-12-31T12:58:41.807Z"
     }
   ]
 }
