@@ -1,16 +1,23 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-31T13:48:11.641Z",
+  "last_updated": "2026-12-31T13:52:16.498Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "Nahin Maloom",
-    "artist": "Ali Zafar & Fariha Parvaiz",
-    "album": "Total Siyapaa (Original Motion Picture Soundtrack)",
+    "title": "Choo Lo",
+    "artist": "The Local Train",
+    "album": "Aalas Ka Pedh",
     "is_playing": true,
-    "started_at": "2026-12-31T13:48:01.396Z",
-    "duration_ms": 221446
+    "started_at": "2026-12-31T13:48:29.035Z",
+    "duration_ms": 233630
   },
   "recently_played": [
+    {
+      "title": "Choo Lo",
+      "artist": "The Local Train",
+      "album": "Aalas Ka Pedh",
+      "provider": "apple_music",
+      "played_at": "2026-12-31T13:48:29.035Z"
+    },
     {
       "title": "Nahin Maloom",
       "artist": "Ali Zafar & Fariha Parvaiz",
@@ -73,13 +80,6 @@
       "album": "Dil Chahta Hai (Original Motion Picture Soundtrack)",
       "provider": "apple_music",
       "played_at": "2026-12-31T12:58:41.807Z"
-    },
-    {
-      "title": "Kabhi Kabhi Aditi",
-      "artist": "Rashid Ali",
-      "album": "Jaane Tu... Ya Jaane Na (Original Motion Picture Soundtrack)",
-      "provider": "apple_music",
-      "played_at": "2026-12-31T12:54:44.629Z"
     }
   ]
 }
