@@ -1,16 +1,23 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-31T13:41:49.158Z",
+  "last_updated": "2026-12-31T13:48:11.641Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "Tumhi Dekho Naa",
-    "artist": "Alka Yagnik, Shankar Ehsaan Loy & Sonu Nigam",
-    "album": "Kabhi Alvida Naa Kehna (Original Motion Picture Soundtrack)",
+    "title": "Nahin Maloom",
+    "artist": "Ali Zafar & Fariha Parvaiz",
+    "album": "Total Siyapaa (Original Motion Picture Soundtrack)",
     "is_playing": true,
-    "started_at": "2026-12-31T13:41:34.034Z",
-    "duration_ms": 347453
+    "started_at": "2026-12-31T13:48:01.396Z",
+    "duration_ms": 221446
   },
   "recently_played": [
+    {
+      "title": "Nahin Maloom",
+      "artist": "Ali Zafar & Fariha Parvaiz",
+      "album": "Total Siyapaa (Original Motion Picture Soundtrack)",
+      "provider": "apple_music",
+      "played_at": "2026-12-31T13:48:01.396Z"
+    },
     {
       "title": "Tumhi Dekho Naa",
       "artist": "Alka Yagnik, Shankar Ehsaan Loy & Sonu Nigam",
@@ -73,13 +80,6 @@
       "album": "Jaane Tu... Ya Jaane Na (Original Motion Picture Soundtrack)",
       "provider": "apple_music",
       "played_at": "2026-12-31T12:54:44.629Z"
-    },
-    {
-      "title": "Sawaar Loon",
-      "artist": "Monali Thakur & Amit Trivedi",
-      "album": "Lootera (Original Motion Picture Soundtrack)",
-      "provider": "apple_music",
-      "played_at": "2026-12-31T12:49:57.739Z"
     }
   ]
 }
