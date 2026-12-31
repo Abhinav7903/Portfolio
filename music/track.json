@@ -1,16 +1,23 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-31T03:45:49.233Z",
+  "last_updated": "2026-12-31T03:55:16.820Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "Sajde",
-    "artist": "Pritam, KK & Sunidhi Chauhan",
-    "album": "Khatta Meetha (Original Motion Picture Soundtrack)",
+    "title": "Such Keh Raha Hai",
+    "artist": "KK",
+    "album": "Rehnaa Hai Terre Dil Mein (Original Motion Picture Soundtrack)",
     "is_playing": true,
-    "started_at": "2026-12-31T03:45:38.998Z",
-    "duration_ms": 305583
+    "started_at": "2026-12-31T03:55:06.443Z",
+    "duration_ms": 328879
   },
   "recently_played": [
+    {
+      "title": "Such Keh Raha Hai",
+      "artist": "KK",
+      "album": "Rehnaa Hai Terre Dil Mein (Original Motion Picture Soundtrack)",
+      "provider": "apple_music",
+      "played_at": "2026-12-31T03:55:06.443Z"
+    },
     {
       "title": "Sajde",
       "artist": "Pritam, KK & Sunidhi Chauhan",
@@ -73,13 +80,6 @@
       "album": "Jannat 2 (Original Motion Picture Soundtrack)",
       "provider": "apple_music",
       "played_at": "2026-12-29T10:20:21.435Z"
-    },
-    {
-      "title": "Mitwa",
-      "artist": "Caralisa Monteiro, Shafqat Amanat Ali, Shankar Mahadevan & Shankar Ehsaan Loy",
-      "album": "Kabhi Alvida Naa Kehna (Original Motion Picture Soundtrack)",
-      "provider": "apple_music",
-      "played_at": "2026-12-29T10:14:06.117Z"
     }
   ]
 }
