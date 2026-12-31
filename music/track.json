@@ -1,16 +1,23 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-31T14:08:17.083Z",
+  "last_updated": "2026-12-31T14:13:14.575Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "Zara Sa",
-    "artist": "KK & Pritam",
-    "album": "Jannat (Original Motion Picture Soundtrack)",
+    "title": "Kal Chaudhvin Ki Raat Thi",
+    "artist": "Jagjit Singh",
+    "album": "Duniya Jise Kahte Hain",
     "is_playing": true,
-    "started_at": "2026-12-31T14:08:16.821Z",
-    "duration_ms": 303679
+    "started_at": "2026-12-31T14:13:14.295Z",
+    "duration_ms": 371893
   },
   "recently_played": [
+    {
+      "title": "Kal Chaudhvin Ki Raat Thi",
+      "artist": "Jagjit Singh",
+      "album": "Duniya Jise Kahte Hain",
+      "provider": "apple_music",
+      "played_at": "2026-12-31T14:13:14.295Z"
+    },
     {
       "title": "Zara Sa",
       "artist": "KK & Pritam",
@@ -73,13 +80,6 @@
       "album": "Fukrey (Original Motion Picture Soundtrack)",
       "provider": "apple_music",
       "played_at": "2026-12-31T13:37:22.956Z"
-    },
-    {
-      "title": "My Dil Goes Mmmm",
-      "artist": "Vishal & Shekhar, Gayatri Iyer & Shaan",
-      "album": "Salaam Namaste (Original Motion Picture Soundtrack)",
-      "provider": "apple_music",
-      "played_at": "2026-12-31T13:29:56.941Z"
     }
   ]
 }
