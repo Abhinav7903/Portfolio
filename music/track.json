@@ -1,16 +1,30 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-31T05:51:19.217Z",
+  "last_updated": "2026-12-31T06:02:02.268Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "Dilko Tumse Pyar Hua",
-    "artist": "Roop Kumar Rathod",
-    "album": "Rehnaa Hai Terre Dil Mein (Original Motion Picture Soundtrack)",
+    "title": "Dagabaaz Re",
+    "artist": "Rahat Fateh Ali Khan & Shreya Ghoshal",
+    "album": "Dabangg 2 (Original Motion Picture Soundtrack)",
     "is_playing": true,
-    "started_at": "2026-12-31T05:51:19.056Z",
-    "duration_ms": 331467
+    "started_at": "2026-12-31T06:02:01.929Z",
+    "duration_ms": 287204
   },
   "recently_played": [
+    {
+      "title": "Dagabaaz Re",
+      "artist": "Rahat Fateh Ali Khan & Shreya Ghoshal",
+      "album": "Dabangg 2 (Original Motion Picture Soundtrack)",
+      "provider": "apple_music",
+      "played_at": "2026-12-31T06:02:01.929Z"
+    },
+    {
+      "title": "Bol Na Halke Halke (From \"Jhoom Barabar Jhoom\")",
+      "artist": "Rahat Fateh Ali Khan & Mahalakshmi Iyer",
+      "album": "Hits Penned By Gulzar",
+      "provider": "apple_music",
+      "played_at": "2026-12-31T05:56:57.411Z"
+    },
     {
       "title": "Dilko Tumse Pyar Hua",
       "artist": "Roop Kumar Rathod",
@@ -66,20 +80,6 @@
       "album": "Kalyug (Original Motion Picture Soundtrack)",
       "provider": "apple_music",
       "played_at": "2026-12-31T05:14:53.984Z"
-    },
-    {
-      "title": "Tere Sang Yaara",
-      "artist": "Atif Aslam",
-      "album": "Rustom (Original Motion Picture Soundtrack)",
-      "provider": "apple_music",
-      "played_at": "2026-12-31T05:10:11.486Z"
-    },
-    {
-      "title": "Zaroori Tha",
-      "artist": "Rahat Fateh Ali Khan",
-      "album": "Back 2 Love",
-      "provider": "apple_music",
-      "played_at": "2026-12-31T05:04:30.988Z"
     }
   ]
 }
