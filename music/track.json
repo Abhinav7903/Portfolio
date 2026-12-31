@@ -1,16 +1,23 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-31T13:56:34.797Z",
+  "last_updated": "2026-12-31T13:58:38.451Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "Mrignaini (feat. Nanku)",
-    "artist": "Karun",
-    "album": "Saugaat",
+    "title": "Tujhe Sochta Hoon",
+    "artist": "KK & Pritam",
+    "album": "Jannat 2 (Original Motion Picture Soundtrack)",
     "is_playing": true,
-    "started_at": "2026-12-31T13:56:34.522Z",
-    "duration_ms": 125940
+    "started_at": "2026-12-31T13:58:38.083Z",
+    "duration_ms": 313933
   },
   "recently_played": [
+    {
+      "title": "Tujhe Sochta Hoon",
+      "artist": "KK & Pritam",
+      "album": "Jannat 2 (Original Motion Picture Soundtrack)",
+      "provider": "apple_music",
+      "played_at": "2026-12-31T13:58:38.083Z"
+    },
     {
       "title": "Mrignaini (feat. Nanku)",
       "artist": "Karun",
@@ -73,13 +80,6 @@
       "album": "Table No. 21 (Original Motion Picture Soundtrack) - EP",
       "provider": "apple_music",
       "played_at": "2026-12-31T13:16:57.766Z"
-    },
-    {
-      "title": "Tera Deedar Hua",
-      "artist": "Rahat Fateh Ali Khan, Pritam & Anupam Amod",
-      "album": "Jannat 2 (Original Motion Picture Soundtrack)",
-      "provider": "apple_music",
-      "played_at": "2026-12-31T13:09:59.061Z"
     }
   ]
 }
