@@ -1,16 +1,23 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-31T14:13:14.575Z",
+  "last_updated": "2026-12-31T14:20:21.285Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "Kal Chaudhvin Ki Raat Thi",
-    "artist": "Jagjit Singh",
-    "album": "Duniya Jise Kahte Hain",
+    "title": "Haan Tu Hain",
+    "artist": "KK & Pritam",
+    "album": "Jannat (Original Motion Picture Soundtrack)",
     "is_playing": true,
-    "started_at": "2026-12-31T14:13:14.295Z",
-    "duration_ms": 371893
+    "started_at": "2026-12-31T14:20:10.826Z",
+    "duration_ms": 324879
   },
   "recently_played": [
+    {
+      "title": "Haan Tu Hain",
+      "artist": "KK & Pritam",
+      "album": "Jannat (Original Motion Picture Soundtrack)",
+      "provider": "apple_music",
+      "played_at": "2026-12-31T14:20:10.826Z"
+    },
     {
       "title": "Kal Chaudhvin Ki Raat Thi",
       "artist": "Jagjit Singh",
@@ -73,13 +80,6 @@
       "album": "Kabhi Alvida Naa Kehna (Original Motion Picture Soundtrack)",
       "provider": "apple_music",
       "played_at": "2026-12-31T13:41:46.027Z"
-    },
-    {
-      "title": "Ambarsariya",
-      "artist": "Sona Mohapatra",
-      "album": "Fukrey (Original Motion Picture Soundtrack)",
-      "provider": "apple_music",
-      "played_at": "2026-12-31T13:37:22.956Z"
     }
   ]
 }
