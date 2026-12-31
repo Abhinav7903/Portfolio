@@ -1,16 +1,23 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-31T04:44:02.319Z",
+  "last_updated": "2026-12-31T04:49:43.401Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "Labon Ko",
+    "title": "Dil Ibaadat",
     "artist": "Pritam & KK",
-    "album": "Bhool Bhulaiyaa (Original Motion Picture Soundtrack)",
+    "album": "Musical Duo - KK and Pritam",
     "is_playing": true,
-    "started_at": "2026-12-31T04:42:14.067Z",
-    "duration_ms": 341027
+    "started_at": "2026-12-31T04:47:49.378Z",
+    "duration_ms": 329386
   },
   "recently_played": [
+    {
+      "title": "Dil Ibaadat",
+      "artist": "Pritam & KK",
+      "album": "Musical Duo - KK and Pritam",
+      "provider": "apple_music",
+      "played_at": "2026-12-31T04:47:49.378Z"
+    },
     {
       "title": "Labon Ko",
       "artist": "Pritam & KK",
@@ -73,13 +80,6 @@
       "album": "Fukrey (Original Motion Picture Soundtrack)",
       "provider": "apple_music",
       "played_at": "2026-12-30T06:23:00.226Z"
-    },
-    {
-      "title": "My Dil Goes Mmmm",
-      "artist": "Vishal & Shekhar, Gayatri Iyer & Shaan",
-      "album": "Salaam Namaste (Original Motion Picture Soundtrack)",
-      "provider": "apple_music",
-      "played_at": "2026-12-29T10:35:02.527Z"
     }
   ]
 }
