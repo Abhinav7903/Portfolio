@@ -1,16 +1,30 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-31T12:17:19.345Z",
+  "last_updated": "2026-12-31T12:26:21.149Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "Tera Hone Laga Hoon",
-    "artist": "Atif Aslam, Alisha Chinai & Pritam",
-    "album": "Ajab Prem Ki Ghazab Kahani (Original Motion Picture Soundtrack)",
+    "title": "Khudaya Khair",
+    "artist": "Pritam, Soham, Akriti Kakkar & Monali",
+    "album": "Billu (Original Motion Picture Soundtrack)",
     "is_playing": true,
-    "started_at": "2026-12-31T12:17:08.927Z",
-    "duration_ms": 299000
+    "started_at": "2026-12-31T12:26:20.746Z",
+    "duration_ms": 280557
   },
   "recently_played": [
+    {
+      "title": "Khudaya Khair",
+      "artist": "Pritam, Soham, Akriti Kakkar & Monali",
+      "album": "Billu (Original Motion Picture Soundtrack)",
+      "provider": "apple_music",
+      "played_at": "2026-12-31T12:26:20.746Z"
+    },
+    {
+      "title": "Rishte Naate",
+      "artist": "Rahat Fateh Ali Khan & Suzanne Demello",
+      "album": "De Dana Dan (Original Motion Picture Soundtrack)",
+      "provider": "apple_music",
+      "played_at": "2026-12-31T12:21:42.256Z"
+    },
     {
       "title": "Tera Hone Laga Hoon",
       "artist": "Atif Aslam, Alisha Chinai & Pritam",
@@ -66,20 +80,6 @@
       "album": "Woh Lamhe Woh Baatein (Lofi Flip \\ From \"Zeher\") - Single",
       "provider": "apple_music",
       "played_at": "2026-12-31T05:33:36.997Z"
-    },
-    {
-      "title": "Kun Faya Kun",
-      "artist": "A.R. Rahman, Javed Ali & Mohit Chauhan",
-      "album": "Rockstar (Original Motion Picture Soundtrack)",
-      "provider": "apple_music",
-      "played_at": "2026-12-31T05:24:56.742Z"
-    },
-    {
-      "title": "Tere Liye",
-      "artist": "Atif Aslam & Shreya Ghoshal",
-      "album": "Prince (Original Motion Picture Soundtrack)",
-      "provider": "apple_music",
-      "played_at": "2026-12-31T05:20:22.304Z"
     }
   ]
 }
