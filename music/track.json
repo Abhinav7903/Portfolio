@@ -1,16 +1,23 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-31T13:52:22.056Z",
+  "last_updated": "2026-12-31T13:56:34.797Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "Kya Mujhe Pyaar Hai",
-    "artist": "Pritam & KK",
-    "album": "Woh Lamhe (Original Motion Picture Soundtrack)",
+    "title": "Mrignaini (feat. Nanku)",
+    "artist": "Karun",
+    "album": "Saugaat",
     "is_playing": true,
-    "started_at": "2026-12-31T13:52:18.386Z",
-    "duration_ms": 266653
+    "started_at": "2026-12-31T13:56:34.522Z",
+    "duration_ms": 125940
   },
   "recently_played": [
+    {
+      "title": "Mrignaini (feat. Nanku)",
+      "artist": "Karun",
+      "album": "Saugaat",
+      "provider": "apple_music",
+      "played_at": "2026-12-31T13:56:34.522Z"
+    },
     {
       "title": "Kya Mujhe Pyaar Hai",
       "artist": "Pritam & KK",
@@ -73,13 +80,6 @@
       "album": "Jannat 2 (Original Motion Picture Soundtrack)",
       "provider": "apple_music",
       "played_at": "2026-12-31T13:09:59.061Z"
-    },
-    {
-      "title": "Mitwa",
-      "artist": "Caralisa Monteiro, Shafqat Amanat Ali, Shankar Mahadevan & Shankar Ehsaan Loy",
-      "album": "Kabhi Alvida Naa Kehna (Original Motion Picture Soundtrack)",
-      "provider": "apple_music",
-      "played_at": "2026-12-31T13:03:43.579Z"
     }
   ]
 }
