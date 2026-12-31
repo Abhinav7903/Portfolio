@@ -1,16 +1,23 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-31T04:59:34.706Z",
+  "last_updated": "2026-12-31T05:04:44.728Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "Tu Hi Meri Shab Hai (From \"Gangster\")",
-    "artist": "Pritam & KK",
-    "album": "Gangster (Original Motion Picture Soundtrack)",
+    "title": "Zaroori Tha",
+    "artist": "Rahat Fateh Ali Khan",
+    "album": "Back 2 Love",
     "is_playing": true,
-    "started_at": "2026-12-31T04:58:09.167Z",
-    "duration_ms": 387947
+    "started_at": "2026-12-31T05:04:30.988Z",
+    "duration_ms": 342023
   },
   "recently_played": [
+    {
+      "title": "Zaroori Tha",
+      "artist": "Rahat Fateh Ali Khan",
+      "album": "Back 2 Love",
+      "provider": "apple_music",
+      "played_at": "2026-12-31T05:04:30.988Z"
+    },
     {
       "title": "Tu Hi Meri Shab Hai (From \"Gangster\")",
       "artist": "Pritam & KK",
@@ -73,13 +80,6 @@
       "album": "Jannat (Original Motion Picture Soundtrack)",
       "provider": "apple_music",
       "played_at": "2026-12-31T03:25:17.173Z"
-    },
-    {
-      "title": "Zara Sa",
-      "artist": "KK & Pritam",
-      "album": "Jannat (Original Motion Picture Soundtrack)",
-      "provider": "apple_music",
-      "played_at": "2026-12-30T17:30:01.723Z"
     }
   ]
 }
