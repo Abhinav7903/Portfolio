@@ -1,16 +1,23 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-31T14:20:21.285Z",
+  "last_updated": "2026-12-31T14:30:55.973Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "Haan Tu Hain",
-    "artist": "KK & Pritam",
-    "album": "Jannat (Original Motion Picture Soundtrack)",
+    "title": "Labon Ko",
+    "artist": "Pritam & KK",
+    "album": "Bhool Bhulaiyaa (Original Motion Picture Soundtrack)",
     "is_playing": true,
-    "started_at": "2026-12-31T14:20:10.826Z",
-    "duration_ms": 324879
+    "started_at": "2026-12-31T14:25:30.076Z",
+    "duration_ms": 341027
   },
   "recently_played": [
+    {
+      "title": "Labon Ko",
+      "artist": "Pritam & KK",
+      "album": "Bhool Bhulaiyaa (Original Motion Picture Soundtrack)",
+      "provider": "apple_music",
+      "played_at": "2026-12-31T14:25:30.076Z"
+    },
     {
       "title": "Haan Tu Hain",
       "artist": "KK & Pritam",
@@ -73,13 +80,6 @@
       "album": "Total Siyapaa (Original Motion Picture Soundtrack)",
       "provider": "apple_music",
       "played_at": "2026-12-31T13:48:01.396Z"
-    },
-    {
-      "title": "Tumhi Dekho Naa",
-      "artist": "Alka Yagnik, Shankar Ehsaan Loy & Sonu Nigam",
-      "album": "Kabhi Alvida Naa Kehna (Original Motion Picture Soundtrack)",
-      "provider": "apple_music",
-      "played_at": "2026-12-31T13:41:46.027Z"
     }
   ]
 }
