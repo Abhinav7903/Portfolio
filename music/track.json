@@ -1,16 +1,23 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-31T12:53:53.689Z",
+  "last_updated": "2026-12-31T12:56:57.689Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "Sawaar Loon",
-    "artist": "Monali Thakur & Amit Trivedi",
-    "album": "Lootera (Original Motion Picture Soundtrack)",
-    "is_playing": true,
-    "started_at": "2026-12-31T12:49:57.739Z",
-    "duration_ms": 254699
+    "title": "Kabhi Kabhi Aditi",
+    "artist": "Rashid Ali",
+    "album": "Jaane Tu... Ya Jaane Na (Original Motion Picture Soundtrack)",
+    "is_playing": false,
+    "started_at": "2026-12-31T12:54:44.629Z",
+    "duration_ms": 218836
   },
   "recently_played": [
+    {
+      "title": "Kabhi Kabhi Aditi",
+      "artist": "Rashid Ali",
+      "album": "Jaane Tu... Ya Jaane Na (Original Motion Picture Soundtrack)",
+      "provider": "apple_music",
+      "played_at": "2026-12-31T12:54:44.629Z"
+    },
     {
       "title": "Sawaar Loon",
       "artist": "Monali Thakur & Amit Trivedi",
@@ -73,13 +80,6 @@
       "album": "Dabangg 2 (Original Motion Picture Soundtrack)",
       "provider": "apple_music",
       "played_at": "2026-12-31T06:02:01.929Z"
-    },
-    {
-      "title": "Bol Na Halke Halke (From \"Jhoom Barabar Jhoom\")",
-      "artist": "Rahat Fateh Ali Khan & Mahalakshmi Iyer",
-      "album": "Hits Penned By Gulzar",
-      "provider": "apple_music",
-      "played_at": "2026-12-31T05:56:57.411Z"
     }
   ]
 }
