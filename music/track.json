@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-31T03:55:16.820Z",
+  "last_updated": "2026-12-31T03:58:18.601Z",
   "provider": "apple_music",
   "currently_playing": {
     "title": "Such Keh Raha Hai",
     "artist": "KK",
     "album": "Rehnaa Hai Terre Dil Mein (Original Motion Picture Soundtrack)",
-    "is_playing": true,
+    "is_playing": false,
     "started_at": "2026-12-31T03:55:06.443Z",
     "duration_ms": 328879
   },
