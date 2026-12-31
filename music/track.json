@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-31T08:13:33.705Z",
+  "last_updated": "2026-12-31T09:01:05.571Z",
   "provider": "apple_music",
   "currently_playing": {
     "title": "Tera Hone Laga Hoon",
     "artist": "Atif Aslam, Alisha Chinai & Pritam",
     "album": "Ajab Prem Ki Ghazab Kahani (Original Motion Picture Soundtrack)",
     "is_playing": false,
-    "started_at": "2026-12-31T08:13:22.170Z",
+    "started_at": "2026-12-31T08:59:18.285Z",
     "duration_ms": 299827
   },
   "recently_played": [
@@ -16,7 +16,7 @@
       "artist": "Atif Aslam, Alisha Chinai & Pritam",
       "album": "Ajab Prem Ki Ghazab Kahani (Original Motion Picture Soundtrack)",
       "provider": "apple_music",
-      "played_at": "2026-12-31T06:06:47.868Z"
+      "played_at": "2026-12-31T08:59:18.285Z"
     },
     {
       "title": "Dagabaaz Re",
