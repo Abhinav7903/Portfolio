@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-31T04:19:16.612Z",
+  "last_updated": "2026-12-31T04:28:28.258Z",
   "provider": "apple_music",
   "currently_playing": {
     "title": "Beete Lamhein",
     "artist": "KK",
     "album": "The Train (Original Motion Picture Soundtrack)",
-    "is_playing": true,
+    "is_playing": false,
     "started_at": "2026-12-31T04:19:02.082Z",
     "duration_ms": 298271
   },
