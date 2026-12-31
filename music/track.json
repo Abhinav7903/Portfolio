@@ -1,16 +1,23 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-31T13:41:44.328Z",
+  "last_updated": "2026-12-31T13:41:49.158Z",
   "provider": "apple_music",
   "currently_playing": {
     "title": "Tumhi Dekho Naa",
     "artist": "Alka Yagnik, Shankar Ehsaan Loy & Sonu Nigam",
     "album": "Kabhi Alvida Naa Kehna (Original Motion Picture Soundtrack)",
-    "is_playing": false,
+    "is_playing": true,
     "started_at": "2026-12-31T13:41:34.034Z",
     "duration_ms": 347453
   },
   "recently_played": [
+    {
+      "title": "Tumhi Dekho Naa",
+      "artist": "Alka Yagnik, Shankar Ehsaan Loy & Sonu Nigam",
+      "album": "Kabhi Alvida Naa Kehna (Original Motion Picture Soundtrack)",
+      "provider": "apple_music",
+      "played_at": "2026-12-31T13:41:46.027Z"
+    },
     {
       "title": "Ambarsariya",
       "artist": "Sona Mohapatra",
@@ -73,13 +80,6 @@
       "album": "Lootera (Original Motion Picture Soundtrack)",
       "provider": "apple_music",
       "played_at": "2026-12-31T12:49:57.739Z"
-    },
-    {
-      "title": "Uden Jab Jab Zulfen Teri (From \"Naya Daur\")",
-      "artist": "Mohd. Rafi & Asha Bhosle",
-      "album": "King of Romance - Dilip Kumar",
-      "provider": "apple_music",
-      "played_at": "2026-12-31T12:45:03.099Z"
     }
   ]
 }
