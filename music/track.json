@@ -1,16 +1,23 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-31T05:20:32.558Z",
+  "last_updated": "2026-12-31T05:25:07.003Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "Tere Liye",
-    "artist": "Atif Aslam & Shreya Ghoshal",
-    "album": "Prince (Original Motion Picture Soundtrack)",
+    "title": "Kun Faya Kun",
+    "artist": "A.R. Rahman, Javed Ali & Mohit Chauhan",
+    "album": "Rockstar (Original Motion Picture Soundtrack)",
     "is_playing": true,
-    "started_at": "2026-12-31T05:20:22.304Z",
-    "duration_ms": 279826
+    "started_at": "2026-12-31T05:24:56.742Z",
+    "duration_ms": 470499
   },
   "recently_played": [
+    {
+      "title": "Kun Faya Kun",
+      "artist": "A.R. Rahman, Javed Ali & Mohit Chauhan",
+      "album": "Rockstar (Original Motion Picture Soundtrack)",
+      "provider": "apple_music",
+      "played_at": "2026-12-31T05:24:56.742Z"
+    },
     {
       "title": "Tere Liye",
       "artist": "Atif Aslam & Shreya Ghoshal",
@@ -73,13 +80,6 @@
       "album": "Jannat 2 (Original Motion Picture Soundtrack)",
       "provider": "apple_music",
       "played_at": "2026-12-31T04:37:03.632Z"
-    },
-    {
-      "title": "Beete Lamhein",
-      "artist": "KK",
-      "album": "The Train (Original Motion Picture Soundtrack)",
-      "provider": "apple_music",
-      "played_at": "2026-12-31T04:19:02.082Z"
     }
   ]
 }
