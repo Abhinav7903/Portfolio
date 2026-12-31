@@ -1,16 +1,23 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-31T03:27:44.534Z",
+  "last_updated": "2026-12-31T03:45:49.233Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "Haan Tu Hain",
-    "artist": "KK & Pritam",
-    "album": "Jannat (Original Motion Picture Soundtrack)",
-    "is_playing": false,
-    "started_at": "2026-12-31T03:25:17.173Z",
-    "duration_ms": 324879
+    "title": "Sajde",
+    "artist": "Pritam, KK & Sunidhi Chauhan",
+    "album": "Khatta Meetha (Original Motion Picture Soundtrack)",
+    "is_playing": true,
+    "started_at": "2026-12-31T03:45:38.998Z",
+    "duration_ms": 305583
   },
   "recently_played": [
+    {
+      "title": "Sajde",
+      "artist": "Pritam, KK & Sunidhi Chauhan",
+      "album": "Khatta Meetha (Original Motion Picture Soundtrack)",
+      "provider": "apple_music",
+      "played_at": "2026-12-31T03:45:38.998Z"
+    },
     {
       "title": "Haan Tu Hain",
       "artist": "KK & Pritam",
@@ -73,13 +80,6 @@
       "album": "Kabhi Alvida Naa Kehna (Original Motion Picture Soundtrack)",
       "provider": "apple_music",
       "played_at": "2026-12-29T10:14:06.117Z"
-    },
-    {
-      "title": "Woh Ladki Hai Kahan",
-      "artist": "Shaan & Kavita Subrahmanyam",
-      "album": "Dil Chahta Hai (Original Motion Picture Soundtrack)",
-      "provider": "apple_music",
-      "played_at": "2026-12-29T10:09:03.336Z"
     }
   ]
 }
