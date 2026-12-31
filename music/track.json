@@ -1,16 +1,23 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-31T04:53:59.314Z",
+  "last_updated": "2026-12-31T04:59:34.706Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "Tu Hi Haqeeqat (From \"Tum Mile\")",
-    "artist": "Pritam, Javed Ali, Irshan Ashraf & Shadab",
-    "album": "Pritam (All Time Hits)",
+    "title": "Tu Hi Meri Shab Hai (From \"Gangster\")",
+    "artist": "Pritam & KK",
+    "album": "Gangster (Original Motion Picture Soundtrack)",
     "is_playing": true,
-    "started_at": "2026-12-31T04:53:09.744Z",
-    "duration_ms": 302026
+    "started_at": "2026-12-31T04:58:09.167Z",
+    "duration_ms": 387947
   },
   "recently_played": [
+    {
+      "title": "Tu Hi Meri Shab Hai (From \"Gangster\")",
+      "artist": "Pritam & KK",
+      "album": "Gangster (Original Motion Picture Soundtrack)",
+      "provider": "apple_music",
+      "played_at": "2026-12-31T04:58:09.167Z"
+    },
     {
       "title": "Tu Hi Haqeeqat (From \"Tum Mile\")",
       "artist": "Pritam, Javed Ali, Irshan Ashraf & Shadab",
@@ -73,13 +80,6 @@
       "album": "Jannat (Original Motion Picture Soundtrack)",
       "provider": "apple_music",
       "played_at": "2026-12-30T17:30:01.723Z"
-    },
-    {
-      "title": "Kya Mujhe Pyaar Hai",
-      "artist": "Pritam & KK",
-      "album": "Woh Lamhe (Original Motion Picture Soundtrack)",
-      "provider": "apple_music",
-      "played_at": "2026-12-30T06:23:01.921Z"
     }
   ]
 }
