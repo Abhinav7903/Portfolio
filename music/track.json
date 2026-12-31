@@ -1,16 +1,23 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-31T14:30:55.973Z",
+  "last_updated": "2026-12-31T14:33:34.638Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "Labon Ko",
-    "artist": "Pritam & KK",
-    "album": "Bhool Bhulaiyaa (Original Motion Picture Soundtrack)",
-    "is_playing": true,
-    "started_at": "2026-12-31T14:25:30.076Z",
-    "duration_ms": 341027
+    "title": "Jhoom",
+    "artist": "Ali Zafar",
+    "album": "Jhoom",
+    "is_playing": false,
+    "started_at": "2026-12-31T14:31:07.633Z",
+    "duration_ms": 389213
   },
   "recently_played": [
+    {
+      "title": "Jhoom",
+      "artist": "Ali Zafar",
+      "album": "Jhoom",
+      "provider": "apple_music",
+      "played_at": "2026-12-31T14:31:07.633Z"
+    },
     {
       "title": "Labon Ko",
       "artist": "Pritam & KK",
@@ -73,13 +80,6 @@
       "album": "Aalas Ka Pedh",
       "provider": "apple_music",
       "played_at": "2026-12-31T13:48:29.035Z"
-    },
-    {
-      "title": "Nahin Maloom",
-      "artist": "Ali Zafar & Fariha Parvaiz",
-      "album": "Total Siyapaa (Original Motion Picture Soundtrack)",
-      "provider": "apple_music",
-      "played_at": "2026-12-31T13:48:01.396Z"
     }
   ]
 }
