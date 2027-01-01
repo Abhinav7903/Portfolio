@@ -1,16 +1,25 @@
 {
   "schema_version": 1,
-  "last_updated": "2027-01-01T03:48:25.771Z",
+  "last_updated": "2027-01-01T03:53:29.576Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "Parvati",
-    "artist": "Sadhu Tiwari",
-    "album": "Hanuman Ansh (Original Motion Picture Soundtrack)",
+    "title": "Jale 2",
+    "artist": "Shiva Choudhary & Sapna Choudhary",
+    "album": "Jale 2 - Single",
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/4e/54/31/4e5431e7-ca2b-351d-7adc-584182959805/197338205259.png/512x512bb.jpg",
     "is_playing": true,
-    "started_at": "2027-01-01T03:48:15.415Z",
-    "duration_ms": 284886
+    "started_at": "2027-01-01T03:53:19.211Z",
+    "duration_ms": 159407
   },
   "recently_played": [
+    {
+      "title": "Jale 2",
+      "artist": "Shiva Choudhary & Sapna Choudhary",
+      "album": "Jale 2 - Single",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/4e/54/31/4e5431e7-ca2b-351d-7adc-584182959805/197338205259.png/512x512bb.jpg",
+      "provider": "apple_music",
+      "played_at": "2027-01-01T03:53:19.211Z"
+    },
     {
       "title": "Parvati",
       "artist": "Sadhu Tiwari",
@@ -74,13 +83,6 @@
       "album": "Rehab Recovery - EP",
       "provider": "apple_music",
       "played_at": "2026-12-31T14:04:54.459Z"
-    },
-    {
-      "title": "Tujhe Sochta Hoon",
-      "artist": "KK & Pritam",
-      "album": "Jannat 2 (Original Motion Picture Soundtrack)",
-      "provider": "apple_music",
-      "played_at": "2026-12-31T13:58:38.083Z"
     }
   ]
 }
