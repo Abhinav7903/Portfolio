@@ -1,14 +1,22 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-31T18:32:51.825Z",
+  "last_updated": "2027-01-01T03:05:22.165Z",
   "provider": "apple_music",
+  "currently_playing": {
+    "title": "Jhoom",
+    "artist": "Ali Zafar",
+    "album": "Jhoom",
+    "is_playing": false,
+    "started_at": "2027-01-01T03:04:47.457Z",
+    "duration_ms": 389213
+  },
   "recently_played": [
     {
       "title": "Jhoom",
       "artist": "Ali Zafar",
       "album": "Jhoom",
       "provider": "apple_music",
-      "played_at": "2026-12-31T14:31:07.633Z"
+      "played_at": "2027-01-01T03:04:47.847Z"
     },
     {
       "title": "Labon Ko",
