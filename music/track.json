@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_updated": "2027-01-01T06:27:14.726Z",
+  "last_updated": "2027-01-01T06:34:12.300Z",
   "provider": "apple_music",
   "currently_playing": {
     "title": "Babam Bam",
@@ -8,10 +8,18 @@
     "album": "Kailasa Jhoomo Re",
     "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/74/f3/9e/74f39e2d-783a-64d1-05bf-081b97336557/886443082052.jpg/512x512bb.jpg",
     "is_playing": false,
-    "started_at": "2027-01-01T06:26:33.049Z",
+    "started_at": "2027-01-01T06:32:49.581Z",
     "duration_ms": 316000
   },
   "recently_played": [
+    {
+      "title": "Babam Bam",
+      "artist": "Kailash Kher",
+      "album": "Kailasa Jhoomo Re",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/74/f3/9e/74f39e2d-783a-64d1-05bf-081b97336557/886443082052.jpg/512x512bb.jpg",
+      "provider": "apple_music",
+      "played_at": "2027-01-01T06:32:49.581Z"
+    },
     {
       "title": "Mere Nishan",
       "artist": "Mohammed",
@@ -83,14 +91,6 @@
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/12/81/f2/1281f22f-db57-8519-a2b4-405df48217aa/886445838497.jpg/512x512bb.jpg",
       "provider": "apple_music",
       "played_at": "2027-01-01T05:13:12.589Z"
-    },
-    {
-      "title": "Tumhi Dekho Naa",
-      "artist": "Alka Yagnik, Shankar Ehsaan Loy & Sonu Nigam",
-      "album": "Kabhi Alvida Naa Kehna (Original Motion Picture Soundtrack)",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/15/3e/84/153e841c-14dc-4841-7e2d-f677dd9bff61/888880946089.jpg/512x512bb.jpg",
-      "provider": "apple_music",
-      "played_at": "2027-01-01T05:07:32.920Z"
     }
   ]
 }
