@@ -1,16 +1,7 @@
 {
   "schema_version": 1,
-  "last_updated": "2027-01-01T04:18:55.264Z",
+  "last_updated": "2027-01-01T04:39:47.217Z",
   "provider": "apple_music",
-  "currently_playing": {
-    "title": "Mere Nishan",
-    "artist": "Mohammed",
-    "album": "Mere Nishan - Single",
-    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/cf/6f/92/cf6f927e-cca1-b86a-b8ff-c2227cf05cd1/8445888034181.png/512x512bb.jpg",
-    "is_playing": false,
-    "started_at": "2027-01-01T04:18:43.940Z",
-    "duration_ms": 250574
-  },
   "recently_played": [
     {
       "title": "Mere Nishan",
