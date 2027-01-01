@@ -1,24 +1,48 @@
 {
   "schema_version": 1,
-  "last_updated": "2027-01-01T04:03:18.604Z",
+  "last_updated": "2027-01-01T04:04:28.972Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "Straight Up",
-    "artist": "Karan Aujla & MXRCI",
-    "album": "AUJLA SZN 1 - EP",
-    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f7/6d/78/f76d78c5-cc9c-f2d6-8603-ba690eaa5c7d/5064089826918_cover.jpg/512x512bb.jpg",
+    "title": "NA NA NA NA",
+    "artist": "J. Star",
+    "album": "NA NA NA NA - Single",
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/84/73/1f/84731f96-17f8-b764-063d-69543543e446/3614591109881.jpg/512x512bb.jpg",
     "is_playing": true,
-    "started_at": "2027-01-01T04:03:08.327Z",
-    "duration_ms": 214716
+    "started_at": "2027-01-01T04:04:20.608Z",
+    "duration_ms": 207000
   },
   "recently_played": [
+    {
+      "title": "NA NA NA NA",
+      "artist": "J. Star",
+      "album": "NA NA NA NA - Single",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/84/73/1f/84731f96-17f8-b764-063d-69543543e446/3614591109881.jpg/512x512bb.jpg",
+      "provider": "apple_music",
+      "played_at": "2027-01-01T04:04:20.608Z"
+    },
+    {
+      "title": "Dhoondta Rahu",
+      "artist": "sha",
+      "album": "Dhoondta Rahu - Single",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/20/bc/ab/20bcaba7-ddaf-686a-6972-4104c8d38aee/5063268216205_cover.jpg/512x512bb.jpg",
+      "provider": "apple_music",
+      "played_at": "2027-01-01T04:04:18.727Z"
+    },
+    {
+      "title": "Ham Tere Pyar Mein",
+      "artist": "Lata Mangeshkar",
+      "album": "Dil Ek Mandir (Original Motion Picture Soundtrack)",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/2b/db/a0/2bdba01f-7d80-8748-a9a6-1e4eca03941d/196626978615.jpg/512x512bb.jpg",
+      "provider": "apple_music",
+      "played_at": "2027-01-01T04:04:17.014Z"
+    },
     {
       "title": "Straight Up",
       "artist": "Karan Aujla & MXRCI",
       "album": "AUJLA SZN 1 - EP",
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f7/6d/78/f76d78c5-cc9c-f2d6-8603-ba690eaa5c7d/5064089826918_cover.jpg/512x512bb.jpg",
       "provider": "apple_music",
-      "played_at": "2027-01-01T04:03:08.327Z"
+      "played_at": "2027-01-01T04:04:16.780Z"
     },
     {
       "title": "Saajna Re",
@@ -59,32 +83,11 @@
       "played_at": "2027-01-01T03:28:43.993Z"
     },
     {
-      "title": "Ham Tere Pyar Mein",
-      "artist": "Lata Mangeshkar",
-      "album": "Dil Ek Mandir (Original Motion Picture Soundtrack)",
-      "provider": "apple_music",
-      "played_at": "2027-01-01T03:28:21.632Z"
-    },
-    {
       "title": "Jhoom",
       "artist": "Ali Zafar",
       "album": "Jhoom",
       "provider": "apple_music",
       "played_at": "2027-01-01T03:16:37.544Z"
-    },
-    {
-      "title": "Labon Ko",
-      "artist": "Pritam & KK",
-      "album": "Bhool Bhulaiyaa (Original Motion Picture Soundtrack)",
-      "provider": "apple_music",
-      "played_at": "2026-12-31T14:25:30.076Z"
-    },
-    {
-      "title": "Haan Tu Hain",
-      "artist": "KK & Pritam",
-      "album": "Jannat (Original Motion Picture Soundtrack)",
-      "provider": "apple_music",
-      "played_at": "2026-12-31T14:20:10.826Z"
     }
   ]
 }
