@@ -1,16 +1,7 @@
 {
   "schema_version": 1,
-  "last_updated": "2027-01-01T11:54:38.205Z",
+  "last_updated": "2027-01-01T12:03:36.291Z",
   "provider": "apple_music",
-  "currently_playing": {
-    "title": "Kale Je Libaas",
-    "artist": "Kaka",
-    "album": "Kale Je Libaas - Single",
-    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/35/31/19/35311971-2a04-7b75-d723-c5303303e4af/8905285031744.jpg/512x512bb.jpg",
-    "is_playing": false,
-    "started_at": "2027-01-01T11:54:27.879Z",
-    "duration_ms": 262873
-  },
   "recently_played": [
     {
       "title": "Kale Je Libaas",
