@@ -1,17 +1,41 @@
 {
   "schema_version": 1,
-  "last_updated": "2027-01-01T04:04:28.972Z",
+  "last_updated": "2027-01-01T04:04:35.197Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "NA NA NA NA",
-    "artist": "J. Star",
-    "album": "NA NA NA NA - Single",
-    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/84/73/1f/84731f96-17f8-b764-063d-69543543e446/3614591109881.jpg/512x512bb.jpg",
+    "title": "52 Bars",
+    "artist": "Karan Aujla & Ikky",
+    "album": "Four You - EP",
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/fc/bc/64/fcbc6417-8a88-7b5e-4490-8f53e537ffb0/859770181552_cover.jpg/512x512bb.jpg",
     "is_playing": true,
-    "started_at": "2027-01-01T04:04:20.608Z",
-    "duration_ms": 207000
+    "started_at": "2027-01-01T04:04:27.442Z",
+    "duration_ms": 214000
   },
   "recently_played": [
+    {
+      "title": "52 Bars",
+      "artist": "Karan Aujla & Ikky",
+      "album": "Four You - EP",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/fc/bc/64/fcbc6417-8a88-7b5e-4490-8f53e537ffb0/859770181552_cover.jpg/512x512bb.jpg",
+      "provider": "apple_music",
+      "played_at": "2027-01-01T04:04:27.442Z"
+    },
+    {
+      "title": "Kale Je Libaas",
+      "artist": "Kaka",
+      "album": "Kale Je Libaas - Single",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/35/31/19/35311971-2a04-7b75-d723-c5303303e4af/8905285031744.jpg/512x512bb.jpg",
+      "provider": "apple_music",
+      "played_at": "2027-01-01T04:04:24.930Z"
+    },
+    {
+      "title": "Dope Shope",
+      "artist": "Yo Yo Honey Singh & Deep Money",
+      "album": "International Villager",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/69/1a/1e/691a1ec2-cae5-4923-4a43-72b1155c004f/8902633269552.jpg/512x512bb.jpg",
+      "provider": "apple_music",
+      "played_at": "2027-01-01T04:04:22.361Z"
+    },
     {
       "title": "NA NA NA NA",
       "artist": "J. Star",
@@ -66,28 +90,6 @@
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/4e/54/31/4e5431e7-ca2b-351d-7adc-584182959805/197338205259.png/512x512bb.jpg",
       "provider": "apple_music",
       "played_at": "2027-01-01T03:53:19.211Z"
-    },
-    {
-      "title": "Parvati",
-      "artist": "Sadhu Tiwari",
-      "album": "Hanuman Ansh (Original Motion Picture Soundtrack)",
-      "provider": "apple_music",
-      "played_at": "2027-01-01T03:48:15.415Z"
-    },
-    {
-      "title": "Shree Hanuman Chalisa",
-      "artist": "Hariharan",
-      "album": "Shree Hanuman Chalisa (Hanuman Ashtak)",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/c5/3a/8d/c53a8d9b-23d8-5cc1-ec14-6ed0ce7920a0/8902894137256_cover.jpg/512x512bb.jpg",
-      "provider": "apple_music",
-      "played_at": "2027-01-01T03:28:43.993Z"
-    },
-    {
-      "title": "Jhoom",
-      "artist": "Ali Zafar",
-      "album": "Jhoom",
-      "provider": "apple_music",
-      "played_at": "2027-01-01T03:16:37.544Z"
     }
   ]
 }
