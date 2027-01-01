@@ -1,17 +1,33 @@
 {
   "schema_version": 1,
-  "last_updated": "2027-01-01T11:20:12.787Z",
+  "last_updated": "2027-01-01T11:25:04.140Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "Meri Kahani",
-    "artist": "Atif Aslam",
-    "album": "Meri Kahani",
-    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/ea/d6/be/ead6be34-3386-51c9-259d-e4c8411a61db/8901854004850.jpg/512x512bb.jpg",
+    "title": "Us Mod Se Shuroo Karen",
+    "artist": "Jagjit Singh & Chitra Singh",
+    "album": "MasterWorks - Jagjit Singh",
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music20/v4/c9/5d/ca/c95dca2a-6bf3-2f73-5899-2f900ce081d2/886445994339.jpg/512x512bb.jpg",
     "is_playing": true,
-    "started_at": "2027-01-01T11:19:02.420Z",
-    "duration_ms": 192919
+    "started_at": "2027-01-01T11:24:57.068Z",
+    "duration_ms": 339132
   },
   "recently_played": [
+    {
+      "title": "Us Mod Se Shuroo Karen",
+      "artist": "Jagjit Singh & Chitra Singh",
+      "album": "MasterWorks - Jagjit Singh",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music20/v4/c9/5d/ca/c95dca2a-6bf3-2f73-5899-2f900ce081d2/886445994339.jpg/512x512bb.jpg",
+      "provider": "apple_music",
+      "played_at": "2027-01-01T11:24:57.068Z"
+    },
+    {
+      "title": "bargad",
+      "artist": "sufr, Arpit Bala & toorjo dey",
+      "album": "bargad - Single",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/7f/82/1e/7f821e9a-695f-45cf-ce8b-49e03c0d026e/8721416038204.jpg/512x512bb.jpg",
+      "provider": "apple_music",
+      "played_at": "2027-01-01T11:24:17.772Z"
+    },
     {
       "title": "Meri Kahani",
       "artist": "Atif Aslam",
@@ -75,22 +91,6 @@
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/e1/1b/83/e11b8398-0089-cfb1-f998-16125b3f17c4/8902894355612_cover.jpg/512x512bb.jpg",
       "provider": "apple_music",
       "played_at": "2027-01-01T08:18:58.981Z"
-    },
-    {
-      "title": "Such Keh Raha Hai",
-      "artist": "KK",
-      "album": "Rehnaa Hai Terre Dil Mein (Original Motion Picture Soundtrack)",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/3c/78/a8/3c78a87a-0e4b-c8d9-807f-70998d0596be/191773226831.jpg/512x512bb.jpg",
-      "provider": "apple_music",
-      "played_at": "2027-01-01T08:13:32.947Z"
-    },
-    {
-      "title": "52 Bars",
-      "artist": "Karan Aujla & Ikky",
-      "album": "Four You - EP",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/fc/bc/64/fcbc6417-8a88-7b5e-4490-8f53e537ffb0/859770181552_cover.jpg/512x512bb.jpg",
-      "provider": "apple_music",
-      "played_at": "2027-01-01T08:10:00.712Z"
     }
   ]
 }
