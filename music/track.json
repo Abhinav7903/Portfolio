@@ -1,16 +1,23 @@
 {
   "schema_version": 1,
-  "last_updated": "2027-01-01T03:23:53.078Z",
+  "last_updated": "2027-01-01T03:28:31.988Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "Jhoom",
-    "artist": "Ali Zafar",
-    "album": "Jhoom",
+    "title": "Ham Tere Pyar Mein",
+    "artist": "Lata Mangeshkar",
+    "album": "Dil Ek Mandir (Original Motion Picture Soundtrack)",
     "is_playing": true,
-    "started_at": "2027-01-01T03:16:37.271Z",
-    "duration_ms": 389213
+    "started_at": "2027-01-01T03:28:21.632Z",
+    "duration_ms": 286866
   },
   "recently_played": [
+    {
+      "title": "Ham Tere Pyar Mein",
+      "artist": "Lata Mangeshkar",
+      "album": "Dil Ek Mandir (Original Motion Picture Soundtrack)",
+      "provider": "apple_music",
+      "played_at": "2027-01-01T03:28:21.632Z"
+    },
     {
       "title": "Jhoom",
       "artist": "Ali Zafar",
@@ -73,13 +80,6 @@
       "album": "Woh Lamhe (Original Motion Picture Soundtrack)",
       "provider": "apple_music",
       "played_at": "2026-12-31T13:52:18.386Z"
-    },
-    {
-      "title": "Choo Lo",
-      "artist": "The Local Train",
-      "album": "Aalas Ka Pedh",
-      "provider": "apple_music",
-      "played_at": "2026-12-31T13:48:29.035Z"
     }
   ]
 }
