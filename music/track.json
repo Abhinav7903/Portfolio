@@ -1,17 +1,25 @@
 {
   "schema_version": 1,
-  "last_updated": "2027-01-01T13:39:25.717Z",
+  "last_updated": "2027-01-01T13:45:01.723Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "Such Keh Raha Hai",
-    "artist": "KK",
-    "album": "Rehnaa Hai Terre Dil Mein (Original Motion Picture Soundtrack)",
-    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/3c/78/a8/3c78a87a-0e4b-c8d9-807f-70998d0596be/191773226831.jpg/512x512bb.jpg",
+    "title": "Locha-E-Ulfat",
+    "artist": "Benny Dayal",
+    "album": "2 States (Original Motion Picture Soundtrack)",
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/e1/1b/83/e11b8398-0089-cfb1-f998-16125b3f17c4/8902894355612_cover.jpg/512x512bb.jpg",
     "is_playing": true,
-    "started_at": "2027-01-01T13:39:25.426Z",
-    "duration_ms": 328879
+    "started_at": "2027-01-01T13:44:51.214Z",
+    "duration_ms": 293813
   },
   "recently_played": [
+    {
+      "title": "Locha-E-Ulfat",
+      "artist": "Benny Dayal",
+      "album": "2 States (Original Motion Picture Soundtrack)",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/e1/1b/83/e11b8398-0089-cfb1-f998-16125b3f17c4/8902894355612_cover.jpg/512x512bb.jpg",
+      "provider": "apple_music",
+      "played_at": "2027-01-01T13:44:51.214Z"
+    },
     {
       "title": "Such Keh Raha Hai",
       "artist": "KK",
@@ -83,14 +91,6 @@
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/b2/03/a8/b203a8e4-dc91-2264-6042-6f51df59879a/cover.jpg/512x512bb.jpg",
       "provider": "apple_music",
       "played_at": "2027-01-01T12:57:18.123Z"
-    },
-    {
-      "title": "Bottle Pe Bottle",
-      "artist": "Narender Bhagana & Sanket Upadhyay",
-      "album": "Bottle Pe Bottle - Single",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/d5/1c/ac/d51cacf9-b957-b9ba-eb6c-fc06c906d1f4/823375676607_Cover.jpg/512x512bb.jpg",
-      "provider": "apple_music",
-      "played_at": "2027-01-01T12:54:11.631Z"
     }
   ]
 }
