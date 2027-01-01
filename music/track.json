@@ -1,17 +1,49 @@
 {
   "schema_version": 1,
-  "last_updated": "2027-01-01T04:50:35.046Z",
+  "last_updated": "2027-01-01T04:50:44.508Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "Khudaya Khair",
-    "artist": "Pritam, Soham, Akriti Kakkar & Monali",
-    "album": "Billu (Original Motion Picture Soundtrack)",
-    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/96/c7/e5/96c7e577-6109-903a-9dcc-974332428105/8902894628907_cover.jpg/512x512bb.jpg",
+    "title": "Mere Nishan",
+    "artist": "Mohammed",
+    "album": "Mere Nishan - Single",
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/cf/6f/92/cf6f927e-cca1-b86a-b8ff-c2227cf05cd1/8445888034181.png/1200x1200bb.jpg",
     "is_playing": true,
-    "started_at": "2027-01-01T04:50:31.128Z",
-    "duration_ms": 280000
+    "started_at": "2027-01-01T04:50:45.003Z",
+    "duration_ms": 250000
   },
   "recently_played": [
+    {
+      "title": "Mere Nishan",
+      "artist": "Mohammed",
+      "album": "Mere Nishan - Single",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/cf/6f/92/cf6f927e-cca1-b86a-b8ff-c2227cf05cd1/8445888034181.png/1200x1200bb.jpg",
+      "provider": "apple_music",
+      "played_at": "2027-01-01T04:50:45.003Z"
+    },
+    {
+      "title": "NA NA NA NA",
+      "artist": "J. Star",
+      "album": "NA NA NA NA - Single",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/84/73/1f/84731f96-17f8-b764-063d-69543543e446/3614591109881.jpg/512x512bb.jpg",
+      "provider": "apple_music",
+      "played_at": "2027-01-01T04:50:43.649Z"
+    },
+    {
+      "title": "Shinunoga E-Wa",
+      "artist": "Fujii Kaze",
+      "album": "HELP EVER HURT NEVER",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/96/4e/5b/964e5b6e-4766-63ba-7e50-9f8a5bd0569e/20UMGIM17280.rgb.jpg/512x512bb.jpg",
+      "provider": "apple_music",
+      "played_at": "2027-01-01T04:50:42.996Z"
+    },
+    {
+      "title": "Bolve",
+      "artist": "Madan Maddi & Sukshinder Shinda",
+      "album": "Moving & Grooving",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music/fc/9f/46/mzi.wkdfpphx.tif/512x512bb.jpg",
+      "provider": "apple_music",
+      "played_at": "2027-01-01T04:50:42.895Z"
+    },
     {
       "title": "Khudaya Khair",
       "artist": "Pritam, Soham, Akriti Kakkar & Monali",
@@ -19,14 +51,6 @@
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/96/c7/e5/96c7e577-6109-903a-9dcc-974332428105/8902894628907_cover.jpg/512x512bb.jpg",
       "provider": "apple_music",
       "played_at": "2027-01-01T04:50:31.128Z"
-    },
-    {
-      "title": "Mere Nishan",
-      "artist": "Mohammed",
-      "album": "Mere Nishan - Single",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/cf/6f/92/cf6f927e-cca1-b86a-b8ff-c2227cf05cd1/8445888034181.png/512x512bb.jpg",
-      "provider": "apple_music",
-      "played_at": "2027-01-01T04:50:23.503Z"
     },
     {
       "title": "Meri Kahani",
@@ -67,30 +91,6 @@
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/35/31/19/35311971-2a04-7b75-d723-c5303303e4af/8905285031744.jpg/512x512bb.jpg",
       "provider": "apple_music",
       "played_at": "2027-01-01T04:04:24.930Z"
-    },
-    {
-      "title": "Dope Shope",
-      "artist": "Yo Yo Honey Singh & Deep Money",
-      "album": "International Villager",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/69/1a/1e/691a1ec2-cae5-4923-4a43-72b1155c004f/8902633269552.jpg/512x512bb.jpg",
-      "provider": "apple_music",
-      "played_at": "2027-01-01T04:04:22.361Z"
-    },
-    {
-      "title": "NA NA NA NA",
-      "artist": "J. Star",
-      "album": "NA NA NA NA - Single",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/84/73/1f/84731f96-17f8-b764-063d-69543543e446/3614591109881.jpg/512x512bb.jpg",
-      "provider": "apple_music",
-      "played_at": "2027-01-01T04:04:20.608Z"
-    },
-    {
-      "title": "Dhoondta Rahu",
-      "artist": "sha",
-      "album": "Dhoondta Rahu - Single",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/20/bc/ab/20bcaba7-ddaf-686a-6972-4104c8d38aee/5063268216205_cover.jpg/512x512bb.jpg",
-      "provider": "apple_music",
-      "played_at": "2027-01-01T04:04:18.727Z"
     }
   ]
 }
