@@ -1,16 +1,25 @@
 {
   "schema_version": 1,
-  "last_updated": "2027-01-01T03:28:31.988Z",
+  "last_updated": "2027-01-01T03:28:54.442Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "Ham Tere Pyar Mein",
-    "artist": "Lata Mangeshkar",
-    "album": "Dil Ek Mandir (Original Motion Picture Soundtrack)",
+    "title": "Shree Hanuman Chalisa",
+    "artist": "Hariharan",
+    "album": "Shree Hanuman Chalisa (Hanuman Ashtak)",
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/c5/3a/8d/c53a8d9b-23d8-5cc1-ec14-6ed0ce7920a0/8902894137256_cover.jpg/512x512bb.jpg",
     "is_playing": true,
-    "started_at": "2027-01-01T03:28:21.632Z",
-    "duration_ms": 286866
+    "started_at": "2027-01-01T03:28:43.993Z",
+    "duration_ms": 586000
   },
   "recently_played": [
+    {
+      "title": "Shree Hanuman Chalisa",
+      "artist": "Hariharan",
+      "album": "Shree Hanuman Chalisa (Hanuman Ashtak)",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/c5/3a/8d/c53a8d9b-23d8-5cc1-ec14-6ed0ce7920a0/8902894137256_cover.jpg/512x512bb.jpg",
+      "provider": "apple_music",
+      "played_at": "2027-01-01T03:28:43.993Z"
+    },
     {
       "title": "Ham Tere Pyar Mein",
       "artist": "Lata Mangeshkar",
@@ -73,13 +82,6 @@
       "album": "Saugaat",
       "provider": "apple_music",
       "played_at": "2026-12-31T13:56:34.522Z"
-    },
-    {
-      "title": "Kya Mujhe Pyaar Hai",
-      "artist": "Pritam & KK",
-      "album": "Woh Lamhe (Original Motion Picture Soundtrack)",
-      "provider": "apple_music",
-      "played_at": "2026-12-31T13:52:18.386Z"
     }
   ]
 }
