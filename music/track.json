@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_updated": "2027-01-01T14:10:16.926Z",
+  "last_updated": "2027-01-01T14:15:05.985Z",
   "provider": "apple_music",
   "currently_playing": {
     "title": "Babam Bam",
@@ -8,7 +8,7 @@
     "album": "Kailasa Jhoomo Re",
     "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/74/f3/9e/74f39e2d-783a-64d1-05bf-081b97336557/886443082052.jpg/512x512bb.jpg",
     "is_playing": false,
-    "started_at": "2027-01-01T13:58:15.127Z",
+    "started_at": "2027-01-01T14:14:55.316Z",
     "duration_ms": 316986
   },
   "recently_played": [
