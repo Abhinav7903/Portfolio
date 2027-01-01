@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
-  "last_updated": "2027-01-01T07:32:41.033Z",
+  "last_updated": "2027-01-01T07:33:11.055Z",
   "provider": "apple_music",
   "currently_playing": {
     "title": "NA NA NA NA",
     "artist": "J. Star",
     "album": "NA NA NA NA - Single",
     "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/84/73/1f/84731f96-17f8-b764-063d-69543543e446/3614591109881.jpg/512x512bb.jpg",
-    "is_playing": true,
+    "is_playing": false,
     "started_at": "2027-01-01T07:32:40.904Z",
     "duration_ms": 207270
   },
