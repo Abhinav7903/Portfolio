@@ -1,17 +1,23 @@
 {
   "schema_version": 1,
-  "last_updated": "2027-01-01T03:28:54.442Z",
+  "last_updated": "2027-01-01T03:48:25.771Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "Shree Hanuman Chalisa",
-    "artist": "Hariharan",
-    "album": "Shree Hanuman Chalisa (Hanuman Ashtak)",
-    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/c5/3a/8d/c53a8d9b-23d8-5cc1-ec14-6ed0ce7920a0/8902894137256_cover.jpg/512x512bb.jpg",
+    "title": "Parvati",
+    "artist": "Sadhu Tiwari",
+    "album": "Hanuman Ansh (Original Motion Picture Soundtrack)",
     "is_playing": true,
-    "started_at": "2027-01-01T03:28:43.993Z",
-    "duration_ms": 586000
+    "started_at": "2027-01-01T03:48:15.415Z",
+    "duration_ms": 284886
   },
   "recently_played": [
+    {
+      "title": "Parvati",
+      "artist": "Sadhu Tiwari",
+      "album": "Hanuman Ansh (Original Motion Picture Soundtrack)",
+      "provider": "apple_music",
+      "played_at": "2027-01-01T03:48:15.415Z"
+    },
     {
       "title": "Shree Hanuman Chalisa",
       "artist": "Hariharan",
@@ -75,13 +81,6 @@
       "album": "Jannat 2 (Original Motion Picture Soundtrack)",
       "provider": "apple_music",
       "played_at": "2026-12-31T13:58:38.083Z"
-    },
-    {
-      "title": "Mrignaini (feat. Nanku)",
-      "artist": "Karun",
-      "album": "Saugaat",
-      "provider": "apple_music",
-      "played_at": "2026-12-31T13:56:34.522Z"
     }
   ]
 }
