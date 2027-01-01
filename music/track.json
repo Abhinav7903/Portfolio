@@ -1,16 +1,25 @@
 {
   "schema_version": 1,
-  "last_updated": "2027-01-01T03:59:23.405Z",
+  "last_updated": "2027-01-01T04:03:18.604Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "Saajna Re",
-    "artist": "Gajendra Verma",
-    "album": "Saajna Re - Single",
+    "title": "Straight Up",
+    "artist": "Karan Aujla & MXRCI",
+    "album": "AUJLA SZN 1 - EP",
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f7/6d/78/f76d78c5-cc9c-f2d6-8603-ba690eaa5c7d/5064089826918_cover.jpg/512x512bb.jpg",
     "is_playing": true,
-    "started_at": "2027-01-01T03:59:13.154Z",
-    "duration_ms": 237479
+    "started_at": "2027-01-01T04:03:08.327Z",
+    "duration_ms": 214716
   },
   "recently_played": [
+    {
+      "title": "Straight Up",
+      "artist": "Karan Aujla & MXRCI",
+      "album": "AUJLA SZN 1 - EP",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f7/6d/78/f76d78c5-cc9c-f2d6-8603-ba690eaa5c7d/5064089826918_cover.jpg/512x512bb.jpg",
+      "provider": "apple_music",
+      "played_at": "2027-01-01T04:03:08.327Z"
+    },
     {
       "title": "Saajna Re",
       "artist": "Gajendra Verma",
@@ -76,13 +85,6 @@
       "album": "Jannat (Original Motion Picture Soundtrack)",
       "provider": "apple_music",
       "played_at": "2026-12-31T14:20:10.826Z"
-    },
-    {
-      "title": "Kal Chaudhvin Ki Raat Thi",
-      "artist": "Jagjit Singh",
-      "album": "Duniya Jise Kahte Hain",
-      "provider": "apple_music",
-      "played_at": "2026-12-31T14:13:14.295Z"
     }
   ]
 }
