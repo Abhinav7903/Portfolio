@@ -1,17 +1,25 @@
 {
   "schema_version": 1,
-  "last_updated": "2027-01-01T06:46:41.207Z",
+  "last_updated": "2027-01-01T06:50:04.743Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "Meri Kahani",
-    "artist": "Atif Aslam",
-    "album": "Meri Kahani",
-    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/ea/d6/be/ead6be34-3386-51c9-259d-e4c8411a61db/8901854004850.jpg/512x512bb.jpg",
+    "title": "bargad",
+    "artist": "sufr, Arpit Bala & toorjo dey",
+    "album": "bargad - Single",
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/7f/82/1e/7f821e9a-695f-45cf-ce8b-49e03c0d026e/8721416038204.jpg/512x512bb.jpg",
     "is_playing": true,
-    "started_at": "2027-01-01T06:46:40.959Z",
-    "duration_ms": 192919
+    "started_at": "2027-01-01T06:49:47.662Z",
+    "duration_ms": 175428
   },
   "recently_played": [
+    {
+      "title": "bargad",
+      "artist": "sufr, Arpit Bala & toorjo dey",
+      "album": "bargad - Single",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/7f/82/1e/7f821e9a-695f-45cf-ce8b-49e03c0d026e/8721416038204.jpg/512x512bb.jpg",
+      "provider": "apple_music",
+      "played_at": "2027-01-01T06:49:47.662Z"
+    },
     {
       "title": "Meri Kahani",
       "artist": "Atif Aslam",
@@ -83,14 +91,6 @@
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/3c/78/a8/3c78a87a-0e4b-c8d9-807f-70998d0596be/191773226831.jpg/512x512bb.jpg",
       "provider": "apple_music",
       "played_at": "2027-01-01T05:24:17.452Z"
-    },
-    {
-      "title": "52 Bars",
-      "artist": "Karan Aujla & Ikky",
-      "album": "Four You - EP",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/fc/bc/64/fcbc6417-8a88-7b5e-4490-8f53e537ffb0/859770181552_cover.jpg/512x512bb.jpg",
-      "provider": "apple_music",
-      "played_at": "2027-01-01T05:20:44.763Z"
     }
   ]
 }
