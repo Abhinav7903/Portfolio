@@ -1,17 +1,25 @@
 {
   "schema_version": 1,
-  "last_updated": "2027-01-01T12:57:28.364Z",
+  "last_updated": "2027-01-01T13:00:18.138Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "Jhooti Gawahi",
-    "artist": "Farmani Naaz & Anil Rawat",
-    "album": "Jhooti Gawahi - Single",
-    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/b2/03/a8/b203a8e4-dc91-2264-6042-6f51df59879a/cover.jpg/512x512bb.jpg",
+    "title": "Aayi Hai Diwali",
+    "artist": "Shaan",
+    "album": "Aayi Hai Diwali - Single",
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/1a/d6/f3/1ad6f34d-3346-6409-0263-b8f4bf30ec9f/cover.jpg/512x512bb.jpg",
     "is_playing": true,
-    "started_at": "2027-01-01T12:57:18.123Z",
-    "duration_ms": 175138
+    "started_at": "2027-01-01T13:00:07.884Z",
+    "duration_ms": 212487
   },
   "recently_played": [
+    {
+      "title": "Aayi Hai Diwali",
+      "artist": "Shaan",
+      "album": "Aayi Hai Diwali - Single",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/1a/d6/f3/1ad6f34d-3346-6409-0263-b8f4bf30ec9f/cover.jpg/512x512bb.jpg",
+      "provider": "apple_music",
+      "played_at": "2027-01-01T13:00:07.884Z"
+    },
     {
       "title": "Jhooti Gawahi",
       "artist": "Farmani Naaz & Anil Rawat",
@@ -83,14 +91,6 @@
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/84/73/1f/84731f96-17f8-b764-063d-69543543e446/3614591109881.jpg/512x512bb.jpg",
       "provider": "apple_music",
       "played_at": "2027-01-01T12:30:14.232Z"
-    },
-    {
-      "title": "Jale 2",
-      "artist": "Shiva Choudhary & Sapna Choudhary",
-      "album": "Jale 2 - Single",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/4e/54/31/4e5431e7-ca2b-351d-7adc-584182959805/197338205259.png/512x512bb.jpg",
-      "provider": "apple_music",
-      "played_at": "2027-01-01T12:27:41.273Z"
     }
   ]
 }
