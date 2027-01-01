@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
-  "last_updated": "2027-01-01T12:40:56.687Z",
+  "last_updated": "2027-01-01T12:49:07.676Z",
   "provider": "apple_music",
   "currently_playing": {
     "title": "Bolve",
     "artist": "Madan Maddi & Sukshinder Shinda",
     "album": "Moving & Grooving",
     "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music/fc/9f/46/mzi.wkdfpphx.tif/512x512bb.jpg",
-    "is_playing": true,
+    "is_playing": false,
     "started_at": "2027-01-01T12:40:46.491Z",
     "duration_ms": 312466
   },
