@@ -1,7 +1,16 @@
 {
   "schema_version": 1,
-  "last_updated": "2027-01-01T05:44:53.855Z",
+  "last_updated": "2027-01-01T06:01:45.211Z",
   "provider": "apple_music",
+  "currently_playing": {
+    "title": "Saajna Re",
+    "artist": "Gajendra Verma",
+    "album": "Saajna Re - Single",
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Features4/v4/1e/96/46/1e96463d-506c-dcfc-7d10-dc95d3a78a7e/dj.sqnctxra.jpg/512x512bb.jpg",
+    "is_playing": false,
+    "started_at": "2027-01-01T06:01:34.862Z",
+    "duration_ms": 237527
+  },
   "recently_played": [
     {
       "title": "Saajna Re",
