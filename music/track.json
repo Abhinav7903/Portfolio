@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_updated": "2027-01-01T13:05:22.535Z",
+  "last_updated": "2027-01-01T13:19:51.478Z",
   "provider": "apple_music",
   "currently_playing": {
     "title": "Laal Hai",
@@ -8,8 +8,8 @@
     "album": "Laal Hai - Single",
     "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/2b/b2/56/2bb2569a-9a33-7ac7-9527-1a5c4de45f79/823375657477_Cover.jpg/512x512bb.jpg",
     "is_playing": true,
-    "started_at": "2027-01-01T13:05:15.895Z",
-    "duration_ms": 149333
+    "started_at": "2027-01-01T13:19:40.237Z",
+    "duration_ms": 149000
   },
   "recently_played": [
     {
@@ -18,7 +18,7 @@
       "album": "Laal Hai - Single",
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/2b/b2/56/2bb2569a-9a33-7ac7-9527-1a5c4de45f79/823375657477_Cover.jpg/512x512bb.jpg",
       "provider": "apple_music",
-      "played_at": "2027-01-01T13:05:15.895Z"
+      "played_at": "2027-01-01T13:19:40.237Z"
     },
     {
       "title": "Aayi Hai Diwali",
