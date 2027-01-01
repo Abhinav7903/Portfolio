@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_updated": "2027-01-01T10:33:07.795Z",
+  "last_updated": "2027-01-01T11:17:25.817Z",
   "provider": "apple_music",
   "currently_playing": {
     "title": "Dope Shope",
@@ -8,7 +8,7 @@
     "album": "International Villager",
     "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/69/1a/1e/691a1ec2-cae5-4923-4a43-72b1155c004f/8902633269552.jpg/512x512bb.jpg",
     "is_playing": false,
-    "started_at": "2027-01-01T09:43:36.604Z",
+    "started_at": "2027-01-01T11:17:14.257Z",
     "duration_ms": 193608
   },
   "recently_played": [
@@ -18,7 +18,7 @@
       "album": "International Villager",
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/69/1a/1e/691a1ec2-cae5-4923-4a43-72b1155c004f/8902633269552.jpg/512x512bb.jpg",
       "provider": "apple_music",
-      "played_at": "2027-01-01T08:46:14.360Z"
+      "played_at": "2027-01-01T11:17:14.320Z"
     },
     {
       "title": "Babam Bam",
