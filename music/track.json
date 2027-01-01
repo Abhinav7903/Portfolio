@@ -1,17 +1,41 @@
 {
   "schema_version": 1,
-  "last_updated": "2027-01-01T04:50:52.555Z",
+  "last_updated": "2027-01-01T05:02:57.761Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "Mere Nishan",
-    "artist": "Mohammed",
-    "album": "Mere Nishan - Single",
-    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/cf/6f/92/cf6f927e-cca1-b86a-b8ff-c2227cf05cd1/8445888034181.png/1200x1200bb.jpg",
+    "title": "Khudaya Khair",
+    "artist": "Pritam, Soham, Akriti Kakkar & Monali",
+    "album": "Billu (Original Motion Picture Soundtrack)",
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/96/c7/e5/96c7e577-6109-903a-9dcc-974332428105/8902894628907_cover.jpg/512x512bb.jpg",
     "is_playing": true,
-    "started_at": "2027-01-01T04:50:45.003Z",
-    "duration_ms": 250526
+    "started_at": "2027-01-01T05:02:57.462Z",
+    "duration_ms": 280601
   },
   "recently_played": [
+    {
+      "title": "Khudaya Khair",
+      "artist": "Pritam, Soham, Akriti Kakkar & Monali",
+      "album": "Billu (Original Motion Picture Soundtrack)",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/96/c7/e5/96c7e577-6109-903a-9dcc-974332428105/8902894628907_cover.jpg/512x512bb.jpg",
+      "provider": "apple_music",
+      "played_at": "2027-01-01T05:02:57.462Z"
+    },
+    {
+      "title": "Bolve",
+      "artist": "Madan Maddi & Sukshinder Shinda",
+      "album": "Moving & Grooving",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music/fc/9f/46/mzi.wkdfpphx.tif/512x512bb.jpg",
+      "provider": "apple_music",
+      "played_at": "2027-01-01T04:57:50.512Z"
+    },
+    {
+      "title": "Shinunoga E-Wa",
+      "artist": "Fujii Kaze",
+      "album": "HELP EVER HURT NEVER",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/96/4e/5b/964e5b6e-4766-63ba-7e50-9f8a5bd0569e/20UMGIM17280.rgb.jpg/512x512bb.jpg",
+      "provider": "apple_music",
+      "played_at": "2027-01-01T04:54:50.724Z"
+    },
     {
       "title": "Mere Nishan",
       "artist": "Mohammed",
@@ -27,30 +51,6 @@
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/84/73/1f/84731f96-17f8-b764-063d-69543543e446/3614591109881.jpg/512x512bb.jpg",
       "provider": "apple_music",
       "played_at": "2027-01-01T04:50:43.649Z"
-    },
-    {
-      "title": "Shinunoga E-Wa",
-      "artist": "Fujii Kaze",
-      "album": "HELP EVER HURT NEVER",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/96/4e/5b/964e5b6e-4766-63ba-7e50-9f8a5bd0569e/20UMGIM17280.rgb.jpg/512x512bb.jpg",
-      "provider": "apple_music",
-      "played_at": "2027-01-01T04:50:42.996Z"
-    },
-    {
-      "title": "Bolve",
-      "artist": "Madan Maddi & Sukshinder Shinda",
-      "album": "Moving & Grooving",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music/fc/9f/46/mzi.wkdfpphx.tif/512x512bb.jpg",
-      "provider": "apple_music",
-      "played_at": "2027-01-01T04:50:42.895Z"
-    },
-    {
-      "title": "Khudaya Khair",
-      "artist": "Pritam, Soham, Akriti Kakkar & Monali",
-      "album": "Billu (Original Motion Picture Soundtrack)",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/96/c7/e5/96c7e577-6109-903a-9dcc-974332428105/8902894628907_cover.jpg/512x512bb.jpg",
-      "provider": "apple_music",
-      "played_at": "2027-01-01T04:50:31.128Z"
     },
     {
       "title": "Meri Kahani",
