@@ -1,17 +1,25 @@
 {
   "schema_version": 1,
-  "last_updated": "2027-01-01T13:35:52.570Z",
+  "last_updated": "2027-01-01T13:39:25.717Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "52 Bars",
-    "artist": "Karan Aujla & Ikky",
-    "album": "Four You - EP",
-    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/fc/bc/64/fcbc6417-8a88-7b5e-4490-8f53e537ffb0/859770181552_cover.jpg/512x512bb.jpg",
+    "title": "Such Keh Raha Hai",
+    "artist": "KK",
+    "album": "Rehnaa Hai Terre Dil Mein (Original Motion Picture Soundtrack)",
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/3c/78/a8/3c78a87a-0e4b-c8d9-807f-70998d0596be/191773226831.jpg/512x512bb.jpg",
     "is_playing": true,
-    "started_at": "2027-01-01T13:35:52.473Z",
-    "duration_ms": 214072
+    "started_at": "2027-01-01T13:39:25.426Z",
+    "duration_ms": 328879
   },
   "recently_played": [
+    {
+      "title": "Such Keh Raha Hai",
+      "artist": "KK",
+      "album": "Rehnaa Hai Terre Dil Mein (Original Motion Picture Soundtrack)",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/3c/78/a8/3c78a87a-0e4b-c8d9-807f-70998d0596be/191773226831.jpg/512x512bb.jpg",
+      "provider": "apple_music",
+      "played_at": "2027-01-01T13:39:25.426Z"
+    },
     {
       "title": "52 Bars",
       "artist": "Karan Aujla & Ikky",
@@ -83,14 +91,6 @@
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/d5/1c/ac/d51cacf9-b957-b9ba-eb6c-fc06c906d1f4/823375676607_Cover.jpg/512x512bb.jpg",
       "provider": "apple_music",
       "played_at": "2027-01-01T12:54:11.631Z"
-    },
-    {
-      "title": "Karobar",
-      "artist": "Shiva Choudhary, Sompal Assaniya, Arvind Beniwal & Ranjan Assaniya",
-      "album": "Karobar - Single",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/80/eb/c2/80ebc240-09b1-5aa9-2689-b203a95541e9/1200220706235.jpg/512x512bb.jpg",
-      "provider": "apple_music",
-      "played_at": "2027-01-01T12:53:22.923Z"
     }
   ]
 }
