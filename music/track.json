@@ -1,17 +1,25 @@
 {
   "schema_version": 1,
-  "last_updated": "2027-01-01T13:20:56.815Z",
+  "last_updated": "2027-01-01T13:25:30.950Z",
   "provider": "apple_music",
   "currently_playing": {
-    "title": "Khudaya Khair",
-    "artist": "Pritam, Soham, Akriti Kakkar & Monali",
-    "album": "Billu (Original Motion Picture Soundtrack)",
-    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/96/c7/e5/96c7e577-6109-903a-9dcc-974332428105/8902894628907_cover.jpg/512x512bb.jpg",
+    "title": "Tumhi Dekho Naa",
+    "artist": "Alka Yagnik, Shankar Ehsaan Loy & Sonu Nigam",
+    "album": "Kabhi Alvida Naa Kehna (Original Motion Picture Soundtrack)",
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/15/3e/84/153e841c-14dc-4841-7e2d-f677dd9bff61/888880946089.jpg/512x512bb.jpg",
     "is_playing": true,
-    "started_at": "2027-01-01T13:20:46.267Z",
-    "duration_ms": 280000
+    "started_at": "2027-01-01T13:22:45.333Z",
+    "duration_ms": 347453
   },
   "recently_played": [
+    {
+      "title": "Tumhi Dekho Naa",
+      "artist": "Alka Yagnik, Shankar Ehsaan Loy & Sonu Nigam",
+      "album": "Kabhi Alvida Naa Kehna (Original Motion Picture Soundtrack)",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/15/3e/84/153e841c-14dc-4841-7e2d-f677dd9bff61/888880946089.jpg/512x512bb.jpg",
+      "provider": "apple_music",
+      "played_at": "2027-01-01T13:22:45.333Z"
+    },
     {
       "title": "Khudaya Khair",
       "artist": "Pritam, Soham, Akriti Kakkar & Monali",
@@ -83,14 +91,6 @@
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/96/4e/5b/964e5b6e-4766-63ba-7e50-9f8a5bd0569e/20UMGIM17280.rgb.jpg/512x512bb.jpg",
       "provider": "apple_music",
       "played_at": "2027-01-01T12:37:45.818Z"
-    },
-    {
-      "title": "Mere Nishan",
-      "artist": "Mohammed",
-      "album": "Mere Nishan - Single",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/cf/6f/92/cf6f927e-cca1-b86a-b8ff-c2227cf05cd1/8445888034181.png/1200x1200bb.jpg",
-      "provider": "apple_music",
-      "played_at": "2027-01-01T12:33:42.627Z"
     }
   ]
 }
