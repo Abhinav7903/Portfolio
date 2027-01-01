@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
-  "last_updated": "2027-01-01T13:20:08.658Z",
+  "last_updated": "2027-01-01T13:20:56.815Z",
   "provider": "apple_music",
   "currently_playing": {
     "title": "Khudaya Khair",
     "artist": "Pritam, Soham, Akriti Kakkar & Monali",
     "album": "Billu (Original Motion Picture Soundtrack)",
     "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/96/c7/e5/96c7e577-6109-903a-9dcc-974332428105/8902894628907_cover.jpg/512x512bb.jpg",
-    "is_playing": false,
-    "started_at": "2027-01-01T13:19:58.956Z",
+    "is_playing": true,
+    "started_at": "2027-01-01T13:20:46.267Z",
     "duration_ms": 280000
   },
   "recently_played": [
@@ -18,7 +18,7 @@
       "album": "Billu (Original Motion Picture Soundtrack)",
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/96/c7/e5/96c7e577-6109-903a-9dcc-974332428105/8902894628907_cover.jpg/512x512bb.jpg",
       "provider": "apple_music",
-      "played_at": "2027-01-01T13:19:58.395Z"
+      "played_at": "2027-01-01T13:20:46.267Z"
     },
     {
       "title": "Laal Hai",
