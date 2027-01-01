@@ -1,17 +1,72 @@
 {
   "schema_version": 1,
-  "last_updated": "2027-01-01T05:02:57.761Z",
+  "last_updated": "2027-01-01T05:44:53.855Z",
   "provider": "apple_music",
-  "currently_playing": {
-    "title": "Khudaya Khair",
-    "artist": "Pritam, Soham, Akriti Kakkar & Monali",
-    "album": "Billu (Original Motion Picture Soundtrack)",
-    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/96/c7/e5/96c7e577-6109-903a-9dcc-974332428105/8902894628907_cover.jpg/512x512bb.jpg",
-    "is_playing": true,
-    "started_at": "2027-01-01T05:02:57.462Z",
-    "duration_ms": 280601
-  },
   "recently_played": [
+    {
+      "title": "Saajna Re",
+      "artist": "Gajendra Verma",
+      "album": "Saajna Re - Single",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Features4/v4/1e/96/46/1e96463d-506c-dcfc-7d10-dc95d3a78a7e/dj.sqnctxra.jpg/512x512bb.jpg",
+      "provider": "apple_music",
+      "played_at": "2027-01-01T05:39:11.470Z"
+    },
+    {
+      "title": "Ham Tere Pyar Mein",
+      "artist": "Lata Mangeshkar",
+      "album": "Dil Ek Mandir (Original Motion Picture Soundtrack)",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/2b/db/a0/2bdba01f-7d80-8748-a9a6-1e4eca03941d/196626978615.jpg/512x512bb.jpg",
+      "provider": "apple_music",
+      "played_at": "2027-01-01T05:34:30.052Z"
+    },
+    {
+      "title": "Locha-E-Ulfat",
+      "artist": "Benny Dayal",
+      "album": "2 States (Original Motion Picture Soundtrack)",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/e1/1b/83/e11b8398-0089-cfb1-f998-16125b3f17c4/8902894355612_cover.jpg/512x512bb.jpg",
+      "provider": "apple_music",
+      "played_at": "2027-01-01T05:29:43.494Z"
+    },
+    {
+      "title": "Such Keh Raha Hai",
+      "artist": "KK",
+      "album": "Rehnaa Hai Terre Dil Mein (Original Motion Picture Soundtrack)",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/3c/78/a8/3c78a87a-0e4b-c8d9-807f-70998d0596be/191773226831.jpg/512x512bb.jpg",
+      "provider": "apple_music",
+      "played_at": "2027-01-01T05:24:17.452Z"
+    },
+    {
+      "title": "52 Bars",
+      "artist": "Karan Aujla & Ikky",
+      "album": "Four You - EP",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/fc/bc/64/fcbc6417-8a88-7b5e-4490-8f53e537ffb0/859770181552_cover.jpg/512x512bb.jpg",
+      "provider": "apple_music",
+      "played_at": "2027-01-01T05:20:44.763Z"
+    },
+    {
+      "title": "Choo Lo",
+      "artist": "The Local Train",
+      "album": "Aalas Ka Pedh",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/b4/ab/c3/b4abc3c3-bd25-b8cb-0011-4311e3f9497e/197189936111.jpg/512x512bb.jpg",
+      "provider": "apple_music",
+      "played_at": "2027-01-01T05:16:52.818Z"
+    },
+    {
+      "title": "O Sanam",
+      "artist": "Lucky Ali",
+      "album": "Sunoh",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/12/81/f2/1281f22f-db57-8519-a2b4-405df48217aa/886445838497.jpg/512x512bb.jpg",
+      "provider": "apple_music",
+      "played_at": "2027-01-01T05:13:12.589Z"
+    },
+    {
+      "title": "Tumhi Dekho Naa",
+      "artist": "Alka Yagnik, Shankar Ehsaan Loy & Sonu Nigam",
+      "album": "Kabhi Alvida Naa Kehna (Original Motion Picture Soundtrack)",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/15/3e/84/153e841c-14dc-4841-7e2d-f677dd9bff61/888880946089.jpg/512x512bb.jpg",
+      "provider": "apple_music",
+      "played_at": "2027-01-01T05:07:32.920Z"
+    },
     {
       "title": "Khudaya Khair",
       "artist": "Pritam, Soham, Akriti Kakkar & Monali",
@@ -27,70 +82,6 @@
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music/fc/9f/46/mzi.wkdfpphx.tif/512x512bb.jpg",
       "provider": "apple_music",
       "played_at": "2027-01-01T04:57:50.512Z"
-    },
-    {
-      "title": "Shinunoga E-Wa",
-      "artist": "Fujii Kaze",
-      "album": "HELP EVER HURT NEVER",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/96/4e/5b/964e5b6e-4766-63ba-7e50-9f8a5bd0569e/20UMGIM17280.rgb.jpg/512x512bb.jpg",
-      "provider": "apple_music",
-      "played_at": "2027-01-01T04:54:50.724Z"
-    },
-    {
-      "title": "Mere Nishan",
-      "artist": "Mohammed",
-      "album": "Mere Nishan - Single",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/cf/6f/92/cf6f927e-cca1-b86a-b8ff-c2227cf05cd1/8445888034181.png/1200x1200bb.jpg",
-      "provider": "apple_music",
-      "played_at": "2027-01-01T04:50:45.003Z"
-    },
-    {
-      "title": "NA NA NA NA",
-      "artist": "J. Star",
-      "album": "NA NA NA NA - Single",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/84/73/1f/84731f96-17f8-b764-063d-69543543e446/3614591109881.jpg/512x512bb.jpg",
-      "provider": "apple_music",
-      "played_at": "2027-01-01T04:50:43.649Z"
-    },
-    {
-      "title": "Meri Kahani",
-      "artist": "Atif Aslam",
-      "album": "Meri Kahani",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/ea/d6/be/ead6be34-3386-51c9-259d-e4c8411a61db/8901854004850.jpg/512x512bb.jpg",
-      "provider": "apple_music",
-      "played_at": "2027-01-01T04:15:44.242Z"
-    },
-    {
-      "title": "Saajna Re",
-      "artist": "Gajendra Verma",
-      "album": "Saajna Re - Single",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Features4/v4/1e/96/46/1e96463d-506c-dcfc-7d10-dc95d3a78a7e/dj.sqnctxra.jpg/512x512bb.jpg",
-      "provider": "apple_music",
-      "played_at": "2027-01-01T04:11:48.652Z"
-    },
-    {
-      "title": "Pandeyji Ka Beta Hoon With Dialogues",
-      "artist": "Ritesh Pandey, Indu Sonali & Pradeep Panday Chintu",
-      "album": "Mai Re Mai Hamara Uhe Laiki Chahi (Original Motion Picture Soundtrack)",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/4b/2a/5c/4b2a5caa-24f5-be60-c904-2fad7d72b3b3/cover.jpg/512x512bb.jpg",
-      "provider": "apple_music",
-      "played_at": "2027-01-01T04:08:02.424Z"
-    },
-    {
-      "title": "52 Bars",
-      "artist": "Karan Aujla & Ikky",
-      "album": "Four You - EP",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/fc/bc/64/fcbc6417-8a88-7b5e-4490-8f53e537ffb0/859770181552_cover.jpg/512x512bb.jpg",
-      "provider": "apple_music",
-      "played_at": "2027-01-01T04:04:27.442Z"
-    },
-    {
-      "title": "Kale Je Libaas",
-      "artist": "Kaka",
-      "album": "Kale Je Libaas - Single",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/35/31/19/35311971-2a04-7b75-d723-c5303303e4af/8905285031744.jpg/512x512bb.jpg",
-      "provider": "apple_music",
-      "played_at": "2027-01-01T04:04:24.930Z"
     }
   ]
 }
