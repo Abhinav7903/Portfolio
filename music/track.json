@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
-  "last_updated": "2027-01-02T16:41:53.243Z",
+  "last_updated": "2027-01-02T16:57:18.973Z",
   "provider": "apple_music",
   "currently_playing": {
     "title": "Us Mod Se Shuroo Karen",
     "artist": "Jagjit Singh & Chitra Singh",
     "album": "MasterWorks - Jagjit Singh",
-    "is_playing": true,
-    "started_at": "2027-01-02T16:41:42.660Z",
+    "is_playing": false,
+    "started_at": "2027-01-02T16:57:08.399Z",
     "duration_ms": 339132
   },
   "recently_played": [
