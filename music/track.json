@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
-  "last_updated": "2027-01-02T10:24:30.335Z",
+  "last_updated": "2027-01-02T11:51:33.985Z",
   "provider": "apple_music",
   "currently_playing": {
     "title": "Us Mod Se Shuroo Karen",
     "artist": "Jagjit Singh & Chitra Singh",
     "album": "MasterWorks - Jagjit Singh",
-    "is_playing": false,
-    "started_at": "2027-01-02T10:24:19.710Z",
+    "is_playing": true,
+    "started_at": "2027-01-02T11:51:23.443Z",
     "duration_ms": 339132
   },
   "recently_played": [
@@ -16,7 +16,7 @@
       "artist": "Jagjit Singh & Chitra Singh",
       "album": "MasterWorks - Jagjit Singh",
       "provider": "apple_music",
-      "played_at": "2027-01-02T08:45:24.513Z"
+      "played_at": "2027-01-02T11:51:23.939Z"
     },
     {
       "title": "Babam Bam",
